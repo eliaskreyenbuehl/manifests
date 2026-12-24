@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-397">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelhandschrift: Graduale, Poenitentiale, Sacramentarium.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-397" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 30</idno><altIdentifier type="catalog"><idno>397</idno></altIdentifier></msIdentifier>
+<head><title>Sammelhandschrift: Graduale, Poenitentiale, Sacramentarium.</title><origDate notBefore="0700" notAfter="0799">8. Jahrh.</origDate></head>
+<msContents>
+<summary>Sammelhandschrift: Graduale, Poenitentiale, Sacramentarium.</summary>
+<msItem n="I">
+<summary>Graduale:</summary>
+(<locus from="1v">1ᵛ</locus>) <incipit>Incipiunt dominicales anni circulo. Dom. V ante nat. Domini: Dicit Do­ minus</incipit> ~ (<locus from="13v">13ᵛ</locus>) <explicit>Qui sanat contritos corde</explicit> (<note>unvollständig</note>; <bibl>M. Gerbert, Monumenta Veteris Liturgiae Alemannicae I, 1777, S. 362-399</bibl>).
+</msItem>
+<msItem n="II">
+<summary>[Poenitentiale Cumeani]:</summary>
+(<locus from="14r">14ʳ</locus>) <incipit>Diversarum culparum diversitatem</incipit> ~ (<locus from="24v">24ᵛ</locus>) <explicit>donet et in elimosina.</explicit> (<bibl>M. Gerbert II, S. 12-25</bibl>. Vgl. <bibl>H. J. Schmitz, Die Bussbücher und die Bussdisziplin der Kirche I, 1883, S. 611-645</bibl>).
+<note>Folgt:</note>
+<msItem n="a">
+(<locus from="25r" to="26v">25ʳ–26ᵛ</locus>) <incipit>Missa pro salute vivorum: Beatorum apo­ stolorum</incipit> ~ <explicit>et plenitudine gaudiorum. Per dominum.</explicit> (<bibl>M. Gerbert I, S. 266-267</bibl>).
+</msItem>
+<msItem n="b">
+(<locus from="25r" to="26v">25ʳ–26ᵛ</locus>) <quote>Bene- dictio super ramos palmarum</quote> (<bibl>A. Franz, Die kirchlichen Benediktionen im Mittelalter I, 1909, S. 478-479</bibl>).
+</msItem>
+</msItem>
+<msItem n="III">
+<summary>Sacramentarium:</summary>
+(<locus from="27r">27ʳ</locus>) <incipit>In vigilia in natale domini ad horam nonam: Deus qui nos</incipit> ~ (<locus from="165r">165ʳ</locus>) <explicit>qui venturus est iudicare seculum per ignem.</explicit> (<bibl>H. A. Wilson, The Gelasian Sacramentary, 1894, S. 317-371</bibl>).
+<note>Folgt:</note>
+<msItem n="a">
+(<locus from="165r" to="166v">165ʳ–166ᵛ</locus>) <quote>In Dei nomine incipit breviarium apostolorum ex nomine vel locis, ubi predicaverunt, orti vel obiti sunt.</quote> (<bibl>M. Gerbert I, S. 453–454</bibl>).
+</msItem>
+<msItem n="b">
+(<locus from="166v" to="169v">166ᵛ– 169ᵛ</locus>) <quote>Incipit martyrologium anni circuli.</quote> (<note>Unvollständig</note>; <bibl>M. Gerbert I, S. 455-463</bibl>. <bibl>L. Delisle, Mémoire sur d’anciens sacramentaires, in: Mémoires de l’Institut national de France 32, 1886, S. 310-313</bibl>).
+</msItem>
+</msItem>
+</msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="169">169 Bl. (1ᵛ–13ᵛ)².</measure><dimensions unit="cm"><note>28,5x17,5 cm.</note></dimensions></extent><collation>
+<p>Aus der verhältnismässig jungen, sehr lückenhaften Paginierung (nach 139, 319, 327 blieb je ein Blatt unpaginiert, in anderen Fällen springt die Pagination von 19 auf 22, 65 auf 68, 225 auf 228, oder geht von 77 zu 79, 104 zu 106 über), lässt sich der bedeutende Blattverlust annähernd bestimmen.</p>
+</collation>
+</supportDesc></objectDesc><decoDesc>
+<p>Primitiver Initialschmuck. Rote Titel.</p>
+</decoDesc>
+<bindingDesc>
+<p>Pappband mit Lederecken und Lederrücken. Vier Lederriemen zum Schliessen verloren.</p>
+</bindingDesc>
+</physDesc>
+<history>
+<provenance>Nach der Rheinauer Ueberlieferung brachte S. Findan die Hs nach Rheinau.</provenance>
+<origin>Die Vorlage des Kalendars weist nach Nivelles (Belgien).</origin>
+</history>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 397, S. 173.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 383"><p>Nr. 397 (Rh. 30). Zu I (1ᵛ–13ᵛ): Antiphonale Missarum sextuplex édité par Dom René Jean Hesbert d’après le Gradual de Monza et les Antiphonaires de Rheinau, du Mont-Blandin, de Compiègne, de Corbie et de Senlis (Bruxelles 1935). S. XII-XIV: Beschreibung der Hs u. S. 2-196: Text derselben. S. 12: Tafel. Diese Hs gehört mit Rh. 38 (Nr. 405), 92 (Nr. 460), 140 (Nr. 510) zu den einzigen Hss des 8. Jh. — Bruckner, Scriptoria IV S. 38-39, hält sie mit Rh. 92 als „im jüngeren churrätischen Schriftgebiet beheimatet und um 800 dort entstanden. Sie gehören in den Kreis der Churer Schule, mit deren Produkten, z. B. dem Gelasianischen Sakramentar St. Gallen 348, enge Verwandtschaft besteht“.</p></note></adminInfo>
+<surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-201769">e-manuscripta</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/6034129/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl>Vgl. <bibl>H. A. Wilson, S. XXXII-XL</bibl>.</listBibl>
+<listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/1045e72642954091b053f4c88034124d">ZBcollections: Graduale, Poenitentiale, Sacramentarium</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC1045e72642954091b053f4c88034124d">swisscollections: Graduale, Poenitentiale, Sacramentarium</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

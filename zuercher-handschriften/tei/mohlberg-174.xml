@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-174">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sieben astronomische Tafeln.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-174" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 147</idno><altIdentifier type="former"><idno>App. 38</idno></altIdentifier><altIdentifier type="catalog"><idno>174</idno></altIdentifier></msIdentifier>
+<head><title>Sieben astronomische Tafeln.</title><origDate notBefore="1300" notAfter="1499">14./15. Jahrh.</origDate></head>
+<msContents><summary>Sieben astronomische Tafeln.</summary><msItem><note>Rückseite:</note> Grammatikalische Abhandlung (13. Jh.).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc><support /><extent><dimensions unit="cm"><note>Holz u. Perg. 16,5x16,2 cm.</note></dimensions></extent></supportDesc></objectDesc><additions><p>Etikette: Theorice Campani (Campano de Novara, 1354).</p></additions><bindingDesc><p>Starke Holzdeckel mit Schnüren.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 174, S. 68.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-142528">e-manuscripta</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/3801336/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl>Vgl. <bibl>E. Zinner, Verz. der astronom. Handschriften (1925) Nr. 3087.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/5dd21543293b407088b2417c1db038f3">ZBcollections: Theorice Campani</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC5dd21543293b407088b2417c1db038f3">swisscollections: Theorice Campani</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-453">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Psalterium mit Kalendar, Cantica und Litaneien aus Schaffhausen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-453" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 85</idno><altIdentifier type="catalog"><idno>453</idno></altIdentifier></msIdentifier>
+<head><title>Psalterium mit Kalendar, Cantica und Litaneien aus Schaffhausen.</title><origDate when="1253">13. Jahrh. (1253)</origDate></head>
+<msContents>
+<summary>Psalterium mit Kalendar, Cantica und Litaneien aus Schaffhausen.</summary>
+<msItem n="1"><title>Psalterium</title>: (<locus from="7r">Bl. 7ʳ</locus>) <incipit>Incipit psalterium David regis: Beatus vir</incipit> <note>(= Ps. 1)</note> ~ (<locus from="149r">149ʳ</locus>) <explicit>Lau­ date dominum in sanctis eius</explicit> <note>(= Ps. 150)</note> ... <explicit>Requiem eternam dona omnibus fidelibus ... Amen. Amen.</explicit> <note>Voraus: (<locus from="1r" to="6v">1ʳ–6ᵛ</locus>) Kalender mit wenigen nekrologischen Notizen (fehlen in den <bibl>MGH. Necrologia Germanica I, 1888, S. 498-511</bibl>).</note></msItem>
+<msItem n="2">(<locus from="149v" to="163v">149ᵛ–163ᵛ</locus>) Cantica für die Laudes, <title>Canticum Marie</title>, <title>Pater noster</title>, <title>Symbolum apostolorum</title>, <title>Canticum Symeonis</title>, <title>Canticum A[ugustini] et Am[brosii]</title>: <title>Te Deum</title>, <title>Fides Athanasii</title>, <title>Letania sanctorum</title> (<locus from="164r" to="167r">164ʳ–167ʳ</locus>) und <title>Preces</title> (<locus from="167v" to="169r">167ᵛ–169ʳ</locus>).</msItem>
+</msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="169">169 Bl.</measure><dimensions unit="cm"><note>22,3x16,0 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 169ᵛ. Ausgeschnitten: 69, 71.</p></collation>
+</supportDesc></objectDesc><decoDesc><p>Rote Titel, rote und blaue Anfangsbuchstaben. Figürliche Initialen: 7ʳ, 54ᵛ, 101ᵛ, 115ᵛ, 119ʳ, 139ʳ, 149ᵛ; andere Figuren: 18ᵛ, 29ᵛ, 33ᵛ, 40ᵛ, 50ᵛ, 61ᵛ, 63ᵛ, 77ᵛ, 82ᵛ, 89ᵛ, 95ᵛ, 98ᵛ, 105ᵛ, 113ᵛ, 123ᵛ, 127ᵛ, 139ᵛ, 144ʳ, 147ᵛ, 151ᵛ; andere reiche Initialen: 28ʳ, 42ʳ, 55ᵛ, 68ᵛ, 84ᵛ, 121ᵛ, 130ʳ, 131ʳ, 133ʳ, 135ʳ, 144ʳ.</p></decoDesc>
+<additions><p>Irrige Pagination: 1-223, 222-267, 266-339. Bei der Katalogisierung neu foliiert. <provenance>(<locus from="1r">1ʳ</locus>) Sum Monasterii Rhenoviensis.</provenance></p></additions>
+<bindingDesc><p>Holzdeckel mit gepresstem Leder überzogen. Vier Riemen zum Zubinden. Spuren von Buckeln.</p></bindingDesc>
+</physDesc>
+<history>
+<origin><p>Geschrieben von Johannes von Schaffhausen 1253: (<locus from="169r">169ʳ</locus>) <quote>Anno dominice incarnationis, mil- lesimo ducentesimo, quinquagesimo tercio scriptum est hoc psalterium a Johanne peccatore in claustro Scaphusensi in Dei nomine. Amen.</quote></p></origin>
+</history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 453, S. 198.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-86714">e-manuscripta</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/2450596/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/3cad3974ad184387a5eeabfc609351da">ZBcollections: Psalterium mit Kalendar, Cantica und Litaneien aus Schaffhausen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC3cad3974ad184387a5eeabfc609351da">swisscollections: Psalterium mit Kalendar, Cantica und Litaneien aus Schaffhausen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

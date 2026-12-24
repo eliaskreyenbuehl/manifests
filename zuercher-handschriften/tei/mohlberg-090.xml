@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-090">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Perikopenbuch (unvollständig).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-090" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 60</idno><altIdentifier type="former"><idno>285</idno></altIdentifier><altIdentifier type="catalog"><idno>90</idno></altIdentifier></msIdentifier>
+<head><title>Perikopenbuch (unvollständig).</title><origDate notBefore="0800" notAfter="0999">9./10. Jahrh.</origDate></head>
+<msContents><summary>Perikopenbuch (unvollständig)</summary><msItem n="1">(<locus from="1" to="232r">Bl. 1–232ʳ</locus>) Lesungen für das Proprium de tempore. <note>Beginnt mit den letzten Worten der Weihnachtsepistel. Folgt: (<locus from="232r" to="234v">232ʳ–234ᵛ</locus>) Lesungen für Votivmessen und die Wochentage.</note></msItem><msItem n="2">(<locus from="235r" to="259r">235ʳ–259ʳ</locus>) für Proprium de Sanctis von S. Andreas bis S. Saturnin.</msItem><msItem n="3">(<locus from="261r" to="287r">261ʳ–287ʳ</locus>) für das Commune Sanctorum.</msItem><msItem n="4">(<locus from="287v" to="311r">287ᵛ–311ʳ</locus>) für verschiedene Anlässe: Kirchweihe, Weihe, Bitt-Tage usw.</msItem><msItem n="5">(<locus from="311r" to="314v">311ʳ–313ʳ, 314ᵛ</locus>) für Totenmessen. <note>Dazwischen: (<locus from="313v" to="315v">313ᵛ–315ᵛ</locus>) von späterer Hand (12./13. Jh.) für die Vigilien von S. Michael und Matthäus; St. Benedikt; Formeln für das Fest Maria Magdalena (12. Jh.); bricht im Text ab. 33</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="315">315 Bl.</measure><dimensions unit="cm"><note>26,0x20,0 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc><p>Reicher Initialschmuck (Gold, Silber und Rot), z. B. Bl. 27ʳ, 111ᵛ, 123ʳᵛ, 124ʳᵛ, 198r, 199ʳ, 202ʳ, 219ʳ, 224ʳ, 225ᵛ, 226ᵛ, 235ʳ, 261ʳ, 262ʳ, 265ʳ, 269ᵛ, 287ᵛ; Vogelbuchstaben: 189ᵛ, 197ᵛ, 203ᵛ, 207ᵛ; Geometrische Rosette: 198ʳ.</p></decoDesc><bindingDesc><p>Holzdeckel mit weissem Leder überzogen; zwei Schliessen.</p></bindingDesc></physDesc>
+<history><provenance>Aus St. Gallen: (<locus from="237r">237ʳ</locus>) Klosterwappen.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 90, S. 33.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-codices"><ref target="https://www.e-codices.unifr.ch/de/list/one/zbz/C0060">e-codices zbz-C0060</ref> · <ref type="iiif-manifest" target="https://e-codices.ch/metadata/iiif/zbz-C0060/manifest.json">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="aggregator" source="#Europeana"><ref target="https://www.europeana.eu/item/782/object_CHZBZ_MS_C_60_____041H2QB">Europeana: Zürich, Zentralbibliothek, Ms. C 60 : Lectionary (Epistles and Gospels)</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/4574f8d77fa34cab882f2b9eab4eff6a">ZBcollections: Perikopenbuch (Dauerleihgabe St. Gallen)</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC4574f8d77fa34cab882f2b9eab4eff6a">swisscollections: Perikopenbuch (Dauerleihgabe St. Gallen)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

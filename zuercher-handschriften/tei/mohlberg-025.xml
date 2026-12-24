@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-025">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Stiftungs- und Jahrzeitbuch von Uster.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-025" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 1</idno><altIdentifier type="former"><idno>703</idno></altIdentifier><altIdentifier type="catalog"><idno>25</idno></altIdentifier></msIdentifier>
+<head><title>Stiftungs- und Jahrzeitbuch von Uster.</title><origDate notBefore="1469" notAfter="1469">15. Jahrh. (1469-73)</origDate></head>
+<msContents><summary>Stiftungs- und Jahrzeitbuch von Uster.</summary><msItem>Kalendarium: (<locus>Bl. Iʳ–IVᵛ</locus>) Januarius. <incipit>Es gefalt Jarzit des Wolgebornen Herren Gräf Heinrichs von Rapperschwil ...</incipit> ~ (<locus>XXXXIIᵛ–XXXXVIᵛ</locus>) Kl. Dec. ... <explicit>Hodie celebratur Dedi- catio altario s. Petri.</explicit></msItem><note>Voraus: (<locus from="1" to="3">1*ʳ–3*ᵛ</locus>) Lateinische und deutsche Urkunden: Kirch- und Altarweihen, Ablässe, Schenkungen etc.</note><note>Folgen: (<locus from="47r" to="57v">47ʳ–57ᵛ</locus>) Abschriften von Stiftungsurkunden: 1390-1470. Darunter: (<locus from="50r">50ʳ</locus>) Liste der hingerichteten Zürcher zu Greifensee (Mai 1444).</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>3 + 57 Bl.<dimensions unit="cm"><note>47,0x34,0 cm.</note></dimensions></extent><collation><p>Fehlt Bl. XXXV, XXXVI.</p></collation></supportDesc></objectDesc><decoDesc><p>Am Rande Wappen (z. Teil nachgebildet bei <bibl>Hegi S. 207</bibl>).</p></decoDesc><bindingDesc><p>Holzdeckel mit weissem Leder überzogen. Je fünf Kupferbuckel fehlen. Spur von zwei Schliessen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 25, S. 13.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 347"><p>Nr. 25 (C 1, alte Nr. 703). Statt: <hi rend="italic">Dedicatio altario,</hi> lies: <hi rend="italic">Dedicatio altaris.</hi> - Bruckner, Scriptoria IV, Taf. XLII reproduziert f. VII.</p></note></adminInfo><p>Eine Kopie hat 1780 Pfarrer Achior Schmid angefertigt: im Kirchenarchiv Uster, bez. II. A. a. (vgl. Bl. 34ᵛ).</p><p>Beschreibung: <bibl>Fr. Hegi, Die Jahrzeitenbücher der Zürcherischen Landschaft, in: Festgabe Paul Schweizer (1922) S. 199-209</bibl>; <bibl>A. Nüscheler, Die Gotteshäuser der Schweiz II (1873) S. 289-293</bibl>; <bibl>E. Frhr. v. Berchem, D. L. Galbreath u. O. Hupp, Die Wappenbücher des deutschen Mittelalters, in: Archives hérald. suisses 42 (1928) S. 88-89</bibl>.</p><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-27846">e-manuscripta</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/1130099/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/ec924df4f70c46c48bc459538119e8bf">ZBcollections: Stiftungs- und Jahrzeitbuch von Uster</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCec924df4f70c46c48bc459538119e8bf">swisscollections: Stiftungs- und Jahrzeitbuch von Uster</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

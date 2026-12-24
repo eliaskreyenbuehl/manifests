@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-195">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Heinrich Seuse: Büchlein der ewigen Weisheit.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-195" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 172</idno><altIdentifier type="former"><idno>726</idno></altIdentifier><altIdentifier type="catalog"><idno>195</idno></altIdentifier></msIdentifier>
+<head><title>Heinrich Seuse: Büchlein der ewigen Weisheit.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary><author>Heinrich Seuse</author>: <title>Büchlein der ewigen Weisheit</title>.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Ez stůnd ein bredier ze einer zit nah einer metti</incipit> ~ (<locus from="146v">146ᵛ</locus>) <explicit>gerochen werden von der ewigen Wisheit</explicit> (<bibl>gedr. K. Bihlmeyer, Heinrich Seuse, Deutsche Schriften, 1907, S. 196-324</bibl>)</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="146">146 Bl.²</measure><dimensions unit="cm"><note>12,3x09,0 cm.</note></dimensions></extent><collation><p>Es fehlen drei Blätter, zwischen: 8 u. 9, 19 u. 20, 66 u. 67.</p></collation></supportDesc></objectDesc><decoDesc><p>Rote Titel; rote und blaue Anfangsbuchstaben.</p></decoDesc><bindingDesc><p>— Holzdeckel ursprünglich mit rotem, dann braunem Leder überzogen. Spuren von drei Schliessen.</p></bindingDesc></physDesc>
+<history><provenance>Auf dem Vorderdeckel (innen): <quote>B. C. dd Hans Heinrich Schüchtzer der junger a. 1672.</quote> Darunter: <quote>Dis bůchli ist des conventes in Öttenbach. gebend es durch gott wider.</quote></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 195, S. 75.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 365"><p>Nr. 195 (C 172, alte Nr. 726). Bruckner, Scriptoria IV, Taf. XXXVIII reprod. f. 1ʳ.</p></note></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-48577">e-manuscripta</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/1542545/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl>Vgl. <bibl>K. Bihlmeyer, S. 13* f. und Textvarianten</bibl>.</listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/9516">Handschriftencensus: Zürich, Zentralbibl., Ms. C 172</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/12c236042ab94848bbb2e57d77732465">ZBcollections: Heinrich Seuse: Büchlein der ewigen Weisheit.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC12c236042ab94848bbb2e57d77732465">swisscollections: Heinrich Seuse: Büchlein der ewigen Weisheit.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

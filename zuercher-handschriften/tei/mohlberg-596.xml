@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-596">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>C. Türst: Beschreibung gemeiner Eydgnosschaft.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-596" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. Z XI 307</idno><altIdentifier type="catalog"><idno>596</idno></altIdentifier></msIdentifier>
+<head><title>C. Türst: Beschreibung gemeiner Eydgnosschaft.</title><origDate notBefore="1495" notAfter="1495">15. Jahrh. (1495-96)</origDate></head>
+<msContents><summary>C. Türst: Beschreibung gemeiner Eydgnosschaft.</summary><msItem ana="#ohneFeinstruktur"><p>(Bl. <hi rend="italic">3ʳ) Von den gemeinen anstössen der Eydgnossschaft und irenn anfengen: Capitel I: Aller Gallischen ir Ergöuwer und Eydgnossen die sterkisten synd ~</hi> (20ᵛ). <hi rend="italic">Der eigenthům ouch ist das Rhintal mit sampt dem stettle Rhinegg, XXIIIIᵐ schrit wit von Costentz.</hi> Voraus: (2ʳ–2ᵛ) <hi rend="italic">Zuo dem edlenn vesten und vildüren Her Rodolphenn von Erlach, altschulthessen zu Bern, die beschribung gemeiner Eydgnosschafft, gesetzt durch Con. Türstenn, doctor der medicin; hebt an des ersten mit der vorred: Dich syn bericht, hoff ich, edler, vester und villdürer Rodolff von Er­ lach,</hi> und (2ᵛ–3ʳ) <hi rend="italic">Teillung dis bůchlis.</hi> (Gedr. Conradi Türst de situ Confoederatorum descriptio, in: Quellen zur Schweizer Geschichte VI, 1884, S. 22-43).</p><p>Von der gleichen Hand wie Ms Z VII 287. Rote Titel. Rote und blaue Anfangsbuchstaben. (2ʳ) Initiale mit dem Wappen Erlachs. (30) eine Karte der Eidgenossenschaft (56,0x42,2 cm): von Bregenz bis Lausanne (Breite), von Fürstenau bis Säckingen (Höhe). Faksimile der Karte: Quellen zur Schweizer Geschichte VI, 1884. — (1ʳ) Autograph: <hi rend="italic">Hans von Erlach der eltter.</hi> (1ʳ–1ᵛ) Vererbungseinträge der Hs von 1584, 1618, 1621, 1644, 1667, 1759 (gedr. Quellen, S. 67). Aus der Erlach’schen Bibliothek zu Spiez kam die Hs 1875 in den Besitz von Herrn Kantonsrat Wunderly-von Muralt in Zürich; 1928 von Dr. W. C. Escher, Kilchberg b. Z. erworben und der Zentralbibliothek geschenkt, vgl. den Eintrag (Autograph): 1ᵛ. — Pergamentband mit Linienzeichnung. Innen mit Pergamentfragmenten verklebt: Liturgische Notizen, Papstnotizen. Eine lateinische Originalhandschrift in Wien: Cod. Pal. Vind. 567 (beschrieben: Quellen S. 65-66, gedruckt: S. 1-21). Vgl. Ms Z VII 287.</p></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="29">29 Bl.</measure><dimensions unit="cm"><note>21,3x15,5 cm.</note></dimensions></extent></supportDesc></objectDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 596, S. 274.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="repertorium" source="#Geschichtsquellen"><ref target="https://geschichtsquellen.de/hs/95713">Geschichtsquellen: Zürich, Zentralbibliothek, Ms. Z XI 307</ref></bibl><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11372">Handschriftencensus: Zürich, Zentralbibl., Ms. Z XI 307</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

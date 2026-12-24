@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-630">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Stiftungs- und Jahrzeitbuch von Wald (Zürich).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-630" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. G 63</idno><altIdentifier type="catalog"><idno>630</idno></altIdentifier></msIdentifier>
+<head><title>Stiftungs- und Jahrzeitbuch von Wald (Zürich).</title><origDate when="1498">15. Jahrh. (1498)</origDate></head>
+<msContents><summary>Stiftungs- und Jahrzeitbuch von Wald (Zürich).</summary><msItem ana="#ohneFeinstruktur"><p>(Bl. 5ʳ) <hi rend="italic">Kal. Januarii. Januarius habet dies XXXI. A 1 Circumcisio Domini: Obiit Henn Balmann hat gesetzt der kylchen ... ~</hi> (48ᵛ) <hi rend="italic">Finit feliciter. Anno Domini MCCCCLXXXXVIII.</hi> Voraus: (1ʳ–4ʳ) Zinsurbar im Beisein des Amanns der Äbtissin zu Schännis, Heinrich Brändli zu Hefern, von den Kirchenpflegern auf St. Margrethentag 1560 errichtet. Enthält Auszüge von Urkunden von 1490 bis 1559.</p><p>Zur Bezeichnung der Monate und der Daten ist Rot und Blau verwendet. Die Tage des römischen Kalenders sind mit roten arabischen Zahlen bezeichnet. (4ᵛ) unbeschrieben. — Schreiber: wahrscheinlich von Heinrich Vinsler, Notar und Leutpriester zu Stäfa. — Holzdeckel mit gepresstem Leder (Lamm Gottes und hl. Katharina, um den Rand Band mit <hi rend="italic">Maria</hi> überzogen), das an schadhaften Stellen mit Pergament ausgebessert wurde. An den Ecken (acht) messingene getriebene gotische Beschläge, davon drei spätere Ersatzstücke mit der Aufschrift <hi rend="italic">BERNHART ÖRI 1677.</hi> Auf jedem Deckel in der Mitte die Umschrift in gotischer Minuskel: <hi rend="italic">Mari[a]</hi> vir[go] <hi rend="italic">hilfa uf.</hi> Zwei Metallschliessen mit <hi rend="italic">mir.</hi> Einband innen verklebt mit zwei Pergamentstücken: aus dem Karwochen-Officium mit Neumen (12./13. Jahrh.). — Benützt von: A. Nüscheler, Die Gotteshäuser der Schweiz III (1873), S. 304–306. Beschrieben: F. Hegi, Die Jahrzeitbücher der Zürcherischen Landschaft, in: Festgabe Paul Schweizer (1922), S. 209-213.</p></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="48">48 Bl.</measure><dimensions unit="cm"><note>41,0x30,2 cm.</note></dimensions></extent></supportDesc></objectDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 630, S. 292.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-203646">e-manuscripta</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/6097222/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/b5aaa2647e8f47aeb8aa6e15989e42ad">ZBcollections: Jahrzeitbuch der Kirche von Wald</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCb5aaa2647e8f47aeb8aa6e15989e42ad">swisscollections: Jahrzeitbuch der Kirche von Wald</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

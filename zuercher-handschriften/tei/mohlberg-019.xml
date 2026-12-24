@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-019">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Konstanzer Weltchronik; Chronik der Stadt Zürich; Richental.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-019" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. A 172</idno><altIdentifier type="catalog"><idno>19</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Konstanzer Weltchronik; Chronik der Stadt Zürich; Richental.</title><origDate when="1460">15. Jahrh. (nach 1460)</origDate></head>
+<msContents><summary>Kopienband: Konstanzer Weltchronik; Chronik der Stadt Zürich; Richental.</summary>
+<msItem n="1"><title>Weltchronik bis 1388</title>: (<locus from="1r">Bl. 1ʳ</locus>) | <incipit>der erden. Also geschůf er den menschen</incipit> ~ (<locus from="27v">27ᵛ</locus>) <explicit>hie in zit und dört in ewikeit. Amen.</explicit> (<bibl>vgl. Th. v. Kern, in: Zeitschr. der Gesellsch. für Beförderung der Geschichts-, Altertums- und Volkskunde von Freiburg I, 1867, S. 179ff.</bibl>).</msItem>
+<msItem n="2">(<locus from="28r" to="58v">28ʳ–58ᵛ</locus>) <quote>Dis ist die Cronik von der edlen statt Zürich: Dis ist ein Cronik</quote> (<bibl>vgl. J. Dierauer, Chronik der Stadt Zürich, in: Quellen zur Schweizer Geschichte 18, 1900, S. 3ff.</bibl>). <note>Folgt:</note>
+<msItem n="a">(<locus from="58v" to="63r">58ᵛ–63ʳ</locus>) <incipit>Anno dni Mccccxx</incipit> ~ <explicit>mit den von Zürich verderpt und verwüst.</explicit> (<bibl>gedr. J. Dierauer, S. 212-225</bibl>).</msItem>
+<msItem n="b">(<locus from="63r" to="64r">63ʳ–64ʳ</locus>) Nachrichten über die Jahre 1460 und 1453 (<bibl>vgl. Dierauer, S. 234f.</bibl>).</msItem>
+<msItem n="c">(<locus from="64r" to="64v">64ʳ–64ᵛ</locus>) Titulaturen.</msItem>
+</msItem>
+<msItem n="3">(<locus from="64v" to="116r">64ᵛ–116ʳ</locus>) Freie Wiedergabe der <title>Chronik des Konstanzer Konzils</title> von <author>Ulr. v. Richental</author> (<bibl>vgl. M. R. Buck, in: Bibliothek des Litterar. Vereins in Stuttgart 158, 1882, S. 13ff.</bibl>). <note>Folgt:</note> (<locus from="116r" to="128v">116ʳ–128ᵛ</locus>) Ergänzungen (16. Jh.) über die Schlacht bei Neuss, die Mordnacht von Zürich, den Schwabenkrieg, die Religionswirren von 1528/29.</msItem>
+</msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent>3 + 135 Bl.<dimensions unit="cm"><note>27,1x20,8 cm.</note></dimensions></extent><collation><p>Unbeschrieben: vorne 1*–3*, später: 119ʳᵛ, 125ʳᵛ, 127ʳᵛ, 129ʳ–135ᵛ.</p></collation></supportDesc></objectDesc><decoDesc><p>Rote Initialen, Kapitelüberschriften.</p></decoDesc><bindingDesc><p>Holzdeckel mit weissem gepresstem Leder überzogen (16. Jh.). Zwei Schliessen aus Leder und Metall.</p></bindingDesc></physDesc>
+<history><provenance>Früherer Besitzer: <quote>Hanns Jacob von Schönouw, 19. Okt. 1622; Marx Escher, 1702.</quote> 1913 von Frau A. J. Schinz in Liverpool der Stadtbibl. geschenkt.</provenance></history>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 19, S. 10.</bibl></source></recordHist><note type="corrigenda" subtype="Sammelhinweis" n="S. 345"><p>Bei Nr. 11, 12, 13, 19, 21, 23, 24, 45, 61, 66, 70, 73, 84, 86, 88, 91, 93, 94, 95, 98, 113, 124, 125, 136, 137, 138, 142, 148, 151, 155, 157, 159, 160, 163, 168, 173, 214, 221, 241, 243, 247, 248, 249, 251, 252, 253, 255, 257, 259, 286, 321, 325, 337, 360 ist das Wort „Kopienband“ durch „Sammelband“ zu ersetzen.</p></note></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-18904">e-manuscripta</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/938642/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl>Vgl. <bibl>Kat. Gagliardi Sp. 145—148</bibl>. <bibl>Zu Nr. 2 die Hs 657 der Stiftsbibl. St. Gallen und Dierauer, S. XXIV f.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="repertorium" source="#Geschichtsquellen"><ref target="https://geschichtsquellen.de/hs/64053">Geschichtsquellen: Zürich, Zentralbibliothek, Ms. A 172</ref></bibl><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11335">Handschriftencensus: Zürich, Zentralbibl., Ms. A 172</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/7ff3a73124cb4eff86903eb9c33cbb62">ZBcollections: Kopienband, enthaltend eine Weltchronik, die Chronik der Stadt Zürich und Auszüge aus Rich</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC7ff3a73124cb4eff86903eb9c33cbb62">swisscollections: Kopienband, enthaltend eine Weltchronik, die Chronik der Stadt Zürich und Auszüge aus Rich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

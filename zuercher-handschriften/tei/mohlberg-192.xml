@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-192">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Waldenser Neues Testament (Piemonteser Dialekt).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-192" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 169</idno><altIdentifier type="former"><idno>706</idno></altIdentifier><altIdentifier type="catalog"><idno>192</idno></altIdentifier></msIdentifier>
+<head><title>Waldenser Neues Testament (Piemonteser Dialekt).</title><origDate notBefore="1500" notAfter="1599">16. Jahrh.</origDate></head>
+<msContents><summary>Waldenser Neues Testament (Piemonteser Dialekt)</summary><msItem><locus from="1r" to="44v">Bl. 1ʳ–44ᵛ</locus> <title>Mathio</title> (unvollständig) beginnt: <incipit>diczent Aquest es lo meo filh ama al qual ensemp plac ami</incipit> (= 3, 17)</msItem> ~ <msItem>(<locus from="385r" to="409r">385ʳ–409ʳ</locus>) <title>Lo libre d’lapocalis d’sāt Joa</title> (<bibl>gedr. C. Salvioni, Il nuovo testamento Valdese, secondo la lezione del Codice di Zurigo = Archivio glottologico italiano 11, 1890, S. 8-290</bibl>)</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="409">409 Bl.</measure><dimensions unit="cm"><note>13,7x10,2 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 1*ᵛ, 2*ᵛ, 3*ʳ—17*ᵛ.</p></collation></supportDesc></objectDesc><additions><p>Auf dem ersten Schutzblatt (1*ʳ): Novum J. C. Testa- mentum in antiquum Pedemontano-Valdense idioma per Barbetum quendam, i. e. Ministrum 73 eiusdem ecclesiae, versum atque exaratum.</p><p>Auf dem zweiten Schutzblatt (2*ʳ): Gullielmus Ma- lanotus Pastor Pedemontano-Valdensis, hoc Nouum Testamentum celeberrimae Tigurinae Aca- demiae dono dedit die decima 7bris 1692.</p></additions><bindingDesc><p>Holzdeckel mit braunem Leder überzogen und gepresst. Zwei Schliessen abgerissen.</p></bindingDesc></physDesc>
+<history><provenance>G. M. war Pfarrer in Angrogna (Piemont). Früherer Besitzer: (239ᵛ) Jehan Jayme de Laval de Pragella.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 192, S. 73.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-27338">e-manuscripta</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/1121733/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl>Vgl. <bibl>E. Reuss, Fragments littéraires et critiques relatifs à l'histoire de la Biblef rançaise, in: Revue de theologie et de philosophie VI (1853) S. 80</bibl>; <bibl>S. Berger, Les bibles provençales et vaudoises, in: Romania 18 (1889) S. 386—388</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/d92766158aaf4aae9f62c05b5d621ef3">ZBcollections: Waldenser Neues Testament.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCd92766158aaf4aae9f62c05b5d621ef3">swisscollections: Waldenser Neues Testament.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-075">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bernardus Guidonis: Arbor genealogiae regum Francorum.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-075" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 40</idno><altIdentifier type="former"><idno>19</idno></altIdentifier><altIdentifier type="catalog"><idno>75</idno></altIdentifier></msIdentifier>
+<head><title>Bernardus Guidonis: Arbor genealogiae regum Francorum.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary><author>Bernardus Guidonis</author>: <title>Arbor genealogiae regum Francorum</title>.</summary><msItem>(<locus from="1v">Bl. 1ᵛ</locus>) <incipit>Hec est arbor genealogie regum Francorum</incipit> ~ (<locus from="15r">15ʳ</locus>) <explicit>Item natus fuit eidem Philippo filius nomine Philippus circa festum S. Johannis b. anno domini M°CCC°XVI°, qui infans obiit infra annum.</explicit><note>Voraus: (<locus from="1r">1ʳ</locus>) <incipit>De origine prima Francorum: Franci ex sua prima origine fuere Troiani</incipit> ~ <explicit>sub anno domini M°CCC°XX°.</explicit></note></msItem></msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>16 Bl².<dimensions unit="cm"><note>27,2x19,7 cm.</note></dimensions></extent><collation><p>Blaue Lagenbezeichnung: (1ʳ) XIX; (9ʳ) XX.</p></collation></supportDesc></objectDesc><decoDesc><p>Rote und blaue Initialen.</p><p>Zwischen den Textspalten ein Stamm mit grossen Medaillons (Könige in ganzer Figur mit Namen und Regierungsdauer). Zu beiden Seiten kleine Medaillons (Königinnen und Kinder).</p></decoDesc><additions><p>(16ʳ) Federproben (17. Jh.): Je me recommande a votre bonne grace. Fabrj.</p></additions><bindingDesc><p>Pappband mit Pergamentblatt (Antiphonar: 15. Jh.: Weihnachtsofficium) überzogen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 75, S. 27.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 357" resp="#zuordnung" ana="Nr. 99 im Druck, Signatur C 40 = Mohlberg Nr. 75: nach Signatur zugeordnet"><p>Nr. 99 (C 40, alte Nr. 19). Beschreibung der Hs: Bruckner, Scriptoria III S. 126: „... viele Federproben F. 92ʳ, 92ᵛ. P (13. Jh.) ... Neumen F. 84ʳ ... Von einer breiten, schönen Hand, 1. H. bis Mitte 9. Jh. Jüngere Interlinearnoten. F. 91ʳ–92ʳ von viel jüngerer Hand“.</p></note></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-86313">e-manuscripta</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/2433080/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl>Vgl. <bibl>L. Delisle, Notice sur les manuscrits de Bernard Gui S. 256, in: Notices et extraits ... 27 II (1876) S. 169-455</bibl>; <bibl>R. Bruck, Die Malereien in den Handschriften des Königr. Sachsen (1906) S. 106</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/b3579cac9bea4c519644e0d9eb0289bb">ZBcollections: Bernardus Guidonis: Arbor genealogiae regum Francorum.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCb3579cac9bea4c519644e0d9eb0289bb">swisscollections: Bernardus Guidonis: Arbor genealogiae regum Francorum.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

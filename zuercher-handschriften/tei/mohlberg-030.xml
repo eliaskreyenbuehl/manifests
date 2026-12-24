@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-030">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Historienbibel.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-030" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 5</idno><altIdentifier type="former"><idno>224</idno></altIdentifier><altIdentifier type="catalog"><idno>30</idno></altIdentifier></msIdentifier>
+<head><title>Historienbibel.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents>
+<summary>Historienbibel</summary>
+<msItem n="1">Das alte Testament:
+<msItem n="a">(<locus from="14v" to="16r">Bl. 14v-16r</locus>) <incipit>i.H ie vohet sich an des buches rechte geschicht …: Dis han ich in miner willekor genommen</incipit> ~ (<locus from="222r" to="222v">222ʳ–222ᵛ</locus>) <explicit>Ccccxli. Wie David drü geteilte wurdent geben von got: hunger vigentschafft oder dot: Gaab sprach zu David.</explicit> <bibl>(gedr. J. F. L. Th. Merzdorf, Die deutschen Historienbibeln des Mittelalters, in: Bibliothek des litterar. Ver. in Stuttgart 101, 1870, S. 597—896)</bibl></msItem>
+<note>Voraus: (<locus from="1r" to="10r">1ʳ–10ʳ</locus>) Inhaltsangabe: 461 (!) Kapitel: <quote>Hie vohent sich an Des Bůches Cappitels, dz do genant ist Die bibeln ...: Das erst capitel.</quote> —</note>
+<msItem n="b">(<locus from="223r" to="293r">223ʳ–293ʳ</locus>) <quote>Hie hebet sich an der Tutsche Salter ...</quote>
+<note>Folgt: α) (<locus from="293r" to="298r">293ʳ–298ʳ</locus>) <quote>Cantica ... Ich begihe dir herre;</quote> β) (<locus from="298r" to="298v">298ʳ–298ᵛ</locus>) <quote>Te Deum … Wir lobent dich;</quote> γ) (<locus from="298v" to="299v">298ᵛ–299ᵛ</locus>) <quote>Quicunque vult … Wer behalten wil sin</quote> δ) (<locus from="299v" to="301r">299ᵛ–301ʳ</locus>) Litanei.</note>
+</msItem>
+<msItem n="c">(<locus from="301v">301ᵛ</locus>) <incipit>ccccxlii Hie erkos David den gottes slag ... Also nun David den slag erkos</incipit> ~ (<locus from="319v" to="320r">319ᵛ–320ʳ</locus>) <explicit>cccclxx. Also es einen monat und drii gantze ior on regen wz: Danach also ich gelesen han</explicit> <bibl>(Anfang gedr.: Merzdorf, S. 896-900)</bibl></msItem>
+</msItem>
+<msItem n="2">Das neue Testament:
+(<locus from="325v" to="326r">325ᵛ–326ʳ</locus>) <incipit>i. Hie vohet sich an das leben Her Joachims …: Vas leret das bůche der alten ee</incipit> ~ (<locus from="398v" to="399r">398ᵛ–399ʳ</locus>) <explicit>clxxiii. Das der heilig geist unser liebe frowe do empfing ...: Also nun maria enpfangen.</explicit>
+<note>Voraus: (<locus from="321r" to="323v">321ʳ–323ᵛ</locus>) Inhaltsangabe: 173 Kapitel. <quote>Hie vohent sich an des bůch Cappitel. Das da genant ist die nuwe ee ...: Das erste Capitel ..</quote></note>
+</msItem>
+</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent>399 Bl2.<dimensions unit="cm"><note>38,2x27,5 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 10ᵛ–12ʳ, 320ᵛ, 399ᵛ.</p></collation></supportDesc></objectDesc><handDesc><p>Nach H. Vollmer, Ober- und mitteldeutsche Historienbibeln, 1912, S. 124 steht diese Hs in Verbindung mit der Werkstatt des Diebold Lauber in Hagenau <bibl>(vgl. Kautzsch, in: Centralbl. f. Bibliothekswesen 12, 1895, S. 1-32; 57-113)</bibl>.</p></handDesc><decoDesc><p>Illustriert: 73 Bilder im alten, 21 im neuen Testament.</p></decoDesc><bindingDesc><p>Starker Holzdeckel mit gepresstem Leder überzogen. Zwei Metallschliessen. Je fünf Buckel auf jedem Deckel. Auf den Buckeln der Ecken: HEIRCH † MEOSLI. 1577.</p></bindingDesc></physDesc>
+<history><origin>Litanei weist auf die Gegend von St. Gallen.</origin></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 30, S. 14.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 347"><p>Nr. 30 (C 5, alte Nr. 224). Zu (299ᵛ): „Litanie en allemand. Les noms des saints y sont repartis d’une façon assez singulière: p. e., s. Paul n’y figure pas; s. Matthias vient le septième dans la liste des apôtres, tandisque s. Matthieu vient entre Barnabé et Luc. Les martyrs Etienne, Clément, Sixte, Corneille et Cyprien sont séparés des autres et joints immédiatement aux apôtres. Dans la série des martyrs, Blaise et Lambert sont en tête, avant Laurent et Vincent; Cyriace et Oswald y figurent, mais non Felix et Regula. Parmi les confesseurs, on remarque Aurèle, Conrad, Gall, Magnus, Othmar, Mayeul; parmi les saintes, Kunigundis, Rachildis (mais non Wiborade), Crescentia, Verena, Gerdrutis“ (Morin HK). - H. Moesli wird 1530 in einem Hinwiler Urbar genannt. Die Hs von Raudnitz könnte wie viele andere aus der Abtei Weissenau bei Ravensburg stammen. Vgl. P. Lehmann, Mittelalterliche Bibliothekskataloge I (1918) S. 407-409.</p></note></adminInfo><surrogates><bibl type="digitalisat" source="#e-codices"><ref target="https://www.e-codices.unifr.ch/de/list/one/zbz/C0005">e-codices zbz-C0005</ref> · <ref type="iiif-manifest" target="https://e-codices.ch/metadata/iiif/zbz-C0005/manifest.json">IIIF-Manifest</ref></bibl></surrogates><listBibl>Vgl. <bibl>Merzdorf, in: Bibl. d. Lit. Ver. 100, 1870, S. 44</bibl> die Hs von Raudnitz, die in der Anordnung der unsrigen gleicht.</listBibl><note>Beschreibung: <bibl>H. Vollmer, S. 124 f.</bibl></note><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="aggregator" source="#Europeana"><ref target="https://www.europeana.eu/item/782/object_CHZBZ_MS_C_5______1K3NFI9">Europeana: Zürich, Zentralbibliothek, Ms. C 5 : "Historienbibel" (IIa)</ref></bibl><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/4009">Handschriftencensus: Zürich, Zentralbibl., Ms. C 5</ref></bibl><bibl type="fachkatalog" source="#KdiH"><ref target="https://kdih.badw.de/datenbank/handschrift/59/4/20">KdiH 59.4.20. Zürich, Zentralbibliothek, Ms. C 5</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/a1a0c6f3e08143cb839a5a953d5f1687">ZBcollections: Historienbibel</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCa1a0c6f3e08143cb839a5a953d5f1687">swisscollections: Historienbibel</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

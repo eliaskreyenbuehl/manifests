@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-001">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Diebold Schilling: Chronik von Bern (1468—1484).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-001" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. A 5</idno><altIdentifier type="former"><idno>222</idno></altIdentifier><altIdentifier type="catalog"><idno>1</idno></altIdentifier></msIdentifier>
+<head><title>Diebold Schilling: Chronik von Bern (1468—1484).</title><origDate notBefore="1484" notAfter="1486">15. Jahrh. (1484, 1486)</origDate></head>
+<msContents><summary><author>Diebold Schilling</author>: <title>Chronik von Bern</title> (1468—1484).</summary>(<locus from="1">S. 1</locus>) <incipit>Darumb und nach dem dann</incipit> ~ (<locus from="1036">1036</locus>) <explicit>und kam darzů, wer |</explicit> (gedr. <bibl>G. Tobler, 1897-1901</bibl>).</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="pagesCount" quantity="1036">1036 S.</measure><dimensions unit="cm"><note>37,3x24,8 cm.</note></dimensions></extent><collation><p>Am Anfang 15, am Ende 12 Blätter leer.</p></collation></supportDesc></objectDesc><handDesc><p>Autograph.</p></handDesc><decoDesc><p>199 Illustrationen.</p></decoDesc><additions><p>Alte Signatur (Innenseite des Vorderdeckels): Nr. 4.</p></additions><bindingDesc><p>Holzdeckel, mit gepresstem Leder überzogen. Eine Schliesse.</p></bindingDesc></physDesc>
+<history><provenance>Von Hanns Heinerich Holtzhalb, Bauw- und Zügmeister in Zürich (<locus from="1">S. 1</locus>) der Stadtbibl. geschenkt.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 1, S. 3.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-87065">e-manuscripta</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/2470078/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl>Vgl. <bibl>Katalog Gagliardi, Sp. 4.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="repertorium" source="#Geschichtsquellen"><ref target="https://geschichtsquellen.de/hs/69129">Geschichtsquellen: Zürich, Zentralbibliothek, Ms. A 5</ref></bibl><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11321">Handschriftencensus: Zürich, Zentralbibl., Ms. A 5</ref></bibl><bibl type="fachkatalog" source="#KdiH"><ref target="https://kdih.badw.de/datenbank/handschrift/26A/21/1">KdiH 26A.21.1. Zürich, Zentralbibliothek, Ms. A 5</ref></bibl><bibl type="normdaten" source="#Wikidata"><ref target="http://www.wikidata.org/entity/Q1547504">Wikidata Q1547504: Grosse Burgunderchronik</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/7812d5656b5e4383a7c0455de50fe439">ZBcollections: Diebold Schilling: Berner-Chronik über die Jahre 1468-1484</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC7812d5656b5e4383a7c0455de50fe439">swisscollections: Diebold Schilling: Berner-Chronik über die Jahre 1468-1484</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

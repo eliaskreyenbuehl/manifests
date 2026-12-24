@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-567">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bilderhandschrift.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-567" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. hist. 33 b</idno><altIdentifier type="catalog"><idno>567</idno></altIdentifier></msIdentifier>
+<head><title>Bilderhandschrift.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Bilderhandschrift.</summary><msItem ana="#ohneFeinstruktur"><p>(Bl. 1ʳ–168ᵛ) auf Vorder- und Rückseite je ein ganzes Bild: Kriegs- und Befestigungskunde, Büchsen- und Pulvermacherei.</p><p>Von einer einzigen Hand, mit der Feder und mit Wasserfarben. — Pappband mit Lederrücken und -Ecken.</p></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="168">168 Bl.</measure><dimensions unit="cm"><note>30,0x21,0 cm.</note></dimensions></extent></supportDesc></objectDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 567, S. 260.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-codices"><ref target="https://www.e-codices.unifr.ch/de/list/one/zbz/Ms-Rh-hist0033b">e-codices zbz-Ms-Rh-hist0033b</ref> · <ref type="iiif-manifest" target="https://e-codices.ch/metadata/iiif/zbz-Ms-Rh-hist0033b/manifest.json">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="aggregator" source="#Europeana"><ref target="https://www.europeana.eu/item/782/object_CHZBZ_MSRHHIST33B_28MP0B0">Europeana: Zürich, Zentralbibliothek, Ms. Rh. hist. 33b : War technology (Illuminated Manuscript)</ref></bibl><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/13497">Handschriftencensus: Zürich, Zentralbibl., Ms. Rh. hist. 33b</ref></bibl><bibl type="fachkatalog" source="#KdiH"><ref target="https://kdih.badw.de/datenbank/handschrift/39/3/2">KdiH 39.3.2. Zürich, Zentralbibliothek, Ms. Rh. hist. 33b</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/7ab295f75f4f40e5ba1062d4d57cbe0a">ZBcollections: Bilderhandschrift zur Kriegs- und Befestigungskunde</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC7ab295f75f4f40e5ba1062d4d57cbe0a">swisscollections: Bilderhandschrift zur Kriegs- und Befestigungskunde</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

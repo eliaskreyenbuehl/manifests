@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-532">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Offenbarungen an eine Klosterfrau (deutsch).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-532" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 159</idno><altIdentifier type="catalog"><idno>532</idno></altIdentifier></msIdentifier>
+<head><title>Offenbarungen an eine Klosterfrau (deutsch).</title><origDate notBefore="1300" notAfter="1499">14./15. Jahrh.</origDate></head>
+<msContents><summary>Offenbarungen an eine Klosterfrau (deutsch).</summary><msItem ana="#ohneFeinstruktur"><p>Nach zwei unlesbaren Seiten (1-2) beginnt (S. 3) der Text: <hi rend="italic">An S. Johannes tage ewan- gelisten vor metti hatte ich etlich ůbunge im der meinunge alz er alle zit begerte sin blůt zegiezzinne dur got nach der metti wart ze mir gesprochin also von S. Jo. ewangelista: Alz du in fůrwesen.</hi></p><p>(1-160) von einer einzigen Hand auf Blättern verschiedenster Grösse. Rote Titel, blaue Initialen, rote und blaue kleinere Anfangsbuchstaben. Nach 47 und 125 Zusätze (47a, 125a) auf Pergamentstreifen. Unbeschrieben: 116, 144, 148. Bei der Katalogisierung neu foliiert. — Schwarzer Holzdeckel mit Lederrücken und zwei Lederriemchen zum Zubinden.</p></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="89">89 Bl.</measure><dimensions unit="cm"><note>8,8 X 6,3 bis 9,7 X 7,5 cm.</note></dimensions></extent></supportDesc></objectDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 532, S. 241.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 395"><p>Nr. 532 (Rh. 159). Nach W. Muschg, Mystik in der Schweiz 1200-1500 (1935) S. 196-204, 415-416, sind diese Offenbarungen der Elsbeth von Eiken zuzuweisen. Vgl. Cod. Einsidlensis 470, Bl. 484-509.</p></note></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-40234">e-manuscripta</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/1380075/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="repertorium" source="#Geschichtsquellen"><ref target="https://geschichtsquellen.de/hs/31515">Geschichtsquellen: Zürich, Zentralbibliothek, Ms. Rh. 159</ref></bibl><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/9524">Handschriftencensus: Zürich, Zentralbibl., Ms. Rh. 159</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/41b847cf24e44c26b0235bf64d1d1246">ZBcollections: Offenbarungen an eine Klosterfrau (deutsch)</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC41b847cf24e44c26b0235bf64d1d1246">swisscollections: Offenbarungen an eine Klosterfrau (deutsch)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

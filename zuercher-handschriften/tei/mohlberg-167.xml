@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-167">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Psalterium mit Kalendar.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-167" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 140</idno><altIdentifier type="former"><idno>715</idno></altIdentifier><altIdentifier type="catalog"><idno>167</idno></altIdentifier></msIdentifier>
+<head><title>Psalterium mit Kalendar.</title><origDate notBefore="1300" notAfter="1399">13. u. 14. Jahrh.</origDate></head>
+<msContents><summary>Psalterium mit Kalendar.</summary><msItem n="1">(<locus from="6r" to="145r">Bl. 6ʳ–145ʳ</locus>) <title>Psalterium</title>: in drei Abteilungen zu je 50 Ps. <note>Voraus:</note><msItem n="a">(<locus from="1v">1ᵛ</locus>) Antiphon und Oration für die Heiligen Petrus, Thomas, Vincentius und Katharina;</msItem><msItem n="b">(<locus from="2r">2ʳ</locus>) Eine Zahlenerklärung;</msItem><msItem n="c">(<locus from="3r" to="5v">3ʳ–5ᵛ</locus>) Rest eines Kalendars (Juli-Dezember) mit nekrologischen Einträgen.</msItem></msItem> — <msItem n="2">(<locus from="145r" to="158v">145ʳ–158ᵛ</locus>) Cantica mit Pater, Credo, Quicumque.</msItem> — <msItem n="3">(<locus from="158v" to="161v">158ᵛ–161ᵛ</locus>) <title>Allerheiligen-Litanei</title> (<note>unvollständig</note>).</msItem> — <msItem n="4">(<locus from="162r" to="185v">162ʳ–185ᵛ</locus>) Compendium eines Dominikaner-Breviers mit deutschen Rubriken.</msItem></msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="161">161 Bl. (+162-185).</measure><dimensions unit="cm"><note>18,0x12,6 cm.</note></dimensions></extent><collation><p>(<locus from="162r" to="185v">162ʳ—185ᵛ</locus>) kam später hinzu.</p></collation></supportDesc></objectDesc><handDesc><p>Von derselben Hand wie Ms Car. C 2 und 33.</p></handDesc><decoDesc><p>Initialen bei je 50 Ps. 6ʳ, 53ʳ, 98ʳ.</p></decoDesc><bindingDesc><p>Pappband. Rücken und Ecken in Pergament.</p></bindingDesc></physDesc>
+<history><provenance>Aus dem Dominikanerkloster Zürich.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 167, S. 65.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 364"><p>Nr. 167 (C 140). Nach Bruckner, Scriptoria IV S. 77-78 von der gleichen Hand (des Lütold von Regensberg) geschrieben, wie Car. C 2 (Nr. 227) und Car. C 33 (Nr. 247).</p></note></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-44572">e-manuscripta</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/1460713/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/7b17a6e851604567b6e3da181b99ccf4">ZBcollections: Psalterium mit Kalendar</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC7b17a6e851604567b6e3da181b99ccf4">swisscollections: Psalterium mit Kalendar</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

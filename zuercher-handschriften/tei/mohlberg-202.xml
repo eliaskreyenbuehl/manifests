@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-202">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Richtebrief der Burger von Zürich (unvollständig).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-202" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 179</idno><altIdentifier type="catalog"><idno>202</idno></altIdentifier></msIdentifier>
+<head><title>Richtebrief der Burger von Zürich (unvollständig).</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary>Richtebrief der Burger von Zürich</summary><msItem><note>unvollständig</note>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Dis ist dů Abschrift des richtebrieves der burger von Zürich. Dise gesezzede ... Von Morde: Swa ein burger den andern</incipit> ~ (<locus from="32v">32ᵛ</locus>) <explicit>und sinem heiligen grabe ze lob</explicit> (<bibl>gedr. Helvetische Bibliothek II, Zürich 1735, S. 13-66</bibl>)</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="32">32 Bl.</measure><dimensions unit="cm"><note>13,3x9,6 cm.</note></dimensions></extent><collation><p>Der Text ist in der Ausgabe (1735) ergänzt (S. 67—83) aus Ms A 38, Nr. 5.</p></collation><condition><p>Alte Foliierung abgeschnitten.</p><p>(<locus from="1r" to="32v">1ʳ u. 32ᵛ</locus>) sehr abgegriffen.</p></condition></supportDesc></objectDesc><handDesc><p>Von einer Hand.</p></handDesc><decoDesc><p>Rote Anfangsbuchstaben und Titel.</p></decoDesc><bindingDesc><p>Moderner Pappband.</p></bindingDesc></physDesc>
+<history><provenance>Besitz J. J. Scheuchzers, dann Leonhard Nüschelers: (<locus from="1r">1ʳ</locus>) Leon- hardi. Laut Rechnungsbeleg im Archiv der Stadtbibliothek am 5. Feb. 1860 von einem Antiquar in Diessenhofen erworben.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 202, S. 78.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-49604">e-manuscripta</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/1585805/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="repertorium" source="#Geschichtsquellen"><ref target="https://geschichtsquellen.de/hs/79852">Geschichtsquellen: Zürich, Zentralbibliothek, Ms. C 179</ref></bibl><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/9517">Handschriftencensus: Zürich, Zentralbibl., Ms. C 179</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/344a90a86e864aceab64d64e786dacee">ZBcollections: Richtebrief der Burger von Zürich</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC344a90a86e864aceab64d64e786dacee">swisscollections: Richtebrief der Burger von Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

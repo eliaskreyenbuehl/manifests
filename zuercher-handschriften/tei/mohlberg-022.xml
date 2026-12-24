@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-022">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Arzneibücher; Rezepte.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-022" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. B 245</idno><altIdentifier type="former"><idno>790</idno></altIdentifier><altIdentifier type="catalog"><idno>22</idno></altIdentifier></msIdentifier>
+<head><title>Arzneibücher; Rezepte.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Arzneibücher; Rezepte.</summary>
+<msItem n="1">(<locus from="5r" to="74v">Bl. 5ʳ–74ᵛ</locus>) [<author>Meister Blumentrost von Beyerlant</author>, <title>Arzneibuch</title>]: <incipit>Dis ist ein gut artzet- buch: Salomon spricht in der prophecie, der ewig got</incipit> ~ <explicit>den lincken uff so ist es ein medlein.</explicit>
+<note>Voraus: (<locus from="1r" to="3r">1ʳ–3ʳ</locus>) <quote>Register disses buchs.</quote> (16. Jahrh.)</note>
+<note>Folgt:</note>
+<msItem n="a">(<locus from="74v">74ᵛ</locus>) ein Rezept für Wöchnerinnen;</msItem>
+<msItem n="b">(<locus from="75r" to="75v">75ʳ–75ᵛ</locus>) <quote>Nota remedia contra dolorem capitis.</quote> <note>(Deutsch.)</note></msItem>
+</msItem>
+<msItem n="2">(<locus from="76r" to="80v">76ʳ–80ᵛ</locus>) <quote>Meyster Ypocrates</quote> (Hs: Ypocras) spricht man sol die kreuter.
+<note>Folgt:</note>
+<msItem n="a">(<locus from="80v" to="84v">80ᵛ–84ᵛ</locus>) <quote>Hie hebet sich an von salben und von pflastern;</quote></msItem>
+<msItem n="b">(<locus from="85r" to="85v">85ʳ–85ᵛ</locus>) <quote>Cum ea quae sunt in tractatione in veniuntur ...: pro aristologia ruta do duplo.</quote></msItem>
+</msItem>
+<msItem n="3">(<locus from="86r" to="93v">86ʳ–93ᵛ</locus>) <note>Astrologisches mit Tabellen u. Schemata.</note>
+<note>Folgt:</note>
+<msItem n="a">(<locus from="94r" to="96r">94ʳ–96ʳ</locus>) <quote>Wer nun wissen wil welchen siechtum der mensch habe;</quote></msItem>
+<msItem n="b">(<locus from="97r">97ʳ</locus>) medizinische Gewichte;</msItem>
+<msItem n="c">(<locus from="97v" to="100v">97ᵛ–100ᵛ</locus>) medizinische Rezepte u. Arzneimittel.</msItem>
+</msItem>
+<msItem n="4">(<locus from="101r" to="115r">101ʳ–115ʳ</locus>) <quote>Das ist das buch Allexanders ...: Ein ertzeney ist einveltig</quote> ~ <quote>auch gut fur der lungen siechtum. Et sic est finis.</quote>
+<note>Folgt:</note>
+<msItem n="a">(<locus from="115v" to="116v">115ᵛ–116ᵛ</locus>) Küchenrezepte;</msItem>
+<msItem n="b">(<locus from="118r" to="131v">118ʳ–131ᵛ</locus>) Rezepte für Seide, Kristalle, Schwefel, Tinte etc.</msItem>
+</msItem>
+<msItem n="5">(<locus from="132r" to="139v">132ʳ–139ᵛ</locus>) <quote>Vocabula herbarum ...</quote> <note>(lat.-deutsches Wörterverzeichnis).</note></msItem>
+<msItem n="6">(<locus from="140r" to="145r">140ʳ–145ʳ</locus>), (<locus from="146v" to="151v">146ᵛ–151ᵛ</locus>) <note>Rezepte (späterer Nachtrag 16. Jh.).</note>
+<note>Darunter: (<locus from="148r">148ʳ</locus>) Farb­rezepte.</note>
+</msItem>
+</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent>151 Bl².<dimensions unit="cm"><note>30,8x22,0 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 3ᵛ–4ᵛ; 96ᵛ; 116ʳ–117ᵛ; 148ᵛ. Ältere Pagination beginnt mit Bl. 5. Sie weist folgende Lücken auf: 76-77; 80-81; 96; 133-146. (132ʳ–139ᵛ) späterer Einschub: <choice><unclear source="#abbyy">28,0X 20,0</unclear><unclear source="#gemini">28,0x20,0</unclear></choice> cm. Auf Bl. 6ʳ unten ein Heiligenbild aufgeklebt. Rote Initialen und Titel.</p></collation>
+</supportDesc></objectDesc><additions><p>(1ʳ) Conradi Gesneri emptus tetradrachmo, 1548. Maio. (Autograph).</p></additions>
+<bindingDesc><p>Moderner Pappband.</p></bindingDesc>
+</physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 22, S. 11.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 346"><p>Nr. 22 (B 245, alte Nr. 790). Zu 1 (5ʳ–74ᵛ): H. E. Sigerist, Meister Blumentrosts Arzneibuch, in: Archiv für Geschichte der Medizin 12 (1920) 70-73.</p></note></adminInfo>
+<surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-18917">e-manuscripta</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/940899/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl>Vgl. <bibl>C. Brunner, Die Verwundeten in den Kriegen der alten Eidgenossenschaft (Tübingen 1903) S. 414-415.</bibl></listBibl>
+<listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11336">Handschriftencensus: Zürich, Zentralbibl., Ms. B 245</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/223f15daaad241e9bbfeab030e9c67bf">ZBcollections: Arzneibuch des 15. Jahrhunderts aus dem Besitze Kd Gessners.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC223f15daaad241e9bbfeab030e9c67bf">swisscollections: Arzneibuch des 15. Jahrhunderts aus dem Besitze Kd Gessners.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

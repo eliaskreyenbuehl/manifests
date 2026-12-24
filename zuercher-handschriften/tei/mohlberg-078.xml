@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-078">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Das sog. Sacramentarium triplex.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-078" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 43</idno><altIdentifier type="former"><idno>272</idno></altIdentifier><altIdentifier type="catalog"><idno>78</idno></altIdentifier></msIdentifier>
+<head><title>Das sog. Sacramentarium triplex.</title><origDate notBefore="0800" notAfter="0899">9. Jahrh.</origDate></head>
+<msContents>
+<summary>Das sog. Sacramentarium triplex.</summary>
+<msItem n="1">(<locus from="7r" to="225v">Bl. 7ʳ–225ᵛ</locus>) <title>Proprium de tempore</title> (beginnt unvollständig: <quote>Deus qui tribus pueris)</quote>) u. <title>Proprium sanctorum</title> kombiniert.
+<note>Mit: (<locus from="87v" to="89r">87ᵛ–89ʳ</locus>) Kanon.</note>
+<note>Voraus: (<locus from="1r" to="6v">1ʳ–6ᵛ</locus>) <quote>Orationes cottidianae.</quote></note>
+<note>Mit: (<locus from="2v" to="4r">2v-4r</locus>) Praefatio (neumiert) u. Kanon, mit St. Galler Heiligen.</note>
+</msItem>
+<msItem n="2">(<locus from="226v" to="239r">226ᵛ–239ʳ</locus>) <title>Commune sanctorum</title>.</msItem>
+<msItem n="3">— Votivmessen:
+<msItem n="a">(<locus from="239r" to="242r">239ʳ–242ʳ</locus>) Wochenmessen;</msItem>
+<msItem n="b">(<locus from="242r" to="303r">242ʳ–303ʳ</locus>) für verschiedene Anlässe. Darunter: (<locus from="262v" to="267r">262ᵛ–267ʳ</locus>) Kirchweihemessen; (<locus from="268r" to="273r">268ʳ–273ʳ</locus>) <title>Actio nup- tialis</title>; (<locus from="282r" to="282v">282ʳ–282ᵛ</locus>) <title>In Festivitate omnium sanctorum</title>; (<locus from="303v" to="314r">303ᵛ–314ʳ</locus>) Totenmessen. <bibl>(gedr. M. Gerbert, Monumenta veteris liturgiae Alemannicae I, S. Blasii 1777, S. 1-344)</bibl>.</msItem>
+</msItem>
+<msItem n="4">— Nachträge:
+<msItem n="a">(<locus from="6v">6ᵛ</locus>) Notiz über die Weihe einer Mauritiuskapelle durch Ulrich von Konstanz (26. Okt. 1131);</msItem>
+<msItem n="b">(<locus from="226r">226ʳ</locus>) Walpurgismesse.
+<note>Voraus: (<locus from="225v">225ᵛ</locus>) <quote>Oratio de plurimis Sanctis, de s. Gallo;</quote></note>
+</msItem>
+<msItem n="c">(<locus from="226v">226ᵛ</locus>) <quote>in commemoratione s. Angelorum;</quote></msItem>
+<msItem n="d">(<locus from="227r">227ʳ</locus>) <quote>Depositio s. Benedicti;</quote></msItem>
+<msItem n="e">(<locus from="279v" to="280r">279ᵛ–280ʳ</locus>) <quote>pro amico</quote></msItem>
+<msItem n="f">(<locus from="280r" to="280v">280ʳ–280ᵛ</locus>) [Breviarium] für die Sonntage nach Pfingsten;</msItem>
+<msItem n="g">(<locus from="281v">281ᵛ</locus>) <quote>Ymnus Notkeri: Omnes superni ordines</quote> <bibl>(RH. 14062)</bibl>;</msItem>
+<msItem n="h">(<locus from="288r">288ʳ</locus>) Zwei Urkunden (Innocenz) und die Resignation des Abtes Walter von St. Gallen (1244); (<locus from="288v">288ᵛ</locus>) <quote>In festo XI mil. virginum;</quote> (<locus from="314v" to="316v">314ᵛ–316ᵛ</locus>) [Breviarium officii Sanctorum].</msItem>
+</msItem>
+</msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="316">316 Bl.</measure><dimensions unit="cm"><note>29,8x22,5 cm</note></dimensions></extent><collation>
+<p>Zwischen Bl. 7 und 8 fehlen: eine Lage und ein Blatt. Unbeschrieben: 267ᵛ, 281ʳ.</p>
+</collation>
+</supportDesc></objectDesc><additions>
+<p>Auf dem Vorderdeckel (vorne) Etikette: <quote>Collecte missales cum ceteris materiebus ecclesiasticis.</quote> —</p>
+</additions>
+<bindingDesc>
+<p>Alte Holzdeckel mit gelbem Leder überzogen. Zwei Lederschliessen.</p>
+<p>Auf dem Vorderdeckel (innen): Spuren eines Minuskelfragmentes (9. Jh.): Priscian <bibl>(Ms C 37; vgl. Nr. 72)</bibl>. Auf dem hintern Deckel (innen): Spuren eines Blattes in Halbunziale (5. Jh.) zu vier Spalten.</p>
+</bindingDesc>
+</physDesc>
+<history>
+<provenance>Aus St. Gallen. (<locus from="210v">210ᵛ</locus>) Klosterwappen.</provenance>
+</history>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 78, S. 27.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 353"><p>Nr. 78 (C 43, alte Nr. 272). Das sog. Sacramentarium Triplex. Die Datierung „9. Jahrh.“ ist aus einem der Hs beigehefteten Briefe von Dom P. Cagin OSB (vom 19. Januar 1900) übernommen. In einem (ebenfalls beigehefteten) Briefe von mir (vom 24. Aug. 1913) hatte ich als Zeit „um das Jahr 1000“ angesetzt. Ausgiebigere Beschäftigung mit der Hs zum Zwecke ihrer Edition haben meine Datierung bestätigt, die ich heute noch genauer um 1010 ansetzen möchte. — Die Taufformel Bl. 108ʳ abgedruckt bei Angelo Paredi, Formulari battesimali Ambrosiani, in: Scuola cattolica 63 (1935) S. 3-14. — Im Kleindruck: Statt „Spuren eines Blattes in Halbunziale (5. Jh.) zwei Blätter zu vier Spalten“, lies: ... zu je zwei Spalten. — Ueber Pergamentstreifen mit Vulgatatext siehe A. Dold, Funde und Fragmente, in: Zentralblatt für Bibliothekswesen 50 (1933) S. 714-716 und unten Nr. 602 (Z XIV 5). Beizufügen: P. Cagin, L’observation paléographique dans l’étude du „Sacramentarium triplex“ de Saint- Gall, in: Mélanges M. Emile Chatelain (Paris 1910) S. 1-21; A. Dold, Die Bibliotheksheimat des „Sacramentarium triplex“ der Züricher Handschrift C 43 dokumentarisch festgestellt, in: Forschungen und Fortschritte 9 (1933) S. 125. - Beschreibung der Hs: Bruckner, Scriptoria III S. 124: „Im ganzen von mehreren gleichzeitigen, breiten, festen, grossen Händen, in sorgfältiger, regelmässiger Schrift, Ende 9., frühes 10. Jh. Dazu Nachträge von viel jüngeren Händen, u. a. die Interlinearnoten <hi rend="italic">Felicis et Regulae,</hi> 13. Jh., F. 198ᵛ, 199ʳ, ferner F. 280 f. (11. Jh.), mit Neumen, <hi rend="italic">Hymnus Notkeri ...</hi> F. 281ᵛ, 287ᵛ–288ʳ von viel jüngerer Hand, ebenso F. 288ʳ Eintrag betr. <hi rend="italic">Reverendis in Christo dominis ...“</hi> S. 43 bei der in St. Gallen (zur Zeit Salomos III.) entstandenen Hss-Gruppe. F. 30ᵛ, 39ʳ, 46ᵛ, 47ʳ, 80ᵛ, 81ʳ, 168ᵛ, 169ʳ reproduziert bei P. Cagin (1910). Vgl. H. Leclercq im Dictionnaire d’archéologie chrétienne et de liturgie <choice><unclear source="#abbyy">VIi</unclear><unclear source="#gemini">VII</unclear></choice> (1924), Sp. 235-244.</p></note></adminInfo>
+<surrogates><bibl type="digitalisat" source="#e-codices"><ref target="https://www.e-codices.unifr.ch/de/list/one/zbz/C0043">e-codices zbz-C0043</ref> · <ref type="iiif-manifest" target="https://e-codices.ch/metadata/iiif/zbz-C0043/manifest.json">IIIF-Manifest</ref></bibl></surrogates><listBibl>
+<bibl>P. Cagin, Le Sacramentarium Triplex de Gerbert, in: Revue des bibliothèques IX (1899–1900) S. 347-371.</bibl>
+</listBibl>
+<listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="aggregator" source="#Europeana"><ref target="https://www.europeana.eu/item/92004/object_CHZBZ_MS_C_43_____3069VL3">Europeana: Zürich, Zentralbibliothek, Ms. C 43 : Sacramentarium triplex</ref></bibl><bibl type="repertorium" source="#Geschichtsquellen"><ref target="https://geschichtsquellen.de/hs/29711">Geschichtsquellen: Zürich, Zentralbibliothek, Ms. C 43</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/00ff3474808a443091f1cfeeb78aa94e">ZBcollections: Das sog. Sacramentarium triplex (Dauerleihgabe St. Gallen)</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC00ff3474808a443091f1cfeeb78aa94e">swisscollections: Das sog. Sacramentarium triplex (Dauerleihgabe St. Gallen)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>
