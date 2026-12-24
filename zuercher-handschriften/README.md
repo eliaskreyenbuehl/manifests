@@ -11,7 +11,7 @@ Handschrift Bilder, Wappen und Initialen sind, und schlagen vor, **was** darauf 
 |---|---|
 | [collection.json](collection.json) | Top-Collection «Zürcher Handschriften» |
 | [mohlberg.json](collections/mohlberg.json) | 76 Handschriften aus Mohlbergs Katalog (77 Manifeste, LM. 4624 hat zwei Bände) |
-| [illustriert.json](collections/illustriert.json) | 34 Handschriften mit gefundenen Bildern oder Figureninitialen |
+| [illustriert.json](collections/illustriert.json) | 33 Handschriften mit gefundenen Bildern oder Figureninitialen |
 | [wappen.json](collections/wappen.json) | 9 Handschriften mit gefundenen Wappen |
 | `collections/bestand-*.json` | nach Bestand: Stadtbibliothek, Stiftsbibliothek, Rheinau, Zentralbibliothek, Landesmuseum |
 
