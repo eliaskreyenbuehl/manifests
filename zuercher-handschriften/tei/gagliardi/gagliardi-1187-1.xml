@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1187-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Erhard Kesselring, Spitalschreiber: Annales Hospitalis Tigurini oder Merckwürdig- keiten ..., zusammengetragen ... 1737.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1187-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6033</idno><altIdentifier type="catalog"><idno>P 6033.</idno></altIdentifier></msIdentifier>
+<head><title>Erhard Kesselring, Spitalschreiber: Annales Hospitalis Tigurini oder Merckwürdig- keiten ..., zusammengetragen ... 1737.</title><origDate when="1737">1737.</origDate></head>
+<msContents><summary>Erhard Kesselring, Spitalschreiber: Annales Hospitalis Tigurini oder Merckwürdig- keiten ..., zusammengetragen ... 1737.</summary><msItem><note><quote>Im Anhang: Liste der Spitalbeamten, seit 1273, mit Nachträgen anderer Hände bis 1785 etc. -</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 17/10. 1737.</quote> <quote>592 urspr. bez. SS. Chronologisch geordnete Notizen über die Jahre 1245-1736.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Halbperg.-band.</quote></p></bindingDesc></physDesc><history><provenance><quote>Geschenk der Familie Hirzel.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1187.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/18d5c961d0604ee58841edeea5bb8917">Ms P 6033: Erhard Kesselring: Annales Hospitalis Tigurini [...]</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

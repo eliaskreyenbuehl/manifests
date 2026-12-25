@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1737-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>PROTOCOLLUM siue compendia in- strumentorum omnium per me Petrum lium quondam Petri Iodoci Rasini ... iuratum Cancellarium communitatis Aengadinae superioris . . . Incepta ab Anno MDLXIX sub initio mensis Iulij.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1737-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 306</idno><altIdentifier type="catalog"><idno>Z IV 306.</idno></altIdentifier></msIdentifier>
+<head><title>PROTOCOLLUM siue compendia in- strumentorum omnium per me Petrum lium quondam Petri Iodoci Rasini ... iuratum Cancellarium communitatis Aengadinae superioris . . . Incepta ab Anno MDLXIX sub initio mensis Iulij.</title><origDate notBefore="1569" notAfter="1595">1569-95</origDate></head>
+<msContents><summary><quote>PROTOCOLLUM siue compendia in- strumentorum omnium</quote> per <quote>me Petrum lium quondam Petri Iodoci Rasini ... iuratum Cancellarium communitatis Aengadinae superioris</quote> . . . <quote>Incepta ab Anno MDLXIX sub initio mensis Iulij.</quote></summary><msItem><note>Aus der Juristischen Bibliothek.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 30/21. 1569-95. Lederband mit Klappe. 135 Bll. Geführt bis 1595. -</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1737.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c359585f47034e0ab947d00c43a63cc6">Ms Z IV 306: Notariatsprotokoll von Peter Raschèr (Petrus Rasinus)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-481">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Regula s. Benedicti; Hymnar.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-481" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 111</idno><altIdentifier type="catalog"><idno>481</idno></altIdentifier></msIdentifier>
+<head><title>Regula s. Benedicti; Hymnar.</title><origDate notBefore="0900" notAfter="0999">10. Jahrh.</origDate></head>
+<msContents><summary>Regula s. Benedicti; Hymnar.</summary>
+<msItem n="1"><title>Regula s. Benedicti</title>: (<locus from="14">S. 14</locus>) <incipit>De generibus monachorum (=</incipit> cap. 1) ~ (<locus from="138">138</locus>) <explicit>doctrinae virtutumque culmina Deo protegente</explicit> <bibl>(= cap. 73; M. 66, 245-930)</bibl>. <note>Voraus:</note>
+<msItem n="a">(<locus from="1" to="9">1-9</locus>) | <quote>Christi incipit prologus Regulae patris eximii beati Benedicti: Ausculta o fili</quote> <bibl>(M. 215-218)</bibl>;</msItem>
+<msItem n="b">(<locus from="9" to="13">9-13</locus>) <quote>Incipiunt capitula.</quote></msItem>
+<note>Folgt</note> (<locus from="138">138</locus>) Blasiusgebet: <quote>Domine Jesu Christe verus Deus noster ... Omnipotens Deus me benedicat et animam meam ...</quote></msItem>
+<msItem n="2"><title>Hymnar</title> (<note>vereinzelt neumiert</note>): (<locus from="139">139</locus>) <incipit>Incipiunt Ymni per circulum anni. Ymnus ad nocturn. Dom.: Primo dierum omnium</incipit> <bibl>(RH 15450)</bibl> ~ (<locus from="206">206</locus>) <explicit>Ymnus in nat. apostolorum: Exultet celum laudibus</explicit> <bibl>(RH. 5832)</bibl>. Darunter: (<locus from="174">174</locus>) Deutsche Interlinearglossen <bibl>(gedr. E. Steinmeyer und E. Sievers, Die althochdeutschen Glossen V, 1922, S. 28-29 = Nr. DCCIVab)</bibl>. <note>Folgt:</note>
+<msItem n="a">(<locus from="207" to="209">207-209</locus>) Orationen: <quote>ad Primam: Domine Deus qui ad principium; ad Terciam: Domine Deus Jesu Christe qui hora dei tercia; ad Sextam: Domine Deus Jesu Christe qui dum sexta pro perditione; ad Nonam: Domine Deus Jesu Christe qui hora nona in crucis patibulo; ad Vesperas: Gratias tibi agimus domine Deus;</quote></msItem>
+<msItem n="b">(<locus from="209" to="210">209-210</locus>) <quote>Ymus ad vesperas de adventu domini: Conditor alme</quote> <bibl>(RH. 3734)</bibl>; <quote>Fit porta Christi pervia, referta plena gracia</quote> <bibl>(RH. 6347, 6348)</bibl>.</msItem>
+</msItem>
+</msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="pagesCount" quantity="210">210 S.</measure><dimensions unit="cm"><note>17,5x12,5 cm.</note></dimensions></extent><collation><p>Es fehlen zwei Blätter zwischen S. 100 und 101 (= cap. 48-49), andere zwischen S. 110 und 111 (= cap. 55-58).</p></collation><condition><p>Die beiden ersten Blätter stark beschädigt.</p></condition></supportDesc></objectDesc><handDesc><p>Von einem einzigen Schreiber, ausgenommen die Nachträge.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p>Am Fusse der S. 118: <quote>Liudpertus, Ruodpertus, Engilscale</quote> <bibl>(vgl. Ms Rh. 75, f. 244ʳ)</bibl>.</p><p>(5) <quote><choice><unclear source="#abbyy">Monastervj Rheinaw.</unclear><unclear source="#gemini">Monasterij Rheinau.</unclear></choice></quote></p></additions><bindingDesc><p>Schwarzer Pappband mit Lederrücken und -ecken. Vier Bänder zum Schliessen verloren.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 481, S. 214.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 392"><p>Nr. 481 (Rh. 111). Kurze Beschreibung der Hs: Bruckner, Scriptoria IV S. 43, Anm. 56: „Nahezu von einer Hand sorgfältig geschrieben“. Zu den auf Bl. 118ᵛ erwähnten drei Mönchen Liudpertus, Ruodpertus, Engilscalc vgl. R. Henggeler, Monasticon-Benedictinum Helvetiae II (1931) 272-274. Ob Ruodpertus mit dem Ruadpertus des Codex 51 (Nr. 48, f. 176ᵛ) identisch ist, lässt sich nach Bruckner nicht erweisen. Bruckner, a. a. O, Taf. XXI reprod. f. 118ᵛ.</p></note></adminInfo><p>Beschreibungen der Hs: <bibl>J. Werner, Die ältesten Hymnensammlungen von Rheinau, in: Mittheilungen der antiquarischen Gesellschaft in Zürich 23 (1891) S. 78 (IV) –79(V).</bibl> <bibl>E. Steinmeyer und E. Sievers, V (1922) S. 84.</bibl></p><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="fachkatalog" source="#BStK"><ref target="https://glossen.germ-ling.uni-bamberg.de/manuscripts/13298">BStK Online Nr. 1019: Zürich, ZB, Ms. Rh. 111</ref></bibl><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11042">Handschriftencensus: Zürich, Zentralbibl., Ms. Rh. 111</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/7225fe0081694d5ea4e6a572828351f7">ZBcollections: Regula s. Benedicti; Hymnar</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC7225fe0081694d5ea4e6a572828351f7">swisscollections: Regula s. Benedicti; Hymnar</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

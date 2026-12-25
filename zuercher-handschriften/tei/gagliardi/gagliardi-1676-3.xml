@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1676-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Anonyme Schweizerchronik, bis 1579.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1676-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z I 317</idno><altIdentifier type="catalog"><idno>ZI 317.</idno></altIdentifier></msIdentifier>
+<head><title>Anonyme Schweizerchronik, bis 1579.</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Anonyme Schweizerchronik, bis 1579.</summary><msItem><note>Kompilation aus den Bl. 2ᵛ verzeichneten Quellen.</note></msItem><msItem><note>Bl. 50 r, auf dem Titelblatt zum Abschnitt Bern, die Jahrzahl 1578; Bl. 210r, auf dem Titelblatt zum Abschnitt Wallis, die Jahrzahl 1579.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 30/21. (15..). 415 Bll. (teilweise alte Foliierung).</extent></supportDesc></objectDesc><bindingDesc><p>Lederband.</p></bindingDesc></physDesc><history><provenance>Herkunft: wie Ms Z I 316.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1676.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b427aa554347460cbe5c818676afabb0">Ms Z I 317: Anonyme Schweizerchronik bis 1579</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

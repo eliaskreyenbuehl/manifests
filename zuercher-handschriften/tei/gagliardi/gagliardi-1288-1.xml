@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1288-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband zur Geschichte des Rapperswilerkrieges u. a., 1655/56.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1288-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 299</idno><altIdentifier type="catalog"><idno>S 299.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband zur Geschichte des Rapperswilerkrieges u. a., 1655/56.</title><origDate notBefore="1600" notAfter="1799">(16..-17..)</origDate></head>
+<msContents><summary>Sammelband zur Geschichte des Rapperswilerkrieges u. a., 1655/56.</summary><msItem><note>Pappband, 434 später bez. Bll. Berichte, Darstellungen, Aktenstücke etc. Wichtigere Stücke: <quote>Kurzer und wahrhaffter Bericht von dem Anlaaß zum Rapperschweiler Krieg, vom Krieg selbsten, samt deßelben Auß- gang</quote> (<locus from="1" to="82">Bl. 1-82</locus>); P. S. Amerinus: <quote>Bellum civile Helveticum</quote> (Haller V Nr. 1151; Bl. 104- 115) ; Hans Rud. von Hospital: <quote>Kurtzer ...Bericht, warumb … die Evangelischen von Arth … ihr Vatterlandt verlassen ...</quote> (Haller V Nr. 1150; Bl. 119-166); Dialog zwischen Baschi und Uli über die religiösen Verhältnisse im Thurgau (Fragm.); Briefe von H.J.B. an Pfr (Georg) Müller in Thalwil.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 36/23. (16..-17..).</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1288.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/2cbac2dc1516483cab7d947ffa32a354">Ms S 299: Dokumente zur Geschichte des Rapperswilerkriegs. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

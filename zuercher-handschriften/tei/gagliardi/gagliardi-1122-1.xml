@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1122-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Helvetica.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1122-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 13</idno><altIdentifier type="catalog"><idno>P 13.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Helvetica.</title><origDate notBefore="1600" notAfter="1899">(16..-18..)</origDate></head>
+<msContents><summary>Sammelmappe: Helvetica.</summary><msItem n="1">1 (P 12 Nr. 20). <title>Projet pour le soulagement des pauvres de la Ville de Fribourg</title>. - Undat. &lt;17../18..&gt;.</msItem><msItem n="2">2 (P 12 Nr. 21). <author>Diacon Merian</author>: <title>Kurze Andeutungen über das Armen-Wesen in Basel</title>, 1817. -</msItem><msItem n="3"><quote>Gehorsamste ... Wünsche ... an die ... Ehrengesandten der ..., Ständen Zürich, Bern und Glarus … von verschiedenen um das Wohl ihrer Vaterstadt Bremgarten besorgten Burgeren</quote> ..., 1795. -</msItem><msItem n="4">4-5 (P 12 Nr. 24).<note>6 Schriftstücke betr. die Schweizertruppen in Brandenburg, Frankreich, Holland und Sardinien und die eidg. Kompagnien in Strassburg. -</note></msItem><msItem n="6"><author>J. J. Morf</author>: <title>Geschichte des Rheinfeldzuges 1849</title>. <quote>-</quote><note type="ueberlieferung">Autogr. Verfasst 1874.</note></msItem><msItem n="7">[<author>J. J. Morf</author>]: <title>Erinnerungen eines zürcherischen Officiers aus dem Sonderbundsfeldzuge</title>. - Autogr. 16 urspr. bez. SS.</msItem><msItem n="8"><author>J. J. Morf</author>: <title>Geschichte des Sonderbundsfeldzuges</title>. - Verfasst um 1880.<note type="ueberlieferung">Autogr. 187 urspr. bez. SS. 9 (P 12 Nr. 6).</note></msItem><msItem n="9"><title>Proposition d'une réforme très nécessaire et salutaire aux Chrétiens, à commencer par la Suisse</title>. - &lt;17 . .&gt;.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. fo. (16..-18..). 65 urspr. bez. SS. Geheftet. 4 unbez. Bll. 3 (P 12 Nr. 23). 14 unbez. Bll. Geheftet. 17. bis 18. Jh. 18 Bll. + 4 Bll. Ergänzungen. 2 Bll.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1122.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/c8b16580e47143d6bf3a7be5d7a39410">Ms P 12-13: Sammelmappen: Turicensia und Helvetica</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

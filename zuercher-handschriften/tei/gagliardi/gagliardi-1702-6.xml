@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1702-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefe an Joh. Caspar Füssli (Sohn).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1702-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z II 343</idno><altIdentifier type="weitere"><idno>Ms Z II 343a</idno></altIdentifier><altIdentifier type="catalog"><idno>Z II 343 &amp; a.</idno></altIdentifier></msIdentifier>
+<head><title>Briefe an Joh. Caspar Füssli (Sohn).</title></head>
+<msContents><summary>Briefe an Joh. Caspar Füssli (Sohn).</summary><msItem><note>68 Briefe verschiedener Absender; ferner (343 a): 3 Briefe Füsslis an Pfr H. Bansi in Flesch.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1702.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/7ef97276a8394edfa333d1e93650e4bd">Ms Z II 343 &amp; a: Briefe an Johann Caspar Füssli (Sohn)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="rcp aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115527796">Füssli, Johann Caspar</persName><persName type="druck" cert="high">Joh. Caspar Füssli</persName><note type="rolle">Adressat (rcp); Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

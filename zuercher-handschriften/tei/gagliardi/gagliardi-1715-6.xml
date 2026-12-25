@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1715-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Carl Keller-Escher: Genealogie der Familie Keller vom Steinbock von Zürich.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1715-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z II 613</idno><altIdentifier type="weitere"><idno>Ms Z II 613a</idno></altIdentifier><altIdentifier type="catalog"><idno>Z II 613 &amp; a.</idno></altIdentifier></msIdentifier>
+<head><title>Carl Keller-Escher: Genealogie der Familie Keller vom Steinbock von Zürich.</title><origDate notBefore="1900" notAfter="1999">(19..)</origDate></head>
+<msContents><summary>Carl Keller-Escher: Genealogie der Familie Keller vom Steinbock von Zürich.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/18. (19..). 2 Lederbände; je 140 Bll.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1715.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-167574">e-manuscripta: Ms Z II 613 &amp; a</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/4511075/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/e8ab02c0b0744d5b9dac4a24d5fb81f5">Ms Z II 613 &amp; a: C. Keller-Escher: Genealogie der Familie Keller vom Steinbock</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1011338661">Keller-Escher, Carl</persName><persName type="druck" cert="high">Carl Keller-Escher</persName><note type="rolle">Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

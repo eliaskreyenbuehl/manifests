@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1120-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>11. Aug. 1828 13. April 1829; 17. April 1829-24. Juli 1841 (aus den Jahren 1829-30, 1831 und 1838 wenige, aus 1832-37 und 1839 keine Einträge).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1120-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Jakob Stutz</collection><idno>Ms N 611</idno><altIdentifier type="catalog"><idno>611:</idno></altIdentifier></msIdentifier>
+<head><title>11. Aug. 1828 13. April 1829; 17. April 1829-24. Juli 1841 (aus den Jahren 1829-30, 1831 und 1838 wenige, aus 1832-37 und 1839 keine Einträge).</title><origDate notBefore="1828" notAfter="1841">11. Aug. 1828 13. April 1829; 17. April 1829-24. Juli 1841</origDate></head>
+<msContents><summary>11. Aug. 1828 13. April 1829; 17. April 1829-24. Juli 1841 (aus den Jahren 1829-30, 1831 und 1838 wenige, aus 1832-37 und 1839 keine Einträge).</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1120.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/b38ac5908fdb4908a3a988a6ec6321eb">Ms N 601 - 643b: Nachlass von Jakob Stutz (1801-1877)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

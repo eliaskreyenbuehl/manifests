@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1157-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelbände: Schriftstücke aus dem Besitze von BM Bräm und von Oberstleutnant Joh. Kasp. Werdmüller.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1157-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 2078</idno><altIdentifier type="weitere"><idno>Ms P 2079</idno></altIdentifier><altIdentifier type="catalog"><idno>P 2078-79.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelbände: Schriftstücke aus dem Besitze von BM Bräm und von Oberstleutnant Joh. Kasp. Werdmüller.</title><origDate notBefore="1600" notAfter="1799">(16..-17..)</origDate></head>
+<msContents><summary>Sammelbände: Schriftstücke aus dem Besitze von BM Bräm und von Oberstleutnant Joh. Kasp. Werdmüller.</summary><msItem><note>Die Schriftstücke betreffen: Kilian Kesselring ; Belagerung von Montauban ; Seb. Peregr. Zwyer v. Evibach ; kaufmännische Privilegien in Frankreich (Briefe von Joach. Laurenz und Dav. Zollikofer, 1635); Lustorfer und Uttwiler Geschäft, 1651; <quote>Discurso d'un padre Gesuita al sermo s. Duca di Savoya,</quote> mit Antwort; Bartholomäusnacht; Errichtung des Werdmüllerschen Fideikommisses; <quote>Ungevorlicher Ueberschlag der Güeteren und Schlosses uff Goldenberg ; Ußgeben von Herrn Seckelmeister Schneebergern umb erkaufte Herrschafften und Ynkommen;</quote> Beschwerden vonr Ober- und Niederstammheim; Vermögen de, Zünfte; Pflichten der Quartierhauptleute Zürcher Stadtbefestigung; Bestände des Zeughauses zu Stein a. Rh., 1693; <quote>Replique Herren Obmann Bodmers über Herren Obrist Pfarrer Klinglers Requête,</quote> 1711; Herrschaft Wellenberg; <quote>Memoriale wägen der Hh. Werttmülleren praetension an den Kayser ...,</quote> 1680 etc. etc.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/21. (16..-17..). 2078: 166 später bez. Bll.; 2079: 180 unbez. Bll. Einheitlich gebunden; P 2078 mit Rückennummer <quote>No. 5,</quote> P 2079 mit <quote>N. 1.</quote> Auf letzterem Band ferner der Vermerk: <quote>822. 2 vols.</quote></extent></supportDesc></objectDesc><bindingDesc><p>Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1157.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/e48f63a1e1a54e4eadb69511b6476718">Ms P 2078 - 2079: Dokumente aus dem Besitz von Heinrich Bräm (1572-1644) und von Johann Kaspar Werdmüller. Sammelbände</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/142573787">Bräm, Heinrich</persName><persName type="druck" cert="medium">Bräm</persName><note type="rolle">Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

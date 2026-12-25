@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1885-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Protokolle der Gesellschaft im Schützenhaus (Bürger-Mittwoch-Gesellschaft), 1814-1932.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1885-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z III 212</idno><altIdentifier type="weitere"><idno>Ms Z III 213</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 214</idno></altIdentifier><altIdentifier type="catalog"><idno>Z III 212-214.</idno></altIdentifier></msIdentifier>
+<head><title>Protokolle der Gesellschaft im Schützenhaus (Bürger-Mittwoch-Gesellschaft), 1814-1932.</title><origDate notBefore="1814" notAfter="1932">1814-1932</origDate></head>
+<msContents><summary>Protokolle der Gesellschaft im Schützenhaus (Bürger-Mittwoch-Gesellschaft), 1814-1932.</summary><msItem><note>212: 1814-62. -</note></msItem><msItem><note>1 Band.</note></msItem><msItem><note>213: 1863-92. -</note></msItem><msItem><note>1 Band.</note></msItem><msItem><note>214: 1892-1932. -</note></msItem><msItem><note>1 Band.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1885.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/db3cbc4f20a541d9ab4f1d321a61d854">Ms. Z III 212 - 214: Protokolle der Bürger-Mittwoch-Gesellschaft</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

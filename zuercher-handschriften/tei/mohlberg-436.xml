@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-436">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>S. Augustinus: De Doctrina christiana libri IIII.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-436" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 69</idno><altIdentifier type="catalog"><idno>436</idno></altIdentifier></msIdentifier>
+<head><title>S. Augustinus: De Doctrina christiana libri IIII.</title><origDate notBefore="1000" notAfter="1199">11./12. Jahrh.</origDate></head>
+<msContents><summary><author>S. Augustinus</author>: <title>De Doctrina christiana libri IIII.</title></summary><note>Voraus: <choice><unclear source="#abbyy">(1V-3V)</unclear><unclear source="#gemini">(1ʳ–3ᵛ)</unclear></choice> <incipit>Incipit praefatio s. Augustini in librum de doctrina christiana: Sunt pręcepta quędam</incipit> ~ <explicit>abundantia gaudeamus</explicit> (= Prologus und c. 1: M. 15-19)</note><msItem>(<locus from="3v">Bl. 3ᵛ</locus>) <incipit>Incipit liber primus: Omnis doctrina vel rerum</incipit> ~ (<locus from="72v">72ᵛ</locus>) <explicit>quantulacunque potui facultate disserui</explicit> <note>(= Lib. IV c. 30: M. 34, 19-122)</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="72">72 Bl.</measure><dimensions unit="cm"><note>24,1x17,7 cm.</note></dimensions></extent><collation><p>Lagenzählung: (8ᵛ) I (16ᵛ) II ~ (72ᵛ) VIII.</p><p>Fehlerhafte Pagination; beim Katalogisieren foliiert.</p><p>(1ʳ) unbeschrieben.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p><p>Spuren eines Rotschnittes.</p></decoDesc><additions><p>Zahlreiche Korrekturen und Randnotizen.</p></additions><bindingDesc><p>Pappband mit Lederrücken und Lederecken.</p><p>Vier Bänder zum Zubinden abgerissen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 436, S. 188.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/0331a6defe3243d3a5af9e751c06cad4">ZBcollections: S. Augustinus: De Doctrina christiana libri IIII</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC0331a6defe3243d3a5af9e751c06cad4">swisscollections: S. Augustinus: De Doctrina christiana libri IIII</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

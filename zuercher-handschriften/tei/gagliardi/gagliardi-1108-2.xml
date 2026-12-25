@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1108-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass von Pfarrer Joh. Hch Schinz in Altstetten.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1108-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms M 16</idno><altIdentifier type="catalog"><idno>M 16.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass von Pfarrer Joh. Hch Schinz in Altstetten.</title></head>
+<msContents><summary>Nachlass von Pfarrer Joh. Hch Schinz in Altstetten.</summary><msItem n="1">1-47. 326 Briefe an Sch'. -<note>Hauptkorrespondenten: Pfr Hans Kasp. Hess in Neftenbach, Isaak Iselin, Pfr Joh. Hch Meister, Pfr Joh. Georg Schulthess in Männedorf, Christoph Martin Wieland.</note></msItem><msItem n="48">120 Briefe von Sch' an Pfr Joh. Georg Schulthess, 1777-87.</msItem><msItem n="49">36 Briefe von Sch' an seine Tochter Regula (Frau Lavater), 1769-87.</msItem><msItem n="50">Predigten etc. von Sch', 1761-80.</msItem><msItem n="51">Gedichte von Bodmer, Klopstock, Wieland und andere. -<note type="ueberlieferung">Meist Abschriften; unter Wielands Gedichten auch eigenhändige Niederschriften.</note></msItem><msItem n="52">6 Briefe von Sophie La Roche an (Anna Barb.) Meyer (spätere Frau Schinz), 1752-53 (3 undat.). -<note>Beiliegend: 2 Kopien eines undat. Briefes von Sophie La Roche an Wieland ; <quote>Critick über Herren von Hagedorns Lieder, von Doris in einem Schreiben an Herrn</quote> W[ieland]; je ein Brief (Kop.) der Sophie La Roche und ihres Gatten an Wieland, dat. Schloss Warthausen, 17. Febr. 1754.</note></msItem><msItem n="53">7 Briefe (Entwürfe) von (Anna Barb.) Meyer (,,Daphne“) an Sophie La Roche, 1752-53 (nur 2 dat.).</msItem><msItem n="54">2 Briefe von Joh. Kd Pfenninger an Anna Schinz (spätere Gattin Joh. Kasp. Lavaters), 1771. -<note>Beiliegend: <title>Ein Traum</title>; Vision bei der Vermählung Lavaters, von <author>J. K. Pfenninger</author>, 28. Jan. 1772.</note></msItem><msItem n="55">Brief von Chrph Mart. Wieland an (Anna Barb.) Meyer; Biberach, 14. Aug. 1752.</msItem><msItem n="56">12 Briefe von Pfr Joh. Hch Sch' an (Anna Barb.) Meyer (seine spätere Gattin), 1752-54.</msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1108.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/5eea1cf22c8c4a669b5bf6ea843957bd">Ms M 16: Briefe und andere Dokumente aus dem Nachlass von Johann Heinrich Schinz (1726-1788)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner rcp aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1062499549">Schinz, Heinrich</persName><persName type="druck" cert="high">Hch Schinz</persName><note type="rolle">Bestandsbildner; Adressat (rcp); Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-059">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Lateinisch-Deutsches Glossarium.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-059" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 23</idno><altIdentifier type="former"><idno>264</idno></altIdentifier><altIdentifier type="catalog"><idno>59</idno></altIdentifier></msIdentifier>
+<head><title>Lateinisch-Deutsches Glossarium.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><msItem><summary>Lateinisch-Deutsches Glossarium.</summary><incipit>(<locus from="1r">Bl. 1ʳ</locus>) Aleth (!) prima littera hebreorum ...</incipit> ~ <explicit>(<locus from="306r">306ʳ</locus>) Zozima est nomen civitatis ... nos locare dignetur in celesti jerarchia ubi regnat cum matre ejus in secula seculorum. Amen.</explicit><note>Voraus: (<locus from="1r">1ʳ</locus>) <quote>In nomine sancte trinitatis. De grammatica positiva est praesens intencio.</quote></note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent>306 Bl2.<dimensions unit="cm"><note>31,5x21,5 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer Hand geschrieben.</p></handDesc><decoDesc><p>Rote Anfangsbuchstaben.</p></decoDesc><additions><p>(<locus from="1r">1ʳ</locus>) <quote>Sic et ego scriptor huius libri a quo presens scriptus est, qui rexi scolas 32 annis, hunc librum ex dictionariis autenticis pro posse melioravi.</quote></p></additions><bindingDesc><p>Pappband wie bei Ms C 3, Ms C 19 etc.</p></bindingDesc></physDesc>
+<history><provenance>(<locus from="1r" to="306v">1ʳ u. 306ᵛ</locus>) Verklebtes Klosterwappen von St. Gallen.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 59, S. 22.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/4010">Handschriftencensus: Zürich, Zentralbibl., Ms. C 23</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/fec5ef85d1dd40c0b91e46a79a08d29e">ZBcollections: Lateinisch-Deutsches Glossarium.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCfec5ef85d1dd40c0b91e46a79a08d29e">swisscollections: Lateinisch-Deutsches Glossarium.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

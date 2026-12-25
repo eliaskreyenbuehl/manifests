@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0400-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Bullinger: Doctrina veritatis de Christo Jesu quis sit et quae per ipsum nobis collata sint, Tomus III-V tract.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0400-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 15</idno><altIdentifier type="former"><idno>255</idno></altIdentifier><altIdentifier type="catalog"><idno>D 15 (255).</idno></altIdentifier></msIdentifier>
+<head><title>Hch Bullinger: Doctrina veritatis de Christo Jesu quis sit et quae per ipsum nobis collata sint, Tomus III-V tract.</title><origDate when="1611">(1611)</origDate></head>
+<msContents><summary>Hch Bullinger: <quote>Doctrina veritatis de Christo Jesu quis sit et quae per ipsum nobis collata sint,</quote> Tomus III-V tract.</summary><msItem><note>V.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21. (1611). 196 urspr. bez. Bll. + 1 unbez. Bl. Reg. Kop. B's eigenhändige Niederschrift ist vorhanden: zu Tomus III - Tomus IV Tractatus XV (= Bl. 1—68r der vorliegenden Hs.) in Ms Car. I 157 Bl. 1-281, zu Tomus IV Tr. XVI-XIX (= Bl. 68v—130) in Ms Car. I 159 und zu Tomus V Tr. I-VIII (= Bl. 131 196) in Ms Car. I 162 Bl. 1-239d.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 400.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/759a39decc654b6ca8d86e117449a7fc">Ms D 15: Doctrina veritatis de Christo Jesu [...]. Abschriften von Texten Heinrich Bullingers (1504-1575)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

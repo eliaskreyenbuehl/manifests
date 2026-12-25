@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-483">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ms. Rh. 113</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-483" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 113</idno><altIdentifier type="catalog"><idno>483</idno></altIdentifier></msIdentifier>
+<head><title></title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents>
+<summary>Legendensammlung (Juli bis Dezember).</summary>
+<msItem n="1">
+<summary>Legendar:</summary> (<locus from="1r">Bl. <choice><unclear source="#abbyy">lr) J</unclear><unclear source="#gemini">1ʳ) |</unclear></choice></locus>) <incipit>et ad sinistram ambo habere voluerunt</incipit> (<note>unvollständig, = Legende des Jacobus Maj. nach Jacobus de Voragine</note>) ~ (<locus from="96r">96ʳ</locus>) <explicit>hostes aut fugiunt aut pacantur.</explicit> (<note>= Legende des Thomas Ap.</note>)
+</msItem>
+<msItem n="2">
+<summary>Sermones:</summary>
+<msItem n="a">(<locus from="96r" to="97r">96ʳ–97ʳ</locus>) <title>De passione</title>: <quote>Jesus autem voce magna clamans ... Circa diem hodiernum;</quote></msItem>
+<msItem n="b">(<locus from="97v" to="99r">97ᵛ–99ʳ</locus>) <title>Passio Matthiae</title>: <incipit>Matthias Ebraice, Latine dicitur donatus</incipit> ~ <explicit>et ibidem caput eius populo monstratur;</explicit></msItem>
+<msItem n="c">(<locus from="99r" to="99v">99ʳ–99ᵛ</locus>) <title>De circumcisione</title>: <incipit>Postquam consumati sunt ... Nota quod in hac die</incipit> ~ <explicit>iam mechatus est in corde suo;</explicit></msItem>
+<msItem n="d">(<locus from="99v" to="100r">99ᵛ–100ʳ</locus>) <title>In octava epiphaniae</title>: <incipit>Hodie karissimi Christus a Johanne in Jordane</incipit> ~ <explicit>sine fine mansure remunerabimur. Quod ipse ...;</explicit></msItem>
+<msItem n="e">(<locus from="100r" to="101r">100ʳ–101ʳ</locus>) <title>In annuntiatione B.M.V.</title>: <incipit>Ave gratia plena. Cum ibi laboratur ad con- cordiam</incipit> ~ <explicit>sermonem completam et perfectam.</explicit></msItem>
+<note>Folgt: (<locus from="101r">101ʳ</locus>) Vier Verse mit dem Reim <quote>Adam, quadam.</quote></note>
+</msItem>
+<msItem n="3">
+<summary>Rituale (Ordo) für die Einkleidung einer Franziskanerin</summary> (<note>Nachtrag des 15. Jh.</note>): (<locus from="102r">102ʳ</locus>) <incipit>Veni creator ... Regnum mundi</incipit> ~ (<locus from="103v">103ᵛ</locus>) <explicit>et devota in ordine persistere et vitam percipere mereatur ...</explicit>
+<note>Folgt: Deutsche Rubrik: <quote>Nun wönst man der schwester gelückt ...</quote></note>
+</msItem>
+</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="101">101 Bl.² (+ 3).</measure><dimensions unit="cm"><note>17,7x12,8 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc>
+<p>Von einer einzigen Hand. Rote Titel und Anfangsbuchstaben. Alte Lagenbezeichnung (<locus from="56v">56ᵛ</locus>) C ~ (<locus from="88v">88ᵛ</locus>) N. Es fehlen also vorne zwei Lagen. Die Pagination ist fehlerhaft: nach 79 eine Seite nicht gezählt, 102 ausgefallen. Bei der Katalogisierung neu foliiert.</p>
+</handDesc>
+<additions>
+<p>(<locus from="1r">1ʳ</locus>) <quote>Liber monasterij Rheinaw.</quote></p>
+</additions>
+<bindingDesc>
+<p>Schwarzer Pappband mit Lederrücken und -ecken. Vier Bänder zum Zubinden verloren.</p>
+</bindingDesc>
+</physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 483, S. 214.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/4298b8b148814b34ae06f96a37a9fa47">ZBcollections: Legendensammlung (Juli bis Dezember)</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC4298b8b148814b34ae06f96a37a9fa47">swisscollections: Legendensammlung (Juli bis Dezember)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

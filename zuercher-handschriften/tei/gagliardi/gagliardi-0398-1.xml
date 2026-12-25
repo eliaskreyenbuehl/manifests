@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0398-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Bullinger: Kurtze usslegung ettlicher epist/len S.Pauli … nam/lich über die epistel zů Galaten, / Epheseren, / Philipperen, Collosseren, Thessa[lonichern], / Timoth., / Tito, / Philemone, / Hebreeren.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0398-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 4</idno><altIdentifier type="former"><idno>739</idno></altIdentifier><altIdentifier type="catalog"><idno>D 4 (739).</idno></altIdentifier></msIdentifier>
+<head><title>Hch Bullinger: Kurtze usslegung ettlicher epist/len S.Pauli … nam/lich über die epistel zů Galaten, / Epheseren, / Philipperen, Collosseren, Thessa[lonichern], / Timoth., / Tito, / Philemone, / Hebreeren.</title><origDate notBefore="1525" notAfter="1527">1525-27</origDate></head>
+<msContents><summary><author>Hch Bullinger</author>: <title>Kurtze usslegung ettlicher</title> epist/len S.Pauli … nam/lich über die epistel zů Galaten, / Epheseren, / Philipperen, Collosseren, Thessa[lonichern], / Timoth., / Tito, / Philemone, / Hebreeren.</summary><msItem><note><quote>Die Vorrede in Form eines Briefes an Peter Simler; 18. Jan. 1527.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 31/21. 1525-27. Einband: gepr. Leder mit Metallschliessen.</quote> <quote>316 später bez. Bll. Autogr., in Kappel 1525-27 geschrieben.</quote></extent></supportDesc></objectDesc></physDesc><history><provenance><quote>Unten auf dem Rücken alte Signatur</quote> 27. <quote>Früherer Besitzer : Joh. Hch Zeller, 1632 (s. das Titelbl.).</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 398.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7725d70d007b464f9f4519b286ed113b">Ms D 4: Heinrich Bullinger: Kurtze usslegung ettlicher epistlen S. Pauli</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

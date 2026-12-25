@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1243-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Helvetica.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1243-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6485</idno><altIdentifier type="catalog"><idno>P 6485.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Helvetica.</title></head>
+<msContents><summary>Sammelmappe: Helvetica.</summary><msItem><note>Inhalt: Erinnerungen des Obersten Hess aus dem Feldzug gegen Nidwalden 1815; deutsche Uebersetzung einer venetianischen Relation betr. die Schweiz aus der Zeit zwischen 1501 und 1513, mit Anmerkungen von Georg v. Wyss; Auszüge betr. Major Davel; bernisches Dekret über Festsetzung einer bestimmten Zahl regimentsfähiger Geschlechter, 16. April 1790; Kollektaneen betr. Landammann Anton Jos. Suter, ca. 1769-84.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1243.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/eb9d1a3a8f2f46e3904f0e123e1a260f">Ms P 6485: Sammelmappe: Helvetica</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1078432694">Hess, Kaspar</persName><persName type="druck" cert="medium">Hess</persName><note type="rolle">Verfasser (aut)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117349569">Wyss, Georg von</persName><persName type="druck" cert="high">Georg v. Wyss</persName><note type="rolle">Beteiligt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/138647259">Davel, Jean Daniel Abraham</persName><persName type="druck" cert="medium">Davel</persName><note type="rolle">Erwähnt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/138579938">Sutter, Anton Joseph</persName><persName type="druck" cert="medium">Anton Jos. Suter</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

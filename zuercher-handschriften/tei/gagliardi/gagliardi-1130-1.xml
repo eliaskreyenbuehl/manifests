@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1130-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Formulär des Chefs der 1ten Infan- terie Division, General Lieutenants Fest,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1130-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 55</idno><altIdentifier type="catalog"><idno>P 55.</idno></altIdentifier></msIdentifier>
+<head><title>Formulär des Chefs der 1ten Infan- terie Division, General Lieutenants Fest,</title><origDate notBefore="1800" notAfter="1899">(18..)</origDate></head>
+<msContents><summary>Formulär des Chefs der 1ten Infan- terie Division, General Lieutenants Fest,</summary><msItem><note> <quote>1. Jan. 1848.</quote></note></msItem><msItem><note><quote>Amtliche Angaben über die militärische Laufbahn des aus Zürich stammenden russischen Generalleutnants Joh. Kasp. Fäsi (1795-1848).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 35/21. (18..).</quote> <quote>34 später bez. SS. Pappband.</quote></extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1130.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d79180c8ba9d474084d16f83bf9baa07">Ms P 55: Formulär des Chefs der 1ten Infanterie Division, General Lieutenants Fesi</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/13592586X">Fäsi, Johann Caspar</persName><persName type="druck" cert="medium">Fäsi</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

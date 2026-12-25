@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-459">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hymnar mit Kollekten und Lesungen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-459" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 91</idno><altIdentifier type="catalog"><idno>459</idno></altIdentifier></msIdentifier>
+<head><title>Hymnar mit Kollekten und Lesungen.</title><origDate notBefore="1000" notAfter="1099">11. Jahrh.</origDate></head>
+<msContents><summary>Hymnar mit Kollekten und Lesungen.</summary><msItem n="1"><title>Hymnar</title>: (<locus from="1" to="58r">S. 1 = Bl. 58ʳ</locus>) | <incipit>omnium, Quo mundus extat conditus</incipit> <bibl>(RH. 15450)</bibl> ~ (<locus from="232" to="20r">232; 20ʳ</locus>) <explicit>Alium: Digne te, sancte Domine, hymnis laudemus</explicit> <bibl>(RH. 4674 = in natale virginum)</bibl>. <note>Zu vergleichen das Hymnar Rh. 82. Unterschiede: einige Hymnen mehr, Versikel, Responsoria, Lectiones breves, Kollekten zwischen die Hymnen eingeschaltet.</note></msItem><msItem n="2"><title>Capitula</title>: (<locus from="233" to="20v">233; 20ᵛ</locus>) <incipit>Item lectio. Inprimis de adventum (!) domini: Erit in novissimis</incipit> ~ (<locus from="307" to="57v">307 = 57ᵛ</locus>) <explicit>Benefac iusto et invenies retributionem.</explicit></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="154">154 Bl.</measure><dimensions unit="cm"><note>20,8x14,7 cm.</note></dimensions></extent><collation><p>Die Hs ist falsch gebunden. Sie wurde bei der Katalogisierung durchfoliiert. Die ursprüngliche Ordnung ist: S. 1-194 = Bl. 58ʳ–154ᵛ; S. 195-307 = Bl. 1ʳ–57ᵛ. Lagenbezeichnungen: (64ᵛ) I; II fehlt; (70ᵛ) III ~ (47ᵛ) XX. Ausser Lage II fehlen Blätter: eines vor S. 1, ein anderes zwischen S. 204 und 205, wenigstens zwei zwischen S. 291 und 292 und nach 307.</p></collation></supportDesc></objectDesc><decoDesc><p>Bei Titel und Anfangsbuchstaben ist rot, grün, gelb verwendet. Schmuck, Schrift, Stil erinnern an Ms Rh 82 (aus Farfa).</p></decoDesc><bindingDesc><p>— Schwarzer Pappband mit Lederrücken und -ecken. Vier Bänder zum Zubinden fehlen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 459, S. 202.</bibl></source></recordHist></adminInfo>— <listBibl>Vgl. <bibl>J. Werner, Die ältesten Hymnensammlungen von Rheinau, in: Mitteilungen der Antiquarischen Gesellschaft Zürich 23, 2 (1891) S. 79 (V)-81 (VII)</bibl>.</listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/2ce83975b5c845daa100d883ca21ed4b">ZBcollections: Hymnar mit Kollekten und Lesungen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC2ce83975b5c845daa100d883ca21ed4b">swisscollections: Hymnar mit Kollekten und Lesungen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

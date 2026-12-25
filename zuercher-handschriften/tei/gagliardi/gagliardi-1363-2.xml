@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1363-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Antistes Joh. Rud. Ulrich: Synodalreden und -gebete.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1363-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 660</idno><altIdentifier type="weitere"><idno>Ms S 661</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 662</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 663</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 664</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 665</idno></altIdentifier><altIdentifier type="catalog"><idno>S 660-665.</idno></altIdentifier></msIdentifier>
+<head><title>Antistes Joh. Rud. Ulrich: Synodalreden und -gebete.</title><origDate notBefore="1770" notAfter="1794">I (S 660): 1770-72. II (S 661): 1773-76. III (S 662): 1777-81. IV (S 663): 1782-85. V (S 664): 1786-89. VI (S 665): 1790-94.</origDate></head>
+<msContents><summary><author>Antistes Joh. Rud. Ulrich</author>: Synodalreden und -gebete.</summary><msItem><note type="ueberlieferung">Durchwegs Kopien.</note></msItem><msItem><note>I (S 660): 1770-72. II (S 661): 1773-76. III (S 662): 1777-81. IV (S 663): 1782-85. V (S 664): 1786-89. VI (S 665): 1790-94. -</note></msItem><msItem><note>Im Anhange 3 Gedichte auf Antistes Ulrich.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/11. 6 Halblederbände; I: 321 SS.; II: 333 SS.; III: 342 SS.; IV: 349 SS.+ 17 unbez. Bll.; V: 340 SS.; VI: 399 SS. Paginierung überall ursprünglich.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1363.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/c76e3d5d631c4195815be65a65d56632">Ms S 660 - 665: Synodalreden und -gebete von Johann Rudolf Ulrich (1728-1795)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/12206075X">Ulrich, Johann Rudolf</persName><persName type="druck" cert="high">Joh. Rud. Ulrich</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

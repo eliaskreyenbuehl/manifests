@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-183">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Die katholischen Briefe mit Glossen zu beiden Seiten und zwischen den Zeilen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-183" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 157</idno><altIdentifier type="former"><idno>808</idno></altIdentifier><altIdentifier type="catalog"><idno>183</idno></altIdentifier></msIdentifier>
+<head><title>Die katholischen Briefe mit Glossen zu beiden Seiten und zwischen den Zeilen.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary>Die katholischen Briefe mit Glossen zu beiden Seiten und zwischen den Zeilen</summary><msItem>(<locus from="7v" to="7v">Bl. <choice><unclear source="#abbyy">lr-7v) Jacobus</unclear><unclear source="#gemini">1ʳ–7ᵛ) Iacobus</unclear></choice></locus> <incipit>dei</incipit> ~</msItem><msItem>(<locus from="26r" to="28r">26ʳ–28ʳ</locus>) <title>Judas Jesu Christi.</title></msItem><note>Voraus: (<locus from="1r">1ʳ</locus>) Prolog: <quote>Non ita est ordo</quote> (<bibl>M. 29, 863-874</bibl>).</note><note>Ohne Kapiteleinteilung.</note></msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="28">28 Bl.</measure><dimensions unit="cm"><note>24,3x16,5 cm.</note></dimensions></extent></supportDesc></objectDesc><bindingDesc><p>Violetter Pappband mit Pergamentrücken und -Stroifen am Rande.</p></bindingDesc></physDesc>
+<history><provenance>(<locus from="1r">1ʳ</locus>) S. Marie in Gunterstal (Zisterzienserinnenkloster bei Freiburg i. Br.).</provenance></history>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 183, S. 71.</bibl></source></recordHist></adminInfo><listBibl>Vgl. <bibl>Inventar von 1457: <title>Item super epistolas Kanonikas</title> (P. Lehmann,Mittellalterl. Bibliothekskataloge I, 1918, 151)</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/49befe6508234c1b8c435f74f739e777">ZBcollections: Die katholischen Briefe.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC49befe6508234c1b8c435f74f739e777">swisscollections: Die katholischen Briefe.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

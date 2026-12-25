@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0955-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Jak. Leu, stud. Collegii Carolini: Lebens-Beschreibung des ... [Antistes] Johann Jacob Breitingers ..., 1703/4 verfasst (Haller II Nr. 517).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0955-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 52</idno><altIdentifier type="catalog"><idno>L52.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Jak. Leu, stud. Collegii Carolini: Lebens-Beschreibung des ... [Antistes] Johann Jacob Breitingers ..., 1703/4 verfasst (Haller II Nr. 517).</title><origDate notBefore="1703" notAfter="1704">1703 04.</origDate></head>
+<msContents><summary><author>Joh. Jak. Leu</author>, stud. Collegii Carolini: <quote>Lebens-Beschreibung des ...</quote> [Antistes] <quote>Johann Jacob Breitingers</quote> ..., 1703/4 verfasst (Haller II Nr. 517).</summary><msItem><note>581 urspr. bez. SS. + 2 unbez. Bll. Inh.-verz. Grösstenteils aus Aktenstücken bestehend, z. T. mit den in Ms A 3 etc. enthaltenen Materialien übereinstimmend.</note></msItem><msItem><note type="ueberlieferung">Nicht autogr. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/20. 1703/04. Orig.-einband: Leder.</extent></supportDesc></objectDesc><decoDesc><p>Titelbl. kolorierte Federzeichnung (Porträt Br's) ; auf der Rückseite Exlibris Nr. 1 von J. Leu. Hierauf: kolorierter Kupferstich (Porträt Br's von C. Meyer).</p></decoDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 955.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e2e2b1aa17e34ffb80f2d90b15c6155b">Ms L 52: Lebens-Beschreibung des von Gott hocherleuchteten Hrn. Johann Jacob Breitingers [...] Pfarrers zum Großen Münster in Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">Joh. Jak. Leu</persName><note type="rolle">Zusammenstellender (com)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118659952">Breitinger, Johann Jakob</persName><persName type="druck" cert="high">Johann Jacob Breitingers</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

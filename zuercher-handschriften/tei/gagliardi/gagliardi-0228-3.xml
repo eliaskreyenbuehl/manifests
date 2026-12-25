@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0228-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband, angelegt zum Gebrauch eines Benediktinerklosters, wohl St. Gallens,ca. 1702.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0228-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 125</idno><altIdentifier type="former"><idno>435</idno></altIdentifier><altIdentifier type="catalog"><idno>B 125 (435).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband, angelegt zum Gebrauch eines Benediktinerklosters, wohl St. Gallens,ca. 1702.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband, angelegt zum Gebrauch eines Benediktinerklosters, wohl St. Gallens,ca. 1702.</summary><msItem n="1"><title>Notae et observationes in regulam sanct.mi patris nostri Benedicti</title> <quote>abs r. r.mis d. d. abbatibus congregationis Benedictinae Helveticae in monasterio Sancti Galli congregatis … receptae et approbatae</quote> …, 7. Sept. 1636. <locus from="1" to="87">Bl. 1-87</locus></msItem><msItem n="2"><title>Decretum S. D. N. Clementis papae VIII. super casuum reformatione</title> <quote>ab omnibus regularium superioribus observandum,</quote> 26. Mai 1593. <locus from="89" to="90">Bl. 89/90</locus></msItem><msItem n="3"><title>Casus in congregatione Benedictina per Helvetiam reservati</title> <quote>eorundemque breves decla-</quote> Bl. 91-103 <quote>rationes.</quote></msItem><msItem n="4"><title>Compendium decretorum congregationis Helveto Benedictinae</title> <quote>ab a.0 1602 usque</quote> Bl. 118-133 <quote>ad annum 1702.</quote></msItem><msItem n="5"><title>Designatio ubi et quando</title> <quote>congregatione8 ab anno 1602 ad annum 1702 inclusive celebratae sint.</quote> <locus from="134" to="35">Bl. 134/35</locus></msItem><msItem n="6"><title>Acta et recessus Helveto Benedictinae congregationis</title> <quote>in anno 1702 a die 10. septembris in venerabili S. Galli monasterio</quote> B. 140-174 <quote>celebratae.</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19,5/15. (17..). 174 z. T. urspr. bez. Bll. Nr. 1-4 von der selben Hand.</extent></supportDesc></objectDesc><handDesc><p>Der Rest von anderer Hand nachträglich auf die leeren Blätter eingetragen.</p></handDesc><bindingDesc><p>Orig.-einband: Leder mit Metallschliessen.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 228.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/fbbb4dbd892c41299fe1fe84cff83642">Ms B 125: Kopienband, angelegt zum Gebrauch eines Benediktinerklosters, wohl St. Gallens</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

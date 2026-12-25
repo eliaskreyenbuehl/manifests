@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1737-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Friedrich Karl von Savigny: Vorlesungen über römisches Recht,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1737-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 307</idno><altIdentifier type="weitere"><idno>Ms Z IV 308</idno></altIdentifier><altIdentifier type="catalog"><idno>Z IV 307-308.</idno></altIdentifier></msIdentifier>
+<head><title>Friedrich Karl von Savigny: Vorlesungen über römisches Recht,</title><origDate notBefore="1818" notAfter="1819">1818-19.</origDate></head>
+<msContents><summary>Friedrich Karl von Savigny: Vorlesungen über römisches Recht,</summary><msItem><note>nachgeschrieben von David Ulrich, 1818-19.</note></msItem><msItem><note>414 bzw. 802 SS. Je vorn im Vorderdeckel Exlibris Friedrich von Wyss.</note></msItem><msItem><note>307 : Altertümer, Geschichte und Institutionen des Römischen Rechts. -</note></msItem><msItem><note>Gelesen im Sommersemester 1819. .</note></msItem><msItem><note>308: Pandekten. -</note></msItem><msItem><note>Gelesen im Wintersemester 1818/19.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 29/20. 1818-19. 2 Halblederbände.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1737.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/12f8580eef924c3c8949de485ca12394">Ms Z IV 307-308: Friedrich Carl von Savigny: Vorlesungen über römisches Recht</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118605909">Savigny, Friedrich Carl von</persName><persName type="druck" cert="high">Friedrich Karl von Savigny</persName><note type="rolle">Verfasser (aut)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/138806500">Ulrich, David</persName><persName type="druck" cert="high">David Ulrich</persName><note type="rolle">Schreiber (scr)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117349518">Wyss, Friedrich von</persName><persName type="druck" cert="high">Friedrich von Wyss</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

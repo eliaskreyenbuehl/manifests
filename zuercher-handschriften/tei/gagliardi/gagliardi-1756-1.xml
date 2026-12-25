@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1756-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Verwaltung des Thurgaus.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1756-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 638</idno><altIdentifier type="catalog"><idno>Z IV 638.</idno></altIdentifier></msIdentifier>
+<head><title>Verwaltung des Thurgaus.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Verwaltung des Thurgaus.</summary><msItem><note>Am Schlusse Sachregister. -</note></msItem><msItem><note>Im Vorderdeckel Exlibris mit Wappen.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 16,5/11. (17..). 297 urspr. bez. SS. + 6 unbez. Bll. Uebersicht über die Gerichtsbarkeiten (<locus from="1">S. 1ff.</locus>); Gerichtsherrlicher Vertrag, 1509 (<locus from="183">S. 183 ff.</locus>) ; <quote>Ordnung der Einam der Landtvögtlichen Huldigungen</quote> (<locus from="211">S. 211 ff.</locus>); Liste der Landvögte (S. 237ff.; die zürcherischen bis Hch Escher von Kefikon, 1746); Einkünfte der hohen Beamten (<locus from="253">S. 253ff.</locus>).</extent></supportDesc></objectDesc><bindingDesc><p>Pergamentband mit Metallschliessen.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1756.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b805b23e75934787b61295f3932f1eb6">Ms Z IV 638: Verwaltung des Thurgaus</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

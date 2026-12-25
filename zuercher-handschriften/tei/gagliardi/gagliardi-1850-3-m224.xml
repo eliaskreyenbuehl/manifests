@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1850-3-m224">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Studien.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1850-3-m224" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Conrad Ferdinand Meyer</collection><idno>Ms CFM 209</idno><altIdentifier type="catalog"><idno>209</idno></altIdentifier></msIdentifier>
+<head><title>Studien.</title></head>
+<msContents><summary>Studien.</summary><msItem n="1"><title>Warum ist Lamartine populär?</title> - Autogr. 1 Bl.</msItem><msItem n="2"><quote>Friede von Nimwegen.</quote> - Autograph.</msItem><msItem n="3">1 beschr. S. 3.-4. Genealogische Notizen über den Kurfürsten Moritz von Sachsen und über die Salier. -</msItem><msItem n="5"><quote>Das politische Lebensideal der neueren Zeit</quote> (Auszug ? 1 S.) ; zwei Fragmente eines Dialoges zwischen Acer und Tullia ( 3 + 1 SS.) ; <quote>Bernstorff über Hamlet</quote> (2 SS.); Auszüge aus Alban Stolz: Witterungen der Seele (4 SS.) ; Stichworte: <quote>II. Todesnachricht. Clyt. Elektra... (½</quote> S.); <quote>Das Raisonnement Paskals. I. Prolegomena . . . (½</quote> S.). -<note type="ueberlieferung">Durchwegs autogr.</note></msItem><msItem n="6"><quote>Notizen 1. Diese, diese. Strozzi. wenn er nicht allen bösen Tritten entsage.</quote> - 2 Zeilen.<note type="ueberlieferung">Autogr.</note></msItem></msContents><physDesc><handDesc><p>Hand Dr. F. Meyers.</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1877.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1850-3 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9afabc9e68a44ecbbee2428be391faba">Ms CFM 209: Studien und Aphorismen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089451253">Meyer, Friedrich</persName><persName type="druck" cert="low">F. Meyers</persName><note type="rolle">Beteiligt</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118581775">Meyer, Conrad Ferdinand</persName><persName type="druck" cert="low">F. Meyers</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

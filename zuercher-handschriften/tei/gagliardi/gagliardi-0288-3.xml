@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0288-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband zur Schweizergeschichte des 14. bis 17. Jahrhunderts.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0288-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 228</idno><altIdentifier type="catalog"><idno>B 228.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband zur Schweizergeschichte des 14. bis 17. Jahrhunderts.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Sammelband zur Schweizergeschichte des 14. bis 17. Jahrhunderts.</summary><msItem n="1">Bündnis zwischen den Eidgenossen und Ludwig XIV., samt den Beibriefen, 24. Sept. 1663. -<note type="ueberlieferung">Kop. der Uebersetzung des franz. Orig. durch BM. J. H. Waser in Ms A 154 S. 37 ff. Das Titelbl. nennt als Schreiber dessen Sohn, Stadtschreiber Joh. Hch W', von dem auch Ms B 299 mit einer weiteren Kop. des Bundesbriefs (Bl. 490 vff.) S. 1-42 stammt.</note></msItem><msItem n="2">Unzusammenhängende Aufzeichnungen zur Zürcher- und Schweizergeschichte, ca. 1330-1692. -<note>Ohne chronologische Ordnung.</note><note>Darunter: S. 85 : Weinrechnungen von Winterthur, 1465-1673.</note><note>S.95: <quote>Der Statt Zurich Vögt und Amptlüthen jerlich Besoldung.</quote></note><note>S. 105: <quote>Schlag und Tax der Früchten.</quote></note><note>S. 165: Notizen zur Geschichte der zürch. Vogteien etc. <locus from="45" to="226">S.45—226</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/16,5. (16..).</extent></supportDesc></objectDesc><handDesc><p>226 urspr. bez. SS. Von der Hand Stadtschreiber Joh. Hch Wasers d. J., (s. das Titelbl. von Nr. 1).</p></handDesc><additions><p>Sein Exlibris abgelöst.</p><p>Hinten Inh.-verz.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><history><provenance>Früherer Besitzer: Peter Meier, 1674.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 288.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/51025f1a44d94584b7625407edfc6e9c">Ms B 228: Sammelband zur Schweizergeschichte des 14. bis 17. Jahrhunderts.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089451520">Waser, Johann Heinrich</persName><persName type="druck" cert="low">Joh. Hch Wasers</persName><note type="rolle">Schreiber (scr)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="low">Joh. Hch Wasers</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

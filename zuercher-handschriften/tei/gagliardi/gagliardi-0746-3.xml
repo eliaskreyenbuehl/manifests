@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0746-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Variaband zur europäischen und Schweizergeschichte des 17. Jahrhunderts.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0746-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 351</idno><altIdentifier type="catalog"><idno>H 351.</idno></altIdentifier></msIdentifier>
+<head><title>Variaband zur europäischen und Schweizergeschichte des 17. Jahrhunderts.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Variaband zur europäischen und Schweizergeschichte des 17. Jahrhunderts.</summary><msItem n="1">Erzählung des Kesselringhandels, 1633-35. <locus from="1" to="58">Bl. 1-58</locus></msItem><msItem n="2"><title>Lob- und Siegslied über die große See Victori</title>. <quote>Ihr königl. Maj. in Schweden etc. wider Holland und Däñemarck und über dz heldenmeßige Verhalten Ihr hochgraffl. Excelenz H. Hr. Carl Gustav Wrangels, Leuttenant generall du Roy etc. bei erhaltner Seeschlacht im Sund, d. 29. Oktobris 1658,</quote> sowie zwei weitere deutsche und lateinische Gedichte un- Bl. 59—60 politischen Inhalts.</msItem><msItem n="3">Anordnungen betr. militärische Musterung der Stadtbürgerschaft, 1696. <locus from="61" to="63">Bl. 61-63</locus></msItem><msItem n="4">[<author>Gerold Grebel</author>]: Reise nach Venedig, in Begleitung des venezianischen Residenten Padavino, 1608. -<note type="ueberlieferung">Ident. mit Ms H 167 Bl. 1-40. <locus from="65" to="118">Bl. 65-118</locus></note></msItem><msItem n="5"><title>Itinerarium oder Reißbeschreibung</title>, <quote>welche Herr</quote> <author>Rudolph Walther</author> <quote>von Zürich mit Nicolao Perdice den</quote> ( !) <quote>Lenhamienßer auß Engelland fürgenomen unnd auch verrichtet im Jahr des Herren 1537.</quote> - Vgl. Friedr. Ludw. Hafner : Antistes R. Gwalter, im Nbl. der Zürcher Chorherren, 1829. <locus from="120" to="132">Bl. 120-132</locus></msItem><msItem n="6"><title>Ein fast lustige unnd kurtzwilige Beschribung der Reiß in Franckrich durch das Burgund hinin</title>, <quote>von denen Botten von den 4 Orten Zürich, Bern, Basel unnd Schaffhußen geschechen, auch alle Beschribungen der Stetten und Hüßeren</quote> ..., 1557. -<note type="ueberlieferung">Ident. m.Ms F 15 Bl.74ff. und Ms J 354 Nr.</note><note type="ueberlieferung">2. Gedr. nach Ms F15 Bl. 74ff. im Arch. f. schweizer. Gesch. Bd 14 S.122ff. Bl. 137-160</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 21/16. (17..). 160 später bez. Bll. Nr. 1 &amp; 4-6 von gleicher Hand.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 746.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/e0846633d25446b6bc1d6deddb1d2a52">Ms H 83 - 150, 285 - 352, 366 - 367: Handschriften und Briefe aus dem Nachlass von Johann Jakob Scheuchzer (1672-1733)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

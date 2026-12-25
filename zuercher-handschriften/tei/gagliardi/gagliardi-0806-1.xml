@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0806-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelbände, enthaltend:</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0806-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 133</idno><altIdentifier type="weitere"><idno>Ms J 134</idno></altIdentifier><altIdentifier type="catalog"><idno>J 133 &amp; 134.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelbände, enthaltend:</title><origDate notBefore="1500" notAfter="1699">(16/17..)</origDate></head>
+<msContents><summary>Sammelbände, enthaltend:</summary><msItem n="1">I. <title>Ußzug auß beyden sognten</title>. <quote>Burger- Büecheren, welche in der Stattschrieberey sich befinden</quote> ...</msItem><msItem n="2">II. <title>Lehen der Statt Zürich umb eint- und andere Herrschafften, Schlösser, Zehenden</title> etc. etc. III.</msItem><msItem n="3"><title>Die Geschlechter vom Rüden</title> ...</msItem><msItem n="4">IV. <title>Gesellschafft-Rodel zum Rüden</title> <quote>deA.o 1653</quote> (Titelbl. in Bd I).<note>2 Bde; I: 144 später bez. Bll.; II: 107 später bez. Bll. Bd I enthält Abt. I des obigen Titelbl.'s (genealogische Notizen im Anschluss an die zwei Bürgerbücher im Stadtarchiv).</note><note>Alphab. geordnet.</note></msItem><msItem n="1">Bd II enthält Abt. II-IV. (Von anderen Händen), d.h. Erhebungen über 1. Einkünfte auswärtiger Klöster und Prälaten an Zehnten, Grundzinsen etc. in zürcherischem Gebiet, 1712. -<note>Nach den Aemtern Bl. 1-82 geordnet.</note></msItem><msItem n="2">Verzeichnis der Geschlechter auf der Konstaffel.<note>Mit genealogischen Notizen. - Bl.83—107 &lt;16..&gt;.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 35/22. (16/17..).</extent></supportDesc></objectDesc><handDesc><p>Ganz von Zollers Hand.</p></handDesc><decoDesc><p>Beim Artikel Wirtz Kupferstichporträt.</p></decoDesc><additions><p>Vorn Verzeichnis der Geschlechter.</p></additions><bindingDesc><p>Pappbände.</p></bindingDesc></physDesc><history><provenance>Aus dem Besitz von Hans Wilpert Zoller.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 806.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/1c73d9ff49d442aaac98fd66df486dbc">Ms J 133 - 134: Dokumente zur Zürcher Geschichte. Sammelbände</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zoller</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

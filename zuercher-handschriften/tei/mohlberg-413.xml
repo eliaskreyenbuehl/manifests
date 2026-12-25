@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-413">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>P. Ovidius Naso: Metamorphoses.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-413" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 46</idno><altIdentifier type="catalog"><idno>413</idno></altIdentifier></msIdentifier>
+<head><title>P. Ovidius Naso: Metamorphoses.</title><origDate notBefore="1100" notAfter="1199">12. Jahrh.</origDate></head>
+<msContents><summary><author>P. Ovidius Naso</author>: <title>Metamorphoses</title>.</summary><msItem n="1">(<locus from="3">S. 3</locus>) <incipit>In nova fert animus</incipit> <note>(= Lib. I, 1)</note> ~ (<locus from="82a">82a</locus>) <explicit>Excutiunt idem, qui praebent nomina (Hs: omnia) venti</explicit> <note>(= Lib. X, 739). Liber XI fehlt.</note></msItem><msItem n="2">(<locus from="83">83</locus>) <incipit>Mira Periclymeni mors est.</incipit> ~ <explicit>Jussit et arbitrium ...</explicit> <note>(Lib. XII 556-628).</note></msItem><msItem n="3">(<locus from="83">83</locus>) <incipit>Lib. XIII. Consedere (Hs: Considere) duces</incipit> ~ (<locus from="91">91</locus>) <explicit>Virginis ora gerens</explicit> <note>(= 733: erste Hand; <quote>Acis</quote> (Hs: <quote>Accis</quote>) e[rat ... ] <quote>cretus</quote> = 750: andere Hand)</note> <note>Folgt:</note><msItem n="a">(<locus from="91" to="93">91-93</locus>) Federproben und Sprüche</msItem><msItem n="b">(<locus from="94">94</locus>) <title>Passio et memoria sanctorum decem milium martyrum.</title></msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>94 (+ 2) S2.<dimensions unit="cm"><note>26,4x19,0 cm.</note></dimensions></extent><collation><p>Wie der Text zeigt, fehlen Blätter.</p><p>Das erste Blatt ging nach der Paginierung verloren, denn S. 1/2 fehlen in der Zählung.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Ohne Schmuck.</p></decoDesc><additions><p>(3) <quote>Sum Monasterii Rheinaw.</quote></p></additions><bindingDesc><p>Pappband mit Lederrücken und Lederecken. Vier Bänder zum Schliessen abgerissen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 413, S. 179.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/89b5d3ce793249c89131d5700db54b29">ZBcollections: P. Ovidius Naso: Metamorphoses</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC89b5d3ce793249c89131d5700db54b29">swisscollections: P. Ovidius Naso: Metamorphoses</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

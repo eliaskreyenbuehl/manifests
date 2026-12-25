@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-343">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Wernherus: Metrisches Marienleben.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-343" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 173</idno><altIdentifier type="catalog"><idno>343</idno></altIdentifier></msIdentifier>
+<head><title>Wernherus: Metrisches Marienleben.</title><origDate notBefore="1300" notAfter="1499">14./15. Jahrh.</origDate></head>
+<msContents><head>Wernherus: Metrisches Marienleben.</head><msItem><summary>[<author>Wernherus</author>: <title>Vita rythmica Mariae</title>]</summary>: (<locus from="2r">Bl. 2ʳ</locus>) <incipit>Incipit vita gloriose virginis Marie et ama- bilis matris Ihesu filii Dei ...: In civitate Nazareth de terra Galilea</incipit> ~ (<locus from="151v">151ᵛ</locus>) <explicit>Quod completum carmen est huius ymnodie. Explicit iste liber dulcissime, piissime, venerande et metuende, lau- dande gloriose et diligende virginis Marie, que cum Jhesu filio suo sit semper benedicta. Amen.</explicit> (<bibl>gedr. A. Vögtlin, Vita b. virginis Marie ..., in: Bibliothek des litterarischen Vereins in Stuttgart 180, 1888, S. 10-268</bibl>). <note>Voraus: (<locus from="1r">1ʳ</locus>) <incipit>Incipiunt glose de beata virguine (!): Cum diversorum sanctorum gesta</incipit> ~ <explicit>virginis appellaretur</explicit> (<bibl>gedr. M. Päpke, Das Marienleben des Schweizers Wernher. Mit Nachträgen zu Vögtlins Ausgabe der Vita Marie Rythmica, in: Palaestra 181, 1913, S. 121-122</bibl>).</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="152">152 Bl.</measure><dimensions unit="cm"><note>17,5x110 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 152ʳ, 152ᵛ.</p><p>Alte Lagenbezeichnung: (13ᵛ) I ~ (145ᵛ) XII.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben, vereinzelt grüne.</p></decoDesc><additions><p>Alte Signatur: D 61 (gestrichen).</p></additions><bindingDesc><p>Pergamentband.</p><p>Rest einer Schliesse. Spuren von zwei anderen.</p><p>Auf dem ersten Deckel (innen): Abklatsch eines Urkundenrestes von 1314: Brief mit Bezug auf einen Poenitenten Rudolf.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 343, S. 143.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 378"><p>Nr. 343 (Car. C 173). U. Pretzel, Studien zum Marienleben des Priesters Wernher, in: Zeitschrift für deutsches Altertum und deutsche Literatur 75 (1938) S. 65-82.</p></note></adminInfo><note>Zur Autorfrage: = Hugo von Trimberg: <bibl>A. Jäcklin, Hugo von Trimberg, Verfasser einer Vita rythmica, in: Programm des Neuen Gymnasiums in Bamberg (1901)</bibl>. Dagegen: <bibl>W. Meyer, in: Gesammelte Abhandlungen zur mittellateinischen Rhythmik I (1905) S. 254 Anm. 1</bibl>. Erwähnung unserer Hs bei <bibl>M. Päpke, S. 9</bibl>.</note><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/2f9a87f883454671a547322d30f2d4a8">ZBcollections: Wernherus: Metrisches Marienleben</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC2f9a87f883454671a547322d30f2d4a8">swisscollections: Wernherus: Metrisches Marienleben</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

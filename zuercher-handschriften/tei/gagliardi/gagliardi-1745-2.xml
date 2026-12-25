@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1745-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Landbuch von Nidwalden, 1782.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1745-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 376</idno><altIdentifier type="catalog"><idno>Z IV 376.</idno></altIdentifier></msIdentifier>
+<head><title>Landbuch von Nidwalden, 1782.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Landbuch von Nidwalden</title>, 1782.</summary><msItem><note>Erster Abschnitt (<locus from="1">S. 1</locus>): <quote>Von Aa Wasser Wärchen;</quote> letzter Abschnitt (<locus from="321">S. 321</locus>): <quote>Von Abzug deß guothß</quote> (Beschluss der Nachgemeinde, 1762).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21. (17..). 1 unbez. Bl. + 321 urspr. bez. SS. + 55 leere unbez. Bll. + 26 unbez. Bll. Reg. <quote>+</quote> 5 unbez. leere Bll. Rückentitel: <quote>Landts Articul Buoch.</quote></extent></supportDesc></objectDesc><bindingDesc><p>Lederband.</p></bindingDesc></physDesc><history><provenance>Von einem einzigen Schreiber; wahrscheinlich das Exemplar, das Dr. J. G. Ebel durch Paulus Usteri erhielt (s. Neujahrsblatt der Gelehrten Gesellschaft 1917, S. 29) und das später an Dr. Escher-Kündig überging, aus dessen Nachlass Dr. Jakob Escher-Bürkli es der Zentralbibliothek schenkte.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1745.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c378fea6f03245328d4385449cd7055e">Ms Z IV 376: Landts-Articul-Buoch Nidwalden</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089449186">Escher-Kündig, Jakob</persName><persName type="druck" cert="medium">Escher-Kündig</persName><note type="rolle">Erwähnt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116319577">Ebel, Johann Gottfried</persName><persName type="druck" cert="high">J. G. Ebel</persName><note type="rolle">Erwähnt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118805371">Usteri, Paulus</persName><persName type="druck" cert="high">Paulus Usteri</persName><note type="rolle">Erwähnt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/126336946">Escher-Bürkli, Jakob</persName><persName type="druck" cert="high">Jakob Escher-Bürkli</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

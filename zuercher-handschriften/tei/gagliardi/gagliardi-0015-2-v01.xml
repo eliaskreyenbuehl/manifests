@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0015-2-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Stumpf: Schweizerchronik, in zehn Büchern, ca. 1550.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25, einzelne Stücke claude-opus-5-6), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0015-2-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 37</idno><altIdentifier type="former"><idno>24</idno></altIdentifier><altIdentifier type="catalog"><idno>A 37 (24)..</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Stumpf: Schweizerchronik, in zehn Büchern, ca. 1550.</title><origDate notBefore="1550" notAfter="1559">(155.)</origDate></head>
+<msContents><summary><author>Joh. Stumpf</author>: <title>Schweizerchronik</title>, in zehn Büchern, ca. 1550.</summary><msItem><note type="ueberlieferung">In der Anordnung und den meisten Angaben übereinstimmend mit dem 1554 erschienenen Auszug aus St's gedr. Chronik von 1546/48; doch ist das 1. Buch hier bedeutend ausführlicher, und das 3. Buch des Dr. entspricht hier Buch 3 und 4. Das 7. Buch schließt mit 1435, während das ihm entsprechende 6. des Dr. bis 1447 reicht. Das 8. geht bis 1497, das 9. bis 1517, während sie in der Druckausgabe zusammen Buch 7 bilden. Buch 10 schliesst mit 1541, der Dr. mit 1546.</note></msItem><msItem><note type="ueberlieferung">Die vorliegende Hs. scheint also eine Vorstufe des gedr. Auszuges zu sein.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 83,5/22. (155.). 232 unbez. Bll. und 18 leere.</extent></supportDesc></objectDesc><handDesc><p>Autogr. Raumaussparungen für nicht ausgeführte Porträts.</p><p>Häufige Verwendung von Rot für Titel und Inh.-angaben am Rande.</p></handDesc><additions><p>Zahlreiche, meist autogr. Zusätze, vereinzelt von Hch Bullinger (so Buch II, Bl. 2 etc.).</p><p>Nachtragszettel eingelegt, ebenso, in Wasserfarben gemalt, die Darstellung einer am 16. Mai 1528 gesehenen Himmelserscheinung.</p></additions><bindingDesc><p>Orig.-einband: beschriebenes Perg.-fragm. (Missale, (14..)).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 16.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-0015-2 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c37844e0fcdd4e538e1af2d611c4ff83">Ms A 37: Joh. Stumpf: Schweizerchronik</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118757555">Stumpf, Johannes</persName><persName type="druck" cert="high">Joh. Stumpf</persName><note type="rolle">Verfasser (aut)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

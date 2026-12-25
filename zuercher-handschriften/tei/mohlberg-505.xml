@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-505">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Pseudo-Augustinus: Altercatio contra Felicianum; Liber de praedestinatione.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-505" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 135</idno><altIdentifier type="catalog"><idno>505</idno></altIdentifier></msIdentifier>
+<head><title>Pseudo-Augustinus: Altercatio contra Felicianum; Liber de praedestinatione.</title><origDate notBefore="1100" notAfter="1199">12. Jahrh.</origDate></head>
+<msContents><summary><author>Pseudo-Augustinus</author>: <title>Altercatio contra Felicianum</title>; <title>Liber de praedestinatione</title>.</summary><msItem n="1">(<locus from="2r">Bl. 2ʳ</locus>) <incipit>Incipit altercatio beati Augustini et Feliciani Arriomanitę. Augustinus: Ex- torsisti mihi, dilectissime fili, ut de unitate trinitatis</incipit> ~ (<locus from="36r">36ʳ</locus>) <explicit>cum iustis ceperit retribuere mer- cedem. Amen. Explicit Altercatio sancti Augustini contra Felicianum.</explicit> <bibl>(M. 42, 1157-1172; 62, 333-352 = Vigilius Tapsensis)</bibl></msItem><msItem n="2">(<locus from="36r">36ʳ</locus>) <incipit>Incipit liber de praedestinatione gratię: Cum in sacrarum voluminibus literarum seu futurorum</incipit> ~ (<locus from="62v">62ᵛ</locus>) <explicit>in ima contumacię voragine decidamus. Explicit liber praedestinationis gratię.</explicit> <bibl>(M. 45, 1665-1678 = suspecti auctoris; 65, 843-854 = S. Fulgentius, App.)</bibl></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="62">62 Bl.</measure><dimensions unit="cm"><note>14,5x9,8 cm.</note></dimensions></extent><collation><p>(1ʳ) unbeschrieben. Nach 15 ein kleines Stück Pergament mit einem Zusatz eingefügt. Fehlerhaft paginiert: das erste Blatt nicht, 36 zweimal gezählt. Bei der Katalogisierung neu foliiert.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p>(1ᵛ) Domna Renaugensis, genitrix pia cuncta tegentis (= regentis) // Protege tantillum. veniat quocumque libellum (12. Jh.). (2ʳ) unten am Rande mit Rotstift alte Signatur: 39.</p></additions><bindingDesc><p>Geschwärzter Holzdeckel mit Lederrücken. Zwei Schnüre zum Zubinden abgerissen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 505, S. 227.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 393"><p>Nr. 505 (Rh. 135). Bruckner, Scriptoria IV S. 49: „andererseits die zweite Hand von Rh. 143 (f. 143 ff.) mit Rh. 135 ... nahe verwandt“. Ebenda: Taf. XXX reproduziert f. 1ᵛ, 2ʳ.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/6024149731f74c9caca7797a13e3fc64">ZBcollections: Peudo-Augustinus: Altercatio contra Felicianum; Liber de praedestinatione</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC6024149731f74c9caca7797a13e3fc64">swisscollections: Peudo-Augustinus: Altercatio contra Felicianum; Liber de praedestinatione</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

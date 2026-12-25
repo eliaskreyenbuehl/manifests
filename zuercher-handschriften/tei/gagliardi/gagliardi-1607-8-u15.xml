@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1607-8-u15">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Deutsche Bibelerklärungen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1607-8-u15" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Konrad Pellikan</collection><idno>Ms Car I 97 | Ms Car I 98 | Ms Car I 99 | Ms Car I 100</idno><altIdentifier type="catalog"><idno>97-100</idno></altIdentifier></msIdentifier>
+<head><title>Deutsche Bibelerklärungen.</title></head>
+<msContents><summary>Deutsche Bibelerklärungen. -</summary><msItem><note>97 : Die 5 Bücher Mosis (1538); 98: Josua (1540), Richter, Ruth, Samuel, Könige (1541—42);</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1609.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1607-8 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1cb2de9ebe71411c9c8c6d8bcaf51d8c">Ms Car I 97: Deutsche Erklärung der 5 Bücher Mosis</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e41798afd0614cfe9d24d545569ec0f9">Ms Car I 98: Deutsche Bibelerklärungen: Josua, Richter, Ruth, Samuel, Könige</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/03a621a275bb4e57a80abf1cc1b2b58b">Ms Car I 99: Deutsche Bibelerklärungen: Jesaja</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/25c326eda1f4409abf3de73ead4fc912">Ms Car I 100: Deutsche Bibelerklärungen: Jesaja, Ezechiel, Hosea</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

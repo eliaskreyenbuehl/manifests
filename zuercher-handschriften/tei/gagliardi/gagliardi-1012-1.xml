@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1012-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Leu: Memoratu digna urbis et agri Lucernensis ..., 1746.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1012-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 426</idno><altIdentifier type="catalog"><idno>L426.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Leu: Memoratu digna urbis et agri Lucernensis ..., 1746.</title><origDate when="1746">1746</origDate></head>
+<msContents><summary><author>Joh. Leu</author>: <title>Memoratu digna urbis et agri Lucernensis</title> ..., 1746.</summary><msItem n="1">Geschichte von Luzern, bis 1712. -</msItem><msItem n="2">Verzeichnis der Ortschaften, Höfe etc. der luzernischen Aemter. -</msItem><msItem n="3">Beschreibung des Amts Willisau. <locus from="583" to="616">S. 583-616</locus></msItem><msItem n="4">Verzeichnis der Klöster und Kirchen des Kantons Luzern. <locus from="619" to="623">S. 619-623</locus></msItem><msItem n="5">Vermischte Aufzeichnungen betr. das luzernische Gebiet. <locus from="624" to="630">S. 624-630</locus></msItem><msItem n="6">Militärische Einteilung. <locus from="631">S.631</locus></msItem><msItem n="7">Breve Alexanders VII. an Luzern betr. die Aufnahme der Jesuiten, 27. Jan. 1657. - Lat. <locus from="635" to="637">S.635—637</locus></msItem><msItem n="8">Notizen über die militärische Organisation, 1735. <locus from="639">S. 639</locus></msItem><msItem n="9">Verzeichnis der luzernischen Adelsgeschlechter. -</msItem><msItem n="10"><title>Beschreibung des Reng-Lochs bey Lucern und der Brugg zu Rotenburg</title> ..., sowie: <quote>Nachricht von den lucernerischen so gent. Ost er</quote> S. 653-674 <quote>Spielen.</quote></msItem><msItem n="11">Verzeichnis der luzernischen Stifte, Klöster, Pfarreien etc., sowie der luzernischen Gewässer. <locus from="677" to="686">S. 677-686</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/18. 1746. 686 urspr. bez. SS. Nr. 1-7 &amp; 10 von L's Hand.</extent></supportDesc></objectDesc><handDesc><p>Hand von Nr. 8. S.641—649</p></handDesc><additions><p>Hinten Inh.- verz.</p><p>Hinten (<locus from="305">S. 305ff.</locus>) Reg. Ein Verzeichnis der Kapitelüberschriften im Inh.-verz. am Schluss des Bandes. S. 1-313</p><p>Hinten S. 319-581 (<locus from="527">S. 527 ff.</locus>) Reg.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1012.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a3994fb504d446df9a9214dac4d7e125">Ms L 426: Memoratu digna urbis et agri Lucernensis oder Merckwürdigkeiten der Stadt und Landschafft Lucern</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

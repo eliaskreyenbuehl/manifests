@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-599">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schwabenspiegel, Landrecht (Bruchstück).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-599" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. Z XIV 2</idno><altIdentifier type="catalog"><idno>599</idno></altIdentifier></msIdentifier>
+<head><title>Schwabenspiegel, Landrecht (Bruchstück).</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary><title>Schwabenspiegel</title>, Landrecht (Bruchstück).</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) | <incipit>ger und ist das er gar verderbet ist</incipit> (= 239, aber von vogeln) ~ (<locus from="1v">1ᵛ</locus>) <explicit>Von Banne und von Achte. Unde kumet ein man ... wan mag in mit rechte vor weltlichen</explicit> | (= 246. Gedr. A. Bachmann, Bruchstück einer Handschrift des Schwabenspiegels, in: Alemannia, Zeitschrift für Sprache, Literatur und Volkskunde des Elsasses, Oberrheins und Schwabens 16 (1888) S. 87-89. F. L. A. Lassberg, 1840, S. 109-110).<note>Die Gestalt des Textes steht dem Texte in Ms C 156 (= Nr. 182) am nächsten. Die Sprachformen sind älter.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="1">1 Bl.²</measure><dimensions unit="cm"><note>20,0x14,6 cm.</note></dimensions></extent><condition><p>In der Mitte des Blattes fehlt ein Querstreifen von etwa 2 cm (= vier Zeilen).</p></condition></supportDesc></objectDesc><decoDesc><p>Rote Titel und rote Anfangsbuchstaben.</p></decoDesc><bindingDesc><p>Hinter Glas.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 599, S. 275.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 397"><p>Nr. 599 (Z XIV 2). Statt: „... Schwabens 16 (1888) S. 87-89“, lies: 16, 1888, S. 87-89.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/2618">Handschriftencensus: Zürich, Zentralbibl., Ms. Z XIV 2</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/985085bb557549e1b54ed04ff385058e">ZBcollections: Schwabenspiegel, Landrecht. Fragment</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC985085bb557549e1b54ed04ff385058e">swisscollections: Schwabenspiegel, Landrecht. Fragment</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

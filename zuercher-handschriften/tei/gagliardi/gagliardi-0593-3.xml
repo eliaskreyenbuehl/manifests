@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0593-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Geistliches Pfrunden Buch, das ist eine Beschreybung der Pfahreyen, Helffereyen, Filialen, Proffeßores und Praeceptores der Statt und Landtschafft Zürich ..., 1761.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0593-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 58</idno><altIdentifier type="catalog"><idno>G 58.</idno></altIdentifier></msIdentifier>
+<head><title>Geistliches Pfrunden Buch, das ist eine Beschreybung der Pfahreyen, Helffereyen, Filialen, Proffeßores und Praeceptores der Statt und Landtschafft Zürich ..., 1761.</title><origDate notBefore="1761" notAfter="1796">1761 ff.</origDate></head>
+<msContents><summary><title>Geistliches Pfrunden Buch</title>, <quote>das ist eine Beschreybung der Pfahreyen, Helffereyen, Filialen, Proffeßores und Praeceptores der Statt und Landtschafft Zürich</quote> ..., 1761.</summary><msItem><note>440 meist urspr. bez. SS. Verzeichnis der Gefälle und ihrer Inhaber, mit Nachträgen bis 1796.</note></msItem><msItem><note>Anhang über zürcherische Geistliche in auswärtigem Gebiet; Register der Lehensherren und der Pfarrstellen, sowie eine Uebersicht der Einkünfte ausländischer Prälaten und Stifte aus zürcherischem Gebiet.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 40/25. 1761 ff. Orig.-einband : Leder.</extent></supportDesc></objectDesc><decoDesc><p>Auf dem Vorsatzbl. und dem Titelbl. (recto und verso) drei z. T. kolorierte Kupferstiche eingeklebt.</p></decoDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 593.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4890259732784bd1b726a527ab753d5f">Ms G 58: Geistliches Pfrunden Buch, das ist eine Beschreybung der Pfahreyen, Helffereyen, Filialen, Proffeßores und Praecsptores der Statt
+und Landtschafft Zürich...</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1029-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Schinz: Geschichte und Merck- würdigkeiten der secularisierten Prae- monstratenser Abte y Rüti ..., 1743.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1029-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 448</idno><altIdentifier type="catalog"><idno>L448.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Schinz: Geschichte und Merck- würdigkeiten der secularisierten Prae- monstratenser Abte y Rüti ..., 1743.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Joh. Hch Schinz</author>: <title>Geschichte und Merck- würdigkeiten der secularisierten Prae- monstratenser Abte y Rüti</title>  ..., 1743.</summary><msItem><note type="ueberlieferung"><quote>Kopiert und stark erweitert von Joh. Leu.</quote></note></msItem><msItem><note type="ueberlieferung"><quote>Die Vorlage, der die Zeichnungen entnommen sind, findet sich in Ms V 440. Die Zeichnungen sind grossenteils reproduziert bei H. Zeller-Werdmüller: ,Die Prämonstratenser-Abtei Rüti' (,Mitteil. der antiquar. Gesellschaft' Bd 24 Heft 4). -</quote></note></msItem><msItem><quote>Auf S. 115ff.:</quote> <title>Supplementa et additiones variae ad historiam Rütinensem</title>. Collectae a Joanne Leu Turicensi.</msItem><msItem><quote>Auf S. 184ff.</quote> <author>Joh. Leu</author>: <title>Beschreibung der in der Closter Kirch zu Rüthi ... befindtlichen Alterthümeren</title> ...</msItem><msItem><quote>Im Anhang (nach den Tafeln): chronologische Uebersicht über die Geschichte von Rüti, 1217-1534. -</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 23/18. (17..).</quote> <quote>220 z. T. urspr. bez. SS. + 1 Plan und 24 Tafeln.</quote></extent></supportDesc></objectDesc><decoDesc><p><quote>Mit zahlreichen Regesten und Urkundenauszügen, sowie Plänen, Wappen, Grabsteinen und andern Aufnahmen in Federzeichnung, mit erklärendem Text.</quote></p></decoDesc><additions><p><quote>Auf der Rückseite des Titelblatts Exlibris Nr. 1 J. Leu.</quote></p></additions><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1029.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a9541c381a4d4b12abbbddac341fd3ad">Ms L 448: Dokumente zur Geschichte von Rüti, besonders der Prämonstratenserabtei</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Schinz</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

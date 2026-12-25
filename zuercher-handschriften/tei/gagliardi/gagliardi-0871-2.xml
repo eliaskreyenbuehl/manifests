@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0871-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Hch Bullinger] : Reformation der Kir- chen und des Gestiffts zum Grossen Münster zu Zürich a.° 1523.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0871-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 330</idno><altIdentifier type="catalog"><idno>J330.</idno></altIdentifier></msIdentifier>
+<head><title>[Hch Bullinger] : Reformation der Kir- chen und des Gestiffts zum Grossen Münster zu Zürich a.° 1523.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>[<author>Hch Bullinger</author>] : <title>Reformation der Kir- chen und des Gestiffts zum Grossen Münster zu Zürich</title> a.° 1523.</summary><msItem><note type="ueberlieferung"><quote>192 urspr. bez. SS. Ident. mit der in Ms A 93 Bl. 322 ff. Bullingers ,Tigurinern' angehängten Fassung, zu der die Schrift, nach den Eingangsworten zu schliessen, zu gehören scheint.</quote></note></msItem><msItem><note type="ueberlieferung"><quote>Von der Fassung in Ms S 203 Nr. 2 etc. verschieden.</quote></note></msItem><msItem><note type="ueberlieferung"><quote>Kop. von einer einzigen Hand.</quote></note></msItem><msItem><quote>Im Anhang (<locus from="162">S. 162ff.</locus>):</quote> <title>Die Ordnungen und Satzungen der Schul zu Zürich</title> anno domini 1559.</msItem><msItem><quote>Ferner (<locus from="189">S. 189ff.</locus>):</quote> <title>Summa confessionis ecclesiae Tigurinae</title>... <quote>- Auf dem Titelbl. :</quote> Den Müllerischen Erben gehörend.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 20/16. (16..).</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 871.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7c14a9be94f94503bfaa212f6768f6c5">Ms J 330: Reformation der Kirchen und des Gestiffts zum Grossen Münster zu Zürich anno 1523.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

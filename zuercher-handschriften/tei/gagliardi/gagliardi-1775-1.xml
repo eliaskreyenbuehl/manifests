@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1775-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Rationarium parochiale.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1775-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z V 636</idno><altIdentifier type="weitere"><idno>Ms Z V 637</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 638</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 639</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 640</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 641</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 642</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 643</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 644</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 645</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 646</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 647</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 648</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 649</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 650</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 651</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 652</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 653</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 654</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 655</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z V 656</idno></altIdentifier><altIdentifier type="catalog"><idno>Z V 636-656.</idno></altIdentifier></msIdentifier>
+<head><title>Rationarium parochiale.</title><origDate notBefore="1801" notAfter="1830"></origDate></head>
+<msContents><summary>Rationarium parochiale.</summary><msItem><note> <quote>Auszüge aus den Visitationsberichten, für die Synode bestimmt.</quote></note></msItem><msItem><note><quote>Vorhanden sind die Bände 1801, 1803-04, 1806-11, 1814, 1816, 1820-21, 1823-30; bis und mit 1820 sind sie von Antistes J. J. Hess geschrieben. -</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc><extent><quote>21 Bände.</quote></extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1775.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/9263abf312d4470880b8322af73e7270">Ms Z V 636 - 656: Rationarium parochiale</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119087863">Hess, Johann Jakob</persName><persName type="druck" cert="high">J. J. Hess</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

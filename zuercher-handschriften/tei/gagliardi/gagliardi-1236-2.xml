@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1236-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Das Erfüllungsbuch.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1236-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6443</idno><altIdentifier type="catalog"><idno>P 6443.</idno></altIdentifier></msIdentifier>
+<head><title>Das Erfüllungsbuch.</title><origDate notBefore="1800" notAfter="1899">(18..)</origDate></head>
+<msContents><summary>Das Erfüllungsbuch.</summary><msItem><note><quote>Aus dem Kreise der Antonianer stammend.</quote></note></msItem><msItem><note><quote>Wohl Abschrift eines Druckes; vorn gedr. Nachtrag und Verbesserungen.</quote> → <quote>Geschenk von Pfr Kuhn in Maur, 1912.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 23/20. (18..).</quote> <quote>261 urspr. bez. SS. 44 aus Bibelsprüchen zusammengestellte Kapitel.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1236.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/5c4b1bf7919c424f8a77a3ca4d244fb4">Ms P 6443: Das Erfüllungsbuch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

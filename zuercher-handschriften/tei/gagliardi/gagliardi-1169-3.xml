@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1169-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Pfrundenbuch oder ordentliche Be- schreibung aller geistliche Pfründen in der Statt und Landschafft Zürich. wie auch . . . in dem Thurgeuw, Rhynthal, Appenzeller, Glarner und Toggenburger Land . . . . biß A° 1670 .. ., welches . .. ver- faßen laßen Johann Ruodolff Bräm, 1677.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1169-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 2154</idno><altIdentifier type="catalog"><idno>P 2154.</idno></altIdentifier></msIdentifier>
+<head><title>Pfrundenbuch oder ordentliche Be- schreibung aller geistliche Pfründen in der Statt und Landschafft Zürich. wie auch . . . in dem Thurgeuw, Rhynthal, Appenzeller, Glarner und Toggenburger Land . . . . biß A° 1670 .. ., welches . .. ver- faßen laßen Johann Ruodolff Bräm, 1677.</title><origDate when="1677">1677</origDate></head>
+<msContents><summary><title>Pfrundenbuch oder ordentliche Be- schreibung aller geistliche Pfründen in der Statt und Landschafft Zürich</title>. wie auch . . . in dem Thurgeuw, Rhynthal, Appenzeller, Glarner und Toggenburger Land . . . . biß A° 1670 .. ., welches . .. ver- faßen laßen <author>Johann Ruodolff Bräm</author>,  1677.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 31/20. 1677.</quote> <quote>494 z. T. urspr. bez. Bll. (Rest leer).</quote></extent></supportDesc></objectDesc><additions><p><quote>Vorn Ortsreg. und Kollaturenverzeichnis.</quote></p><p><quote>Mit Nachträgen von der gleichen Hand bis ca. 1704, und von weiteren bis ca. 1825.</quote></p><p><quote>Hinten Inh.-verz. -</quote></p></additions><bindingDesc><p><quote>Perg.-band mit Metallschliessen.</quote></p></bindingDesc></physDesc><history><provenance><quote>Geschenk von Dekan Dr. Kd Furrer.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1169.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d4d51177a2d1442093f90683ff531797">Ms P 2154: Pfrundenbuch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

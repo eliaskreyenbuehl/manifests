@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-136">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband juristischen Inhalts.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-136" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 104</idno><altIdentifier type="former"><idno>314</idno></altIdentifier><altIdentifier type="catalog"><idno>136</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband juristischen Inhalts.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Kopienband juristischen Inhalts.</summary><msItem n="1">(<locus from="1r" to="128v">Bl. 1ʳ–128ᵛ</locus>) <quote>Sane. Quia breve est quod per alia verba.</quote> <note>Folgen: (<locus from="130r" to="132v">130ʳ–132ᵛ</locus>) Nachträge.</note></msItem><msItem n="2">(<locus from="133r" to="259v">133ʳ–259ᵛ</locus>) <quote>Si legitimus. Hoc dicit in summa de persona.</quote> <note>Folgen: (<locus from="263v" to="264v">263ᵛ–264ᵛ</locus>) Nachträge.</note></msItem><msItem n="3"><author>Bartholi de Saxoferrata</author>: <msItem n="a">(<locus from="265r" to="283v">265ʳ–283ᵛ</locus>) <quote>Disputata in studio Perusino: Omnes populi omni populo;</quote></msItem><msItem n="b">(<locus from="286r" to="308v">286ʳ–308ᵛ</locus>) Repetitio: <quote>Ad monendi. Hec est bona;</quote></msItem><msItem n="c">(<locus from="309r" to="320v">309ʳ–320ᵛ</locus>) <quote>Questio disputata: Edita ista ... Et eiectis praefationibus auctor.</quote> <bibl>(Drucke: R. A. Peddie: Conspectus Incunabulorum I, 1910, S. 89)</bibl>.</msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="320">320 Bl.</measure><dimensions unit="cm"><note>21,1x14,5 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 129ʳᵛ, 130ʳᵛ, 260ʳ–262ᵛ, 284ʳ–285ᵛ.</p></collation></supportDesc></objectDesc><handDesc><p>1-128 von einer Hand; 133-259 von einer zweiten; 265-320 von einer dritten; 130-132, 263-264 von einer vierten.</p></handDesc><bindingDesc><p>Holzdeckel mit weissem Leder (im Innern rot und grün) überzogen. Reste zweier Schliessen. Auf beiden Deckeln (innen): Abdruck einer Urkunde (13. Jh.).</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 136, S. 55.</bibl></source></recordHist><note type="corrigenda" subtype="Sammelhinweis" n="S. 345"><p>Bei Nr. 11, 12, 13, 19, 21, 23, 24, 45, 61, 66, 70, 73, 84, 86, 88, 91, 93, 94, 95, 98, 113, 124, 125, 136, 137, 138, 142, 148, 151, 155, 157, 159, 160, 163, 168, 173, 214, 221, 241, 243, 247, 248, 249, 251, 252, 253, 255, 257, 259, 286, 321, 325, 337, 360 ist das Wort „Kopienband“ durch „Sammelband“ zu ersetzen.</p></note><note type="corrigenda" subtype="Nachtrag" n="S. 361"><p>Nr. 136 (C 104, alte Nr. 314). Zu 3: Vgl. J. L. J. Van de Kamp, Bartolus de Saxoferrata, 1313-1317. Leven, werken, invloed, beteekenis (Amsterdam 1936).</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/06a2a6db01834244a734c85392e3cff6">ZBcollections: Kopienband juristischen Inhalts</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC06a2a6db01834244a734c85392e3cff6">swisscollections: Kopienband juristischen Inhalts</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

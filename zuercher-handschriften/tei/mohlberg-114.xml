@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-114">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>P. Vergilii Maronis opera.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-114" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 83</idno><altIdentifier type="former"><idno>762</idno></altIdentifier><altIdentifier type="catalog"><idno>114</idno></altIdentifier></msIdentifier>
+<head><title>P. Vergilii Maronis opera.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>P. Vergilii Maronis opera.</summary><msItem n="1">(<locus from="2r" to="17r">Bl. 2ʳ–17ʳ</locus>) <title>Bucolica</title>.</msItem><msItem n="2">(<locus from="18r" to="57v">18ʳ–57ᵛ</locus>) <title>Georgica</title>.</msItem><msItem n="3">(<locus from="58r" to="241r">58ʳ–241ʳ</locus>) <title>Aeneis</title>. <note>Voraus: (1ᵛ, 18ʳ, 27ʳ, 31ʳ, 47ᵛ, 58ʳ, 71ᵛ, 88ʳ, 101ʳ, 114ʳ, 130ʳ, 146ᵛ, 161ᵛ, 175ᵛ, 190ʳ, 207ʳ, 223ᵛ) Argumenta.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>242 + 2 Bl.<dimensions unit="cm"><note>23,0x14,6 cm.</note></dimensions></extent><collation><p>Irrige Pagination: 71, 74. Unbeschrieben: 1ᵛ, 17ᵛ, 241ᵛ– 242ᵛ.</p></collation></supportDesc></objectDesc><handDesc><p>Italienische Humanistenschrift.</p></handDesc><decoDesc><p>(2ʳ) Feine Randmalerei mit Wappen. Reiche Zierbuchstaben: 18ʳ, 27ᵛ, 47ᵛ, 58ʳ, 74ʳ, 61ᵛ, 101ᵛ, 114ᵛ, 130ᵛ, 147ʳ, 162ʳ, 175ᵛ, 190ᵛ, 207ʳ, 224ʳ. Sonst blaue und zu Anfang der Argumenta mehrfarbige Anfangsbuchstaben.</p></decoDesc><additions><p>(1ʳ) Omnia sunt hominum tenui pendentia filo / E subito casu que valuere ornunt. Ho/// attente attende. (57ᵛ, 241ʳ) Antonius debaldinoctis de pistorio. F.;</p></additions><bindingDesc><p>Holzdeckel mit gepresstem Leder überzogen. Vier Schliessen verloren.</p></bindingDesc></physDesc>
+<history><provenance>(Iʳ) Codicem hunc Roma allatum Civibus dono dedit David Vogel, Architectus. MDCCLXV.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 114, S. 47.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/4ef709879855471bae67575708fd08ed">ZBcollections: P. Vergilii Maronis opera.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC4ef709879855471bae67575708fd08ed">swisscollections: P. Vergilii Maronis opera.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

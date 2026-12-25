@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0447-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband theologischen Inhaltes.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25, einzelne Stücke claude-opus-5-6), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0447-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 236</idno><altIdentifier type="former"><idno>816</idno></altIdentifier><altIdentifier type="catalog"><idno>D 236 (816).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband theologischen Inhaltes.</title></head>
+<msContents><summary>Sammelband theologischen Inhaltes.</summary><msItem><note>Darunter genealogische Darstellung der Abstammung Pfr Erhard Dürstelers von Ulrich Zwingli.</note></msItem><msItem><note>Inhalt: Lat. Gedichte u. a. von Joh. Rud. Dürsteler, Joh. Ulr. Grob, stud. phil. Hch Wyss (Nr. 1, 7, 8); Abhandlungen betr. die Schrift des Thaddäus Dunus über die Dauer des ägyptischen Aufenthaltes der Israeliten (Kassel 1603; Nr. 3-6), eine Predigt von Pfr Joh. Jak. Irminger an St. Peter (1641, Nr. 9) ; Schriften betr. den katholischen Konvertiten Joh. Jak. Rüegg (Nr. 11-13), Promotion von Joh. Jak. Kramer zum Dr. theol. in Basel (1699; Nr. 16); Denkschrift von Pfr Joh. Rud. Wolf in Zell gegen eine von Prof. Joh. Jak. Zimmermann am Karlstag 1741 gehaltene Rede, mit dessen Antwort (Nr. 26—27) etc. etc.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 8o.</extent></supportDesc></objectDesc><additions><p>Vorn modernes Inh.-verz.</p></additions><bindingDesc><p>Geheftet.</p></bindingDesc></physDesc><history><provenance>316 später bez. Bll. Auf dem Vorsatzbl. : <quote>Ex bibliotheca Dursteleriana.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 447.</bibl></source></recordHist><note type="bereinigung">zerfallene Absätze durch PP-OCR ersetzt (Druck gelesen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/aa46199445c342f8ba7579aa02d70b1f">Ms D 236: Vermischte theologische Schriften. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

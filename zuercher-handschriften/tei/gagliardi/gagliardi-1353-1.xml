@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1353-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Promptuarium legum _&amp; exemplorum, collectum a Fel. Lavatero, Registrate.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1353-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 544</idno><altIdentifier type="weitere"><idno>Ms S 545</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 546</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 547</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 548</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 549</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 550</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 551</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 552</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 553</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 554</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 555</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 556</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 557</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 558</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 559</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 560</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 561</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 561a</idno></altIdentifier><altIdentifier type="catalog"><idno>S 544 561a.</idno></altIdentifier></msIdentifier>
+<head><title>Promptuarium legum _&amp; exemplorum, collectum a Fel. Lavatero, Registrate.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Promptuarium legum</title> _&amp; exemplorum, collectum a <author>Fel. Lavatero</author>, Registrate.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 24/18. (17..).</quote> <quote>19 Pappbände, durchwegs mit moderner Foliierung; 1: 256 Bll.; 2: 272 Bll.; 3: 372 Bll.; 4: 381 Bll.; 5: 242 Bll.; 6: 466 Bll.; 7: 291 Bll.; 8: 266 Bll.; 9: 232 Bll.; 10: 336 Bll.; 11: 312 Bll.; 12: 407 Bll.; 13: 252 Bll.; 14: 300 Bll.; 15: 194 Bll.; 16: 364 Bll.; 17: 250 Bll.; 18: 372 Bll.; 19: 209 Bll. Inhalt: Bd 1: A-Alterschweilen; 2: Altikon- Azmoos; 3: B - Betgloggen; 4: Beut - Bymenzelten; 5: C-D; 6: E; 7: F; 8: G; 9: H-I; 10: K; 11: L-M; 12: N-R; 13: S-Solothurn; 14: Spanien-Sustmeister ; 15: T-V; 16: W; 17: Y-Z; 18: Nachträge A—O; 19: Nachträge P-Z.</quote></extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1353.</bibl></source></recordHist><note type="bereinigung">Signatur nach Kopf und Nachbarn berichtigt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/ba71e91eea984d218f5c894f193af7d6">Ms S 544 - 561a: Promptuarium legum &amp; exemplorum, collectum a Fel. Lavatero</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

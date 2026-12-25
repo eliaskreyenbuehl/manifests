@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0266-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Jak. Scheuchzer: Annalen und Beamtenliste des Grossmünsterstifts, bis ca. 1629, bzw. 1523.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0266-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 194</idno><altIdentifier type="former"><idno>633</idno></altIdentifier><altIdentifier type="catalog"><idno>B 194 (633).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Jak. Scheuchzer: Annalen und Beamtenliste des Grossmünsterstifts, bis ca. 1629, bzw. 1523.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Joh. Jak. Scheuchzer</author>: Annalen und Beamtenliste des Grossmünsterstifts, bis ca. 1629, bzw. 1523.</summary><msItem n="1"><title>Annales praepositurae et capituli s.s. Felicis et Regulae Turicensis</title> <quote>oder Bes[ch]reibung</quote> ... <quote>des Großen Münsters Zürich ..., zusammen geschrieben von</quote> <author>Johannes Leuw</author>. - Vom autogr. Orig. Scheuchzers in Ms H 94 im Anfang abweichend.<note>Bis 1629 reichend.</note><note>Deutsch. <locus from="1" to="585">S. 1-585</locus></note></msItem><msItem n="2">Auszug aus: <quote>Capituli Thuricensis seu praepositurae Carolinae praepositorum, canonicorum, plebanorum, capelanorum et fratrum etc. etc. eteologia.</quote> - Bis 1523 reichend.<note type="ueberlieferung">Orig. in Ms H 96. Hierauf (Bl. 66v/67 r) : Liste der Kapläne für 1522 aus Hch Bullingers Re- Bl. 1—67 formationsgeschichte.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/18. (17..). 585 urspr. bez. SS. + 67 später bez. Bll. Kopien nach Ms L 480; Hand von Ms B 142, mit Korrekturen Joh. Kd Füsslis.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 266.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a911253f3b9f4e39ba19c553be084c78">Ms B 194: Annalen und Beamtenliste des Grossmünsterstifts, bis ca. 1629, bzw. 1523</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/104052481">Füssli, Johann Konrad</persName><persName type="druck" cert="high">Joh. Kd Füsslis</persName><note type="rolle">Beteiligt</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1069601969">Scheuchzer, Johann Jakob</persName><persName type="druck" cert="high">Joh. Jak. Scheuchzer</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

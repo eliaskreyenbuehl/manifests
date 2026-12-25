@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1288-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Toggenburg und Toggenburgerkrieg.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1288-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 301</idno><altIdentifier type="catalog"><idno>S 301.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Toggenburg und Toggenburgerkrieg.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband: Toggenburg und Toggenburgerkrieg.</summary><msItem><note>224 später bez. Bll. Gedichte, Denkschriften und andere Aktenstücke, Briefe etc. Kopien und Originale.</note></msItem><msItem><note>Darunter: H.H.: Gedicht auf den Tod von Oberst Konradin Bely von Belfort, 1712 (<locus from="1">Bl. 1 ff.</locus>); Cornelius van den Velden: Rechtsgutachten über den Streit zwischen dem Abt von St. Gallen und dem Toggenburg, 20. April 1710 (<locus from="35">Bl. 35 ff.</locus>); Freiheitsbriefe und Hofrecht von Krinau, 1362-1514 (Fragm. Kop.); <quote>Grundtliche Vorstellung, wie die den Aebbten zu St. Gallen von Zeit zu Zeitten angewachsene Ober- und Landtherrlichkeit denen evangel. Toggenburg. absonderlich geschaden</quote> (<locus from="139">Bl. 139ff.</locus>).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 35/22. (17..).</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1288.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/85f15405aed747148e69d3f771032a03">Ms S 301: Dokumente zum Toggenburg und zum Toggenburgerkrieg. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

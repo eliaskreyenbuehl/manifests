@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1886-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Protokolle der Gemeinnützigen Gesellschaft des Kantons Zürich,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1886-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z III 339</idno><altIdentifier type="weitere"><idno>Ms Z III 340</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 341</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 342</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 343</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 345</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 346</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 347</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 348</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 349</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 350</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 351</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 352</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 353</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 354</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 355</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 356</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 357</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 358</idno></altIdentifier><altIdentifier type="catalog"><idno>Z III 339——343, 345—358.</idno></altIdentifier></msIdentifier>
+<head><title>Protokolle der Gemeinnützigen Gesellschaft des Kantons Zürich,</title><origDate notBefore="1880" notAfter="1948">1880-1929 und 1932-1947/ 1948</origDate></head>
+<msContents><summary>Protokolle der Gemeinnützigen Gesellschaft des Kantons Zürich,</summary><msItem><note>1880-1929 und 1932-1947/ 1948.</note></msItem><msItem><note>19 Bände; deponiert 1953.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1886.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/053e3c63f0214870ba74cbc79830d452">Ms. Z III 215, 339 - 358, 360a - y, 492 - 493 &amp; a: Gemeinnützige Gesellschaft des Kantons Zürich (GGKZ) : Körperschaftsarchiv</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

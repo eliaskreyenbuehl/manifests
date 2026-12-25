@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1510-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Handtbuch. Von Ursprung und alten g schichten der stat Zürich..., alles uf das kürtzist... beschriben.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1510-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 338</idno><altIdentifier type="catalog"><idno>W338.</idno></altIdentifier></msIdentifier>
+<head><title>Handtbuch. Von Ursprung und alten g schichten der stat Zürich..., alles uf das kürtzist... beschriben.</title><origDate when="1620">Um 1620.</origDate></head>
+<msContents><summary>Handtbuch. Von Ursprung und alten g schichten der stat Zürich..., alles uf das kürtzist... beschriben.</summary><msItem><note type="ueberlieferung"><quote>Identisch mit dem Handbüchli“ Ms K 39; die Bullingerschen Zusätze sind hier mit dem Texte verschmolzen.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 20/16. Um 1620.</quote> <quote>362 urspr. bez. SS. + 12 unbez. Bll. Reg. + 8 unbez. Bll. Anhang (Rest leer).</quote></extent></supportDesc></objectDesc><handDesc><p><quote>Schreiber: Hans Jakob Blaarer von Wartensee, Bürger in Zürich.</quote></p></handDesc><additions><p><quote>Vorn: Vorrede</quote> <author>Rud. Gwalther</author><quote>s (Gedicht) zu einem anderen Exemplar des Handbuches", 1580.</quote></p><p><quote>Nach dem Register die Lobsprüche auf die zürcherischen Bürgermeister bis auf Leonhard Holzhalb (1615).</quote></p></additions><bindingDesc><p><quote>Einband: Beschr. Perg.- fragm.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1510.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e3b0e016c9fb4d5580ae16e242b90c16">Ms W 338: Handtbuch. Von ursprung und alten gschichten der stat Zürich [...]</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

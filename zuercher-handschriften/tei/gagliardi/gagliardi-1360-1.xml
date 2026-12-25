@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1360-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schriftstücke zur Zeitgeschichte aus dem Besitze von Antistes J. J. Hess.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1360-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 609</idno><altIdentifier type="catalog"><idno>S 609.</idno></altIdentifier></msIdentifier>
+<head><title>Schriftstücke zur Zeitgeschichte aus dem Besitze von Antistes J. J. Hess.</title></head>
+<msContents><summary>Schriftstücke zur Zeitgeschichte aus dem Besitze von Antistes J. J. Hess.</summary><msItem><note>68 Stücke ähnlichen Inhaltes wie die vorangehenden Bände; von der Bibliothek chronologisch geordnet und in einer Mappe vereinigt.</note></msItem><msItem><note>Wichtigere Stücke: Politische Denkschrift von Hch Bosshard von Rümikon, 1796 (Nr. 8) ; Briefe und Berichte über die Unruhen in Uri und Schwyz, 1799 (Nr. 15, 17,18); Verfügung betr. die württembergischen Separatisten, 1803 (Nr. 29-30); Kinderverkauf in der Schweiz (Nr. 40) ; Selbstmord von Sal. Hess im Florhof, 1808 (Nr. 46); Autobiographie von Hch Hotz aus Ober-Hittnau, Mitglied des Kleinen Rates, bis 1819 (Nr. 66).</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1360.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/ea203b561a004185a3f0b246668cb4c1">Ms S 602 &amp; a; 603 &amp; a; 604 - 609: Schriften, Briefe und Aktenstücke aus dem Besitz von Johann Jakob Hess (1741-1828)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

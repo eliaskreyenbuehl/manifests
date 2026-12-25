@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-289">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Liber Ezechielis prophetae, mit Marginal- und Interlinearglossen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-289" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 124</idno><altIdentifier type="catalog"><idno>289</idno></altIdentifier></msIdentifier>
+<head><title>Liber Ezechielis prophetae, mit Marginal- und Interlinearglossen.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary>Liber Ezechielis prophetae, mit Marginal- und Interlinearglossen.</summary>(<locus from="3v">Bl. 3ᵛ</locus>) <quote>Et factum est in tricesimo anno.</quote> [Nicolai de Lyra Glossa ordinaria]: <incipit>Aperti sunt celi. Non divisione firmamenti</incipit> ~ (<locus from="158r">158ʳ</locus>) <explicit>usque ad consummationem seculi</explicit> (<bibl>Hain 10363-10370. Ausgabe Basel 1502, Bl. 209ᵛ-290ʳ</bibl>). <note>Voraus: (<locus from="1r" to="3v">1ʳ-3ᵛ</locus>) [Hieronymi praefatio]: <quote>Ezechiel pro- pheta cum Joachim</quote> (<bibl>M. 28, 923-926</bibl>), Glosse: <incipit>Origines. Non omnis captivus propter peccatum suum</incipit> ~ <explicit>et rationales esse debeant</explicit> (<bibl>Basel, Bl. 208ᵛ-209ʳ</bibl>).</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="158">158 Bl.</measure><dimensions unit="cm"><note>24,6x16,9 cm.</note></dimensions></extent><collation><p>Beim Binden kam Bl. 153 zwischen 157 und 158.</p></collation></supportDesc></objectDesc><handDesc><p>Von einem einzigen Schreiber.</p></handDesc><decoDesc><p>Rote Anfangsbuchstaben.</p></decoDesc><additions><p>Alte Lagenzeichen: (<locus from="8v">8ᵛ</locus>) I ~ (<locus from="112v">112ᵛ</locus>) XIIII.</p></additions><bindingDesc><p>Moderner brauner Pappband.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 289, S. 122.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 374"><p>Nr. 289 (Car. C 124). (1ʳ) eine Notiz (16. Jh.): <hi rend="italic">Require an Glossa sit Lyra.</hi></p></note></adminInfo><listBibl>Vgl. <bibl>Ms Car. C 120, 125, 135</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/5d9aefeed1e74e69ac6e7d41145dae10">ZBcollections: Liber Ezechielis prophetae</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC5d9aefeed1e74e69ac6e7d41145dae10">swisscollections: Liber Ezechielis prophetae</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

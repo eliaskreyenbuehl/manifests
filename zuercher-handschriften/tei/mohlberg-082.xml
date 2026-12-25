@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-082">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Deutsche Betrachtungen für das liturgische Jahr (unvollst.).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-082" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 52</idno><altIdentifier type="former"><idno>701</idno></altIdentifier><altIdentifier type="catalog"><idno>82</idno></altIdentifier></msIdentifier>
+<head><title>Deutsche Betrachtungen für das liturgische Jahr (unvollst.).</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Deutsche Betrachtungen für das liturgische Jahr (unvollst.)</summary><msItem>(<locus from="3r" to="5r">Bl. 3ʳ–5ʳ</locus>) <incipit>In der zit sprach Jhs zů sinem junger ... Lieben kind wie der junst tag kompt</incipit> ~ (<locus from="95v">95ᵛ</locus>) <explicit>In der Zit do unser herre sin ougen uffhůb ... do sassen die lütt fünfftusent mann ane |</explicit> <note>(= Joh. 6, 5-10).</note> <note>Voraus: (<locus from="2r" to="3r">2ʳ–3ʳ</locus>) Einleitung: <quote>Lieben kind Ir sond wissen das dises zitt heisset ein zitt der <choice><unclear source="#abbyy">zukunfft.</unclear><unclear source="#gemini">zůkunft.</unclear></choice></quote></note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="96">96 Bl.</measure><dimensions unit="cm"><note>35,0x21,5 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von verschiedenen Schreibern.</p></handDesc><decoDesc><p>Überall freier Raum für Anfangsbuchstaben und Titel.</p></decoDesc><bindingDesc><p>— Holzdeckel mit weissem Leder überzogen (sehr beschädigt). Spur einer Schliesse.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 82, S. 29.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 354"><p>Nr. 82 (C 52, alte Nr. 701). Zu dieser Uebersetzung vgl. Nr. 531 (Rh. 158b): Joh. 5, 1-15 in Rh. Bl. 95ᵛ und in C Bl. 36ʳ; Matth. 17,1-9 in Rh. Bl. 100ᵛ und in C Bl. 36ᵛ.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/4013">Handschriftencensus: Zürich, Zentralbibl., Ms. C 52</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/58ed1156a8114a74aae341f7fcc771ea">ZBcollections: Deutsche Betrachtungen für das liturgische Jahr</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC58ed1156a8114a74aae341f7fcc771ea">swisscollections: Deutsche Betrachtungen für das liturgische Jahr</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

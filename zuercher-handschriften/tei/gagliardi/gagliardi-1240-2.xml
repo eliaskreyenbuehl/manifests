@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1240-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband betr. die Landgrafschaft Thurgau.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1240-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6470</idno><altIdentifier type="catalog"><idno>P 6470.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband betr. die Landgrafschaft Thurgau.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband betr. die Landgrafschaft Thurgau.</summary><msItem><note>282 urspr. bez. SS. Inhalt: Beschreibung der niederen Gerichte (dazu Inh.-verz. S. 165 ff.) und der Huldigungen; Verzeichnis der Einkünfte des Landvogts (darunter S. 221 Fernere Einkönfften, welche aber nit richtig), des Landschreibers und des Landammanns sowie Besoldung des Landweibels (dazu Inh.-verz. S. 246) ; Substanz des Landfridens ... publiciert ... 1712 in Form eines Mandats; Liste der Landvögte, nach Kantonen geordnet, bis 1754, mit Nachträgen von anderer Hand bis 1761, S. 259 der Vermerk: Ende.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 17/11. (17..).</extent></supportDesc></objectDesc><bindingDesc><p>Halbperg.-band.</p></bindingDesc></physDesc><history><provenance>Anno 1732, den 17. Januarii. - Geschenk von Frau A. J. Schinz, Liverpool, 1913.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1240.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a386e1c53f244dc89a55d9e560cd4c9a">Ms P 6470: Dokumente betreffend die Landgrafschaft Thurgau. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0683-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Beyträge zur Kentniß des Eidgenössi- schen Kriegswesens, vorzüglich im 17.ten Jahrhundert.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0683-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 37</idno><altIdentifier type="weitere"><idno>Ms H 38</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 39</idno></altIdentifier><altIdentifier type="catalog"><idno>H 37-39.</idno></altIdentifier></msIdentifier>
+<head><title>Beyträge zur Kentniß des Eidgenössi- schen Kriegswesens, vorzüglich im 17.ten Jahrhundert.</title><origDate notBefore="1600" notAfter="1699">(17..)</origDate></head>
+<msContents><summary><title>Beyträge zur Kentniß des Eidgenössi- schen Kriegswesens</title>, vorzüglich im 17.ten Jahrhundert.</summary><msItem><note><quote>Hinten in Ms H 37 als selbständiges Stück eingeheftet: Kriegsordonnanz von 1676, in der Bestätigung von 1693, sowie Missiven. -</quote></note></msItem><msItem><note><quote>Ohne durchgehende chronol. Ordnung auch innerhalb der einzelnen Bände.</quote></note></msItem><msItem><note><quote>Teilweise franz.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 34/21. (17..).</quote> <quote>3 Pappbände; I: 202 später bez. Bll.; II: 218 später bez. Bll.; III: 253 später bez. Bll.</quote></extent></supportDesc></objectDesc><handDesc><p><quote>Im Ganzen von einer einzigen Hand.</quote></p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 683.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/23c2ca7b05d04e668d6ac5637b8c2005">Ms H 1 - 40: Beiträge zur Geschichte der schweizerischen Eidgenossenschaft / Dokumentensammlung von Johann Heinrich Füssli (1745-1832)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

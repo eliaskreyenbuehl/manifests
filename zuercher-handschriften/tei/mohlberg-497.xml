@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-497">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ciceronis liber de senectute; orationes quatuor in Catilinam.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-497" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 127</idno><altIdentifier type="catalog"><idno>497</idno></altIdentifier></msIdentifier>
+<head><title>Ciceronis liber de senectute; orationes quatuor in Catilinam.</title><origDate notBefore="1100" notAfter="1199">12. Jahrh.</origDate></head>
+<msContents><summary>Ciceronis liber de senectute; orationes quatuor in Catilinam.</summary><msItem n="1"><title>Laelius sive de amicitia</title> <note>(ein Bruchstück)</note>: (<locus from="1">S. 1</locus>) | <incipit>tolerabilia esse debent, etiam si magna sunt</incipit> ~ <explicit>nihil amicitia prestabilius putetis. (=</explicit> <note>Cap. 27).</note></msItem><msItem n="2"><title>Cato maior sive de senectute</title>: (<locus from="1">1</locus>) <incipit>Attice si quid ego adjuto</incipit> ~ (<locus from="54">54</locus>) <explicit>quę ex me audistis, re experti probare possitis.</explicit> —</msItem><msItem n="3"><title>Orationes in L. Catilinam</title>: <msItem n="a">(<locus from="54" to="73">54-73</locus>) <title>Oratio prima</title>: <quote>Quousque tandem abutere Catilina patientia nostra?</quote></msItem><msItem n="b">(<locus from="73" to="90">73-90</locus>) <title>Oratio secunda</title>: <quote>Tandem aliquando Quirites;</quote></msItem><msItem n="c">(<locus from="90" to="108">90-108</locus>) <title>Oratio tertia</title>: <quote>Rem publi- cam, Quirites;</quote></msItem><msItem n="d">(<locus from="108" to="124">108-124</locus>) <title>Oratio quarta</title>: <quote>Video patres conscripti.</quote></msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="pagesCount" quantity="126">126 S. (63 Bl.).</measure><dimensions unit="cm"><note>15,3x10,6 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 125, 126.</p></collation></supportDesc></objectDesc><handDesc><p>Schöne Schrift von einer einzigen Hand.</p></handDesc><decoDesc><p>Ohne Schmuck. Schwarze Initialen.</p></decoDesc><additions><p>(1) Unten am Rande mit Rotstift: frühere Signatur 36. — Von Carl Halm verglichen für <bibl>Ciceronis Opera ex rec. Orelli, ed. altera IV (1861) S. 584-611</bibl>.</p></additions><bindingDesc><p>Schwarzer Pappband mit Lederrücken und -ecken. Zwei Bänder zum Zubinden abgerissen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 497, S. 222.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 393"><p>Nr. 497 (Rh. 127). Bruckner, Scriptoria IV S. 50: „Unbestimmter Herkunft, früher oder später Erwerb der Abtei ... innerhalb der Renaugenses der Zeit ganz vereinzelt“.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/7455b458bd674642a2a9c41a0710153c">ZBcollections: Ciceronis liber de senectute; orationes quatuor in Catilinam</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC7455b458bd674642a2a9c41a0710153c">swisscollections: Ciceronis liber de senectute; orationes quatuor in Catilinam</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

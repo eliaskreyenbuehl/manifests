@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-066">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Tractatus de successoribus; Joh. Dagneti Repertorium.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-066" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 32</idno><altIdentifier type="former"><idno>688</idno></altIdentifier><altIdentifier type="catalog"><idno>66</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Tractatus de successoribus; Joh. Dagneti Repertorium.</title><origDate notBefore="1500" notAfter="1599">16. Jahrh.</origDate></head>
+<msContents><summary>Kopienband: Tractatus de successoribus; Joh. Dagneti Repertorium.</summary><msItem n="1">(<locus from="7r" to="26r">Bl. 7ʳ–26ʳ</locus>) <title>Tractatus de successoribus ab intestato: Circa lecturam arboris.</title> <note>Voraus:</note><msItem n="a">(<locus from="1v" to="3v">1ᵛ–3ᵛ</locus>) <quote>Arbores</quote>;</msItem><msItem n="b">(<locus from="5v">5ᵛ</locus>) <quote>Tabula brevis totius tractatus</quote>;</msItem><msItem n="c">(<locus from="6v">6ᵛ</locus>) <quote>Nota primo quod situs arboris.</quote></msItem></msItem><msItem n="2">(<locus from="27r">27ʳ</locus>) <author>Johannis Dagneti de Orgeletto</author> <title>Repertorium super utroque iure</title>: <incipit>Auctoritas magistratus</incipit> ~ (<locus from="259r">259ʳ</locus>) <explicit>Ypothecaria</explicit>.</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="261">261 Bl. (+ IV).</measure><dimensions unit="cm"><note>29,4x21,7 cm.</note></dimensions></extent><collation><p>Unbeschrieben: IIᵛ–IVᵛ, 1ʳ, 4ʳ–5ʳ, 6ʳ.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand geschrieben.</p></handDesc><additions><p>Am Schlusse: (259ʳ) I. R. V. W. —</p><p>Vorne Etikette: Repertorium Jo. Dagneti.</p></additions><bindingDesc><p>Holzdeckel mit weissem Leder überzogen.</p><p>Spuren von zwei Schliessen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 66, S. 24.</bibl></source></recordHist><note type="corrigenda" subtype="Sammelhinweis" n="S. 345"><p>Bei Nr. 11, 12, 13, 19, 21, 23, 24, 45, 61, 66, 70, 73, 84, 86, 88, 91, 93, 94, 95, 98, 113, 124, 125, 136, 137, 138, 142, 148, 151, 155, 157, 159, 160, 163, 168, 173, 214, 221, 241, 243, 247, 248, 249, 251, 252, 253, 255, 257, 259, 286, 321, 325, 337, 360 ist das Wort „Kopienband“ durch „Sammelband“ zu ersetzen.</p></note><note type="corrigenda" subtype="Nachtrag" n="S. 352"><p>Nr. 66 (C 32, alte Nr. 688). (259ʳ) <hi rend="italic">Explicit singulare Repertorium super utroque jure a</hi> <hi rend="italic">magistro Johanne Dagneti de Orgeleto compilatum secundum gratiam sibi a Deo datam. Deo</hi> <hi rend="italic">gracias. Amen.</hi></p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/9c90da2bde3f4ff584e684f9defb1e03">ZBcollections: Kopienband: Tractatus de successoribus; Joh. Dagneti Repertorium.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC9c90da2bde3f4ff584e684f9defb1e03">swisscollections: Kopienband: Tractatus de successoribus; Joh. Dagneti Repertorium.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

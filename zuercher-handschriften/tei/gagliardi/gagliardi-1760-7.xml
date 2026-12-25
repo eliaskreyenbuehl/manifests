@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1760-7">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Recht von Stein a. Rh.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1760-7" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 671</idno><altIdentifier type="catalog"><idno>Z IV 671.</idno></altIdentifier></msIdentifier>
+<head><title>Recht von Stein a. Rh.</title><origDate notBefore="1700" notAfter="1799">(17 ..)</origDate></head>
+<msContents><summary>Recht von Stein a. Rh.</summary><msItem><note><quote>Stadt Zürich kommen;</quote> Bl. 68vf. ein erzfürstlicher Befehl an die nellenburgischen Amts- leute wegen Freilassung der Gefangenen von Ramsen (Innsbruck, 29. Nov. 1659).</note></msItem><msItem><note>Bl. 73- 76, besonders paginiert, behandeln die Musterung von 1708.</note></msItem><msItem><note><locus from="79">Bl. 79ff.</locus></note></msItem><msItem><note>Strafurteil vom 14. April 1784 und Eide der Beamten und der Bürgerschaft. -</note></msItem><msItem><note>Verschiedene Schreiber.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 24,5/20. (17 ..). 89 Bll. Beginnt (<locus from="1">Bl. 1</locus>) mit einem <quote>Bericht von der Stadt Stein Beschaffenheit, ehe Sie an Lobl.</quote></extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1760.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6d1094b7d42d41479fc0480c3fc5f157">Ms Z IV 671: Recht von Stein am Rhein</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

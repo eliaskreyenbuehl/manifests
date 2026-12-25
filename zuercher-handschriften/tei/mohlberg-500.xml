@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-500">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ms. Rh. 130</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-500" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 130</idno><altIdentifier type="catalog"><idno>500</idno></altIdentifier></msIdentifier>
+<head><title></title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary>S. <author>Bernardi</author> de consolatione ad Eugenium III.</summary><msItem>(<locus from="1">S. 1</locus>) <incipit>Incipit liber primus domini B[ernardi] Clarevallensis abbatis de consideratione ad dominum Eugenium papam: Subit animum dictare</incipit> <note>(= Prologus)</note> ~ (<locus from="281">281</locus>) <explicit>Proinde sit finis libri, sed non finis querendi. Explicit liber quintus.</explicit> (<bibl>M. 182, 727-808</bibl>). <note>Folgt:</note> (<locus from="282" to="284">282-284</locus>) <title>Nicolaus-Sequenz</title>: <quote>Congaudentes exultemus vocali concordia</quote> (<bibl>RH. 3795</bibl>).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="pagesCount" quantity="284">284 S. (142 Bl.)</measure><dimensions unit="cm"><note>14,6x10,0 cm.</note></dimensions></extent><collation><p>Lagenbezeichnung: (<locus from="16">16</locus>) I ~ (<locus from="272">272</locus>) XVII.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p><provenance>(<locus from="1">1</locus>) Sum Monasterii Rhenoviensis.</provenance></p></additions><bindingDesc><p>Schwarzer Pappband mit Lederrücken und -ecken. Vier Schnüre zum Zubinden verloren.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 500, S. 223.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 393"><p>Nr. 500 (Rh. 130). Im Titel: Statt: „S. Bernardi de consolatione ad Eugenium III“, lies: S. Bernardi de consideratione ad Eugenium III.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/3d891372cce448f680df0b607a556a25">ZBcollections: S. Bernardi de consolatione ad Eugenium III</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC3d891372cce448f680df0b607a556a25">swisscollections: S. Bernardi de consolatione ad Eugenium III</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1093-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Leu: Varia Collectanea Turicensia.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1093-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 810</idno><altIdentifier type="weitere"><idno>Ms L 811</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 812</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 813</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 814</idno></altIdentifier><altIdentifier type="catalog"><idno>L 810-814.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Leu: Varia Collectanea Turicensia.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Joh. Leu</author>: <title>Varia Collectanea Turicensia</title>.</summary><msItem><note>Verschiedene Nachrichten von Zürich, aus ... Büecheren, meistentheils aber Manuscripten gesamlet.</note></msItem><msItem><note>Einzelne zwischen die Blätter geheftete Beilagen anderer Hände.</note></msItem><msItem><note>Bd II (Ms L 811).</note></msItem><msItem><note>Nicht durchgehend alphab. geordnet.</note></msItem><msItem><note>Bd V (Ms L 815).</note></msItem><msItem><note>Betrifft die städtischen Gebäude.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 19/12. (17..). 5 Bde; I: 34 unbez. Bll. + 609 urspr. bez. SS.; II: 453 urspr. bez. SS. + 37 unbez. Bll.; III: 599 urspr. bez. SS. + 42 unbez. SS.; IV: 647 später bez. Bll.; V: 489 urspr. bez. SS. + 40 unbez. Bll. Jeder Band mit eigenem Alphabet beginnend.</extent></supportDesc></objectDesc><additions><p>Auf den Rückseiten der Titelblätter je Exlibris Nr. 2 J. Leu. Bd I (Ms L810): Vorn Reg. Im Anhang (<locus from="561">S. 561 ff.</locus>): <quote>Unterredung über die Verfaßung des Frey-Staats Zürich.</quote></p><p>Hinten Reg. Bd III (Ms L 812).</p><p>Hinten Reg. Bd IV (Ms L813).</p><p>Mit drei Registern (S. 161 ff., 191 ff., 608 ff.).</p><p>Hinten Reg.</p></additions><bindingDesc><p>Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1093.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/52e81e296e7d4d81bbe907cc381dda1c">Ms L 810-814: Varia Collectanea Turicensia</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

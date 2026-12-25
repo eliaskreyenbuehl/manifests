@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0442-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Theologische Schriften.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0442-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 216</idno><altIdentifier type="former"><idno>479</idno></altIdentifier><altIdentifier type="catalog"><idno>D 216 (479).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Theologische Schriften.</title><origDate when="1571">1571</origDate></head>
+<msContents><summary>Kopienband: Theologische Schriften.</summary><msItem n="1"><title>Pastor Ecclesiae</title> / <quote>Domino</quote> <author>Heinricho / Bullingero</author> <quote>Authore.</quote> Zweiter Titel: <quote>THEOLOGICUM | EXAMEN CONTI- NENS PRAECIPUOS LOCOS DO/CTRI- NAE CHRISTIA/NAE PER QUAESTIO NES BREVITER ... explicatos ...</quote> <locus from="1" to="134">Bl. 1-134</locus></msItem><msItem n="2"><title>Alius Pastor Ecclesiae</title> <locus from="1" to="49">Bl. 1-49</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 16/10. 1571. 134 + 19 urspr. bez. Bll. Von einer einzigen Hand.</extent></supportDesc></objectDesc><additions><p>Auf dem Vorsatzbl.: Bibelstellen etc. Auf dem Einband : <quote>T.D. MDLXXI.</quote></p></additions><bindingDesc><p>Einband: gepr. Leder.</p></bindingDesc></physDesc><history><provenance>Späterer Besitzer: Leo Jud, 1582.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 442.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/fa8895f429884faf87e7654a130df36e">Ms D 216: Theologische Schriften. Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

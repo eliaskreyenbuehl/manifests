@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1704-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schriftstücke aus dem Nachlasse von Joh. Heinrich Rahn (1749-1812; Nr. 252 des Stammbaumes).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1704-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z II 375</idno><altIdentifier type="catalog"><idno>Z II 375.</idno></altIdentifier></msIdentifier>
+<head><title>Schriftstücke aus dem Nachlasse von Joh. Heinrich Rahn (1749-1812; Nr. 252 des Stammbaumes).</title><origDate notBefore="1749" notAfter="1812">1749-1812</origDate></head>
+<msContents><summary>Schriftstücke aus dem Nachlasse von Joh. Heinrich Rahn (1749-1812; Nr. 252 des Stammbaumes).</summary><msItem><note>Grösstenteils Ansprachen an die Studenten des Carolinums.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Mappe.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1704.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6b871ab4713948beac1ffd29ffeffbee">Ms Z II 375: Schriftstücke aus dem Nachlass von Johann Heinrich Rahn (1749-1812)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="rcp aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115599312">Rahn, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Heinrich Rahn</persName><note type="rolle">Adressat (rcp); Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

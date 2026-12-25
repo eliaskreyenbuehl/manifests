@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1273-2-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Il nouf testamaint da nos segner Jesu Christo, tradüt in rumansch d'Engadina bassa. Stampad in Schuol anno 1679.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1273-2-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 204n</idno><altIdentifier type="catalog"><idno>§ 204 n.</idno></altIdentifier></msIdentifier>
+<head><title>Il nouf testamaint da nos segner Jesu Christo, tradüt in rumansch d'Engadina bassa. Stampad in Schuol anno 1679.</title><origDate when="1679">1679</origDate></head>
+<msContents><summary><title>Il nouf testamaint da nos segner Jesu</title> <quote>Christo, tradüt in rumansch d'Engadina bassa. Stampad in Schuol anno 1679.</quote></summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 30/20. 1679.</extent></supportDesc></objectDesc><handDesc><p>502 urspr. bez. SS. Druckmanuskript, geschrieben von Jak. Ant. Vulpius, Pfarrer zu Fetan.</p></handDesc><decoDesc><p>Auf der Rückseite des Titelblattes Wappen Rosius in Federzeichnung und Notizen über den Uebersetzer etc. Die ersten Blätter teilweise ergänzt.</p></decoDesc><bindingDesc><p>Orig.-Lederband.</p></bindingDesc></physDesc><history><provenance>Von seinem Enkel Nik. Ant. Vulpius 1778 an Petrus Domin.</provenance><provenance>Rosius a Porta von Fetan, Pfarrer in Scanfs, abgetreten, von diesem an die Stadtbibliothek.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1273.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1273-2 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/7bb9b438e6d14329bc175493bf2c262d">Ms S 1 - 266: Brief- und Dokumentensammlung von Johann Jakob Simler (1716-1788) zur Kirchengeschichte des 16.-18. Jahrhunderts (Simlersche Sammlung)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

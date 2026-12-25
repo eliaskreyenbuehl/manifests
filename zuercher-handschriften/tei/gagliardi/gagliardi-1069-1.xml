@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1069-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Commercium literarium cum amicis rei publicae Suitensis, ca. 1720-65.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1069-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Korrespondenz von BM. J. J. Leu zur Vorbereitung seines Lexikons</collection><idno>Ms L 500</idno><altIdentifier type="weitere"><idno>Ms L 501</idno></altIdentifier><altIdentifier type="catalog"><idno>L 500 &amp; 501.</idno></altIdentifier></msIdentifier>
+<head><title>Commercium literarium cum amicis rei publicae Suitensis, ca. 1720-65.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Commercium literarium cum amicis rei publicae Suitensis</title>,  ca. 1720-65.</summary><msItem><note type="ueberlieferung"><quote>Nur z. T. Orig. Z.T. franz. Nach den einzelnen Korrespondenten geordnet. -</quote></note></msItem><msItem><note><quote>Mit zahlreichen genealogischen Aufzeichnungen und Beilagen, so: S. 681 ff.:</quote> Beschreibung der Graffschafft Uznach <quote>..., 1762, sowie weitere auf Uznach bezügliche Schriftstücke, Landvogteiverzeichnisse etc. -</quote></note></msItem><msItem><note><quote>Z. T. Kop. von Joh. Leu. S. 795ff.:</quote> Der singende Schaaff Hirt, <quote>1764. - Gedicht.</quote></note></msItem><msItem><note><quote>Kop. von Joh. Leu. S. 817 ff. : Auszüge aus dem Landsatzungenbuch von Schwyz. -</quote></note></msItem><msItem><note><quote>Alphab. geordnet.</quote></note></msItem><msItem><note type="ueberlieferung"><quote>S. 315 ff. Dr.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 23/18. (17..).</quote> <quote>2 Bde; I: 329 urspr. bez. SS.; II: 869 urspr. bez. SS. Besonders genealogische Auskünfte für das ,Helvet. Lexicon' enthaltend.</quote></extent></supportDesc></objectDesc><handDesc><p><quote>Von der Hand Joh. Leus.</quote></p></handDesc><additions><p><quote>Auf den Titelblättern je Exlibris Nr. 1 J. Leu. Bd I: 1730-35. Bd II: 1720-65. -</quote></p></additions><bindingDesc><p><quote>Pappbänds.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1069.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/425cec938ce54181b7521c8d17b7740f">Ms L 500 &amp; 501: Commercium literarium cum amicis reipublicae Suitensis</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">J. Leu</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

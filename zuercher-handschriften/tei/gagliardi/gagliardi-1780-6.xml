@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1780-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Friedrich von Meyer: Trost.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1780-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z V 785</idno><altIdentifier type="catalog"><idno>Z V 785</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Friedrich von Meyer: Trost.</title><origDate notBefore="1830" notAfter="1839">(183.)</origDate></head>
+<msContents><summary><author>Joh. Friedrich von Meyer</author>: <title>Trost</title>.</summary><msItem><note>20 beschriebene Bll. Betrachtung über 2. Kor. I 3-5. Anschliessend (Bl. 12rff.) Brief von Pfr Redenbacher in Jochsberg an seine Freunde in Hirzel, 4. Jan. 1834.</note></msItem><msItem>Bl. 14vff. Gedichte.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 17/10,5. (183.).</extent></supportDesc></objectDesc><additions><p>Auf dem Vorblatte <quote>Zur Erinnerung an die ersten Tage des Juni 1833. -</quote></p></additions><bindingDesc><p>Pdapband.</p></bindingDesc></physDesc><history><provenance>Aus dem Nachlasse von Gerold Meyer von Knonau.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1780.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/71264d28677f48b880d0d16254fa7489">Ms Z V 785: Johann Friedrich von Meyer: Trost</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118874470">Meyer, Johann Friedrich von</persName><persName type="druck" cert="high">Joh. Friedrich von Meyer</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

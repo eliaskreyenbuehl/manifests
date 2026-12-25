@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0747-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Kasp. Abegg: Vorgeschichte der burgerlichen Reformation und Geschichte des Toggenburgerkrieges, 1712.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0747-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 353</idno><altIdentifier type="catalog"><idno>H 353.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Kasp. Abegg: Vorgeschichte der burgerlichen Reformation und Geschichte des Toggenburgerkrieges, 1712.</title><origDate when="1718">1718</origDate></head>
+<msContents><summary><author>Joh. Kasp. Abegg</author>: <title>Vorgeschichte der burgerlichen Reformation und Geschichte des Toggenburgerkrieges</title>, 1712.</summary><msItem><note type="ueberlieferung">275 später bez. Bll. Ausschnitt aus dem grösseren, auch die Geschichte der burgerlichen Reformation behandelnden Werke, entsprechend Ms G 23 S. 1-</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 21/16. 1718.</extent></supportDesc></objectDesc><handDesc><p>350. Geschrieben von Hans Hch Meyer, 1718 (s. Bl. 13v).</p></handDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 747.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/72820d24eee34652bd6ee4dea7976189">Ms H 353: Vorgeschichte der burgerlichen Reformation und Geschichte desToggenburgerkrieges 1712</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

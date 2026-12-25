@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0593-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Weltliches Pfrunden Buch, das ist eine Beschreybung der weltlichen Ehren Stellen, namlich alle Zwölffer, Landvo;teyen, Obervogteyen, innere und äußere Ämbter ...</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0593-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 59</idno><altIdentifier type="catalog"><idno>G 59.</idno></altIdentifier></msIdentifier>
+<head><title>Weltliches Pfrunden Buch, das ist eine Beschreybung der weltlichen Ehren Stellen, namlich alle Zwölffer, Landvo;teyen, Obervogteyen, innere und äußere Ämbter ...</title><origDate notBefore="1761" notAfter="1797">1761ff.</origDate></head>
+<msContents><summary><title>Weltliches Pfrunden Buch</title>, <quote>das ist eine Beschreybung der weltlichen Ehren Stellen, namlich alle Zwölffer, Landvo;teyen, Obervogteyen, innere und äußere Ämbter</quote> ...</summary><msItem><note>612 urspr. bez. + 30 leere Bll. Enthält auch Listen der zürcherischen Staats- und Klosterämter und ihrer Inhaber, der zürcherischen Vögte in den gemeinen eidgenössischen Vogteien, mit Verzeichnis der Gefälle und Register über die Beamtungen etc., 1761 (bis 1797).</note></msItem><msItem><note type="ueberlieferung">Uebereinstimmend mit Ms G 58, von derselben Hand.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 40/25. 1761ff.</extent></supportDesc></objectDesc><decoDesc><p>Auf dem Titelbl. kolorierter Kupferstich (Landkarte), ebenso auf der Rückseite.</p><p>Einzelne Nachtragsblätter eingeklebt, ebenso vereinzelte kolor. Wappen.</p></decoDesc><bindingDesc><p>Orig.-einband: Leder.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 593.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3e7a733424df48f395a410fae0f790eb">Ms G 59: Weltliches Pfrunden Buch, das ist eine Beschreybung der weltlichen Ehren Stellen, namlich alle Zwölffer, Landvogteyen, Obervogteyen, innere und äußere Ämbter ...</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

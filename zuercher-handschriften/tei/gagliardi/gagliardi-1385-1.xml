@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1385-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappen: Toggenburg.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1385-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 131</idno><altIdentifier type="weitere"><idno>Ms T 131a</idno></altIdentifier><altIdentifier type="catalog"><idno>T 131 &amp; a.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappen: Toggenburg.</title><origDate notBefore="1703" notAfter="1756">1703, 1712-18, 1735, 1747, 1748, 1751, 1752, 1756</origDate></head>
+<msContents><summary>Sammelmappen: Toggenburg.</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1385.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/ea193f912c54404f9fb0c2e6c3fe842e">Ms T 131 &amp; a: Toggenburg, Sammelmappe</ref></bibl></listBibl></additional>
+<msPart n="Ms T 131"><msIdentifier><idno>Ms T 131</idno></msIdentifier><head>T 131: Nr. 1-14;</head></msPart><msPart n="Ms T 131a"><msIdentifier><idno>Ms T 131a</idno></msIdentifier><head>T 131a: Nr. 15-23. Hauptinhalt: Verhandlungen wegen des T', 1703 (Nr. 1) und 1712-18 (Nr. 3a); <quote>Fehler, welche in dem Toggenburger Krieg A° 1712 bey der züricherischen Miliz sich erzeiget</quote> (Nr. 2) ; Beschwerdeschrift des Abtes von St. Gallen, 1735 (Nr. 4) ; <quote>Antwort auf des Unbekannten Anmerkungen über den modus vivendi</quote> (Nr. 5) ; Landvogt Engel und Examinator Heidegger: Untersuchung der Toggenburger Freiheiten..., 1747 und 1748 (Nr. 6; vgl. Ms B 87 Nr. 1); <quote>Bernerisches Gutachten ... der Geheimen Räthen und der Landsfrd. Commission mit Zuthun Ms. HH. Saltz-Directoren Imhoofs ... betreffend das Mannschafts-Recht im Toggenburg...,</quote> 1748 (Nr. 9); <quote>Reflectionen über die ... Streitigkeiten, das Mannschaft-Recht ... betreffend,</quote> 1748 (Nr. 10) ; Memorial der toggenburgischen Ausschüsse, 1751 (Nr. 11); <quote>Unpartheisch und Wohlgesinte Betrachtungen über alles das, was deß Toggenburger Geschäfts halber sinth 13. Augusti 1751 biß circa 7. Febr. 1752 vorgangen</quote> (Nr. 14) <quote>Betrachtungen über die dermahlige Beschaffenheit der Toggenburger Sachen, sinth letst gehaltener Conferenz,</quote> 1752 (Nr. 15) ; Salzdirektor Imhof: <quote>Reflexiones über die Streitigkeiten, das Mannschafft-Recht betreffend</quote> (Nr. 16); <quote>Sendschreiben eines aufrichtigen ... Freundes von Bern an die Landleuth im Toggenburg...,</quote> 1756 (Nr. 20).</head></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/135908035">Engel, Burkhard</persName><persName type="druck" cert="medium">Engel</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

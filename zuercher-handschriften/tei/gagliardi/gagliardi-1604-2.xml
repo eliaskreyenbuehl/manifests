@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1604-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kd Pellikan: Lateinische Uebersetzungen hebräischer Schriften.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1604-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. C 60</idno><altIdentifier type="catalog"><idno>Car. C 60.</idno></altIdentifier></msIdentifier>
+<head><title>Kd Pellikan: Lateinische Uebersetzungen hebräischer Schriften.</title><origDate notBefore="1549" notAfter="1555">1549—55.</origDate></head>
+<msContents><summary><author>Kd Pellikan</author>: Lateinische Uebersetzungen hebräischer Schriften.</summary><msItem><note>7 unbez. + 250 von der Kantonsbibliothek foliierte + 5 unbez. Bll. Inhalt: Kommentare von R. Abraham Aben Ezra zu Jesaias, von R. Salomon Gallus zu Jeremia, von R. David Kimchi zu Ezechiel und von R. Saadia Geon zu Daniel (<locus from="1">Bl. 1 ff.</locus>) ; R. Levi ben Gersom : Doctrinae morales ex Daniele desumptae (Fragm. ; Bl. 169 f.) ; R. Abraam f. David: Liber traditionis v. Cabala (<locus from="173">Bl.173ff.</locus>); R. Eliezer f. Hircani: Liber sententiarum Judaicarum(<locus from="201">Bl. 201 ff.</locus>).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34,5/22,5. 1549—55. Gepr.</extent></supportDesc></objectDesc><bindingDesc><p>Perg.-band mit Metallschliessen.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1604.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/694069a4b2db43de8c520ebba57eaadc">Ms Car C 60: Kd Pellikan: Lateinische Uebersetzungen hebräischer Schriften</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1238-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Versuch eines militärischen Taschen- buches von der Tactic . . . nach einer mathemati: Lehrart, abgefast von einem preußischen Officier. 1774.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1238-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6463</idno><altIdentifier type="weitere"><idno>Ms P 6463a</idno></altIdentifier><altIdentifier type="catalog"><idno>P 6463 &amp; a.</idno></altIdentifier></msIdentifier>
+<head><title>Versuch eines militärischen Taschen- buches von der Tactic . . . nach einer mathemati: Lehrart, abgefast von einem preußischen Officier. 1774.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Versuch eines militärischen Taschen- buches von der Tactic</title> . . . <quote>nach einer mathemati: Lehrart, abgefast von einem preußischen Officier. 1774.</quote></summary><msItem><note>Die Tafeln verweisen auf eine Paginierung, die aber nicht die des Textbandes ist, sondern offenbar die eines Druckes. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 18/11 bezw.25/20. (17..). 197 urspr. bez. SS. bezw. 25 unbez. Tafeln. Text- und Tafelband.</extent></supportDesc></objectDesc><additions><p>Auf der Innenseite des Vorderdeckels Exlibris (Kupferstich): <quote>Succurs Regiment des Cantons Zurich.</quote></p></additions><bindingDesc><p>2 Pappbände.</p></bindingDesc></physDesc><history><provenance>Geschenk von Frau A. J. Schinz, Liverpool, 1913.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1238.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/ef6c96f16ee946ae919a1f327b7d5df8">Ms P 6463 &amp; 6463a: Versuch eines militärischen Taschenbuches von der Tactic [...] nach einer mathemati: Lehrart, abgefast von einem preußischen Officier. 1774.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

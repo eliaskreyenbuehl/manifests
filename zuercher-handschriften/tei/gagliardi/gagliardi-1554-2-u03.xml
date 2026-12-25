@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1554-2-u03">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Mappe, enthaltend:</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1554-2-u03" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 97.1-8a</idno><altIdentifier type="catalog"><idno>97.1-8a</idno></altIdentifier></msIdentifier>
+<head><title>Mappe, enthaltend:</title><origDate notBefore="1763" notAfter="1799">1763-99</origDate></head>
+<msContents><summary>Mappe, enthaltend:</summary><msItem n="1">Gedichte aus den Jahren 1763-99. -<note type="ueberlieferung">Teilweise autograph.</note></msItem><msItem n="2"><title>Der unentdekte Verbrecher</title>. -<note>Gedicht.</note></msItem><msItem n="3"><title>Danklied nach der Errettung aus einem Sturm</title> . . ., verfertiget den 22. Aug. 1773. -</msItem><msItem n="4"><title>Am Sarge der Anna von Landenberg</title>, 21. Dez. 1795. -<note type="ueberlieferung">6 Exemplare, von verschiedenen Schreibern.</note></msItem><msItem n="5"><title>Die Christus Religion oder Der beßte Christ, der beßte Bürger</title>. -<note type="ueberlieferung">Autogr. Auf dem Kuvert: Neujahrsstück 1796.</note></msItem><msItem n="6"><title>Die Barmherzigkeit</title>. Neujahrsstück.. .1798. -</msItem><msItem n="7"><title>Fragment einer Weißsagung über Helvezien</title>, übersetzt aus einer Handschrift im März 1799. -<note>Auf dem Titelbl. : N° 1. Nach Vermerk auf der Rückseite des Titelblattes war das Original der Weissagung vom 27. Dez. 1798 datiert.</note></msItem><msItem n="8">Johann Kaspar Lavater an Johann Anton Sulzer in Konstanz. -<note>Gedicht.</note><note type="ueberlieferung">Autograph.</note><note>Anschliessend Prosadialoge (teilweise autogr.).</note></msItem><msItem n="8a"><title>Wie preis' ich dich der holden Jugend</title>.<note>Gedicht ohne Ueberschrift.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>Lose Blätter verschiedenen Formates. 2 Bll. 80. 1 Heft. 20 urspr. bez. SS. 8 Bll. 6 Bll. 10 Bll.</extent></supportDesc></objectDesc></physDesc><history><provenance>Autogr. 28 urspr. bez. Bll. Geschenk der Erben von Hans Tobler, 1940.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1554.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1554-2 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/0ea978828fd44dd4a0053a2eda5331af">FA Lavater Ms 1 - 606: Dokumente von Johann Caspar Lavater (1741-1801) aus dem Besitz Georg Finsler (1819-1899)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

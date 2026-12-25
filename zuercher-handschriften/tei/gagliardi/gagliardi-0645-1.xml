@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0645-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sal. Hess: Lebens-Geschichte Conrad Pel- likans ...</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0645-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 337</idno><altIdentifier type="catalog"><idno>G 337.</idno></altIdentifier></msIdentifier>
+<head><title>Sal. Hess: Lebens-Geschichte Conrad Pel- likans ...</title><origDate when="1791">1791</origDate></head>
+<msContents><summary>Sal. Hess: Lebens-Geschichte Conrad Pel- likans ...</summary><msItem><note>Nebst einem Anhang ungedrukter Briefe von und an Pellikan.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 22/17. 1791.</quote> <quote>170 urspr. bez. SS. + 66 später bez. Bll. Autogr. Mit Exlibris Sal. Hess.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 645.</bibl></source></recordHist><note type="bereinigung">zerfallene Absätze durch PP-OCR ersetzt (Druck gelesen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/aaa53328b23f48faa4386727c2a86c08">Ms G 337: Lebens-Geschichte Conrad Pellikans ... Nebst einem Anhang ungedrukter Briefe von und an Pellikan.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118739867">Pellicanus, Conrad</persName><persName type="druck" cert="medium">Conrad Pellikans</persName><note type="rolle">Erwähnt; Adressat (rcp)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116768851">Hess, Salomon</persName><persName type="druck" cert="high">Sal. Hess</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

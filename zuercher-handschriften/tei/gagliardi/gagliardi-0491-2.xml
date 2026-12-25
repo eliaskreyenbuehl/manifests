@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0491-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Collectio parochorum oder Pfründen Buch ,.. für Zürich, Thurgau, Rheintal, Glarus, Appenzell, Toggenburg, Biel, Genf (deutsche Kirche), sowie von zürcherischen Geistlichen besorgte ausländische Gemeinden, ca. 1735, mit Fortsetzungen bis ca. 1850.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0491-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms E 118a</idno><altIdentifier type="catalog"><idno>E 118a.</idno></altIdentifier></msIdentifier>
+<head><title>Collectio parochorum oder Pfründen Buch ,.. für Zürich, Thurgau, Rheintal, Glarus, Appenzell, Toggenburg, Biel, Genf (deutsche Kirche), sowie von zürcherischen Geistlichen besorgte ausländische Gemeinden, ca. 1735, mit Fortsetzungen bis ca. 1850.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><quote>Collectio parochorum oder Pfründen</quote> Buch ,.. für Zürich, Thurgau, Rheintal, Glarus, Appenzell, Toggenburg, Biel, Genf (deutsche Kirche), sowie von zürcherischen Geistlichen besorgte ausländische Gemeinden, ca. 1735, mit Fortsetzungen bis ca. 1850.</summary><msItem><note>545 später bez. Bll. Einkünfte und Inhaber der Pfründen, Schulstellen und Professuren, mit einzelnen darauf bezüglichen Aktenstücken.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/21. (17..).</extent></supportDesc></objectDesc><handDesc><p>Die Fortsetzungen der Jahre 1781-1800 von diesem.</p></handDesc><additions><p>Vorn Inh.- verz. und Uebersichten über die Kapitelzugehörigkeit der Pfarreien.</p><p>Hinten Reg. der Pfründen, sowie Exspektantenverzeichnis von 1670-1765 und Eteologie der zürcherischen Geistlichen von 1673-1849. -</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><history><provenance>Frühere Besitzer: Hans G. Simler, V.D.M., 1781.</provenance><provenance>Aus seinem Nachlass an Pfr Joh. Rud. Zimmermann zu Steinmaur in Stadel geschenkt.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 491.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/578b09aee5684b78bc3793a5dcab551f">Ms E 118a: Collectio parochorum oder Pfründenbuch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089579306">Zimmermann, Hans Rudolf</persName><persName type="druck" cert="high">Joh. Rud. Zimmermann</persName><note type="rolle">Beteiligt</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089565550">Simmler, Johann Georg</persName><persName type="druck" cert="medium">Hans G. Simler</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

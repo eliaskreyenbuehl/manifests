@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0148-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband, enthaltend Werke der mittelalterlichen Literatur: Lucidarius; Religiöses.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0148-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 173</idno><altIdentifier type="former"><idno>T 543</idno></altIdentifier><altIdentifier type="catalog"><idno>A 173 (T 543).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband, enthaltend Werke der mittelalterlichen Literatur: Lucidarius; Religiöses.</title><origDate notBefore="1400" notAfter="1499">(14..)</origDate></head>
+<msContents><summary>Kopienband, enthaltend Werke der mittelalterlichen Literatur: Lucidarius; Religiöses.</summary><msItem n="1"><title>Diß büch haisset Lucidarius</title>. - Die gereimte Einleitung (mit Abweichungen im einzelnen) und die Schlusspartie stellen die vorliegende Kop. zu Gruppe B bei K. Schorbach : Studien über das deutsche Volksbuch Lucidarius ... (Quell. u. Forsch, z. Sprach- und Culturgesch. d. germ. Völker, Heft 74, 1894) S.<note type="ueberlieferung">136. Vgl. Ms A 161 Bl. 131rff. Bl. 1-58</note></msItem><msItem n="2"><title>Erklärung des ,Vater unser'</title>. -<note>Anfang: <quote>Pater noster etc. Ciprianus spricht: Der uns</quote> / <quote>dz leben haut geben . . . Schluss : . .. und der stain dz swert</quote> / <quote>schnidende machet und der faden das / tüch hefftet also tut amen.</quote> <locus from="59" to="74">Bl. 59-74</locus></note></msItem><msItem n="3">Religiöse Betrachtungen, im Anschluss an Bibelstellen. -<note>Anfang: <quote>Es stat geschriben in utronomio in dem buch: Ir werdent essen dz aller elst des</quote> / <quote>alten ... Schluss</quote> fehlt. <locus from="75" to="84">Bl. 75-84</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/22,5. (14..).</extent></supportDesc></objectDesc><decoDesc><p>Mit Verwendung von Rot für Initialen, Buchstabenfüllungen, Unterstreichungen, Tilgungen, Interpunktion etc.</p></decoDesc><bindingDesc><p>Orig.-heftung: Perg. 84 später bez. Bll. Einspaltig, von einer Hand geschrieben.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 148.</bibl></source></recordHist><note type="bereinigung">Zeilen nach Zonen der Seite neu zugeteilt (Druck angesehen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b61c72a7ec124190abe791ddd21516d4">Ms A 173: Kopienband, enthaltend Werke der mittelalterlichen Literatur: Lucidarius; Religiöses</ref></bibl><bibl type="census" source="#Handschriftencensus" cert="high"><ref target="https://handschriftencensus.de/4007">Handschriftencensus: Zürich, Zentralbibl., Ms. A 173</ref></bibl><bibl type="katalog" source="#Mohlberg" cert="high">Mohlberg Nr. 20: A 173</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

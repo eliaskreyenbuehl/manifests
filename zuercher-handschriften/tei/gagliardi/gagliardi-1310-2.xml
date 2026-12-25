@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1310-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband betr. die Grafschaft Kiburg.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1310-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 370</idno><altIdentifier type="catalog"><idno>S 370.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband betr. die Grafschaft Kiburg.</title><origDate notBefore="1600" notAfter="1799">(16..-17..)</origDate></head>
+<msContents><summary>Sammelband betr. die Grafschaft Kiburg.</summary><msItem><note>371 später bez. Bll. Hauptinhalt: Eidesformeln (Nr. 1-5); Verzeichnis der zur Grafschaft gehörenden Orte (Nr. 7) ; Kaufbrief, Gerichtsordnung, Offnung etc. der Herrschaft Wülflingen, 1528-85 (Nr. 9); <quote>Memoriale wegen nideren gerichtlichen Eingrifen zu Schmehlerung Mr. Gn. H. H. Hocheit, oberen Gewalts und Gefällen</quote> (Nr.10); Ratserkenntnisse betr. den Abzug in Wetzikon (1694) und den Jahrmarkt zu Kiburg (1696) (Nr. 11); Markt- und Zollordnung für Bauma 1661-86 (Nr. 12) ; Anleitung für das Gerichtsverfahren, Bewerbung um die Vogtei, Aufritt, Hausrat und Einkünfte des Vogtes etc. (Nr. 13).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/17. (16..-17..).</extent></supportDesc></objectDesc><bindingDesc><p>Halbperg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1310.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a76402041e274112910b7912ef607474">Ms S 370: Dokumente betreffend die Grafschaft Kyburg. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

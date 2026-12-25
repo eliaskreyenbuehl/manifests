@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0365-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hugo von Montfort: Gedichte.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0365-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 79f</idno><altIdentifier type="catalog"><idno>C79f.</idno></altIdentifier></msIdentifier>
+<head><title>Hugo von Montfort: Gedichte.</title><origDate notBefore="1800" notAfter="1899">(18..)</origDate></head>
+<msContents><summary><author>Hugo von Montfort</author>: <title>Gedichte</title>.</summary><msItem><note type="ueberlieferung">Kop. nach der Handschrift Pal. germ. 329 der Universitätsbibl. Heidelberg. (Nr. 159 bei Karl Bartsch: Die altdeutschen Hss. der U.-B. in H., 1887).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22,5/18. (18..). 86 urspr. bez. SS. + je 2 unbez. Bll. vorn und hinten + 12 nachträglich eingeheftete Bll. (21½/14).</extent></supportDesc></objectDesc><additions><p>Von E' stammen auch die Bleistiftvermerke S. 1-2 und die vorn Bl. 1<quote>- 12</quote> eingeheftete Reinschrift der ersten vier Gedichte.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><history><provenance>Früherer Besitzer: <quote>Ludwig Ettmüller (Geschenk von A. L. Follen. 1835).</quote></provenance><provenance>Von Ettmüller 1859 der Stadtbibl. geschenkt. (s. die eigenhändigen Vermerke E's auf Vorsatzbl. Ir).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 365.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/b4ecca2434d044daaa7a2ed0953e1233">Ms C 1 - 508: Signaturengruppe Ms C: Vermischte (meist mittelalterliche) Handschriften der Stadtbibliothek Zürich</ref></bibl></listBibl><listBibl><bibl>Diese Kop. ist in der Ausgabe der Gedichte von Karl Bartsch (Bibl. des litterar. Ver. Bd 143, 1879, S. 3) unter den modernen Abschriften nicht verzeichnet.</bibl></listBibl><listBibl><bibl>Ueber die Gedichte vgl. die Ausgabe von J. E. Wackernell (Aeltere tirolische Dichter Bd III, 1881).</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

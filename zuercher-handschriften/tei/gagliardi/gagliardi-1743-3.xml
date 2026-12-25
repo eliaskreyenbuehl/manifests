@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1743-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Beschreibung der Herrschafft Hilfikon Grund- Bodenzins und Vogteygüether. Aº 1588.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1743-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 343</idno><altIdentifier type="catalog"><idno>Z IV 343.</idno></altIdentifier></msIdentifier>
+<head><title>Beschreibung der Herrschafft Hilfikon Grund- Bodenzins und Vogteygüether. Aº 1588.</title><origDate notBefore="1588" notAfter="1589">1588—89.</origDate></head>
+<msContents><summary>Beschreibung der Herrschafft Hilfikon Grund- Bodenzins und Vogteygüether. Aº 1588.</summary><msItem><note> <quote>Pergament (Vorsatzblätter: Papier).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="perg"><extent><quote>196 SS. Vgl. über diesen Band: Walther Merz: Burg Hilfikon, in: Argovia 45 (1933) 161 ff.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>31/20. 1588—89. Lederband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1743.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/aefd2adf5ea14c27a40abd0e2e552026">Ms Z IV 343: Urbar der Herrschaft Hilfikon</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

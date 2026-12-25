@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0279-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sonderbare eydgnössische und anhan- gende Geschichts-beschrybungen, als von den christlichen Burgrechten etlicher Stätten mit Costantz und wie dise Statt in österrychischen Gwalt komen von añis 1528 und 1548. Von den Müllhusischen Ufruhren, krieglichem Zug dahin der 4 Stätten und anderer derselben Händlen 1587. Vom Navarrischen Zug oder Tampißkrieg 1587. Beider Stätten Zürich und Bern Zug gen Straßburg 1592. Dienende zů den Manuscriptis Helveticis Johan̄-Heinrichen Wasers, Bürgermeisters Zürich.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0279-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 212</idno><altIdentifier type="former"><idno>A 139</idno></altIdentifier><altIdentifier type="former"><idno>814</idno></altIdentifier><altIdentifier type="catalog"><idno>B 212 (A 139; 814).</idno></altIdentifier></msIdentifier>
+<head><title>Sonderbare eydgnössische und anhan- gende Geschichts-beschrybungen, als von den christlichen Burgrechten etlicher Stätten mit Costantz und wie dise Statt in österrychischen Gwalt komen von añis 1528 und 1548. Von den Müllhusischen Ufruhren, krieglichem Zug dahin der 4 Stätten und anderer derselben Händlen 1587. Vom Navarrischen Zug oder Tampißkrieg 1587. Beider Stätten Zürich und Bern Zug gen Straßburg 1592. Dienende zů den Manuscriptis Helveticis Johan̄-Heinrichen Wasers, Bürgermeisters Zürich.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary><title>Sonderbare eydgnössische und anhan- gende Geschichts-beschrybungen</title>, <quote>als von den christlichen Burgrechten etlicher Stätten mit Costantz und wie dise Statt in österrychischen Gwalt komen von añis 1528 und 1548. Von den Müllhusischen Ufruhren, krieglichem Zug dahin der 4 Stätten und anderer derselben Händlen 1587. Vom Navarrischen Zug oder Tampißkrieg 1587. Beider Stätten Zürich und Bern Zug gen Straßburg 1592. Dienende zů den Manuscriptis Helveticis Johan̄-Heinrichen Wasers, Bürgermeisters Zürich.</quote></summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19,5/15. (16..). 405 später bez. Bll. Darstellungen, Aktenstücke und Gedichte.</extent></supportDesc></objectDesc><handDesc><p>Nur das Titelbl. autogr.</p></handDesc><additions><p>Vorn Verz. der einzelnen Stücke.</p></additions><bindingDesc><p>Orig.-einband: Perg. mit Wappen W's in Goldpressung.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 279.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b17e8aa8bcce474ea6cf30a95f3b7b7a">Ms B 212: Sammelband zur eidgenössischen Geschichte des 16. Jahrhunderts</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="medium">Wasers</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

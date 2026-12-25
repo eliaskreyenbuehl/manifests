@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0655-1-v02">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Beyträge zur Deportations-Ge- schichte in Helvetien im Jahr 1799.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0655-1-v02" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 402e</idno><altIdentifier type="weitere"><idno>Ms G 402f</idno></altIdentifier><altIdentifier type="catalog"><idno>G 402 e-f :</idno></altIdentifier></msIdentifier>
+<head><title>Beyträge zur Deportations-Ge- schichte in Helvetien im Jahr 1799.</title><origDate when="1799">1799</origDate></head>
+<msContents><summary><title>Beyträge zur Deportations-Ge- schichte in Helvetien im Jahr 1799</title>.</summary><msItem n="1">Abschnitt (401 e): Zürich. -</msItem><msItem n="2">Abschnitt (401 f ) : Bern, Glarus, Basel, Freiburg, Solothurn, Appenzell.</msItem><msItem>G 401 g : <title>Selectus meiner öffentlichen Staats-, Zunft- und Gelegenheits-Reden</title> ... <quote>mit erläu- ternden Noten ... 1810.</quote><note>Reden aus den Jahren 1775-1813. -</note><note type="ueberlieferung">Autogr.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>Pp. 4". (18..). G401e: 160 urspr. bez. SS.; G 401f: 168 urspr. bez. SS. 2 Hefte. Pp. 4º. 1810. 208 urspr. bez. SS. 1 Heft.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 655.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-0655-1 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/b2af88b265634d82a243921aa8586d2a">Ms G 1 - 485: Signaturengruppe Ms G: Vermischte Handschriften der Stadtbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

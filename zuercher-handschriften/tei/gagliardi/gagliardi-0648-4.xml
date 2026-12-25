@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0648-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Weggenzunft und Gesellschaft zum Müllirad; Kornmagazinierung.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0648-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 350</idno><altIdentifier type="catalog"><idno>G 350.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Weggenzunft und Gesellschaft zum Müllirad; Kornmagazinierung.</title><origDate notBefore="1790" notAfter="1799">(179.)</origDate></head>
+<msContents><summary>Sammelband: Weggenzunft und Gesellschaft zum Müllirad; Kornmagazinierung.</summary><msItem n="1"><title>Memorabilia eine lobl. Zunft zum Weggen und Gesellschaft zum Müllirad betreffende</title>. - Protokollauszüge 1690-1730, Eingaben, Ordnungen, Verträge etc. 167 SS.</msItem><msItem n="2">Regesten über Ordnungen etc., 1481 - 1700. -<note>Anschliessend Reg. zu Nr. 1. 70 SS.</note></msItem><msItem n="3"><title>Abhandlung von einer neuen</title> <quote>... Art, das Korn zur Aufbehaltung in Magazinen fähig zu machen.</quote> - Von anderer Hand als Nr. 1-2. 6 Bll.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/18. (179.). 167 + 70 urspr. bez. SS. + 6 urspr. bez. Bll. Durchwegs von einer Hand.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 648.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b222454658254333b05432732c29f3ee">Ms G 350: Sammelband: Weggenzunft und Gesellschaft zum Müllirad; Kornmagazinierung.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

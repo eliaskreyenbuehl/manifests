@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0072-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband, enthaltend Briefe und andere Schriftstücke, grösstenteils aus dem Besitz von Joh. Rud. Lavater, Landvogt zu Kiburg und Bürgermeister, ca. 1525-56.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0072-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 81</idno><altIdentifier type="catalog"><idno>A 81</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband, enthaltend Briefe und andere Schriftstücke, grösstenteils aus dem Besitz von Joh. Rud. Lavater, Landvogt zu Kiburg und Bürgermeister, ca. 1525-56.</title><origDate notBefore="1500" notAfter="1599">(15/16..)</origDate></head>
+<msContents><summary>Sammelband, enthaltend Briefe und andere Schriftstücke, grösstenteils aus dem Besitz von Joh. Rud. Lavater, Landvogt zu Kiburg und Bürgermeister, ca. 1525-56.</summary><msItem><note>Moderner Pappbd, 50, resp. 53 St. 45 Briefe, meist an L., einzelne von ihm selber, andere an weitere Persönlichkeiten gerichtet (meist Originale); s. das chronol. geordnete Verz. hinten im Bande.</note></msItem><msItem><note>Hauptkorrespondenten: der zürch. Rat und andere offizielle Korrepondenten (Rüti, Abt und Stadt St. Gallen, Gerichtsherren im Thurgau, Rat von Konstanz, Paul III. an die kathol. Orte, BM. Meyer zu Basel, etc.), Hch Bullinger u. a. Ferner: 6 Protokollauszüge des Rats, an L. und andere gesandt, sowie ein Schreiben J. J. Breitingers an das zürch. Ministerium, dat. Dordrecht, 14. Nov. 1618. (Lat., vorn im Band).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/22. (15/16..).</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 72.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e9cac1b860024964a79eb6136bf3f793">Ms A 81: Briefe und andere Schriftstücke, grösstenteils aus dem Besitz von Joh. Rud. Lavater, Landvogt zu Kiburg und Bürgermeister, ca. 1525-1556. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/129995126">Lavater, Hans Rudolf</persName><persName type="druck" cert="high">Joh. Rud. Lavater</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

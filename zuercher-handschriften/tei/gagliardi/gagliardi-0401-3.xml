@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0401-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband theologischen Inhaltes, z. T. von Joh. Jak. Wolf.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0401-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 19</idno><altIdentifier type="former"><idno>243</idno></altIdentifier><altIdentifier type="catalog"><idno>D 19 (243).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband theologischen Inhaltes, z. T. von Joh. Jak. Wolf.</title><origDate notBefore="1400" notAfter="1599">(15/16 ..)</origDate></head>
+<msContents><summary>Sammelband theologischen Inhaltes, z. T. von Joh. Jak. Wolf.</summary><msItem n="1"><author>J. J. Wolphius</author>: <title>In sacrosanctas Novi Foederis tabulas observationes textuales</title>, 1629. -<note>Dem Antistes J. J. Breitinger gewidmet. <locus from="1" to="29">Bl. 1-29</locus></note></msItem><msItem n="8"><quote>Joan.</quote> <author>Vuolphii</author> <quote>Tigurini</quote> <title>in 109. Davidis psalmum praefatio</title>. - Autogr. <locus from="84" to="99">Bl. 84-99</locus></msItem><msItem n="11"><author>Theodoreti episcopi Cyri</author> <title>sententiae</title> Bl. 161-194 <quote>notatu digniores.</quote></msItem><msItem n="20"><author>J. J. Wolf</author> : Kommentar zu Genesis I-IV 1. -<note>Lat. Am Schlusse unvollständig. <locus from="273" to="333">Bl. 273—333</locus></note></msItem><msItem n="24"><title>Die Psalmen Davids in tütsch rymen wyß gestelt</title> ... <quote>durch J. U. W. d. Z. U. Dr.</quote> Bl. 342-483 <quote>&amp; K. im Jare 1604.</quote></msItem><msItem n="25"><title>Liber Masoreth hamasoreth</title>, <quote>auctore</quote> <author>Elia Levita</author> <quote>Judaeo Germano ...ex Hebraeo in Latinam linguam conversus.</quote> - Mit Predigten und Kommentar. <locus from="488" to="534">Bl. 488-534</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21. (15/16 ..). 534 später bez. Bll. Auszüge aus verschiedenen Schriftstellern, Notizen, kurze Abhandlungen etc. etc. Wichtigere Stücke:</extent></supportDesc></objectDesc><bindingDesc><p>Perg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 401.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b04097940b514573be3f8e7951d80dd8">Ms D 19: Vermischte theologische Schriften. Sammelband mit Abhandlungen von Johann Jakob Wolf (1601-1641) und anderen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/141750049">Wolf, Johann Jakob</persName><persName type="druck" cert="high">Joh. Jak. Wolf</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

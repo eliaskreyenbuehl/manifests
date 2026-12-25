@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1822-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Druckvorlage für die Tafeln zu Johannes G essners geplanter Phytographie.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1822-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VIII 401</idno><altIdentifier type="weitere"><idno>Ms Z VIII 402</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VIII 403</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VIII 404</idno></altIdentifier><altIdentifier type="catalog"><idno>Z VI11 401-404.</idno></altIdentifier></msIdentifier>
+<head><title>Druckvorlage für die Tafeln zu Johannes G essners geplanter Phytographie.</title></head>
+<msContents><summary>Druckvorlage für die Tafeln zu Johannes G essners geplanter Phytographie.</summary><msItem><note>Teils Stiche, teils Zeichnungen; mit handschriftlichen Bemerkungen.</note></msItem><msItem><note>Teilweise verwertet von Christoph Salomon Schinz: Praktischer Commentar zu Johann Gessners phytographischen Tafeln..., Zürich 1800. -</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>4 Bände.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1822.</bibl></source></recordHist><note type="bereinigung">Signatur nach Kopf und Nachbarn berichtigt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/ecd6591d81b6418286eace5673a695c2">Ms Z VIII 401 - 404: Phytographische Tafeln von Johannes Gessner (1709-1790). Druckvorlagen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1080502165">Gessner, Johannes</persName><persName type="druck" cert="high">Johann Gessners</persName><note type="rolle">Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

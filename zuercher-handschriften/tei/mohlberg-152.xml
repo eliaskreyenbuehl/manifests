@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-152">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Rudolfus de Liebegg: Pastorale novellum de sacramentis.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-152" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 124</idno><altIdentifier type="former"><idno>459</idno></altIdentifier><altIdentifier type="catalog"><idno>152</idno></altIdentifier></msIdentifier>
+<head><title>Rudolfus de Liebegg: Pastorale novellum de sacramentis.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary><author>Rudolfus de Liebegg</author>: <title>Pastorale novellum de sacramentis</title>.</summary><msItem n="1">(<locus from="1r" to="8v">Bl. 1ʳ–8ᵛ</locus>) [Liber I] (unvollständig; beginnt): <quote>Significant itaque semper Karismata ...</quote> <note>(= de efficacia Sacramentorum).</note></msItem><msItem n="2">(<locus from="8v" to="27r">8ᵛ–27ʳ</locus>) [Liber II]: Eucharistie, Kanonische Horen, Kirchweihe.</msItem><msItem n="3">(<locus from="27r" to="53r">27ʳ–53ʳ</locus>) [Liber III]: Busse, Oelung, Begräbnis.</msItem><msItem n="4">(<locus from="53r" to="98r">53ʳ–98ʳ</locus>) [Liber IV]: Sünden.</msItem><msItem n="5">(<locus from="98r" to="152r">98ʳ–152ʳ</locus>) <quote>Hic incipit V liber:</quote> Weihen, Prälaten, Kirchenstrafen, Orden, Ehe. <note>Folgt: (<locus from="152r">152ʳ</locus>) <incipit>Finis adest et equus fluentibus illic</incipit> ~ (<locus from="152v">152ᵛ</locus>) <explicit>Secula cuncta fuit et modo semper erit.</explicit></note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="153">153 Bl.</measure><dimensions unit="cm"><note>20,5x15,0 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc><p>Bis 24ᵛ rubriziert.</p><p>(33ᵛ) Federzeichnung am Rande.</p></decoDesc><additions><p>Auf dem ersten Vorderdeckel (unter dem Lederrücken) die Nummer 240: aus Scheuchzers Verzeichnis, s. Ms C 366 Bl. 80ʳ; (innen) zwei Zettel: Pastorale. Ms significant itaque semper charismata Catal ms 459. Darunter: Pastorale pede ligato. Auf dem zweiten Deckel (innen): hebräisches Fragment, wie bei Ms C 66.</p></additions><bindingDesc><p>Holzdeckel mit neuem Lederrücken und der Etikette: Pastorale 459.</p></bindingDesc></physDesc>
+<history><provenance>— Aus St. Gallen: (153ᵛ) Klosterstempel.</provenance><origin>Von einer Hand: (153ʳ) Qui me scribebat Wernherus nomen habebat.</origin></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 152, S. 60.</bibl></source></recordHist></adminInfo><p>Andere Hs: C 66.</p><listBibl>Vgl. <bibl>Schermann, in: Allg. deutsche Biographie 19 (1884) S. 802—803</bibl>. <bibl>Beschr. J. Werner, Aus Züricher Handschriften (1919) S. 44—45</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/4a4fb64c588d4a1190dc808aedb7691d">ZBcollections: Rudolfus de Liebegg: Pastorale novellum de sacramentis.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC4a4fb64c588d4a1190dc808aedb7691d">swisscollections: Rudolfus de Liebegg: Pastorale novellum de sacramentis.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

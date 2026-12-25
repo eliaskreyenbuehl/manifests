@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1839-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Jakob Escher-Bürkli: Die Orts- und Flurnamen des Landes Baden.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1839-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IX 312</idno><altIdentifier type="weitere"><idno>Ms Z IX 312a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IX 312b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IX 312c</idno></altIdentifier><altIdentifier type="catalog"><idno>Z IX 312 &amp; a-c.</idno></altIdentifier></msIdentifier>
+<head><title>Jakob Escher-Bürkli: Die Orts- und Flurnamen des Landes Baden.</title><origDate when="1938">1938</origDate></head>
+<msContents><summary>Jakob Escher-Bürkli: Die Orts- und Flurnamen des Landes Baden.</summary><msItem><note>Nach der Topographischen Karte im Massstabe 1: 25000 zusammengestellt. -Geschenk der Erben, 1940.</note></msItem><msItem><note>Band I (<locus from="1" to="305">S. 1-305</locus>): A - F .</note></msItem><msItem><note>Band II (<locus from="306" to="619">S. 306-619</locus>): G-K. Band III (<locus from="620" to="868">S. 620-868</locus>): L-R. Band IV (S. 869—-1172): S-Z.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 28/21. 4 Bände. 1938.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1839.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/53dd1350df7b44d28f89d4d78b50622f">Ms Z IX 312 &amp; a - c: Jakob Escher-Bürkli: Die Orts- und Flurnamen des Landes Baden : Nach der Topografischen Karte im Massstabe 1:25000 zusammengestellt</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/126336946">Escher-Bürkli, Jakob</persName><persName type="druck" cert="high">Jakob Escher-Bürkli</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1787-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gottfried Semper: Vergleichende Geschichte der Baukunst.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1787-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VI 396</idno><altIdentifier type="catalog"><idno>Z VI 396.</idno></altIdentifier></msIdentifier>
+<head><title>Gottfried Semper: Vergleichende Geschichte der Baukunst.</title><origDate notBefore="1861" notAfter="1862">1861–-62.</origDate></head>
+<msContents><summary>Gottfried Semper: Vergleichende Geschichte der Baukunst.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 28/22. 1861–-62. Halbleinenband. 82 SS. Vorlesungen, nachgeschrieben von F(riedrich) Bluntschli, 1861/62.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1787.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-183633">e-manuscripta: Ms Z VI 396</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/5267393/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f44a37c6f5ba4885a9bcfa00069a22f4">Ms Z VI 396: G. Semper: Vergleichende Geschichte der Baukunst. Vorlesungsnachschrift von Alfred Friedrich Bluntschli (1842-1930)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118613154">Semper, Gottfried</persName><persName type="druck" cert="high">Gottfried Semper</persName><note type="rolle">Verfasser (aut)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119074206">Bluntschli, Alfred Friedrich</persName><persName type="druck" cert="medium">Bluntschli</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

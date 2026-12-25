@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1305-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Orationes Tigurinorum. Historien.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1305-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 356</idno><altIdentifier type="catalog"><idno>S 356.</idno></altIdentifier></msIdentifier>
+<head><title>Orationes Tigurinorum. Historien.</title><origDate notBefore="1500" notAfter="1799">(15..-17..)</origDate></head>
+<msContents><summary><title>Orationes Tigurinorum. Historien</title>.</summary><msItem><note>310 später bez. Bll. Hauptinhalt: Synodalpredigt, von Burkhard Leemann am 28. Jan. 1569 gehalten (<locus from="1">Bl. 1 ff.</locus>) ; Notizen und Kollektaneen zur Biographie von Joh. Kasp., Jak., J J.J., Hch und Joh. Wolff, mit einzelnen Originalen (Studienzeugnissen etc.; Bl.13ff.); geistliche Reden von Kasp. Balber u. a., ca. 1658-67 (<locus from="59">Bl. 59 ff.</locus>); Briefe von Nikol. Zaffius an die protestantischen Ministerien der Schweiz, 12./ 22. Febr. (1676?), und von Prof. Melchior, Herborn, an J. J. Heidegger (1685) (<locus from="92">Bl. 92 ff.</locus>); <quote>Comedia mitt 6 Personen: daß Witt frewlin mitt dem Ölkrug, unnd hat 3 Actus</quote> (<locus from="178">Bl. 178ff.</locus>); Notar Jak. Langhans : <quote>Von Uff- und Abgang der Hertzogen zu Zäringen ...,</quote> 1640 (Haller II Nr. 1946; Bl. 190ff.); Notizen aus der im Besitze von Pfr Ziegler in Maschwanden befindlichen Korrespondenz Joh. Hch Zellers, ca. 1645-70 (<locus from="198">Bl. 198ff.</locus>); Schriftstücke betr. die Pietisten etc. (<locus from="228">Bl. 228ff.</locus>); Sal. Brennwald: Beschreibung einer Reise durch Frankreich und Oberitalien, 1666, kopiert von Joh. Ulr. Brennwald (<locus from="281" to="94">Bl. 281-94</locus>).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/17. (15..-17..).</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1305.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/2118ee660b144d4a825199851e47b11c">Ms S 356: Orationes Tigurinorum. Historica.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

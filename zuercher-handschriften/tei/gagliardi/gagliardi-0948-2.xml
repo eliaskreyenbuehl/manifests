@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0948-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Waser: Kopien und Auszüge aus dem ‚Quodlibet‘ betitelten Band</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0948-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 39</idno><altIdentifier type="catalog"><idno>L39.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Waser: Kopien und Auszüge aus dem ‚Quodlibet‘ betitelten Band</title><origDate when="1649">1649</origDate></head>
+<msContents><summary>Joh. Hch Waser: Kopien und Auszüge aus dem ‚Quodlibet‘ betitelten Band</summary><msItem><note>(heute im Staatsarchiv: B III 7).</note></msItem><msItem><note>Angelegt 1649.</note></msItem><msItem><note type="ueberlieferung">Orig.-einband: Leder mit Goldpressung, Wappen W's und Initialen <quote>H H W.</quote> 8 unbez. Bll. Inh.-verz. 484 meist urspr. bez. SS. Ratserkenntnisse, Verordnungen etc. über alle möglichen Angelegenheiten der Jahre 1462-1645.</note></msItem><msItem><note>Perg. mit Exlibris Nr. 1 von J. Leu.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 30/20. 1649.</extent></supportDesc></objectDesc><additions><p>Vorn Inh.-verz. Titelbl.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 948.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c6282c92beec43e6bff3dac3661916c1">Ms L 39: Zürichisch Quodlibet. Kopien und Auszüge</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Waser</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

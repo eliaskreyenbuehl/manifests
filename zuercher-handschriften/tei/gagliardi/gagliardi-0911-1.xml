@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0911-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Variaband, vorzugsweise zur Schweizergeschichte des 18. Jahrhunderts.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0911-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 609</idno><altIdentifier type="catalog"><idno>J 609.</idno></altIdentifier></msIdentifier>
+<head><title>Variaband, vorzugsweise zur Schweizergeschichte des 18. Jahrhunderts.</title><origDate when="1790">1790</origDate></head>
+<msContents><summary>Variaband, vorzugsweise zur Schweizergeschichte des 18. Jahrhunderts.</summary><msItem n="1"><quote>Geschichte der Hallauischen Unruhen von 1790.</quote> - Grösstenteils aus Aktenstücken bestehend. 169 urspr. bez. SS.</msItem><msItem n="2"><title>Ueber die Volks Zählung der Stadt Zürich im Jener 1790</title>.</msItem><msItem n="3"><quote>Lettre de</quote> <author>Monsieur Coudere</author>, <quote>député de la ville de Lion à l'assemblée nationale, à Mr. de Jossen à Berne;</quote> Paris, 22. Nov. 1790. -<note type="ueberlieferung">Kop., von anderer Hand als der Rest des Bandes. 25 später bez. SS.</note></msItem><msItem n="4"><title>Geschichte der Unruhen in Unter- wallis</title>, 1790. -<note>Berichte, Aktenstücke und Briefe.</note></msItem><msItem n="5"><title>Geschichte der Schrifft: Auswahl der Lehren und Thaten Jesu</title>, <quote>von H. Can- didat</quote> <author>Frey</author> <quote>in Basel,</quote> 1790. -<note>Mit Aktenstücken, Briefauszügen etc. 55 urspr. bez. SS.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 19/11. 1790.</extent></supportDesc></objectDesc><handDesc><p>Grösstenteils von der Hand von Ms J608. Bl. 1ff.</p><p>Der Anfang von Bürkli's Hand. 160 urspr. bez. SS.</p></handDesc><additions><p>Hinten Inh.-verz. von der Hand von Zunftmeister J. Bürkli, von dem auch ein Teil der Aufschriften.</p></additions><bindingDesc><p>Orig.-einband: Halbleder.</p></bindingDesc></physDesc><history><origin>Der Physicalischen Gesellschafft vorgelesen den 6. September 1790, von Hr. Rathsherr <author>Pestaluz</author>. 82 urspr, bez. SS.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 911.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/22f81477bc39419e8d0ccc2eddffc0eb">Ms J 609: Variaband zur Schweizergeschichte des 18. Jahrhunderte</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/123009944">Bürkli, Johannes</persName><persName type="druck" cert="high">J. Bürkli</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

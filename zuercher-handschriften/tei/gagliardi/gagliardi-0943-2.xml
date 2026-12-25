@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0943-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Pfründenbuch, d. h. Verzeichnis der Pfarreien, Helf ereien, Filialen und Schuldienste in Stadt und Landschaft Zürich, sowie in den kirchlich von Zürich abhängigen Gebieten (Thurgau, Rheintal, Toggenburg, Appenzell und Glarus).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0943-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 22</idno><altIdentifier type="weitere"><idno>Ms L 23</idno></altIdentifier><altIdentifier type="catalog"><idno>L 22 &amp; 23.</idno></altIdentifier></msIdentifier>
+<head><title>Pfründenbuch, d. h. Verzeichnis der Pfarreien, Helf ereien, Filialen und Schuldienste in Stadt und Landschaft Zürich, sowie in den kirchlich von Zürich abhängigen Gebieten (Thurgau, Rheintal, Toggenburg, Appenzell und Glarus).</title><origDate when="1683">1683</origDate></head>
+<msContents><summary>Pfründenbuch, d. h. Verzeichnis der Pfarreien, Helf ereien, Filialen und Schuldienste in Stadt und Landschaft Zürich, sowie in den kirchlich von Zürich abhängigen Gebieten (Thurgau, Rheintal, Toggenburg, Appenzell und Glarus).</summary><msItem><note>Mit Verzeichnis der Kollaturen und Einkünfte der einzelnen Stellen, sowie mit Listen ihrer Inhaber und darauf bezüglichen Ratserkenntnissen, 1683 angelegt.</note></msItem><msItem><note>Ohne ersichtliche Ordnung.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/20. 1683. 2 Bde. I:12unbez. + 617 urspr. bez. Bll. + 26 unbez. Bll. Reg.; II: 11 unbez. + 318 urspr. bez. Bll. + 35 unbez. Bll. Reg. (Rest des Bandes leer).</extent></supportDesc></objectDesc><additions><p>Von späteren Händen bis ca. 1770 fortgeführt.</p><p>Je vorn Kollaturenverzeichnisse der in den einzelnen Bänden aufgeführten Pfründen und Schuldienste.</p><p>Je am Schluss Reg. der einzelnen Pfründen, sowie Personenreg.</p></additions><bindingDesc><p>Orig.-einbände: Gepr.</p><p>Leder mit Metallschließen.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 943.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/92f82898d18a4ef18f3010f97b7e483b">Ms L 22 &amp; 23: Pfründenbuch von Stadt und Landschaft Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

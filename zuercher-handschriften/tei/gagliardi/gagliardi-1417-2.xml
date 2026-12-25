@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1417-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappen: Konstaffel und Zünfte.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1417-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 443</idno><altIdentifier type="weitere"><idno>Ms T 443a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 443b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 443c</idno></altIdentifier><altIdentifier type="catalog"><idno>T 443 &amp; a-c.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappen: Konstaffel und Zünfte.</title></head>
+<msContents><summary>Sammelmappen: Konstaffel und Zünfte.</summary><msItem><note>Wichtigere Stücke: Mitgliederverzeichnisse der Konstaffel 1548,1634,1718 (Nr. 1); Uebersicht der Rechnungen der Konstaffel, 1667- 1800 (Nr. 6), und der Adeligen Gesellschaft, 1667-1797 (Nr. 7); <quote>Meister Tagß Büechli</quote> (der Weggenzunft?), 1727-34 (Nr. 8); Hausratsinventar der Zunft zur Waag, Nov. 1779 (Nr. 10) ; Materialien zur Geschichte der Konstaffel aus dem Nachlasse von Wilhelm Tobler- Meyer (T 443 b-c).</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>4 Mappen; T 443: Nr. 1-6; T 443a: Mr. 7- 12; T443b-c nicht unterteilt.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1417.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/8be4f314ff924c50bba1ba4608e50030">Ms T 443 &amp; a-c: Constaffel und Zünfte, Sammelmappe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

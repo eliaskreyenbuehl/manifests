@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1386-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Zürcherische Vogteien.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1386-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 133</idno><altIdentifier type="catalog"><idno>T 133.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Zürcherische Vogteien.</title><origDate notBefore="1764" notAfter="1791">1764-91</origDate></head>
+<msContents><summary>Sammelmappe: Zürcherische Vogteien.</summary><msItem><note>Schriftstücke betr. die Landvogtei Andelfingen, 1764-91, aus dem Besitze von Junker Kd Meiss und Landvogt Hans Rud. Schweizer (Nr. 1); <quote>Uff der von Juncker Landvogt Schneberger verrichteten Reiß nacher Wintertur, inn die Graf schafft Kyburg unnd Herrschaft Anndelfingen, ist fürgefallen ...</quote> (Nr. 1 a) ; Denkschrift über Unregelmässigkeiten in der Kanzlei Greifensee (nach 1720; Nr. 2); Schriftstücke betr. Höngg, 1770-90 (Nr. 3) und Albisrieden, 1543 und 1570 (Nr. 4) ; Verordnungen betr. die Pfarreien Birmensdorf und Stallikon, 1667 und 1669 (Nr. 5); Schriftstücke betr. Elgg (Nr. 6-7) und Wellenberg (Nr. 8) ; <quote>Ein kurtzer summarischer Begriff aller Vogtheyen, so myn Gn. Herren von Zürich zu dienend und zu verliehen habend, inkommen</quote> (Nr. 9).</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1386.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7dc8df73c9f4477582b8739b95b02031">Ms T 133: Zürcherische Vogteien, Sammelmappe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089391838">Meiss, Hans Konrad von</persName><persName type="druck" cert="high">Kd Meiss</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

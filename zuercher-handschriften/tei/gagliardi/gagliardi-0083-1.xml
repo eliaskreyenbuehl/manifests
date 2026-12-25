@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0083-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Bullinger: Von den Tigurineren und der Statt Zürych Sachen VIII Bücher …</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0083-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 92</idno><altIdentifier type="weitere"><idno>Ms A 93</idno></altIdentifier><altIdentifier type="former"><idno>542 &amp; 543</idno></altIdentifier><altIdentifier type="catalog"><idno>A 92 &amp; 93 (542 &amp; 543).</idno></altIdentifier></msIdentifier>
+<head><title>Hch Bullinger: Von den Tigurineren und der Statt Zürych Sachen VIII Bücher …</title><origDate notBefore="1500" notAfter="1699">(15/16..)</origDate></head>
+<msContents><summary><author>Hch Bullinger</author>: <title>Von den Tigurineren und der Statt Zürych Sachen VIII Bücher</title> …</summary><msItem><note type="ueberlieferung">Vgl. Ms A 18-20. Bd I: bis 1400.</note></msItem><msItem><note>Bd II: bis 1516.</note></msItem><msItem>Daran angefügt (<locus from="322">Bl.322ff.</locus>) <author>Hch Bullinger</author>: <title>Von der Reformation der Propsty oder Kylchen zů dem grossen Münster zů Zürych</title>, 1520-59. Ident. mit Ms B 250 Nr. 2 S. 196ff., B 316 Nr. 2 und J 330; fragm.<note type="ueberlieferung">Kop. in Ms S 203 Nr. 5 ; dagegen verschieden von der in Ms J 59 Nr. 1 und Ms S 203 Nr. 2 erhaltenen zweiten Darstellung des Gegenstands.</note><note type="ueberlieferung">Vgl. auch Ms F 91 Bl. 203ff.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 30/20,5. (15/16..). einbände: Perg. 2 Bde; I: 295 später bez. Bll. (Rest leer), II: 391 später bez. Bll. (379 urspr. bez.; Rest leer).</extent><collation><p>Lagenbezeichnung am Fuss der Bll. in beiden Bänden.</p></collation></supportDesc></objectDesc><bindingDesc><p>Orig.-</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 83.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/d235bc1c051040fab910d95b87189612">Ms A 92 &amp; 93: Hch Bullinger: Von den Tigurineren</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0389-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Variaband: Notizen zur lateinischen Philologie; französisch-italienische Gesprächslehre und Briefsteller.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0389-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 338</idno><altIdentifier type="former"><idno>Gal. XIX 136</idno></altIdentifier><altIdentifier type="catalog"><idno>C 338 (Gal. XIX 136).</idno></altIdentifier></msIdentifier>
+<head><title>Variaband: Notizen zur lateinischen Philologie; französisch-italienische Gesprächslehre und Briefsteller.</title><origDate notBefore="1700" notAfter="1799">(17 ..)</origDate></head>
+<msContents><summary>Variaband: Notizen zur lateinischen Philologie; französisch-italienische Gesprächslehre und Briefsteller.</summary><msItem n="1"><title>Zur lateinischen Sprache</title>: Ueber die Bedeutung der Wörter, den rechten Gebrauch der Analogie, die Herkunft des Lateinischen usw. (<locus from="1" to="6">Bl. 1-6</locus>) ; aus der Leichenrede von P. Burmannus auf J. G. Graevius (<locus from="9" to="10r">Bl. 9-10r</locus>); Erklärungen zu Ciceros Briefen (<locus from="10v">Bl. 10v ff.</locus>). - Lat. <locus from="1" to="74">Bl. 1-74</locus></msItem><msItem n="2"><title>Französisch-italienische Gesprächslehre und Briefsteller</title>. -<note>Dieselben Phrasen bzw. Briefe jeweils links französisch, rechts italienisch. <locus from="77" to="128">Bl. 77-128</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21,5/17,5. (17 ..). 128 später bez. Bll. (Rest leer).</extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 389.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/49dea3ec5819485a8a175adb580f0140">Ms C 338: Variaband: Notizen zur lateinischen Philologie; französisch-italienische Gesprächslehre und Briefsteller</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100156991">Graevius, Johannes Georgius</persName><persName type="druck" cert="high">J. G. Graevius</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

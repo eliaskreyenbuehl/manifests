@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1838-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Lettres sur la Suisse du voyage fait par Mʳ Pallavicini de Bussolasc en Juillet et Aout</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1838-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IX 307</idno><altIdentifier type="catalog"><idno>Z IX 307.</idno></altIdentifier></msIdentifier>
+<head><title>Lettres sur la Suisse du voyage fait par Mʳ Pallavicini de Bussolasc en Juillet et Aout</title><origDate notBefore="1789" notAfter="1790">1789-90</origDate></head>
+<msContents><summary>Lettres sur la Suisse du voyage fait par Mʳ Pallavicini de Bussolasc en Juillet et Aout</summary><msItem><note><quote>Dem Marquis Pallavicini de Monbasile gewidmet.</quote></note></msItem><msItem><note><quote>Der Verfasser zählte nach Bl. 85ᵛ 13½ Jahre.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>1785. <quote>Pp. 35/23. 1789-90. Pappband.</quote> <quote>93 Bll. Niedergeschrieben in der Zeit vom 18. Okt. 1789 bis zum 5. Dez. 1790.</quote></extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1838.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/42f3dfcd55c247c892708306bf91487d">Ms Z IX 307: Pallavicini de Bussolasc, François: Lettres sur la Suisse du voyage fait par Mr. Pallavicini de Bussolasc en Juillet et Aout 1785</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

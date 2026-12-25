@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0149-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Eberhart Windecke: Denkwürdigkeiten zur Geschichte des Zeitalters Kaiser Sigmunds, 1386-1437.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0149-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 3</idno><altIdentifier type="former"><idno>104</idno></altIdentifier><altIdentifier type="catalog"><idno>B 3 (104).</idno></altIdentifier></msIdentifier>
+<head><title>Eberhart Windecke: Denkwürdigkeiten zur Geschichte des Zeitalters Kaiser Sigmunds, 1386-1437.</title><origDate when="1704">1704</origDate></head>
+<msContents><summary><author>Eberhart Windecke</author>: <title>Denkwürdigkeiten zur Geschichte des Zeitalters Kaiser Sigmunds</title>, 1386-1437.</summary><msItem><note type="ueberlieferung">Die vorliegende von Ms A 8 stark verschiedene Kop. (nach einer Hs. in Hannover) ausführlich beschrieben von Alex. Reifferscheid in den Verh. d. 39. Vers. deutscher Philologen und Schulmänner in Zürich, 1887, S. 169/70 (s. auch ders. in den Nachr. v. d. kgl. Ges. d. Wiss. zu Göttingen 1887 S. 533).</note></msItem><msItem><note type="ueberlieferung">Die Chronik selber unter dem obigen Titel hg. von W. Altmann (1893). -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33,5/20,5. 1704.</extent></supportDesc></objectDesc><additions><p>Am Rand die Seitenzahlen der Vorlage.</p></additions><bindingDesc><p>Orig.-einband: Perg. 609 später bez. SS. (vorn und hinten eine Anzahl leerer Bll.).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 149.</bibl></source></recordHist><note type="bereinigung">Zeilen nach Zonen der Seite neu zugeteilt (Druck angesehen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4d718d8703774f028a26d52401b2e126">Ms B 3: Denkwürdigkeiten zur Geschichte des Zeitalters Kaiser Sigmunds, 1386-1437</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100964206">Windeck, Eberhard</persName><persName type="druck" cert="medium">Eberhart Windecke</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

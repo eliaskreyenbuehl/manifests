@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0968-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Leu: Miscellanea Helvetica.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0968-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 89</idno><altIdentifier type="catalog"><idno>L 89.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Leu: Miscellanea Helvetica.</title><origDate notBefore="1500" notAfter="1799">(15..-17..)</origDate></head>
+<msContents><summary><author>Joh. Leu</author>: <title>Miscellanea Helvetica</title>.</summary><msItem><note>1. Hauptinhalt: Neubau der Kirche zu Aeugst, 1667/68; drei Reden des Joh. Fabricius Montanus über Bündnisse mit Fürsten anderen Glaubens; Streitigkeiten Berns mit dem Bischof von Basel ; Grenze zwischen Eglisau und Schaffhausen ; Projekt zur Teilung von Glarus, 1682; Herrschaftsrechte auf dem Zürichsee; Erläuterung des Ausdrucks Verschleissen" im Zollvertrag zwischen Osterreich und der Eidgenossenschaft von 1561, 1563; die katholischen Orte am Konzil von Trient über Zwingli, 1562; Uebergang des Schlosses Frauenfeld von den Landenberg an die VII Orte, 1534; Vertrag zwischen dem Bischof von Konstanz und den X Orten betr. Gerichtsbarkeit auf dem Untersee, 1554; Erklärung des Matheus Spon d. J. und anderer zu Lyon betr. das zürcherische Bürgerrecht, 1583; Fischereiordnung auf dem Zürichsee, 1512; Ratserkenntnisse betr. Fischfang in der Limmat, 1565 und 1589; Rechtsverhältnisse zu Diessenhofen und zu Frauenfeld; Schreiben von Hauptmann Beldi an Glarus über den Tampiskrieg, 21. Okt. 1587; Missbräuche des Statthalters Leu in seiner Salzamtsverwaltung ; Juliusbanner von Baden, 1512; Totenschau; Vorrede Pfr Stephan Gabriels zu Ilanz zu seinem Jonas-Kommentar (betr. die Bündner Unruhen) ; Befugnisse und Einkünfte des Gerichtsherrn zu Wangen ; Auszug aus einer Denkschrift betr. die Ursachen des Geldabflusses ins Ausland; Lehenbrief des Bischofs von Konstanz für Joh. Kasp. Russinger betr. den Kelhof zu Altikon, 1688.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 35/21. (15..-17..). 647 urspr. bez. SS.</extent></supportDesc></objectDesc><additions><p>Vorn Inh.-verz. von J. L. Auf dem Titelbl. sein Exlibris Nr.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 968.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/651d37a925aa4b518910ef763f441d32">Ms L 89: Miscellanea Helvetica</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

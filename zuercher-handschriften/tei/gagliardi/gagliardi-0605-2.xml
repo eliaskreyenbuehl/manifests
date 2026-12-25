@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0605-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Theod. Beza: Wahre Abbild- und Lebens Beschreibungen herrlicher von Gott- seligkeit und Gelehrte berühmter Mäñe- ren ...in das Teütsche übersetzet durch Joh. Jacob Meyer, gewesnem Ambtman zů den Augustineren Zürich.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0605-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 107</idno><altIdentifier type="catalog"><idno>G 107.</idno></altIdentifier></msIdentifier>
+<head><title>Theod. Beza: Wahre Abbild- und Lebens Beschreibungen herrlicher von Gott- seligkeit und Gelehrte berühmter Mäñe- ren ...in das Teütsche übersetzet durch Joh. Jacob Meyer, gewesnem Ambtman zů den Augustineren Zürich.</title><origDate notBefore="1660" notAfter="1669">(Ca. 166 ./7.)</origDate></head>
+<msContents><summary><author>Theod. Beza</author>: <title>Wahre Abbild- und Lebens Beschreibungen</title> <quote>herrlicher von Gott- seligkeit und Gelehrte berühmter Mäñe- ren ...in das Teütsche übersetzet durch Joh. Jacob Meyer, gewesnem Ambtman zů den Augustineren Zürich.</quote></summary><msItem><note type="ueberlieferung">85 später bez. Bll. Uebersetzung der ,Icones .…. virorum doctrina simul et pietate illustrium ... Theod. Beza auctore', 1580.</note></msItem><msItem><note>Einige Biographien des Orig.'s weggelassen, andere, insbesondere von Schweizern, neu hinzugefügt.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 32/20. (Ca. 166 ./7.).</extent></supportDesc></objectDesc><handDesc><p>Von einer Hand.</p></handDesc><decoDesc><p>Vorn Inh.-verz. Manchen Biographien sind Porträts der Behandelten von Kd, Dietr. und Rud. Meyer vorangesetzt, besonders aus der Publikation Kd Meyers:,Wahrhafte Contrafet etlicher hocherleuchteter Herren ...', 1675.</p></decoDesc><bindingDesc><p>Orig.-einband: gepr. Leder.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 605.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7cdbd91b09af47ff96d3c6f79bed1c50">Ms G 107: Theodor Beza: Wahre Abbild- und Lebens Beschreibungen herrlicher von Gottseligkeit und Gelehrte berühmter Männeren. Deutsche Übersetzung von Hans Jakob Meyer</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-020">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Lucidarius; Religiöses.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-020" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. A 173</idno><altIdentifier type="former"><idno>T 543</idno></altIdentifier><altIdentifier type="catalog"><idno>20</idno></altIdentifier></msIdentifier>
+<head><title>Lucidarius; Religiöses.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Lucidarius; Religiöses.</summary><msItem n="1">(<locus from="1r">Bl. 1ʳ</locus>) <title>Lucidarius</title>: <incipit>Diß bůch haisset Lucidarius</incipit> ~ (<locus from="58v">58ᵛ</locus>) <explicit>dz du in dem himelriche findest gnade. Dz werde ware. Amen. Deo gracias.</explicit> (<bibl>gedr. F. Heidlauf, Lucidarius aus der Berliner Handschrift, in: Deutsche Texte des Mittelalters, 28, 1915, S. 1-78</bibl>).</msItem><msItem n="2">(<locus from="59r">59ʳ</locus>) <title>Erklärung des Vaterunser</title>: <incipit>Pater noster etc. Ciprianus spricht: Der unz das leben</incipit> ~ (<locus from="74v">74ᵛ</locus>) <explicit>der faden das tůch hefftet also tut Amen.</explicit></msItem><msItem n="3">(<locus from="75r">75ʳ</locus>) <title>Auslegung einzelner Bibelstellen</title>: <incipit>Es stat geschriben in utronomio (! ) in dem buch</incipit> ~ (<locus from="84v">84ᵛ</locus>) <explicit>geschrifft erfüllet werde, der dz brot mit |.</explicit></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="84">84 Bl.</measure><dimensions unit="cm"><note>31,8x22,2 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer Hand geschrieben.</p></handDesc><decoDesc><p>Rot für Initialen etc.</p></decoDesc><bindingDesc><p>Pergamentblatt als Einband. Von vier Bändern zum Schliessen sind drei erhalten.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 20, S. 10.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 346"><p>Nr. 20 (A 173, alte Nr. T 543). Zu 1 (1ʳ–58ᵛ): Siehe den Nachtrag zu Nr. 17, 10.</p></note></adminInfo><listBibl>Zu Nr. 1 vgl. <bibl>K. Schorbach, Studien über das deutsche Volksbuch Lucidarius, in: Quellen u. Forschungen zur Sprach- und Culturgeschichte 74 (1894) S. 136 f.</bibl>; <bibl>Zur ganzen Hs.: Kat. Gagliardi Sp. 148-150.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/4007">Handschriftencensus: Zürich, Zentralbibl., Ms. A 173</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/b61c72a7ec124190abe791ddd21516d4">ZBcollections: Kopienband, enthaltend Werke der mittelalterlichen Literatur: Lucidarius; Religiöses</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCb61c72a7ec124190abe791ddd21516d4">swisscollections: Kopienband, enthaltend Werke der mittelalterlichen Literatur: Lucidarius; Religiöses</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

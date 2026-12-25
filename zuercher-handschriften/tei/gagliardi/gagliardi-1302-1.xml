@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1302-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Variaband.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1302-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 346</idno><altIdentifier type="catalog"><idno>S 346.</idno></altIdentifier></msIdentifier>
+<head><title>Variaband.</title><origDate notBefore="1600" notAfter="1799">(16../17..)</origDate></head>
+<msContents><summary>Variaband.</summary><msItem n="1"><author>Hans Zoller</author>: <title>Tagebuch einer Reise nach Frankreich</title>, den Niederlanden, England, Westafrika, Guinea, Brasilien und den Antillen, in Begleitung von Hans Felix Escher, 1595-97. -</msItem><msItem n="2">Druck.</msItem><msItem n="3">Urkunden etc. zur Geschichte des Münstertals (Jura), ca. 1430-1706. -<note type="ueberlieferung">Kopien.</note><note>Ohne chronologische Ordnung. <locus from="115" to="209">Bl. 115-209</locus></note></msItem><msItem n="4">Schriftstücke zur Erneuerung des Bündnisses von Zürich und Bern mit Venedig, 12. Jan. 1706. <locus from="211" to="272">Bl. 211-272</locus></msItem><msItem n="5"><title>Zürcherisches Geschlechterbuch</title> bis ca. 1690.-<note>Unvollständig (Aaberli-Asper, Binder-Gwerb, Holtzach-Huser, Läuwenberg- Mahler, Walther-Zwingli). <locus from="275" to="469">Bl. 275-469</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/17. (16../17..). 469 später bez. Bll.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1302.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/46105c239f9f4c07bc927f31ad1aed14">Ms S 346: Varia Historia Tigurina</ref></bibl></listBibl><listBibl>Vgl. <bibl>Neue Zürcher Zeitung 1932 Nr. 1453 Bl. 1-86 (2. Morgenblatt vom 5. August).</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1361-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Denkschriften und Dokumente betr. Bündnisse.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1361-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 613</idno><altIdentifier type="catalog"><idno>S 613.</idno></altIdentifier></msIdentifier>
+<head><title>Denkschriften und Dokumente betr. Bündnisse.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Denkschriften und Dokumente betr. Bündnisse.</summary><msItem><note>285 später bez. SS. Inhalt: Grundtlicher und schriftmäßiger Bericht von Bündtnußen, in wellichem ... klar zusehen, was für ...</note></msItem><msItem><note>Bündtnußen auch mit Falschgleubigen erlaubt ... seigind ..., 1654 (Nr. 1 ; Name des Verfassers ausradiert) ; Bedäncken, ob ein lobl. Eidtgnoßschafft die zu End geloffne Püntnus mit der Cron Frankrich widerumb erneuweren sölle, 1654 (Nr. 2) ; zürcherische Volksanfrage wegen des Bündnisses mit Frankreich, 1549, mit Bericht über die Antworten der Gemeinden (Nr. 3) ; Pfr Schalk ( Schaffhausen) : Bündtnußen mit denen, die widriger Religion (Nr. 4) ; Antistes Rud. Gwalther: Gutachten für und gegen das Bündnis mit Frankreich, 1564 (Nr. 5; ident. mit der in Ms L 2 Nr. 18 Hch Bullinger zugeschriebenen Schrift); etc.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20,5/16. (16..).</extent></supportDesc></objectDesc><bindingDesc><p>Moderner Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1361.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8173ced014d04dca846e1a35fada22cc">Ms S 613: Denkschriften und Dokumente betreffend Bündnisse</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

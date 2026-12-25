@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1812-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schreibbuch des Tierarztes H. Jakob Leuthold in Oberrieden.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1812-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VII 373</idno><altIdentifier type="catalog"><idno>Z VII 373.</idno></altIdentifier></msIdentifier>
+<head><title>Schreibbuch des Tierarztes H. Jakob Leuthold in Oberrieden.</title><origDate notBefore="1822" notAfter="1832">1822-32</origDate></head>
+<msContents><summary>Schreibbuch des Tierarztes H. Jakob Leuthold in Oberrieden.</summary><msItem><note>114 beschr. Bll. (Rest leer).</note></msItem><msItem><note>Enthält hauptsächlich Rezepte; auch einige Zauberformeln (z. B. Bl. 31r unten und 67v oben).</note></msItem><msItem><note>Bl. 68ff. stammen von späteren Schreibern. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/18. 1822-32. Halblederband.</extent></supportDesc></objectDesc></physDesc><history><provenance>Geschenk von Stadtschreiber Dr. J. Leuthold in Winterthur (Enkel des Schreibers), 1950.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1812.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1558d12b7b6548f59721b87c9c300af7">Ms Z VII 373: H. Jacob Leuthold: Schreibbuch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

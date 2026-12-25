@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-316">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Vulgata-Bibel mit Prologen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-316" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 150</idno><altIdentifier type="catalog"><idno>316</idno></altIdentifier></msIdentifier>
+<head><title>Vulgata-Bibel mit Prologen.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents>
+<summary>Vulgata-Bibel mit Prologen.</summary>
+<msItem n="1">Altes Testament: (<locus from="4v" to="24v">4ᵛ–24ᵛ</locus>) <title>Liber Genesis</title> ~ (<locus from="365r" to="373v">365ʳ–373ᵛ</locus>) <title>II liber Machabaeorum</title>.
+<note>Voraus:</note>
+<msItem n="a">(<locus from="1r" to="3v">1ʳ–3ᵛ</locus>) <quote>Incipit epistola s. Jeronimi ad Paulinum ...: Frater Ambrosius</quote> (<bibl>M. 22, 540-549</bibl>)</msItem>
+<msItem n="b">(<locus from="3v" to="4r">3ᵛ–4ʳ</locus>) <quote>Incipit prologus s. Jeronimi: Desiderii mei</quote> (<bibl>M. 28, 177-184</bibl>)</msItem>
+<msItem n="c">(<locus from="4r" to="4v">4ʳ–4ᵛ</locus>) Summarium.</msItem>
+<note>Zu bemerken:</note>
+<msItem n="α">α) (<locus from="172v" to="173r">172ᵛ–173ʳ</locus>) <title>Oratio Manasse</title>.
+<note>Am Rande die Notiz:</note> <quote>Hic in- cepi corrigere ad bibliam Parysiensem;</quote></msItem>
+<msItem n="β">β) (<locus from="182v" to="187v">182ᵛ–187ᵛ</locus>) <title>II liber Esdrae</title> <note>(apokryph)</note></msItem>
+<msItem n="γ">γ) <note>Vor den Machabäerbüchern:</note> (<locus from="354r" to="354v">354ʳ–354ᵛ</locus>) <title>Epistola Rabani ad Ludovicum regem</title>: <quote>Cum sim promptus</quote> und: <title>Epistola Rabani ad Geroldum archidiacorum</title>: <quote>Memini me</quote> (<bibl>M. 109, 1125-1128</bibl>).</msItem>
+</msItem>
+<msItem n="2">Neues Testament: (<locus from="374r" to="387r">374ʳ–387ʳ</locus>) <incipit>Incipit liber (gestrichen) Mathei evangeliste</incipit> ~ (<locus from="463r" to="469r">463ʳ–469ʳ</locus>) <quote>Incipit liber Apocalipsis.</quote>
+<note>Voraus:</note>
+<msItem n="a">(<locus from="374r">374ʳ</locus>) <quote>Matheus ex Judea</quote> (<bibl>M. 103, 273-274</bibl>);</msItem>
+<msItem n="b"><quote>Mat­ theus cum primo</quote> (<bibl>M. 114, 64-65</bibl>).</msItem>
+</msItem>
+</msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="469">469 Bl.²</measure><dimensions unit="cm"><note>22,0x14,7 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc>
+<p>Von einer einzigen Hand.</p>
+<p>Viele Korrekturen in den Titeln der Bücher und im Text der Apostelgeschichte (444ᵛ–457ᵛ).</p>
+</handDesc>
+<decoDesc>
+<p>Rote, blaue und goldene Anfangsbuchstaben. Zu Anfang der einzelnen Bücher grössere Initialen. (1ʳ u. 4ᵛ) kunstvolle Initialen in Gold.</p>
+</decoDesc>
+<bindingDesc>
+<p>Halblederband mit Rückentitel: <quote>Biblia Latina.</quote></p>
+</bindingDesc>
+</physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 316, S. 132.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 376"><p>Nr. 316 (Car. C 150). Zu 1cy (354ʳ–354ᵛ): Statt: „... ad Geroldum archidiacorum“, lies: ... ad Geroldum archidiaconum. Siehe die Bemerkung zu Nr. 311. - Nach Bruckner. Scriptoria IV S. 88 Anm. 62a: „Eine Korrektorhand in Car. C 150 m. E. diejenige Konrads (von Mure)“.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/11790ac2740d4f0fb515009f6e374835">ZBcollections: Vulgata-Bibel mit Prologen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC11790ac2740d4f0fb515009f6e374835">swisscollections: Vulgata-Bibel mit Prologen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

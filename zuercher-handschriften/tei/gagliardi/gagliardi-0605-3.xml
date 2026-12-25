@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0605-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Kambli: Lebens-Beschreibun- gen der Herren Obersten Pfahreren der Kirchen Zürich zum Großen Münster von a.° 1519 bis a.° 1737.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0605-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 108</idno><altIdentifier type="catalog"><idno>G 108.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Kambli: Lebens-Beschreibun- gen der Herren Obersten Pfahreren der Kirchen Zürich zum Großen Münster von a.° 1519 bis a.° 1737.</title><origDate notBefore="1730" notAfter="1739">(173.)</origDate></head>
+<msContents><summary>Joh. Hch Kambli: Lebens-Beschreibun- gen der Herren Obersten Pfahreren der Kirchen Zürich zum Großen Münster von a.° 1519 bis a.° 1737.</summary><msItem><note><quote>Mit den Wappen der Antistites und ihrer Frauen (kolor.).</quote></note></msItem><msItem><note><quote>Zwischen S. 24/25 eingeheftet:</quote> Der Luterischen Evangelischen Kirchen Dieb und Ketzer Kalender <quote>(Kop. mit Tusch- und Federzeichnungen). -</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 34/21. (173.).</quote> <quote>283 urspr. bez. SS. Autogr. In zunehmender Kürze.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><history><provenance><quote>Früherer Besitzer: Pfr Sal. Hess, 1819 (s. Vorsatzbl.).</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 605.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3b82138652e84b40ba1f83b0e2ea4144">Ms G 108: Joh. H. Kambli: Lebens-Beschreibungen der Herren Obersten Pfahreren der Kirchen Zürich zum Großen Münster von a.° 1519 bis a.° 1737</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

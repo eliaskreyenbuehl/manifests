@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0767-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Schriftstücke zur Geschichte des Hauses Landenberg.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0767-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 29</idno><altIdentifier type="catalog"><idno>J29.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Schriftstücke zur Geschichte des Hauses Landenberg.</title><origDate notBefore="1500" notAfter="1799">15..-17..</origDate></head>
+<msContents><summary>Sammelband: Schriftstücke zur Geschichte des Hauses Landenberg.</summary><msItem><note>158 später bez. Bll. Stammbäume, Ahnentafeln, genealogische Notizen, briefliche Auskünfte, Exzerpte aus Jahrzeitbüchern etc., sowie zahlreiche Briefe, Urkunden und sonstige Aktenstücke (z. T. Originale und Kanzleikopien des 16. und 17. Jahrh.'s); z.T. lat. Ohne chronol. Ordnung.</note></msItem><msItem><note>Bl. 105 ff. bezieht sich z. T. auf die Familie Heidegger (Prozessakten etc.).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 35/22. 15..-17..).</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><history><origin>Gesammelt und z. T. von der Hand von J. J. Scheuchzer.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 767.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c45d1d96dc8f4921a66f8f441a2d4176">Ms J 29: Dokumente zur Geschichte des Hauses Landenberg. Sammelband</ref></bibl></listBibl><listBibl><bibl>Benutzt von E. Diener: ,Das Haus Landenberg im Mittelalter' (vgl. S. 12).</bibl></listBibl><listBibl>Vgl. <bibl>R. Steiger: Verzeichnis des wissenschaftl. Nachlasses von J' J' Sch'(1930) S.24 Nr. 27.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118607308">Scheuchzer, Johann Jacob</persName><persName type="druck" cert="high">J. J. Scheuchzer</persName><note type="rolle">Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

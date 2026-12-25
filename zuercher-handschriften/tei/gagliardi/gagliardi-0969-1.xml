@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0969-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Beschreibung des Sempa- cher-, Cappeler-, Rapperschweiler- und Toggenburger Kriegen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0969-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 90</idno><altIdentifier type="weitere"><idno>Ms L 92</idno></altIdentifier><altIdentifier type="catalog"><idno>L 90/92.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Beschreibung des Sempa- cher-, Cappeler-, Rapperschweiler- und Toggenburger Kriegen.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband: <quote>Beschreibung des Sempa- cher-, Cappeler-, Rapperschweiler- und Toggenburger Kriegen.</quote></summary><msItem n="1"><author>Joh. Schnyder</author> <quote>[Incisor]:</quote> <title>Ein grund und eigentlicher Bericht des tödtlichen Sempacher Kriegs</title> <quote>...</quote><note type="ueberlieferung">In der Hauptsache Kopien nach dem zweiten Teil von Hch Bullinger: ,Von den edlen graven zù Habspurg' (Orig. in Ms A 142 Nr. 1. Kopiert sind Bl. 44v—69).</note></msItem><msItem n="2">[<author>Aeg. Tschudi</author>]: Beschreibung des zweiten Kappelerkriegs, 1531.<note type="ueberlieferung">Vgl. Ms B 91. Die vorliegende Kop. aufgeführt bei Th. v. Liebenau im ,Arch. für schweizer. Ref.- gesch.' Bd I S. 10. <locus from="37" to="101">Bl. 37-101</locus></note></msItem><msItem n="3"><author>Joh. Hch Waser</author>: Kosten des Rapperswilerkriegs für Zürich vom 27. Dez. 1655 bis 2. März 1656. -<note type="ueberlieferung">Orig. in Ms B 259. <locus from="103" to="160">Bl. 103-160</locus></note></msItem><msItem n="4">Verzeichnis der das Toggenburger Geschäft und den Toggenburgerkrieg betreffenden Schriftstücke des Zürcher Staatsarchivs, 1703-1712. -</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 38/25. (17..). 331 später bez. Bll. Darstellungen und Aktenstücke, von der Hand Leus.</extent></supportDesc></objectDesc><handDesc><p>Von J. Leu. Bl. 163-331</p></handDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 969.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/e71c977519c94b00bf6a14e9224d3ad3">Ms L 90-92: Beschreibung des Sempacher-, Cappeler-, Rapperschweiler- und Toggenburger Kriegen. Kopien- und Sammelband</ref></bibl></listBibl><listBibl><bibl>(Haller V Nr. 132). -</bibl></listBibl><listBibl>Vgl. <bibl>auch Th. v. Liebenau: ,Die Schlacht bei Sempach', S. 303. Bl. 1-34</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">J. Leu</persName><note type="rolle">Schreiber (scr); Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

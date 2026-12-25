@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0961-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Aktenstücke zur Geschichte der Familie Stapfer, ca. 1363-1619.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0961-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 81</idno><altIdentifier type="catalog"><idno>L 81.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Aktenstücke zur Geschichte der Familie Stapfer, ca. 1363-1619.</title><origDate notBefore="1600" notAfter="1799">(16.. /17..)</origDate></head>
+<msContents><summary>Kopienband: Aktenstücke zur Geschichte der Familie Stapfer, ca. 1363-1619.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31/20. (16.. /17..). 243 später bez. Bll. Die Akten über den Prozess Jak. St's nur teilweise ident. mit den in Ms A 39 und E 103 erhaltenen.</extent></supportDesc></objectDesc><handDesc><p>Verschiedene Hände; einzelnes anscheinend von der Hand BM. Joh. Hch Wasers.</p></handDesc><decoDesc><p>Vorangestellt (<locus from="1" to="58">Bl. 1-58</locus>): zahlreiche farbig ausgeführte Wappen von Gliedern der Familie St' und ihr verschwägerter Familien, sowie ein Stammbaum von Hch St' und Magdal. Röist (1600). -</p></decoDesc><additions><p>Titelbl. von der Hand von J. Leu. Auf der Rückseite Exlibris Nr. 1 J. Leu.</p></additions><bindingDesc><p>Orig.-einband: Leder mit Goldpressung und Goldschnitt.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 961.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/194ba6525b104a88b3b7ca3b4b524505">Ms L 81: Nachrichten von dem ehemahls berümbten Patricien Geschlecht der Stapferen in Zürich. Abschriften</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">J. Leu</persName><note type="rolle">Zusammenstellender (com)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Wasers</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

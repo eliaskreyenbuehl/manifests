@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0122-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Waser: Grauwpündtnerische Histori von unseren Zyten, 1600-22 (anscheinend ident. mit Haller V Nr. 750).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0122-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 143</idno><altIdentifier type="weitere"><idno>Ms A 144</idno></altIdentifier><altIdentifier type="former"><idno>516 &amp; 517</idno></altIdentifier><altIdentifier type="catalog"><idno>A 143 &amp; 144 (516 &amp; 517).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Waser: Grauwpündtnerische Histori von unseren Zyten, 1600-22 (anscheinend ident. mit Haller V Nr. 750).</title><origDate when="1628">1628</origDate></head>
+<msContents><summary><author>Joh. Hch Waser</author>: <title>Grauwpündtnerische Histori von unseren Zyten</title>,  1600-22 (anscheinend ident. mit Haller V Nr. 750).</summary><msItem><note type="ueberlieferung"><quote>Orig., grossenteils autogr. Register vorn in Bd I. Titelblätter gestochen, mit leeren Medaillons und Cartouchen für den handschriftlich ausgesetzten Titel, Bd I: bis 1621 reichend.</quote></note></msItem><msItem><note><quote>Bd II: 1621/22. Verz. der eingehefteten Drucke vorn in den Bänden.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 19,5/16. 1628.</quote> 2 <quote>Bde; I: 590 urspr. bez. SS. (Rest des Bandes leer; vorn 13 unbez. Bll. Vorrede und Reg.), II: 421 urspr. bez. SS. (Rest des Bandes leer).</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Orig.-einbände: gepr. Leder mit Monogramm und Wappen</quote> HHW.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 122.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/2753abe1e302480b92731a967ff91240">Ms A 143 &amp; 144: Joh. Hch Waser: Grawpündtnerische Histori von unseren Zyten, 1600-22</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Waser</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

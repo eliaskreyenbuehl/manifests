@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1253-5-v05">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>I: Gedichte von verschiedenen Händen, z. T. mit Notizen L's.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1253-5-v05" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms R 571</idno><altIdentifier type="catalog"><idno>R 571 :</idno></altIdentifier></msIdentifier>
+<head><title>I: Gedichte von verschiedenen Händen, z. T. mit Notizen L's.</title></head>
+<msContents><summary>I: Gedichte von verschiedenen Händen, z. T. mit Notizen L's.</summary><msItem><note>Vor Nr. 10 die Ueberschrift <quote>Waldlieder,</quote> von L's Hand.</note></msItem><msItem><note>105 Nummern.</note></msItem><msItem>II: Notizen und Verse (autogr.).<note>Einzelnes datiert (1857,1859, 1871, 1872).</note><note>Nr. 10: Fabeln; anschliessend Dramatisches, dat. 11. bzw. 12. Jan. 1842.</note><note>Nr. 23: Briefentwurf. -</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>29 Bll. bzw. Nummern. 1 Band.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1254.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1253-5 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/ad9a843725164e9f90fe27d82a11413f">Ms R 562 - 564 &amp; a - c, 565 - 572 &amp; a: Schriften aus dem Nachlass von Heinrich Leuthold (1827-1879)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

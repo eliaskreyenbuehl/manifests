@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0891-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Wilpert Zoller: Allerhand die Grafsch. Kyburg concernierende Sa- chen; auß dem Sacristey-Register zum Fr[au]- Münster. Extrahiert ... 1729.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0891-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 404</idno><altIdentifier type="catalog"><idno>J404.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Wilpert Zoller: Allerhand die Grafsch. Kyburg concernierende Sa- chen; auß dem Sacristey-Register zum Fr[au]- Münster. Extrahiert ... 1729.</title><origDate when="1729">1729</origDate></head>
+<msContents><summary><author>Hans Wilpert Zoller</author>: <title>Allerhand die Grafsch. Kyburg concernierende Sa- chen</title>; auß dem Sacristey-Register zum Fr[au]- Münster. Extrahiert ... 1729.</summary><msItem><note type="ueberlieferung"><quote>Auszug aus dem 9. Bd des , Grösßeren Cantzleyregisters der Statt Zürich' von J. Hch Rahn, 1716 (heute im Staatsarchiv. S. auch P. Schweizer: ,Gesch. des Zürcher Staatsarchives' im Neujahrsbl. des Waisenhauses 1894 S. 28), von Z's Hand.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 18/11. 1729.</quote> <quote>3 unbez. Bll. Inh.-verz. + 393 urspr. bez. SS. Im ganzen alphab. nach Ortsnamen geordnete Notizen (meist bloße Zitate, resp. Verweise).</quote></extent></supportDesc></objectDesc><additions><p><quote>Vorn Inh.-verz. und Exlibris Zoller.</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Halbperg.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 891.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e197661220eb4899923c750b520db62d">Ms J 404: Allerhand die Grafsch. Kyburg concernierende Sachen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zoller</persName><note type="rolle">Zusammenstellender (com); Schreiber (scr)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089498772">Rahn, Johannes</persName><persName type="druck" cert="high">J. Hch Rahn</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

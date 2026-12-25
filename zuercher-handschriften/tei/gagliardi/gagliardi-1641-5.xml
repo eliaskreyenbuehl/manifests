@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1641-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Antistes Anton Klingler: Synodalreden und Abhandlungen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1641-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. XV 65</idno><altIdentifier type="weitere"><idno>Ms Car. XV 65a</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. XV 65 &amp; a.</idno></altIdentifier></msIdentifier>
+<head><title>Antistes Anton Klingler: Synodalreden und Abhandlungen.</title><origDate notBefore="1700" notAfter="1799">(17 ..)</origDate></head>
+<msContents><summary>Antistes Anton Klingler: Synodalreden und Abhandlungen.</summary><msItem><note>65: S. 1-704; 65a: <locus from="705" to="1340">S. 705-1340</locus>.</note></msItem><msItem><note>Chronologisch geordnet.</note></msItem><msItem><note>Ein einziger Schreiber.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/18. (17 ..).</extent></supportDesc></objectDesc><bindingDesc><p>2 Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1641.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/8106e11a8cb1448da66b3f20620bf946">Ms Car XV: Ms Car XV</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

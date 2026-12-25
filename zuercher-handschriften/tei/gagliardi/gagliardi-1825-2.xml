@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1825-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Mathematisch-physikalische Abhandlungen und Vorträge von Joh. Feer.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1825-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VIII 657</idno><altIdentifier type="catalog"><idno>Z VIII 657.</idno></altIdentifier></msIdentifier>
+<head><title>Mathematisch-physikalische Abhandlungen und Vorträge von Joh. Feer.</title><origDate notBefore="1700" notAfter="1899">(17..-18..)</origDate></head>
+<msContents><summary>Mathematisch-physikalische Abhandlungen und Vorträge von <author>Joh. Feer</author>.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23,5/18. (17..-18..). 324 Bll. Darunter : Vortrag über Vorstudien zu einer Triangelkarte des Kantons Zürich (<locus from="64">Bl. 64ff.</locus>); zwei Vorlesungen über Distanzmessen, gehalten in der Mathematisch-militärischen Gesellschaft (<locus from="72">Bl. 72 ff.</locus>); <quote>Beschreibung des Bergfalles, welcher den 2ten September 1806 das Thal zwischen dem Zuger und Lauerzer See verschüttete</quote> (Bl. 119 ff. ; vgl. den Auszug aus einem Schreiben des Herrn . . . Joh. Feer, in: Monatl. Correspondenz zur Beförderung der Erd- und Himmelskunde, 15,1807,160ff.) ; Bericht über die in England, Schottland und Irland im Hinblick auf eine französische Invasion errichteten Barracken (<locus from="157">Bl. 157 ff.</locus>) ; Berechnung des Gleichgewichts der Lastwagenwaage, 1812 (Bl. 163 ff. ) ; Beschreibung der Vorschläge zur Ausrüstung von Flussschiffen mit Pumpen oder Schaufelrudern für die Fortbewegung (<locus from="175">Bl. 175 ff.</locus>) ; über die Trockenmasse in Sachsen-Meiningen (datiert: Meiningen, 23. Dez. 1801; Bl. 217 ff.); über die Anlegung von Landstrassen (<locus from="189">Bl. 189ff.</locus>); über Renggers Anregung zur Vereinheitlichung der Masse in der Schweiz (<locus from="228">Bl. 228ff.</locus>); Vergleichung der Masse und Gewichte des Kantons Zürich mit den genauesten in der Nachbarschaft (<locus from="258">Bl. 258ff.</locus>); Bericht über die Beschäftigungen der 3 Forstzöglinge, 1821 (<locus from="272">Bl. 272 ff.</locus>); Vorlesungen über die Baukunst, von Prof. N. Hölzer in Dresden, nachgeschrieben von Joh. Feer, 1784 (<locus from="304">Bl. 304 ff.</locus>).</extent></supportDesc></objectDesc><bindingDesc><p>Halbpergamentband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1825.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/883ad07673944402b48cfe4e48b4668b">Ms Z VIII 657: Mathematisch-physikalische Abhandlungen und Vorträge von Johannes Fehr (1763-1823)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

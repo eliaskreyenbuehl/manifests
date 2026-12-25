@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0739-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefbände: Korrespondenz zwischen Landschreiber Kaspar Gwerb in Zürich und Landvogt Hch Füssli in Regensberg, 1711-1717.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0739-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 274</idno><altIdentifier type="weitere"><idno>Ms H 275</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 276</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 277</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 278</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 279</idno></altIdentifier><altIdentifier type="catalog"><idno>H 274-279.</idno></altIdentifier></msIdentifier>
+<head><title>Briefbände: Korrespondenz zwischen Landschreiber Kaspar Gwerb in Zürich und Landvogt Hch Füssli in Regensberg, 1711-1717.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Briefbände: Korrespondenz zwischen Landschreiber Kaspar Gwerb in Zürich und Landvogt Hch Füssli in Regensberg, 1711-1717.</summary><msItem><note>Chronol. geordnet.</note></msItem><msItem><note>Bd I (H 274): 1711.</note></msItem><msItem><note>Bd II (H 275): 1712.</note></msItem><msItem><note>Bd III (H 276): 1713.</note></msItem><msItem><note>Bd IV (H277): 1714.</note></msItem><msItem><note>Bd V (H278): 1715.</note></msItem><msItem><note>Bd VI (H279): 1716/17.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 22/17. (17..). 6 Bde; I: 298 z. T. urspr. bez. SS.; II: 555 z. T. urspr. bez. SS.; III: 298 z. T. urspr. bez. SS.; IV: 330 z. T. urspr. bez. SS.; V: 255 urspr. bez. SS. + 14 unbez. Bll. Reg.; VI: 232 urspr. bez. SS. + 13 unbez. Bll. Reg. Originale.</extent></supportDesc></objectDesc><additions><p>Mit Registern der besprochenen Personen.</p></additions><bindingDesc><p>Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 739.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/cd0a40c263d640ed89fed9668f56a87b">Ms H 274 - 279: Korrespondenz zwischen Kaspar Gwerb (1650-1719) und Heinrich Füssli (1677-1722)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136012124">Füßli, Heinrich</persName><persName type="druck" cert="high">Hch Füssli</persName><note type="rolle">Verfasser (aut); Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

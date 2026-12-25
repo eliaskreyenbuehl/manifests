@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-115">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Conradus de Mure: Libellus de Sacramentis.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-115" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 84</idno><altIdentifier type="catalog"><idno>115</idno></altIdentifier></msIdentifier>
+<head><title>Conradus de Mure: Libellus de Sacramentis.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary><author>Conradus de Mure</author>: <title>Libellus de Sacramentis.</title></summary><msItem n="1">(<locus from="1v" to="4r">Bl. 1ᵛ–4ʳ</locus>) [de sacramentis in genere]: <quote>Sacramenta nove legis distant veterisque</quote> (118 Verse). <note>Voraus: (<locus from="1r">1ʳ</locus>) Prologus: <quote>De sacramentis dicturo conditor horum; Apostrapha ad fratrem Hugonem suppriorem: Hugo prior quondam nunc subprior esto laborum. —</quote></note></msItem><msItem n="2">(<locus from="4r" to="85v">4ʳ–85ᵛ</locus>) [de sacramentis in specie]: <quote>Sacramentorum baptismus dicitur esse:</quote> Taufe: 390 Verse; Firmung 69 V.; Eucharistie: 1200 V.; Busse: 648 V.; Oelung: 45 V.; Priesterweihe: 309 V.; Ehe: 992 V. <note>Folgt: (<locus from="85v" to="87r">85ᵛ–87ʳ</locus>) fünf kurze Abschnitte: <quote>Hic auctor.</quote></note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="88">88 Bl.</measure><dimensions unit="cm"><note>18,0x12,4 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p>Auf den ersten Blättern Randbemerkungen (14. Jh. <bibl>vgl. Ms C 81</bibl>).</p></additions><bindingDesc><p>Brauner Pappband mit Lederrücken und -ecken. Auf dem Rücken: Lateinisches Manuscript in Versen auf Pergament sehr alt.</p></bindingDesc></physDesc>
+<history><provenance>Früher Eigentum der Familie Steiger von Bern: (Vorderdeckel innen) Exlibris mit Wappen Steiger und Initialen C: ST: .</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 115, S. 47.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 359"><p>Nr. 115 (C 84). E. Rieger, Conrad von Mure als Urkundenschreiber, in: Mitteilungen des österreichischen Instituts für Geschichtsforschung 14, Erg.-Bd. (1939, S. 361-383.) — Nach Bruckner, Scriptoria IV S. 88 ist diese Hs „paläographisch eng verwandt mit der ersten Hand des Ordinarium Officii (Nr. 37), daher wohl als Autograph des Magisters (Konrad von Mure) zu betrachten“. Ebenda: Taf. XXXV reproduziert f. 4ʳ.</p></note></adminInfo><listBibl><bibl>Fr. J. Bendel, Konrad von Mure: Mitteilungen des Instituts für österr. Geschichtsforschung 30 (1909) S. 51-101.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="repertorium" source="#Geschichtsquellen"><ref target="https://geschichtsquellen.de/hs/74600">Geschichtsquellen: Zürich, Zentralbibliothek, Ms. C 84</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/ca009de9d76a44c485891be2943b8d2f">ZBcollections: Conradus de Mure: Libellus de Sacramentis</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCca009de9d76a44c485891be2943b8d2f">swisscollections: Conradus de Mure: Libellus de Sacramentis</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

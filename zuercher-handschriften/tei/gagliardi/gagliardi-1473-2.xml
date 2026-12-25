@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1473-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefe an Salomon Gessner und an seine An</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1473-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms V 521</idno><altIdentifier type="weitere"><idno>Ms V 521a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 522</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 522a</idno></altIdentifier><altIdentifier type="catalog"><idno>V 521, 521 a, 522, 522 a.</idno></altIdentifier></msIdentifier>
+<head><title>Briefe an Salomon Gessner und an seine An</title></head>
+<msContents><summary>Briefe an Salomon Gessner und an seine An-</summary><msItem><note>gehörigen.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>4 Mappen.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1473.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/7c6110609df140bf8ca77836a667a495">Ms V 519 - 522a: Briefe von und an Salomon Gessner (1730-1788) und seine Angehörigen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118538969">Geßner, Salomon</persName><persName type="druck" cert="high">Salomon Gessner</persName><note type="rolle">Verfasser (aut); Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

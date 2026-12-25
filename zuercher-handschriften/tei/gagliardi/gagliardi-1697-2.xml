@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1697-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass von Hans Spörry.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1697-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z II 12</idno><altIdentifier type="weitere"><idno>Ms Z II 13</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 14</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 15</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 16</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 17</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 18</idno></altIdentifier><altIdentifier type="catalog"><idno>Z II 12-18.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass von Hans Spörry.</title></head>
+<msContents><summary>Nachlass von Hans Spörry.</summary><msItem><note>3 Mappen (<locus from="12" to="14">12-14</locus>), 3 Bände (<locus from="15" to="17">15-17</locus>), 1 Etui (<locus from="18">18</locus>).</note></msItem><msItem><note>Belege zu Spörrys Buch Mein Lebenslauf" (<locus from="12">12</locus>), Handschrift zum 3. Bande des Werkes (<locus from="13">13</locus>), Erinnerungen aus Japan (<locus from="14" to="15">14-15</locus>), Stammbuchblätter einer Angehörigen der Spörryschen Familie aus dem Anfang des 19. Jahrhunderts (<locus from="18">18</locus>) u.a.m.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1697.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/24c1805151ba424fbf43b87e99771ca7">Ms Z II 12 - 18: Spörry, Hans (1858-1925) : Nachlass</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

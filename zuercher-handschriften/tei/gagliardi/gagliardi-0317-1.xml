@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0317-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Biographie, Aktenstücke, Reden, Predigten, Denkschriften etc. von oder betr. Antistes J. J. Breitinger (1575-1645).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0317-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 275</idno><altIdentifier type="catalog"><idno>B 275.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Biographie, Aktenstücke, Reden, Predigten, Denkschriften etc. von oder betr. Antistes J. J. Breitinger (1575-1645).</title><origDate when="1675">1675</origDate></head>
+<msContents><summary>Kopienband: Biographie, Aktenstücke, Reden, Predigten, Denkschriften etc. von oder betr. Antistes J. J. Breitinger (1575-1645).</summary><msItem><note type="ueberlieferung">Das Material entspricht im ganzen Ms A 3 S. 73 ff. und den dort zitierten Bänden, doch in anderer Anordnung.</note></msItem><msItem><note type="ueberlieferung">Eine vollständigere Kop. dieser Fassung in Ms B 276. Vorangestellt : Porträtkupferstich B's von C. Meyer.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/20. 1675. 293 urspr. bez. Bll. (Rest des Bandes leer.) Kopien von der Hand von <quote>Hanß Jacob Breitinger,</quote> 1675 (s. die autogr. Notiz auf dem letzten Vorsatzbl.).</extent></supportDesc></objectDesc><decoDesc><p>Auf dem ersten Vorsatzblatt überdies Bleistiftskizze eines Porträts von B'.</p></decoDesc><bindingDesc><p>Orig.-einband: Leder mit Goldpressung und Metallschliessen (eine fehlend).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 317.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/19ec1376382944f3a5400e62abb174b3">Ms B 275: Kopienband: Biographie, Aktenstücke, Reden, Predigten, Denkschriften etc. von oder betr. Antistes J. J. Breitinger (1575-1645).</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118659952">Breitinger, Johann Jakob</persName><persName type="druck" cert="high">J. J. Breitinger</persName><note type="rolle">Verfasser (aut); Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

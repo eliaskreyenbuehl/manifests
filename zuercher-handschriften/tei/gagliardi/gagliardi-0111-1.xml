@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0111-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Waser: De vita sua, bis ca. 1662 reichend (Haller II Nr. 1579).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0111-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 132</idno><altIdentifier type="weitere"><idno>Ms A 133</idno></altIdentifier><altIdentifier type="former"><idno>B 224 &amp; 225</idno></altIdentifier><altIdentifier type="catalog"><idno>A 132 &amp; 133 (B 224 &amp; 225).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Waser: De vita sua, bis ca. 1662 reichend (Haller II Nr. 1579).</title><origDate notBefore="1660" notAfter="1669">(166.)</origDate></head>
+<msContents><summary><author>Joh. Hch Waser</author>: De <title>vita sua</title>, bis ca. 1662 reichend (Haller II Nr. 1579).</summary><msItem><note>Deutsch.</note></msItem><msItem><note>Bd. I : Biographisches. -</note></msItem><msItem><note>Im Anhang (<locus from="337">S. 337ff.</locus>): Wappenbrief der Familie Keller von 1487; Attest an Peter Füssli für den Besuch des hl. Grabes von 1523; Gebet, gesprochen beim Guss der grossen Glocke zu Bern, 14. Sept. 1611.</note></msItem><msItem><note>Bd II : Geschäfte, Konferenzen, Verhandlungen, Gesandtschaften etc. in der Eidgenossenschaft und im Ausland, 1633-52.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20,5/16. (166.). 2 Bde: I: 349 urspr. bez. SS. (davor 6 unbez. Bll. Inh.- verz.), II: 438 urspr. bez. SS. Autogr. Lebensbeschreibung.</extent></supportDesc></objectDesc><handDesc><p>Alle von W's Hand. -</p></handDesc><decoDesc><p>S. 7 ff., 33ff., 267, 289 ff. und 307 auf Perg. geschriebene Stammbäume eingeheftet.</p></decoDesc><additions><p>Inh.- verzeichnisse je vorn in den einzelnen Bänden.</p></additions><bindingDesc><p>Orig.-einbände: Perg. mit Goldpressung und Wappen W’.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 111.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/7b946cd6e3fe44aea395a80683c0c869">Ms A 132 &amp; 133: Joh. Hch Waser: De vita sua, bis ca. 1662 reichend</ref></bibl></listBibl><listBibl><bibl>Titelblätter: Perg. Die Angaben bei Haller II Nr. 1579 z. T. irrig.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Waser</persName><note type="rolle">Verfasser (aut); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-358">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Alanus: De planctu naturae mit Glossen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-358" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. D 69</idno><altIdentifier type="catalog"><idno>358</idno></altIdentifier></msIdentifier>
+<head><title>Alanus: De planctu naturae mit Glossen.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary><author>Alanus</author>: <title>De planctu naturae</title> mit Glossen.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>In lacrimas risus, in luctus gaudia verto</incipit> ~ (<locus from="96r">96ʳ</locus>) <explicit>prior mistice apparicionis dere- linquit aspectus</explicit> (<bibl>M. 210, 451-481</bibl>).</msItem><note>Mit Marginal- und Interlinearglossen, hauptsächlich in der ersten Hälfte der Handschrift.</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="100">100 Bl. + 5.</measure><dimensions unit="cm"><note>22,5x15,5 cm.</note></dimensions></extent><collation><p>Unbeschrieben: Iʳ–Vᵛ und 96ᵛ–100ᵛ.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Ausser der Initiale in Gold (1ʳ) kein Schmuck.</p></decoDesc><additions><p>Gelber Schnitt, mit (unten) der Aufschrift: <quote>Alanus WK</quote> <bibl>(vgl. Ms C 20 und Car. C. 65)</bibl>. Auf dem vorderen Deckel (innen) alte Signatur: <quote>D 69.</quote></p></additions><bindingDesc><p>Holzdeckel mit rosafarbenem Leder überzogen. Spur einer Schliesse. Auf den beiden Deckeln (innen): Missalfragmente (12. Jahrh.).</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 358, S. 153.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/d557241a0e924d69a9cf74a7a6d7736d">ZBcollections: Alanus: De planctu naturae mit Glossen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCd557241a0e924d69a9cf74a7a6d7736d">swisscollections: Alanus: De planctu naturae mit Glossen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

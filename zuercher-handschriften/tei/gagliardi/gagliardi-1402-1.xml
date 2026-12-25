@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1402-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappen: Genf.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1402-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 412</idno><altIdentifier type="weitere"><idno>Ms T 412a</idno></altIdentifier><altIdentifier type="catalog"><idno>T 412 &amp;a.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappen: Genf.</title></head>
+<msContents><summary>Sammelmappen: Genf.</summary></msContents><physDesc><objectDesc><supportDesc><extent>2 Mappen;</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1402.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/2905da0ac0764215a5c0f07722a848be">Ms T 412: Genf, Sammelmappe</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/5524503eab08424897dbd710049efa7b">Ms T 61 - 627: Signaturengruppe Ms T: Vermischte Handschriften der Stadtbibliothek Zürich</ref></bibl></listBibl></additional>
+<msPart n="Ms T 412"><msIdentifier><idno>Ms T 412</idno></msIdentifier><head>T 412: Nr. 1-8;</head></msPart><msPart n="Ms T 412a"><msIdentifier><idno>Ms T 412a</idno></msIdentifier><head>T 412a: Nr.9-13. Wichtigste Stücke:</head><msContents><msItem n="2"><title>Der König in Franckrych sezt Aº 1679 einen Residenten gen Genff, welcher unglegenheit verursacht</title>. - 44 SS.</msItem><msItem n="6"><title>Journal dessen, so sich bey der</title> <quote>... 1736 von ... Zürich und Bern nach Genf abgeordneter Gesandschaft</quote> ... <quote>zugetragen.</quote> - 199 SS.</msItem><msItem n="8"><title>Reglements</title> ( !) <quote>des troupes de Genève l'an 1743. -</quote> 46 SS.</msItem></msContents></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0187-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Hch Bullinger]: Von dem Cappeler Krieg, wie sich der selbig zůgetragen, auch gehandlet durch etliche Ort von wägen der Abschlachung der Proviant, 1531.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0187-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 51</idno><altIdentifier type="former"><idno>B. 295</idno></altIdentifier><altIdentifier type="former"><idno>A 81</idno></altIdentifier><altIdentifier type="former"><idno>57</idno></altIdentifier><altIdentifier type="catalog"><idno>B 51 (B. 295; A 81; 57).</idno></altIdentifier></msIdentifier>
+<head><title>[Hch Bullinger]: Von dem Cappeler Krieg, wie sich der selbig zůgetragen, auch gehandlet durch etliche Ort von wägen der Abschlachung der Proviant, 1531.</title><origDate when="1607">1607</origDate></head>
+<msContents><summary>[<author>Hch Bullinger</author>]: <quote>Von</quote> <title>dem Cappeler Krieg, wie sich der selbig zůgetragen</title>, <quote>auch gehandlet durch etliche Ort von wägen der Abschlachung der Proviant,</quote> 1531.</summary><msItem><note type="ueberlieferung">Teilkopie aus Bullingers Reformationsgeschichte (<bibl>vgl. Haller V Nr. 453 und 456</bibl>).</note></msItem><msItem><note type="ueberlieferung">232 urspr. bez. SS. Die von Joh. Grebel 1607 geschriebene Kop. (s. die Notiz am Ende) entspricht Bd III S. 55-205 der Ausgabe von J. J. Hottinger und H. H. Vögeli (Kap. 406-464).</note></msItem><msItem><note type="ueberlieferung">Joh. Grebel ist oft irrtümlich als Verfasser bezeichnet worden, so bei C. Keller-Escher: ,Die Familie Grebel' S. 23. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 29/19. 1607.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: beschriebenes Perg.-fragm.</p></bindingDesc></physDesc><history><provenance>Der Stadtbibl. geschenkt von Wilh. Frey, 1669 (s. das Titelbl.).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 187.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/bdae4327b7044b8ebc2a7f80df093d31">Ms B 51: Von dem Cappeler Krieg, wie sich der selbig zuogetragen, auch gehandlet durch etliche Ort von wägen der Abschlachung der Proviant, 1531.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089450257">Grebel, Hans Jörg</persName><persName type="druck" cert="high">Joh. Grebel</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

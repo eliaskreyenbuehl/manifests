@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0062-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopien- und Sammelband, enthaltend zürche- rische und schweizerische Wiedertäuferakten, ca. 1525-1645.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0062-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 72</idno><altIdentifier type="former"><idno>92</idno></altIdentifier><altIdentifier type="catalog"><idno>A 72 (92)</idno></altIdentifier></msIdentifier>
+<head><title>Kopien- und Sammelband, enthaltend zürche- rische und schweizerische Wiedertäuferakten, ca. 1525-1645.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Kopien- und Sammelband, enthaltend zürche- rische und schweizerische Wiedertäuferakten, ca. 1525-1645.</summary><msItem><note>Zahlreiche Verhöre.</note></msItem><msItem><note>Einzelne Stücke stammen von Dekan Jost Wagner zu Bäretswil.</note></msItem><msItem><note>Drucke : Bl. 263ff., 433ff., 589ff.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33,5/20. (16..). 1687 später bez. Bll. Notizen, Exzerpte, Kopien, offizielle Konzepte und Originale, sowie einzelne Briefe, in chronolog.</extent></supportDesc></objectDesc><handDesc><p>Folge; soweit nicht Originale, grösstenteils von derselben Hand (genaues Verz. im Waserschen Katalog Bd I Nr. 92).</p></handDesc><additions><p>Bl. 1681-1687 nachträglich angehängt: Denkschrift gegen die Bestrafung der Wiedertäufer, von anderer Hand. &lt;17 . .&gt;.</p></additions><bindingDesc><p>Orig.-einband: Perg.- fragm., mit gotischen Minuskeln beschrieben.</p></bindingDesc></physDesc><history><origin>Der Sammler nicht bekannt.</origin><provenance>Der Band nach Notiz auf einem der Vorsatzblätter 1708 von Joh. Wagner der Stadtbibl. geschenkt.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 62.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-165130">e-manuscripta: Ms A 72</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/4337639/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/295d99f7c92e4376bf8881a4722c5d39">Ms A 72: Zürcherische und schweizerische Wiedertäuferakten, Kopien- und Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

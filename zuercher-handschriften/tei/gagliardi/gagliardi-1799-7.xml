@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1799-7">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Medizinische Aufzeichnungen von Joh. Jak. Wolff in Göttingen, 1751.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1799-7" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VII 82</idno><altIdentifier type="catalog"><idno>Z VII 82.</idno></altIdentifier></msIdentifier>
+<head><title>Medizinische Aufzeichnungen von Joh. Jak. Wolff in Göttingen, 1751.</title><origDate when="1751">1751</origDate></head>
+<msContents><summary>Medizinische Aufzeichnungen von Joh. Jak. Wolff in Göttingen, 1751.</summary><msItem><note>196 + 86 beschr. SS. In 2 Teilen.</note></msItem><msItem><note>Der erste enthält u.</note></msItem><msItem><note>a. <quote>De Physiologia &amp; Anthropologia et primum de Anima</quote> (<locus from="3">S. 3ff.</locus>) und <quote>Pathologia specialis</quote> (<locus from="36">S. 36 ff.</locus>), der zweite <quote>Ad Heisteri Compendium institutionum ß. fundamenta medicinae.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21,5/17. 1751.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1799.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/620c4385487b4775a5f40fa0d2607e1c">Ms Z VII 82: Medizinische Exzerpte von Johann Jacob Wolff in Göttingen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1136687610">Wolff, Johann Jacob</persName><persName type="druck" cert="high">Joh. Jak. Wolff</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

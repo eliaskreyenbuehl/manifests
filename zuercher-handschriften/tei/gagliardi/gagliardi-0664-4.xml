@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0664-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Schneeberger: Reden grosser Herren, vornehmer Ministren, berühmter Mäneren, und Privat Persohnen ... so wohl in als aussert der Schweitz, special aber in Zürich ... gehalten .../ gesammlet von J' H' Sch'.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0664-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 446</idno><altIdentifier type="weitere"><idno>Ms G 447</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 448</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 449</idno></altIdentifier><altIdentifier type="catalog"><idno>G 446-449.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Schneeberger: Reden grosser Herren, vornehmer Ministren, berühmter Mäneren, und Privat Persohnen ... so wohl in als aussert der Schweitz, special aber in Zürich ... gehalten .../ gesammlet von J' H' Sch'.</title><origDate notBefore="1736" notAfter="1774">1736-74</origDate></head>
+<msContents><summary><author>Joh. Hch Schneeberger</author>: <title>Reden grosser Herren, vornehmer Ministren, berühmter Mäneren, und Privat Persohnen</title> <quote>... so wohl in als aussert der Schweitz, special aber in Zürich ... gehalten</quote> .../ <quote>gesammlet von J' H' Sch'.</quote></summary><msItem><note>Reden des 16.-18. Jh., innerhalb der Bände I-III chronol. geordnet.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 1736-74. 4 Halblederbände.</extent></supportDesc></objectDesc><handDesc><p>Von der Hand Sch's; vgl. Ms G 475.</p></handDesc><additions><p>Je vorn in Band I-III Inh.-verz. In Band I vorn Exlibris Schneeberger (Kupferst.).</p></additions></physDesc><history><origin>702 + 767 + 642 + 169 urspr. bez. SS. Erstes Hundert (= Band I) gesammelt 1736, zweites 1737, drittes 1752; vierter Band ca. 1774.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 664.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/9e21e7326c8948c288d3d2f8342ef642">Ms G 446-449: Allerhand Reden</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

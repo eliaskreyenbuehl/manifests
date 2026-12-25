@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1681-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefe von Dr. Joh. Hoze an BM Landolt über den Handel der Harten und der Linden in Schwyz, Feb. Mai 1765.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1681-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z I 349</idno><altIdentifier type="catalog"><idno>Z I 349.</idno></altIdentifier></msIdentifier>
+<head><title>Briefe von Dr. Joh. Hoze an BM Landolt über den Handel der Harten und der Linden in Schwyz, Feb. Mai 1765.</title><origDate when="1765">Feb. Mai 1765</origDate></head>
+<msContents><summary><quote>Briefe von Dr. Joh. Hoze an BM Landolt über den Handel der Harten und der Linden in Schwyz,</quote> Feb. Mai 1765.</summary><msItem><note>13 St. (Beilagen inbegr.)</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1681.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a039db59a3604c3ab8eed150e07ee76d">Ms Z I 349: Briefe von Johannes Hotze (1734-1801) an Hans Kaspar Landolt (1702-1781) betreffend den Harten- und Lindenhandel im Kanton Schwyz</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/138682577">Landolt, Hans Kaspar</persName><persName type="druck" cert="medium">Landolt</persName><note type="rolle">Adressat (rcp)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117013714">Hotze, Johannes</persName><persName type="druck" cert="medium">Joh. Hoze</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0771-2-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband betr. die kirchlichen Verhältnisse von Glarus, ca. 1680-84.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0771-2-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 43</idno><altIdentifier type="catalog"><idno>J43. ·</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband betr. die kirchlichen Verhältnisse von Glarus, ca. 1680-84.</title><origDate notBefore="1680" notAfter="1684">1680-84</origDate></head>
+<msContents><summary>Kopienband betr. die kirchlichen Verhältnisse von Glarus, ca. 1680-84.</summary><msItem><note>Mit vereinzelten älteren Stücken und einer Einleitung.</note></msItem><msItem><note>Ohne chronol.</note></msItem><msItem><note>Ordnung.</note></msItem><msItem><note>Teilweise von der Hand von Hans Rud. Steiner.</note></msItem><msItem><note>Auf Bl. 37-64 Abr. Wild: <quote>Ehren-Rettung des Lands Glarus ...</quote></note></msItem><msItem><note>(ident. mit Ms J 40 Nr. 2 und J70S. 533ff.).</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>Pp. Ca. 33/20. (168.). 64 später bez. Bll. (Rest des Bandes leer).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 772.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-0771-2 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a11e4af34cd94788a9b9809569820971">Ms J 43: Dokumente betreffend die kirchlichen Verhältnisse von Glarus. Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

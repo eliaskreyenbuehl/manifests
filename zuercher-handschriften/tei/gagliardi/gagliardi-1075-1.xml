@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1075-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Leu: Basilieensia.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1075-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 519</idno><altIdentifier type="catalog"><idno>L 519.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Leu: Basilieensia.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Joh. Leu</author>: <title>Basilieensia</title>.</summary><msItem n="1"><author>Christian Wurstisen</author> <quote>(Urstisius):</quote> <title>Beschreibung des Münsters und Münster Platzes zu Basel</title> ... (Haller I Nr. 846). <locus from="1" to="112">Bl. 1-112</locus></msItem><msItem n="2">Andr. <author>Ryff</author> : <title>Rappen-Kriegs Anfang, Mittel und End</title> ..., 1594 (Haller V Nr. 666). <locus from="115" to="213">Bl. 115-213</locus></msItem><msItem n="3"><title>Basel-bieter Chronick</title>. <quote>Von dem Stättlin Liechtstahl, Herrschafft Fülisstorff und i der uralten Augusta Rauracorum.</quote> - Fragm. Schluss verloren. Bl. 216-231 <quote>vere</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 24/19. (17..). 231 später bez. Bll. Auf dem Titelbl.</extent></supportDesc></objectDesc><additions><p>Exlibris Nr. 1 J. Leu. Nr. 1 und 2 von seiner Hand.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1075.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/63175cb126884ff7800ce7bc38e08f6b">Ms L 519: Basilieensia</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/124621457">Wurstisen, Christian</persName><persName type="druck" cert="high">Christian Wurstisen</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139662804">Ryff, Andreas</persName><persName type="druck" cert="medium">Ryff</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

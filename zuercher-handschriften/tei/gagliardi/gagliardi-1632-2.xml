@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1632-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Jak. Fries: Katalog der Stiftsbibliothek,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1632-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. XII 6</idno><altIdentifier type="weitere"><idno>Ms Car. XII 7</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. XII 6 - 7 .</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Jak. Fries: Katalog der Stiftsbibliothek,</title><origDate when="1588">1588</origDate></head>
+<msContents><summary>Joh. Jak. Fries: Katalog der Stiftsbibliothek,</summary><msItem><note>begonnen 1588.</note></msItem><msItem><note>Holzdeckel mit Metallbeschlägen.</note></msItem><msItem><note>In 14 Gruppen; innerhalb der Gruppen nach Formaten.</note></msItem><msItem><note>7 : Uebrige Wissenschaften. -</note></msItem><msItem><note>In 30 Gruppen; innerhalb der Gruppen nach Formaten.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21. 1588. 6 + 411 Bll. 6: Theologie. -</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1632.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/aef980fa8cd9464d8a5d511d79a88fe6">Ms Car XII 6: Johann Jakob Fries: Katalog der Stiftsbibliothek, Theologie</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ae985177009b48b28a2a461931fa1e15">Ms Car XII 7: Johann Jakob Fries: Katalog der Stiftsbibliothek, übrige Wissenschaften</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

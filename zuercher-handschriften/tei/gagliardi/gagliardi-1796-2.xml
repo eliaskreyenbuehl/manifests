@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1796-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Catalogus dissertationum.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1796-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VII 44</idno><altIdentifier type="weitere"><idno>Ms Z VII 45</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 46</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 47</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 48</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 49</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 50</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 51</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 52</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 53</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 54</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 55</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 56</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 57</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 58</idno></altIdentifier><altIdentifier type="catalog"><idno>Z VII 44-58.</idno></altIdentifier></msIdentifier>
+<head><title>Catalogus dissertationum.</title></head>
+<msContents><summary>Catalogus dissertationum.</summary><msItem><note>Inhalt: 44: Historia medicinae; Historia literaria; Methodologia; Varia.</note></msItem><msItem><note>45: Anatomia generalis et specialis, pathologica, comparata.</note></msItem><msItem><note>46: Physiologia.</note></msItem><msItem><note>47: Diaetetica.</note></msItem><msItem><note>48: Pathologia generalis.</note></msItem><msItem><note>49: Therapia generalis.</note></msItem><msItem><note>50: Materia medica.</note></msItem><msItem><note>Chemia etc. 51 : Pathologia et Therapia specialis.</note></msItem><msItem><note>Febres.</note></msItem><msItem><note>Inflamationes.</note></msItem><msItem><note>Catarrhus.</note></msItem><msItem><note>Exanthemata.</note></msItem><msItem><note>52: Aphthae; Morbi chronici; Hydropes; Haemorrhagiae . . .</note></msItem><msItem><note>53: Obstructio alvi; Lithologia; Incontinentia urinae . . .</note></msItem><msItem><note>54: Onania; morbi glandularum; scorbutus..</note></msItem><msItem><note>55: Hydrophobia; Tetanus; Trismus . . .</note></msItem><msItem><note>56: Chirurgia.</note></msItem><msItem><note>57: Ars obstetrica.</note></msItem><msItem><note>58: Medicina legalis; Medicina politica; Biographiae medicorum; Ars veterinaria.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>Lose Blätter in 15 Mäppchen.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1796.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/58b30a344bf44c0d9bd2e5d88ce2987d">Ms Z I - XIV, LKR: Handschriftensammlung der Zentralbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

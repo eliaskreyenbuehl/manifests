@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0226-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband betreffend Joh. Hch Ott, † 1682.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0226-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 120</idno><altIdentifier type="former"><idno>143</idno></altIdentifier><altIdentifier type="catalog"><idno>B 120 (143).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband betreffend Joh. Hch Ott, † 1682.</title><origDate notBefore="1600" notAfter="1699">(16/17..)</origDate></head>
+<msContents><summary>Sammelband betreffend Joh. Hch Ott, † 1682.</summary><msItem><note>Nr. 2 und 3 Drucke.</note></msItem><msItem n="1">Joh. Bapt. Ott: <title>Vita et obitus Joh. Henrici Ottii</title>, <quote>eloquentiae et historiarum apud Tigurinos professoris, sincere adumbrata per J' B' O' fil.</quote> (Haller II Nr. 1204/05). -<note type="ueberlieferung">Autographes Orig. Nach dem Titelbl.</note><note>Als Beilage (<locus from="26">Bl. 26ff.</locus>): Gebet J. H. O's für die Zürcher Kirche (lat.). <locus from="1" to="29">Bl. 1-29</locus></note></msItem><msItem n="4"><title>Discursus de syncretismo</title>, <quote>habitus</quote> Bl. 44-51 <quote>11. Sept. 1679.</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/16,5. (16/17..). 51 später bez. Bll. Verschiedene Hände.</extent></supportDesc></objectDesc><decoDesc><p>Kupferstichporträt O's.</p></decoDesc><additions><p>Exlibris Ott (Dublette) herausgelöst.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 226.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/cf79b95cc36d4a4ca0799c61b1501463">Ms B 120: Sammelband betreffend Hans Hch Ott</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/101117728">Ott, Johann Baptist</persName><persName type="druck" cert="medium">Ott</persName><note type="rolle">Verfasser (aut)</note></person><person role="erwaehnt aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100249485">Ott, Hans Heinrich</persName><persName type="druck" cert="high">Joh. Hch Ott</persName><note type="rolle">Erwähnt; Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

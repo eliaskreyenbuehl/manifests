@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-123">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Junii Juvenalis Aquinatis Satyrae.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-123" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 92</idno><altIdentifier type="former"><idno>App. 24</idno></altIdentifier><altIdentifier type="catalog"><idno>123</idno></altIdentifier></msIdentifier>
+<head><title>Junii Juvenalis Aquinatis Satyrae.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary><author>Junii Juvenalis Aquinatis</author> <title>Satyrae</title>.</summary><msItem>(<locus from="1r" to="20r">Bl. 1ʳ–20ʳ</locus>) <title>Liber I</title> ~</msItem><msItem>(<locus from="59v" to="79r">59ᵛ–79ʳ</locus>) <title>Liber V</title> (<locus from="70v" to="75r">70ᵛ–72ʳ = Sat. XVI; 72ʳ–75ʳ = Sat. XV</locus>).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="77">77 Bl.</measure><dimensions unit="cm"><note>21,5x14,2 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 75ᵛ–77ᵛ.</p></collation></supportDesc></objectDesc><handDesc><p>Sorgfältige italienische Humanistenschrift.</p></handDesc><decoDesc><p>Titel in abwechselnd roten und blauen Buchstaben. Zierbuchstaben: 1ʳ, 20ʳ, 33ʳ, 46ʳ, 59ᵛ. (<locus from="1r">1ʳ</locus>) unten: Porträt.</p></decoDesc><bindingDesc><p>Perg.-band. Auf dem Rücken: Juvenalis Satyrae in carta Pergam. script.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 123, S. 49.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/ba98b450dd0648729ff34e2bb5837bf3">ZBcollections: Junii Juvenalis Aquinatis Satyrae.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCba98b450dd0648729ff34e2bb5837bf3">swisscollections: Junii Juvenalis Aquinatis Satyrae.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

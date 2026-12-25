@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1479-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelbände betr. die Grafschaft Baden.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1479-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 10</idno><altIdentifier type="weitere"><idno>Ms W 11</idno></altIdentifier><altIdentifier type="catalog"><idno>W 10-11.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelbände betr. die Grafschaft Baden.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelbände betr. die Grafschaft Baden.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 37/22. (17..).</extent></supportDesc></objectDesc><bindingDesc><p>Halbperg.-bände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1479.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/4313708cda4f435384a4f8ed7761d74a">Ms W 10 - 11: Dokumente betreffend die Graftschaft Baden. Sammelbände</ref></bibl></listBibl></additional>
+<msPart n="Ms W 10"><msIdentifier><idno>Ms W 10</idno></msIdentifier><head>W 10: 756 urspr. bez. SS.; W. 11: 770 urspr. bez. SS.</head><msContents><msItem>W 10: <quote>Tomus I. Graffschafft Badische Sachen.</quote><note>Archivnotizen und Abschriften von Archivalien (z. T. von der Hand J. J. Scheuchzers) und anderen Schriftstücken zur Geschichte der Grafschaft, ihren Gerichtsverhältnissen etc. In der Hauptsache von einem einzigen Schreiber.</note></msItem></msContents></msPart><msPart n="Ms W 11"><msIdentifier><idno>Ms W 11</idno></msIdentifier><head>W 11: <quote>Tomus II. Ämbter und Stätte der Graffschafft Baden.</quote> - Ohne ersichtliche Ordnung.</head><msContents><msItem><note>Gleicher Schreiber wie in Ms W 10. Enthält zahlreiche Offnungen, Verträge, Teilbriefe und andere Urkunden.</note></msItem></msContents></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1310-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband betr. Antistes Daniel Willi (Chur),</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1310-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 369</idno><altIdentifier type="catalog"><idno>8 369.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband betr. Antistes Daniel Willi (Chur),</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband betr. Antistes Daniel Willi (Chur),</summary><msItem><note>Halbleinwandband (erneuert).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>ca. 1720-45. Pp. 22/18. (17..). 38 + 1280 z. T. später bez. SS. Hauptinhalt: Biographie W's von Daniel Bilger; W's ,Diarium" (Kop.; Haller IV Nr. 836) und sein Traum- und Correspondenzbuch" (1721-44); Auszüge aus Schriften W's und Kopien von Briefen von ihm, meist an Beat Holzhalb (ca. 1730-48).</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1310.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d4221feca9ec46048514d40abc78ba02">Ms S 369: Schriften von und über Daniel Willi (1696-1755). Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/12349009X">Willi, Daniel</persName><persName type="druck" cert="high">Daniel Willi</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

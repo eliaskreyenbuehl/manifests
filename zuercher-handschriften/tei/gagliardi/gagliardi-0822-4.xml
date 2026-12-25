@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0822-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband : Paryser - Gesandtschaften,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0822-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 190</idno><altIdentifier type="catalog"><idno>J 190.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband : Paryser - Gesandtschaften,</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband : Paryser - Gesandtschaften,</summary><msItem><note>von Anno 1634, wie auch Anno 1622.</note></msItem><msItem><note><quote>Die Relation und die Schriftstücke von 1622 (<locus from="441">S. 441 ff.</locus>) von anderer Hand.</quote></note></msItem><msItem><note><quote>Die Titelblätter von Hans Wilpert Zoller.</quote></note></msItem><msItem><note><quote>Titelbl.</quote></note></msItem><msItem><note><quote>Kupferstich, wie in Ms J 177 ff.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 20/16. (17..).</quote> <quote>634 urspr. bez. SS. Die Relation der Gesandtschaft von 1634/35 us</quote> Seckelmeister <quote>[Sal.]</quote> Hirzel täglichem selbstverzeichnetem Protocoll, so Er in die Cantzley geliefferet, abgeschrieben <quote>(s. S. 6/7).</quote></extent></supportDesc></objectDesc><additions><p><quote>Vorn Exlibris Zoller.</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Halbperg.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 822.</bibl></source></recordHist><note type="bereinigung">Text von gagliardi-0822-5 angefügt (Textzusammenhang, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e9dbcc971c46499288499fe6e1a728d7">Ms J 190: Berichte über die Gesandtschaften nach Paris 1622 und 1634/1635</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zoller</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

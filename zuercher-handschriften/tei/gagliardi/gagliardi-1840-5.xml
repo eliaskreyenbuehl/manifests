@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1840-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Prof. Melchior Ulrich: Bergreisen, 1814-50 und 1852. 6 Bände: 603: 1814-45. 604: 1846-47. 605: 1848. 606: 1849. 607: 1850. 608: 1852. - Nach einem Eintrag vorn in diesem Bande unternahm Ulrich 1851 keine Bergreise.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1840-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IX 603</idno><altIdentifier type="weitere"><idno>Ms Z IX 604</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IX 605</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IX 606</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IX 607</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IX 608</idno></altIdentifier><altIdentifier type="catalog"><idno>Z IX 603-608.</idno></altIdentifier></msIdentifier>
+<head><title>Prof. Melchior Ulrich: Bergreisen, 1814-50 und 1852. 6 Bände: 603: 1814-45. 604: 1846-47. 605: 1848. 606: 1849. 607: 1850. 608: 1852. - Nach einem Eintrag vorn in diesem Bande unternahm Ulrich 1851 keine Bergreise.</title><origDate notBefore="1814" notAfter="1852"></origDate></head>
+<msContents><summary>Prof. Melchior Ulrich: Bergreisen, 1814-50 und 1852. 6 Bände: 603: 1814-45. 604: 1846-47. 605: 1848. 606: 1849. 607: 1850. 608: 1852. - Nach einem Eintrag vorn in diesem Bande unternahm Ulrich 1851 keine Bergreise.</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1840.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/2b38e3ba4bd04811a0c010075e6662a2">Ms Z IX 603 - 608: Berichte über Bergreisen von Melchior Ulrich (1802-1893)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/102243395">Ulrich, Melchior</persName><persName type="druck" cert="high">Melchior Ulrich</persName></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-427">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Cisterzienser-Brevier von Ostern bis Advent.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-427" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 60</idno><altIdentifier type="catalog"><idno>427</idno></altIdentifier></msIdentifier>
+<head><title>Cisterzienser-Brevier von Ostern bis Advent.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents>
+<summary>Cisterzienser-Brevier von Ostern bis Advent.</summary>
+<msItem n="1">Temporale: (<locus from="7r">Bl. 7ʳ</locus>) Nach sieben Alleluja <incipit>Capitulum. Si conresurrexistis</incipit> ~ (<locus from="103v">103ᵛ</locus>) Schluss des Kirchenjahres. <note>Voraus: (<locus from="1r" to="6v">1ʳ–6ᵛ</locus>) Kalendar.</note> <note>Folgt: (<locus from="103v" to="104v">103ᵛ–104ᵛ</locus>) Fest des hl. Stephanus.</note></msItem> —
+<msItem n="2">Proprium sanctorum: (<locus from="105r">105ʳ</locus>) <incipit>Tyburtii, Valeriani et Maximi martyrum </incipit>~ (<locus from="179v">179ᵛ</locus>) <explicit>Agricole et Vitalis. —</explicit></msItem>
+<msItem n="3">(<locus from="179v" to="207r">179ᵛ–207ʳ</locus>) Commune sanctorum.</msItem>
+<msItem n="4">(<locus from="207r">207ʳ</locus>) Hymnen: <incipit>Christe cunctorum dominator alme</incipit> <bibl>(RH. 2854)</bibl> ~ (<locus from="213v">213ᵛ</locus>) <explicit>Ave Katerina martyr et regina</explicit> <bibl>(RH. 1716)</bibl>. <note>Folgt:</note><msItem n="a">(<locus from="213v" to="215v">213ᵛ– 215ᵛ</locus>) Cantica für die dritte Nocturn;</msItem><msItem n="b">(<locus from="216r" to="220v">216ʳ–220ᵛ</locus>) Nachträge: Feste der Elftausend Jungfrauen, Katharina, Magdalena (von erster Hand); (<locus from="220v">220ᵛ</locus>) am Rande ein Rezept.</msItem></msItem>
+</msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="220">220 Bl.</measure><dimensions unit="cm"><note>24,6x15,7 cm.</note></dimensions></extent><collation><p>Fehlerhafte Seitenzählung.</p></collation>
+</supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc>
+<decoDesc><p>Rote Titel und Anfangsbuchstaben. Zierbuchstabe: 7ʳ.</p></decoDesc>
+<bindingDesc><p>Pappband mit Lederrücken und Lederecken. Vier Bänder zum Zubinden abgerissen.</p></bindingDesc>
+</physDesc>
+<history>
+<origin>Nach dem Kalendar aus der Gegend von Würzburg.</origin>
+</history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 427, S. 184.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/ffeafd125f314c7a8c7dda00085b1b4e">ZBcollections: Cisterzienser-Brevier von Ostern bis Advent</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCffeafd125f314c7a8c7dda00085b1b4e">swisscollections: Cisterzienser-Brevier von Ostern bis Advent</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-209">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Zwei Weistümer und ein Schiedsspruch.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-209" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 214</idno><altIdentifier type="catalog"><idno>209</idno></altIdentifier></msIdentifier>
+<head><title>Zwei Weistümer und ein Schiedsspruch.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Zwei Weistümer und ein Schiedsspruch.</summary><msItem n="1">(<locus from="1v" to="2r">Bl. 1ᵛ–2ʳ</locus>) <title>Weistum über Rechte und Grenzen der Grafschaft Jülich und der Herrschaft Merode zu Dorn</title> (1473-74).</msItem><msItem n="2">(<locus from="2v" to="11r">2ᵛ–11ʳ</locus>) <title>Weistum derselben zu Merken, Conzendorf, Droip, Luchen, Berg und Pier</title> (13. XII. 1474).</msItem><msItem n="3">(<locus from="12v" to="13v">12ᵛ–13ᵛ</locus>) <title>Schiedsspruch zwischen der Gemeinde Pier und Junker Daniel von Efferen</title> (nach 1474).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="13">13 Bl.</measure><dimensions unit="cm"><note>20,5x15,0 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 11ᵛ, 12ʳ.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer Hand.</p></handDesc><additions><p>(1ʳ) Streitigkeiten der Herrn von Ryfferscheit und Vinkhofen vor den Scheffen in Pene. Aus Sec. XV. —</p></additions><bindingDesc><p>Moderner Pappband.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 209, S. 83.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/4349593667c44145a7b435d6d7f5772f">ZBcollections: Zwei Weistümer und ein Schiedsspruch.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC4349593667c44145a7b435d6d7f5772f">swisscollections: Zwei Weistümer und ein Schiedsspruch.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

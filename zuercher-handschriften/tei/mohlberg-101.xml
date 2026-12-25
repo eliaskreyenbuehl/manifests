@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-101">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Prisciani Institutionum grammaticarum libri XVI.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-101" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 71</idno><altIdentifier type="former"><idno>App. 45</idno></altIdentifier><altIdentifier type="catalog"><idno>101</idno></altIdentifier></msIdentifier>
+<head><title>Prisciani Institutionum grammaticarum libri XVI.</title><origDate notBefore="1200" notAfter="1399">13./14. Jahrh.</origDate></head>
+<msContents><summary>Prisciani Institutionum grammaticarum libri XVI.</summary><msItem>(<locus from="2r" to="13r">Bl. 2ʳ–13ʳ</locus>) Liber I ~ (<locus from="177v" to="181r">177ᵛ–181ʳ</locus>) Liber XVI. <note>Voraus: (<locus from="1r" to="2r">1ʳ–2ʳ</locus>) <quote>Priscianus Cesariensis gramaticus Juliano consuli ac patricio prefacio: Cum omnis eloquentiae</quote> und: <quote>capitula totius operis</quote> (I–XVIII) (<bibl>gedr. Grammatici latini II, 1855, S. 1-597; III, 1859, S. 1-105 ex rec. M. Hertz</bibl>).</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="181">181 Bl.</measure><dimensions unit="cm"><note>24,3x15,3 cm.</note></dimensions></extent><collation><p>(<locus from="90v">90ᵛ</locus>) unbeschrieben.</p></collation></supportDesc></objectDesc><handDesc><p>Von einem Schreiber.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben. (<locus from="1r" to="91r">1ʳ u. 91ʳ</locus>) Zierbuchstaben.</p></decoDesc><additions><p>Auf dem Vorderdeckel (innen): Paulus Diaconus über Priscian; auf dem Vorblatt Notiz über die Werke Priscians, die in der Hs sind und die fehlen (von J. R. Stumpf geschrieben).</p></additions><bindingDesc><p>Holzdeckel mit schwarzem gepressten Leder überzogen. Zwei Messingschliessen.</p></bindingDesc></physDesc>
+<history><provenance><p>Auf dem Deckel (vorne): <quote>H. R. St. MDLXIIII;</quote> auf dem zweiten Deckel (innen): <quote>Joannis Rodolphi Stumphii 1564.</quote></p></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 101, S. 40.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/66dcce6515af410c9324421cbf158dab">ZBcollections: Prisciani Institutionum grammaticarum libri XVI</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC66dcce6515af410c9324421cbf158dab">swisscollections: Prisciani Institutionum grammaticarum libri XVI</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

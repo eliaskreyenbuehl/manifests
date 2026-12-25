@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0279-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Kd Füssli: Historie des großen Aufruhrs in dem Schweizerland von dem Jahre 1653.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0279-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 213</idno><altIdentifier type="former"><idno>648</idno></altIdentifier><altIdentifier type="catalog"><idno>B 213 (648).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Kd Füssli: Historie des großen Aufruhrs in dem Schweizerland von dem Jahre 1653.</title><origDate notBefore="1700" notAfter="1799">(17 ..)</origDate></head>
+<msContents><summary>Joh. Kd Füssli: <quote>Historie des großen Aufruhrs in dem Schweizerland von dem Jahre 1653.</quote></summary><msItem><note><quote>Abgefaßet von</quote> J' C' <quote>Füeßlin.</quote></note></msItem><msItem><note>(Haller V N° 1113).</note></msItem><msItem><note type="ueberlieferung">Weitere Kopien: Ms E 15 Nr. 21, L 434 Nr. 1.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/17. (17 ..). 127 urspr. bez. Bll. Kop. von der Hand von Ms B 210, mit eigenhändigen Korrekturen des Verfassers.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband : Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 279.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4479e0751f9a4506a036d91fa1f42778">Ms B 213: Historie des großen Aufruhrs in dem Schweizerland von dem Jahre 1653</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/104052481">Füssli, Johann Konrad</persName><persName type="druck" cert="high">Joh. Kd Füssli</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

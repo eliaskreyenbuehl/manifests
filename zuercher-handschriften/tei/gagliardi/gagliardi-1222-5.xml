@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1222-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>V. D. M. Joh. Hch Hess: Tagebuch auf einer Reise durch Baiern, Franken, Ober- schwaben, den oberrheinischen und schwäbischen Kraiß, 8. Aug.-2. Dez. 1806.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1222-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6326</idno><altIdentifier type="catalog"><idno>P 6326.</idno></altIdentifier></msIdentifier>
+<head><title>V. D. M. Joh. Hch Hess: Tagebuch auf einer Reise durch Baiern, Franken, Ober- schwaben, den oberrheinischen und schwäbischen Kraiß, 8. Aug.-2. Dez. 1806.</title><origDate notBefore="1806" notAfter="1807">1806/7</origDate></head>
+<msContents><summary><author>V. D. M. Joh. Hch Hess</author>: <quote>Tagebuch auf einer Reise durch Baiern, Franken, Ober- schwaben, den oberrheinischen und schwäbischen Kraiß,</quote> 8. Aug.-2. Dez. 1806.</summary><msItem><note>153 (z.T. urspr. pag.) Bll. Am Schlusse: Reisebericht von H' und Hch Schulthess, dem Kirchenrate vorgelesen am 16. März 1807. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 18/10. 1806/7. Halblederband.</extent></supportDesc></objectDesc><decoDesc><p>Vorn eingeheftet: Plan Berlins von 1803; hinten: Ansichten (Kupferstiche) von Berlin.</p></decoDesc></physDesc><history><provenance>Frühere Besitzer: M. Gessner; Dr. A. Gessner. Von letzterem 1906 der Stadtbibl. geschenkt.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1222.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/974715685ac84297a8bd5798867eda02">Ms P 6326: Johann Heinrich Hess: Reisetagebuch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089448406">Hess, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Hess</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

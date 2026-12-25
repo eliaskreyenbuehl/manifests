@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1789-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Werke von Victor Hardung.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1789-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VI 628</idno><altIdentifier type="weitere"><idno>Ms Z VI 628a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VI 628b</idno></altIdentifier><altIdentifier type="catalog"><idno>Z VI 628 &amp; a, b.</idno></altIdentifier></msIdentifier>
+<head><title>Werke von Victor Hardung.</title></head>
+<msContents><summary>Werke von Victor Hardung.</summary><msItem><note>628: Gedichte, Singspiel Die Insel der Kythere" und Erzählungen. -</note></msItem><msItem><note>In der Zeitschrift Die Schweiz" erschienen.</note></msItem><msItem><note>Zum Teil Autographen. -</note></msItem><msItem><note>1 Band.</note></msItem><msItem><note>628a: Die Brokat-Stadt; Roman. -</note></msItem><msItem><note type="ueberlieferung">Autograph.</note></msItem><msItem><note>1 Band.</note></msItem><msItem><note>628 b: Die Liebesfahrten der Eisheiligen. -</note></msItem><msItem><note type="ueberlieferung">Kopie.</note></msItem><msItem><note>1 Band.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1789.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/6a058c673fd14c5baf172bced80b4e83">Ms Z VI 628 &amp; a - b: Manuskripte von Beiträgen zur Zeitschrift "Die Schweiz" von Victor Hardung</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116475455">Hardung, Victor</persName><persName type="druck" cert="high">Victor Hardung</persName><note type="rolle">Verfasser (aut); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

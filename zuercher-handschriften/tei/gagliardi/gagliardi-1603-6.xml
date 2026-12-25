@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1603-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Historia oder gschichten so sich verlouf- fen inn der Eydgnoschafft . . .</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1603-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. C 45</idno><altIdentifier type="catalog"><idno>Car. C 45.</idno></altIdentifier></msIdentifier>
+<head><title>Historia oder gschichten so sich verlouf- fen inn der Eydgnoschafft . . .</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Historia oder gschichten so sich verlouf- fen inn der Eydgnoschafft . . .</summary><msItem><note>1519 biß inn das Jar 1532 . . . von Heynrichen Bullingeren dem eltteren … beschryben.</note></msItem><msItem><note><quote>Gepr.</quote></note></msItem><msItem><note><quote>Darunter, von Bullingers Hand:</quote> Dem Stifft zu dem Grossen münster Zürych geschänckt und übergäben.</note></msItem><msItem><note><quote>Reinschrift von unbekannter Hand, mit einzelnen Bemerkungen Bullingers.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 33/21. (15..).</quote> <quote>335 unbez. Bll. Auf dem Titelblatt:</quote> Der erst Theyl, sonst der dritt Tomus.</extent></supportDesc></objectDesc><bindingDesc><p><quote>Lederband mit Metallschliessen.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1603.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8190f196600d459ea7afcbd198043799">Ms Car C 45: Historia oder gschichten so sich verlouffen inn der Eydgnoschafft ... 1519 biß in das Jar 1532 ... von Heynrichen Bullingeren dem eltteren ... beschryben</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

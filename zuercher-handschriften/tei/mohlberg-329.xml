@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-329">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kräuterbuch: Macer floridus.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-329" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 166</idno><altIdentifier type="catalog"><idno>329</idno></altIdentifier></msIdentifier>
+<head><title>Kräuterbuch: Macer floridus.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary>Kräuterbuch: Macer floridus.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Herbarum quasdam dicturus carmine vires</incipit> ~ (<locus from="18r">18ʳ</locus>) <explicit>Juxta quod vires etas et tem- pora poscunt. Explicit Macer.</explicit> (<bibl>Hain 10417-10421; Ausgaben: L. Choulant, Geschichte und Literatur der älteren Medizin I², 1841, S. 239-244</bibl>). <note>Folgt:</note></msItem><msItem>(<locus from="18v">18ᵛ</locus>) Bibliothekskatalog: <incipit>Macer. Porphirius cum introductionibus</incipit> ~ <explicit>Expositiones fabul.</explicit> (<bibl>gedr. P. Lehmann, Mittelalterliche Bibliothekskataloge I, 1918, S. 462-463</bibl>)</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="18">18 Bl.</measure><dimensions unit="cm"><note>20,0x10,3 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Haupttext von einer einzigen Hand.</p></handDesc><decoDesc><p>Ohne Titel. Gelbe Anfangsbuchstaben.</p></decoDesc><additions><p>Am Rande die Kräuternamen (lat. u. deutsch) von der gleichen Hand wie der Bücherkatalog.</p><p>Vorne Etikette: Macer de viribus her- barum. Darunter: W. Rat [14]94. Auf dem ersten Vorblatt (Aʳ) alte Signatur: D 54 (gestrichen).</p></additions><bindingDesc><p>Holzdeckel mit weissem Lederrücken. Spur einer Schliesse. Auf den unteren Kanten des Holzdeckels: W. R. Auf den Deckeln (innen): liturgische Bruchstücke (11./12. Jh.): Cantica.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 329, S. 138.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 377"><p>Nr. 329 (Car. C 166). Bruckner, Scriptoria IV S. 89 bezweifelt den von P. Lehmann geäusserten Gedanken in dem Bücherverzeichnis (f. 18ᵛ) einen Teil der Bücherei der Konrad von Mure zu sehen. — Vgl. die Notiz zu Nr. 162. Die Etikette <hi rend="italic">Macer de viribus herbarum</hi> von gleicher Hand wie die des Car. C 132 (Nr. 294), siehe Bruckner a. a. O. S. 109, Anm. 274a.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="provenienz" source="#MBK"><ref target="https://dienste.badw.de/mbk/">MBK Nr. 323: Teilverzeichnis der Bücher des Großmünsterstifts, Mitte oder 2. Hälfte des 13. Jh. (Zürich (Schweiz), Großmünster und Stift)</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/fde50ced81414a0e9c5838b6d6931606">ZBcollections: Kräuterbuch: Macer floridus</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCfde50ced81414a0e9c5838b6d6931606">swisscollections: Kräuterbuch: Macer floridus</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

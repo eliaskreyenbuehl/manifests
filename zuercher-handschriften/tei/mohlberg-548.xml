@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-548">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Deutsche Epistel- und Evangelienlesungen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-548" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 176</idno><altIdentifier type="catalog"><idno>548</idno></altIdentifier></msIdentifier>
+<head><title>Deutsche Epistel- und Evangelienlesungen.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary>Deutsche Epistel- und Evangelienlesungen.</summary><msItem>(<locus from="1">S. 1</locus>) <quote>Hie hebent sich an die episteln und die ewangelia, daz gantz umb gent jar. Der erste suntag in dem Advent. Leccio epistole beati Pauli apostoli ad Romanos, das XIII. capittell: Brůder wizzent wanne di stund ist izunt uf zu stenn von dem slöffe.</quote> (<locus from="382">382</locus>) <quote>Dor umb durch den Frei­ tag der iuden wan daz grab waz do bei, do si Jhesum gelegt heten. (=</quote> 366: <quote>Der Karfreitag).</quote></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="191">191 Bl.</measure><dimensions unit="cm"><note>20,2x15,1 cm.</note></dimensions></extent><collation><p>Lagenbezeichnung: (<locus from="10">10</locus>) I ~ (<locus from="378">378</locus>) <quote>XXIIII.</quote></p><p>Unbeschrieben: 230, 231.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel.</p><p>Rote einfache Initialen.</p><p>Gerötelte Interpunktionzeichen.</p></decoDesc><bindingDesc><p>Brauner gepresster moderner Lederband mit blau marmoriertem Schnitt.</p><p>Auf dem Rücken: „Die episteln vnd die ewangelia das gantz jar. 176.“ Dazu ein Pappetui.</p></bindingDesc></physDesc>
+<history><provenance>(<locus from="382">382</locus>) <quote>Codex hic cum aliis libris D. Ferdinando de Wittenbach venditus fuerat caseario Mercatori Friburgi, a quo cum aliis quibusdam emtus pervenit ad Bibliothecam Monasterii nostri ad S. Petrum in Nigra Silva 1803.</quote></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 548, S. 249.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/9525">Handschriftencensus: Zürich, Zentralbibl., Ms. Rh. 176</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/9863790a95a74b669baf1b7dbc6fe0c2">ZBcollections: Deutsche Epistel- und Evangelienlesungen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC9863790a95a74b669baf1b7dbc6fe0c2">swisscollections: Deutsche Epistel- und Evangelienlesungen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

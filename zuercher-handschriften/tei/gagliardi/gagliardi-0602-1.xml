@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0602-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Schriftstücke betr. die Rechtsverhältnisse von Neuchâtel.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0602-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 85</idno><altIdentifier type="catalog"><idno>G 85.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Schriftstücke betr. die Rechtsverhältnisse von Neuchâtel.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband: Schriftstücke betr. die Rechtsverhältnisse von Neuchâtel.</summary><msItem n="1"><title>Extraits du livre ou comentaire des loix et de la coutume</title> ...<note>In 3 Heften (cahiers).</note></msItem><msItem n="2"><title>Remarques sur le Coutumier de Mr. Jean Hory, avec le texte du Coutumier</title>. - Ebenfalls in 3 Heften (in den beiden ersten S. 1-202 je vorn Inh.-verzeichnisse).</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 35/22. (17..).</extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand. -</p></handDesc><additions><p>Je hinten Inh.-verz. S. 1-74 &amp; 1-91 &amp; 1-102 u. die zugehörigen Inh.-verzeichnisse.</p></additions><bindingDesc><p>Orig.-einband: Perg. 74 + 91 + 102 + 202 urspr. bez. SS. (Rest des Bandes leer).</p></bindingDesc></physDesc><history><provenance>Legat von Frdr. Du Bois von Montperreux.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 602.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b757aaffa4d043458c7f260cf70191d8">Ms G 85: Schriftstücke betreffend die Rechtsverhältnisse von Neuchâtel. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

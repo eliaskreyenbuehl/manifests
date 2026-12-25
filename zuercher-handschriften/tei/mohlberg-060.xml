@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-060">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>S. Augustinus: De trinitate.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-060" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 24</idno><altIdentifier type="former"><idno>242</idno></altIdentifier><altIdentifier type="catalog"><idno>60</idno></altIdentifier></msIdentifier>
+<head><title>S. Augustinus: De trinitate.</title><origDate when="1471">15. Jahrh. (1471)</origDate></head>
+<msContents><summary><author>S. Augustinus</author>: <title>De trinitate</title>.</summary><msItem>(<locus from="13r" to="13r">Bl. <choice><unclear source="#abbyy">l v-13r)</unclear><unclear source="#gemini">1ʳ–13ʳ)</unclear></choice></locus> Liber primus</msItem> ~ <msItem>(<locus from="124v" to="145r">124ᵛ–145ʳ</locus>) Liber XV.</msItem><note>Voraus: (<locus from="1r">1ʳ</locus>) Dedicationsepistel.</note><note>Folgt: (<locus from="145r" to="146v">145ʳ–146ᵛ</locus>) Oratio. (<bibl>M. 42, 819-1098</bibl>)</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>145 Bl2.<dimensions unit="cm"><note>30,7x20,9 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc><p>Miniatur: (1ʳ) Vision Augustins. Zierbuchstaben: 1ᵛ, 13ʳ, 26ʳ, 36ʳ, 49ʳ, 55ʳ, 59ᵛ, 67ʳ, 74ᵛ, 80ᵛ, 87ʳ, 94ʳ, 101ᵛ, 113ʳ, 125ᵛ.</p></decoDesc><additions><p>(Aʳ) ... Quod spectat ad domum montis S. Johannis Baptiste prope Fryburgum in Brisgauwe ordinis Carthusiensis. Ebenso: (1ᵛ), (26ʳ). (Aʳ oben rechts): 1471. Darüber: 1639/12¹/₂ (Kaufpreis?). (13ʳ) Anno domini MCCCCLXXII completus est liber ultimus. D. g. —</p></additions><bindingDesc><p>Perg.-band. Ohne Schliessen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 60, S. 22.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 352"><p>Nr. 60 (C 24, alte Nr. 242). Einzelne Initialen sind umschrieben: (1ᵛ) <hi rend="italic">Liber iste nemini</hi> <hi rend="italic">detur, ut a cartusia circa Friburgum ex toto alienetur;</hi> (26ʳ) <hi rend="italic">Iste liber spectat ad fratres cartu­</hi> <hi rend="italic">siensis prope Friburgum;</hi> (87ʳ) <hi rend="italic">Ordo Cartusiensis non valde anxiantur de mensis.</hi> - Bruckner, Scriptoria III, Taf. XXXII reproduziert f. 189ᵛ, 203ᵛ, 207ᵛ.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/4abb2eece2ec499b8079ddace584c9df">ZBcollections: S. Augustinus: De trinitate.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC4abb2eece2ec499b8079ddace584c9df">swisscollections: S. Augustinus: De trinitate.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

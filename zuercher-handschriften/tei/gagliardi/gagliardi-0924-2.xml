@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0924-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[J. J. Scheuchzer]: Wappenbuch schweizerischer und ausländischer, meist süddeutscher Adels- und Bürgerfamilien, europäischer Fürstenhäuser, von Bischöfen, Ortschaften etc.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0924-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms K 35</idno><altIdentifier type="weitere"><idno>Ms K 36</idno></altIdentifier><altIdentifier type="catalog"><idno>K 35 &amp; 36.</idno></altIdentifier></msIdentifier>
+<head><title>[J. J. Scheuchzer]: Wappenbuch schweizerischer und ausländischer, meist süddeutscher Adels- und Bürgerfamilien, europäischer Fürstenhäuser, von Bischöfen, Ortschaften etc.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>[<author>J. J. Scheuchzer</author>]: <title>Wappenbuch schweizerischer und ausländischer</title>, meist süddeutscher Adels- und Bürgerfamilien, europäischer Fürstenhäuser, von Bischöfen, Ortschaften etc.</summary><msItem><note>Bis BI. 43 meist schweizerische Namen (Nachzeichnungen von Siegeln).</note></msItem><msItem><note>Bl. 45 ff. Wappen europäischer Staaten, resp. Fürsten, Bischöfe und Adliger in Kupferstich mit Erläuterungen, sowie gedruckten Stammtafeln.</note></msItem><msItem><note>Bd II: Bis Bl. 173 ausschliesslich schweizerische Namen, von da an bis Bl. 209 vermischt mit ausländischen (Holzschnitte und Siegelabdrücke).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 36/23. (17..). 2 Bde. 247 urspr. bez. Bll. Die Wappen in Federzeichnung (nach Siegeln), Holzschnitt und Kupferstich (eingeklebt); ferner Siegelabdrücke, Exlibris etc. Zeichnungen und Beischriften autogr. Ohne ersichtliche Ordnung.</extent></supportDesc></objectDesc><decoDesc><p>Hierauf 19 Scheibenrisse des 16./ 17. Jahrh.'s in Tusch- und Federzeichnung (Originale), Exlibris etc. Von Bl. 230 an Ausschnitte aus solothurnischen Regimentskalendern (Kupferstich). Bl. 101-247 der ursprünglichen Foliierung.</p></decoDesc><additions><p>25. Bd I: Vorn Neujahrsblatt der Zürcher Stadtbibl., 1673. -</p><p>Hinten Dr. (Wappenerklärungen). - (Bl. 1-97 der ursprünglichen Foliierung).</p></additions><bindingDesc><p>Orig.-Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 924.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/3e6402df4a2f4bd8a3307482d8520ca6">Ms K 35 - 36: Johann Jacob Scheuchzer: Wappenbuch</ref></bibl></listBibl><listBibl>Vgl. <bibl>R. Steiger a.a.O. S. 24 Nr.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118607308">Scheuchzer, Johann Jacob</persName><persName type="druck" cert="high">J. J. Scheuchzer</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

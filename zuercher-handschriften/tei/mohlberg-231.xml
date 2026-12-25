@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-231">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bartolus de Saxoferrata super secunda parte Infortiati.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-231" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 6</idno><altIdentifier type="catalog"><idno>231</idno></altIdentifier></msIdentifier>
+<head><title>Bartolus de Saxoferrata super secunda parte Infortiati.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary><author>Bartolus de Saxoferrata</author> super secunda parte Infortiati.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Per omnia singularibus et pecuniarijs</incipit> ~ (<locus from="259v">259ᵛ</locus>) <explicit>Et sic est finis. Deo gracias. Scripta et conpleta per me Conradem Clotten diaconum Treverensem</explicit> <note>(= Liber XXX-XXXVII)</note> <bibl>(Drucke: R. A. Peddie, S. 88)</bibl>.</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="260">260 Bl.</measure><dimensions unit="cm"><note>42,3x28,2 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von Bl. 11ʳ an Schrift und Ausstattung wie Ms Car. C 3, 4, 5. <note>Voraus: (1ʳ–10ᵛ) spätere Ergänzung.</note> Alte Blattbezeichnung wie bei Ms Car. C 3-5. In der neuen Zählung ein Fehler: 137, 137ᵃ, 138. —</p></handDesc><bindingDesc><p>Holzdeckel mit weissem Lederrücken und zwei Schliessen. Auf dem ersten Deckel (innen): <quote>Hunc librum dns Jo. Mantz u. i. doctor praepositus eccl. Thur. librarie eiusdem ecclesie dono dedit;</quote> (aussen): <quote>Bar. super IIᵃ parte Codicis Infortiati;</quote> darunter: <quote>Jacobus de Cham.</quote> Am untern Schnitt: <quote>Secunda pars ff. Infortiati.</quote></p></bindingDesc></physDesc>
+<history><provenance>(259ᵛ) <quote>Est Jo Hiltprant ...</quote> (260ᵛ) <quote>Diß bůch gehört Her Felixen Murer seligen Erben. Dar uff hab ich gelichen iiij Rinsch gulden in gold, galt i gulden II lib. viii Sch., Junkhern Geb­ harten von Hunwyl uff Frytag nach verene tusent fünfhundert und j Jahr. aber ij Rinsch gulden primo Augusti anno MVᶜ und ij jar. —</quote></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 231, S. 95.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 368"><p>Nr. 231 (Car. C 6). Nach Bruckner, Scriptoria IV S. 110, Anm. 275b, fährt (259ᵛ) die gleiche Hand schwer leserlich weiter: <hi rend="italic">Bar(toldus) super secundam parte(m) digestorum Infor-</hi> <hi rend="italic">tiati cum XXV quinternis.</hi> Vgl. die Bemerkung zu Nr. 229.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/06705c7d6156403096b95bfc44a27bcb">ZBcollections: Bartolus de Saxoferrata super secunda parte Infortiati</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC06705c7d6156403096b95bfc44a27bcb">swisscollections: Bartolus de Saxoferrata super secunda parte Infortiati</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

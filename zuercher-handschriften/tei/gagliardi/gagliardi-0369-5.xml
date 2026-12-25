@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0369-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Samuel Pellican: Inhaltsangaben und Erläu</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0369-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 153</idno><altIdentifier type="former"><idno>697</idno></altIdentifier><altIdentifier type="catalog"><idno>C 153 (697).</idno></altIdentifier></msIdentifier>
+<head><title>Samuel Pellican: Inhaltsangaben und Erläu</title><origDate when="1542">1542</origDate></head>
+<msContents><summary>Samuel Pellican: Inhaltsangaben und Erläu-</summary><msItem><note>terungen zu Werken Ciceros und Inhalts- angabe der Kaisergeschichte Herodians.</note></msItem><msItem><note>In Pp. geheftet.</note></msItem><msItem><note>Inhaltsangaben zu Laelius, Cato und den Paradoxa; Erläuterungen nur zu den ersten beiden Werken.</note></msItem><msItem><note>Bl. 6v, 12r und 17r die Jahrzahl <quote>1542.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 16,5/11. 1542. 44 später bez. Bll. Durchwegs lat. -</extent></supportDesc></objectDesc><additions><p>Vorn auf dem Umschlage von späterer Hand <quote>Samuelis Peli- cani manus in Ciceronem &amp; Herodianum.</quote></p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 369.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/10f1de93ca4546639a9e7fc863eadeb7">Ms C 153: Inhaltsangaben und Erläuterungen zu Werken Ciceros und Inhaltsangabe der Kaisergeschichte Herodians</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1013902475">Pellicanus, Samuel</persName><persName type="druck" cert="medium">Samuel Pellican</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

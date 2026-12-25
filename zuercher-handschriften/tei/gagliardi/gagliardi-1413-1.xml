@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1413-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Turicensia.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1413-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 435</idno><altIdentifier type="catalog"><idno>T 435.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Turicensia.</title></head>
+<msContents><summary>Sammelmappe: Turicensia.</summary><msItem><note>Darunter: Denkschrift von S. Wolf an die Registraturkommission über das Staatsarchiv, Mai 1778 (Nr. 3); Bericht von a. Ratsherr Meiss über die Gemeindegüter im Kanton Zürich, Dez. 1798 (Nr. 9); <quote>Waß ich in Durchlesung der Schrifften, so die englische Geltanleihung und Verlurst concernieren, observirt,</quote> 1727- 1730, mit zugehörigen Schriftstücken, sowie <quote>Raisons, pourquoy les intéressés dans la Compagnie du Sud en Angleterre doivent perdre</quote> 6¹/₄% <quote>de leur capital</quote> (aus einem Briefe von Boissier &amp; Selon an Vries de Tannberg, 17./28. Okt. 1732) (Nr. 12); <quote>Vorschlag zu Anordnung der sämtlichen Staatslehen … in die 5 Haupt Aemter...,</quote> 1. Nov. 1803 (Nr. 13); Uebersicht des Viehbestandes im Kanton Zürich, 1817 (Nr. 14); Tabelle über den Kornmarkt vom 30. Nov. 1827 (Nr. 16).</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1413.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/4710d2db4f694052ba8c3f9e3420db14">Ms T 435 &amp; a: Turicensia, Sammelmappe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089399855">Wolf, Salomon</persName><persName type="druck" cert="high">S. Wolf</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

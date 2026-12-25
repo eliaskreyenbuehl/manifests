@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0391-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Karl Ludw. Fernow: Tagebuch über öffent- lich vorhandene Kunstwerke in Rom, 1796.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0391-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 378</idno><altIdentifier type="catalog"><idno>C378.</idno></altIdentifier></msIdentifier>
+<head><title>Karl Ludw. Fernow: Tagebuch über öffent- lich vorhandene Kunstwerke in Rom, 1796.</title><origDate when="1796">1796</origDate></head>
+<msContents><summary>Karl Ludw. Fernow: Tagebuch über öffent- lich vorhandene Kunstwerke in Rom, 1796.</summary><msItem><note type="ueberlieferung"><quote>Autogr., s. die Bemerkung von Dr. Karl Wilh. Müller, welcher die Hs. der Stadtbibl. schenkte, auf Bl. Iv. Am Schluss Verz. der angeführten Museen, Kirchen etc.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 18/11,5. 1796.</quote> <quote>2 später bez. Bll. + 64 urspr. bez. SS. + 3 unbez. Bll. am Schluss (Rest leer).</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband mit gepr. Lederrücken.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 391.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d221a6c0889f406f9478f8f789ffa4fc">Ms C 378: Tagebuch über öffentlich vorhandene Kunstwerke in Rom</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118686852">Fernow, Carl Ludwig</persName><persName type="druck" cert="medium">Fernow</persName><note type="rolle">Verfasser (aut)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117608106">Müller, Karl Wilhelm</persName><persName type="druck" cert="medium">Müller</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

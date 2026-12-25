@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-273">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Zwei Bruchstücke: Glossen zu Paulusbriefen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-273" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 109</idno><altIdentifier type="catalog"><idno>273</idno></altIdentifier></msIdentifier>
+<head><title>Zwei Bruchstücke: Glossen zu Paulusbriefen.</title><origDate notBefore="1100" notAfter="1199">12. Jahrh.</origDate></head>
+<msContents><summary>Zwei Bruchstücke: Glossen zu Paulusbriefen.</summary><msItem n="1">(<locus from="2v" to="48v">Bl. 2ᵛ–48ᵛ</locus>) zu Röm. 1-11, 22.</msItem><msItem n="2">(<locus from="49r" to="50v">49ʳ–50ᵛ</locus>) zu I. Cor. 1, 17-31.</msItem><note>Voraus: (<locus from="1r" to="2v">1ʳ–2ᵛ</locus>) Prolog: <quote>Haec tria videntur consideranda esse.</quote></note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="50">50 Bl.</measure><dimensions unit="cm"><note>24,1x16,0 cm.</note></dimensions></extent><collation><p>Keine Lagenzeichen.</p></collation></supportDesc></objectDesc><handDesc><p>Zierliche Schrift von einer einzigen Hand.</p></handDesc><decoDesc><p>Keine Titel und farbigen Anfangsbuchstaben.</p></decoDesc><bindingDesc><p>Moderner Pappband.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 273, S. 116.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/5067238049d44851bf050a57ee300aa6">ZBcollections: Zwei Bruchstücke: Glossen zu Paulusbriefen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC5067238049d44851bf050a57ee300aa6">swisscollections: Zwei Bruchstücke: Glossen zu Paulusbriefen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

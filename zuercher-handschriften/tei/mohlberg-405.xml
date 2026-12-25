@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-405">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>S. Gregorius M.: Moralium lib. VI—X.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-405" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 38</idno><altIdentifier type="catalog"><idno>405</idno></altIdentifier></msIdentifier>
+<head><title>S. Gregorius M.: Moralium lib. VI—X.</title><origDate notBefore="1000" notAfter="1099">11. Jahrh.</origDate></head>
+<msContents><summary><author>S. Gregorius M.</author>: <title>Moralium lib. VI—X.</title></summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) | <incipit>nec tamen diligit</incipit> <note>(= Lib. VI c. 8)</note> ~ (<locus from="207r">207ʳ</locus>) <explicit>intercessione respirat. Amen. Explicit liber X. Tiro est qui scripsit.</explicit> <bibl>(M. 75, 735—952)</bibl>.</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="208">208 Bl.</measure><dimensions unit="cm"><note>27,5x17,0 cm.</note></dimensions></extent><collation><p>Der Anfang fehlt. Nach Bl. 52 und 196 Blätter herausgerissen.</p></collation><condition><p>Blätter abgeschnitten: 29, 198, 199, 204, 207.</p></condition></supportDesc></objectDesc><handDesc><p>Von mehreren Schreibern. Die Schrift hat stellenweise „rätischen“ Charakter.</p></handDesc><decoDesc><p>Ohne Schmuck. Text ohne Kapiteleinteilung.</p></decoDesc><additions><p>(1ʳ) ausradierte Signatur.</p></additions><bindingDesc><p>Pappband. Vier Bänder zum Zubinden verloren.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 405, S. 176.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 384"><p>Nr. 405 (Rh. 38). Statt: „11. Jahrh.“, lies: 9. Jahrh. (Anfang). - Bruckner, Scriptoria IV S. 39: „aus der Wende des 8. zum 9. Jh. ... in St. Gallen oder im jüngeren churrätischen Schriftgebiet entstanden“. Anm. 25: „Vielleicht handelt es sich um einen der verlorenen Bände der St. Galler Bibliothek, der im ältesten Katalog verzeichneten <hi rend="italic">Moraliarum in Job</hi> <hi rend="italic">libri XXXV in voluminibus VII</hi> (P. Lehmann MABK I 72, Z. 18-19). Die Datierung bei Mohlberg mit 11. Jh. kann sich nur auf die eingeschobenen Blätter fol. 25ʳ–32ʳ beziehen“. Vgl. den Nachtrag zu Nr. 397.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/0a25b3fca243442e8af1856fc93e39d7">ZBcollections: S. Gregorius M.: Miralium lib. VI-X</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC0a25b3fca243442e8af1856fc93e39d7">swisscollections: S. Gregorius M.: Miralium lib. VI-X</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

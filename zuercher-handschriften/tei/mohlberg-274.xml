@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-274">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Markus- und Johannes-Evangelium mit Interlinear- und Marginalglossen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-274" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 109 b</idno><altIdentifier type="catalog"><idno>274</idno></altIdentifier></msIdentifier>
+<head><title>Markus- und Johannes-Evangelium mit Interlinear- und Marginalglossen.</title><origDate notBefore="1100" notAfter="1299">12./13. Jahrh.</origDate></head>
+<msContents><summary>Markus- und Johannes-Evangelium mit Interlinear- und Marginalglossen.</summary><msItem n="1">(<locus from="2r" to="60v">Bl. 2ʳ–60ᵛ</locus>) <quote>Inicium evangelii Jesu Christi filii dei.</quote> <note>Glossen: <quote>Jeronimus: Evangelium bona annunciacio, Jeronimus: Quatuor evangelia unum sunt.</quote></note> <note>Voraus: (<locus from="1r" to="2r">1ʳ–2ʳ</locus>) Prolog: <quote>Marcus evangelista</quote> <bibl>(M. 103, 279-280)</bibl>. Glosse: <quote>Marcus excelsus mandato.</quote></note> <note>Folgt: (<locus from="60v">60ᵛ</locus>) Eine konzentrische Figur mit den Seligkeiten, Geistesgaben, Vaterunser, Hauptsünden usw. mit der Umschrift: <quote>Subscriptus <choice><unclear source="#abbyy">patriq</unclear><unclear source="#gemini">patrię</unclear></choice> reditus docet ordo <choice><unclear source="#abbyy">figurg.</unclear><unclear source="#gemini">figurę.</unclear></choice> —</quote></note></msItem><msItem n="2">(<locus from="62r" to="114r">62ʳ–114ʳ</locus>) <quote>In principio erat verbum.</quote> <note>Glosse: <quote>In patre qui est principium sine principio.</quote></note> <note>Voraus: (<locus from="61v">61ᵛ</locus>) <quote>Hic est Johannes evangelista</quote> <bibl>(M. 92, 633-636)</bibl>. Glosse: <quote>Omnibus divinae scripturae paginis</quote> <bibl>(M. 114, 355 = Walahfridi Strab. Glossa ordinaria)</bibl>.</note><note>Nachträge (13. Jh.):</note><msItem n="a">(<locus from="61r">61ʳ</locus>) Predigt und Skizzen. <quote>Misere. Nota quod invidi sunt similes avibus nocturnis;</quote></msItem><msItem n="b">(<locus from="114v" to="116v">114ᵛ–116ᵛ</locus>) Skizzen für Sonntagspredigten.</msItem></msItem></msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="116">116 Bl.</measure><dimensions unit="cm"><note>24,6x17,7 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc><p>Rote und blaue Anfangsbuchstaben. Keine Titel. Alte Lagenbezeichnungen.</p></decoDesc><bindingDesc><p>Moderner Pappband mit Lederrücken und -ecken.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 274, S. 116.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/567ff219acf94a20832277dfd8bdb4e8">ZBcollections: Markus- und Johannes-Evangelium</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC567ff219acf94a20832277dfd8bdb4e8">swisscollections: Markus- und Johannes-Evangelium</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

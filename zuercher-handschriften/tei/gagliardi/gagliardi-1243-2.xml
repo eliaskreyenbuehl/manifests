@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1243-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Matthias Freiherr v. Werdmüller]: Tagebuch 1813-14.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1243-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6486</idno><altIdentifier type="catalog"><idno>P 6486.</idno></altIdentifier></msIdentifier>
+<head><title>[Matthias Freiherr v. Werdmüller]: Tagebuch 1813-14.</title><origDate notBefore="1813" notAfter="1814">1813-14</origDate></head>
+<msContents><summary>[Matthias Freiherr v. Werdmüller]: Tagebuch 1813-14.</summary><msItem><note>166 bezw. 106 urspr. bez. SS. Wohl Entwurf.</note></msItem><msItem><note>Im zweiten Heft beiliegend : Notizen .für eine Fortsetzung für 1815, Sammlung von Sprichwörtern (franz., lat., ital.), Verse Ariosts, Fechtregeln etc. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 4". 1813-14. 2 Hefte.</extent></supportDesc></objectDesc></physDesc><history><provenance>Geschenk aus dem Nachlasse von Dr. Hch Zeller-Werdmüller.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1243.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a8600dc4945946e58fa8ae734b0cda2e">Ms P 6486: Tagebuch des Mathias Werdmüller (1785-1842)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1067785906">Werdmüller, Mathias</persName><persName type="druck" cert="medium">Werdmüller</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

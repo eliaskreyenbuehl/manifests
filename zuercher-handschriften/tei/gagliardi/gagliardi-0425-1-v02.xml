@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0425-1-v02">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Predigten über das Leben Christi.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0425-1-v02" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 154</idno><altIdentifier type="former"><idno>218</idno></altIdentifier><altIdentifier type="catalog"><idno>D 154 (218).</idno></altIdentifier></msIdentifier>
+<head><title>Predigten über das Leben Christi.</title><origDate when="1581">1581</origDate></head>
+<msContents><summary>Predigten über das Leben Christi.</summary><msItem><note>fragm. und Leder.</note></msItem><msItem><note>Von einer einzigen Hand geschrieben.</note></msItem><msItem><note>Bl. 309v das Datum <quote>Finitum 21. Feb. 1581.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/16. 1581. 309 später bez. Bll. Verf. unbekannt.</extent></supportDesc></objectDesc><bindingDesc><p>Einband: beschr. Perg.-</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 425.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-0425-1 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1cb788fb71e34a35b09042337ef3b86b">Ms D 154: Predigten über das Leben Christi</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

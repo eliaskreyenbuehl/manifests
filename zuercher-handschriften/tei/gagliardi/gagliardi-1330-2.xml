@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1330-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kollektaneen Hch Bullingers zur Lehre vom Abendmahl.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1330-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 438</idno><altIdentifier type="catalog"><idno>S 438.</idno></altIdentifier></msIdentifier>
+<head><title>Kollektaneen Hch Bullingers zur Lehre vom Abendmahl.</title><origDate notBefore="1540" notAfter="1550">Ca. 1540/50.</origDate></head>
+<msContents><summary>Kollektaneen Hch Bullingers zur Lehre vom Abendmahl.</summary><msItem><note>Bl. 1-17 betr. die römische Kirche, Bl. 20-36 Luther, Bl. 40-48 Zwingli, Oekolampad und den hl. Augustin, Bl. 58-88 Bucer, Bl. 90-131 Joh. a Lasco.</note></msItem><msItem><note>Dazwischen Polemisches.</note></msItem><msItem><note>Auf dem Vorsatzblatte Inhaltsverzeichnis von J. J. Simlers Hand.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/16. Ca. 1540/50. In beschriebenes Perg.-fragment geheftet. 131 später bez. Bll. Bl. 1-98 und 123-131 autograph, der Rest von der Hand eines Kopisten.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1330.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/00d72952b0dc49168bf90459e5524813">Ms S 438: Kollektaneen Heinrich Bullingers zur Lehre vom Abendmahl</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullingers</persName><note type="rolle">Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

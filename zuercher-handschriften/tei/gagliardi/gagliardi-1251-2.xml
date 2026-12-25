@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1251-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Chronologische Uebersicht der Glocken in der Schweiz aus der Zeit vor der Reformation, sowie chronologische Zusammenstellungen von Glockeninschriften in der Schweiz; Durchreibungen von Glockeninschriften.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1251-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Arnold Nüscheler</collection><idno>Ms R 442 | Ms R 443 | Ms R 444 | Ms R 445</idno><altIdentifier type="catalog"><idno>R 442-445:</idno></altIdentifier></msIdentifier>
+<head><title>Chronologische Uebersicht der Glocken in der Schweiz aus der Zeit vor der Reformation, sowie chronologische Zusammenstellungen von Glockeninschriften in der Schweiz; Durchreibungen von Glockeninschriften.</title></head>
+<msContents><summary>Chronologische Uebersicht der Glocken in der Schweiz aus der Zeit vor der Reformation, sowie chronologische Zusammenstellungen von Glockeninschriften in der Schweiz; Durchreibungen von Glockeninschriften. -</summary></msContents><physDesc><objectDesc><supportDesc><extent>1 Mappe.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1251.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/64870550b10a42b5843d15e6c36b176c">Ms R 301 - 561b: Nachlass von Arnold Nüscheler (1811-1897)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

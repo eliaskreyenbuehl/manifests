@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0442-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Psalterium gloriosissimae virginis Ma- riae</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0442-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 217</idno><altIdentifier type="former"><idno>481</idno></altIdentifier><altIdentifier type="catalog"><idno>D 217 (481).</idno></altIdentifier></msIdentifier>
+<head><title>Psalterium gloriosissimae virginis Ma- riae</title><origDate when="1661">1661</origDate></head>
+<msContents><summary>Psalterium gloriosissimae virginis Ma- riae</summary><msItem><note>olim a sancto Bonaventura editum, nunc a monachis Sancti Galli in Graecam linguam translatum ...</note></msItem><msItem><note><quote>Perg.-band.</quote></note></msItem><msItem><note><quote>Zahlreiche Kupferstiche (Heiligenbilder etc.) eingeheftet.</quote></note></msItem><msItem><note><quote>Titelbl.</quote></note></msItem><msItem><note><quote>Federzeichnung.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>1661. <quote>Pp. 15/9. 1661.</quote> <quote>174 urspr. bez. Bll. + 4 unbez. Bll, + 22 urspr. bez. Bll. Griech. und lat. Text einander gegenübergestellt.</quote></extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 442.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-codices"><ref target="https://www.e-codices.unifr.ch/de/list/one/zbz/D0217">e-codices: Ms D 217</ref> · <ref type="iiif-manifest" target="https://e-codices.ch/metadata/iiif/zbz-D0217/manifest.json">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f51e481ac7f749e6b607baf2d8d0f48b">Ms D 217: Psalterium gloriosissimae virginis Mariae [...] (Dauerleihgabe in St. Gallen)</ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/9200211/en_list_one_zbz_D0217">Europeana: Zürich, Zentralbibliothek, Ms. D 217 : Psalterium gloriosissimae virginia Mariae olim a sa</ref></bibl></listBibl><listBibl><bibl><quote>Vgl. Ms D 227.</quote></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

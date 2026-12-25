@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0869-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband zur Geschichte des Königreiches Sardinien besonders im 18. Jahrhundert.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0869-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 320</idno><altIdentifier type="catalog"><idno>J320.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband zur Geschichte des Königreiches Sardinien besonders im 18. Jahrhundert.</title><origDate when="1743">1743</origDate></head>
+<msContents><summary>Kopienband zur Geschichte des Königreiches Sardinien besonders im 18. Jahrhundert.</summary><msItem n="1"><title>Istoria dell' abdicazione di Vittorio Amedeo, rè di Sardegna</title>, <quote>della di lui dittenzione nel castello di Rivoli et de mezzi, de quali si e servito per ascendere di nuovo al</quote> S.1—42 <quote>trono,</quote> 1732.</msItem><msItem n="2"><title>Informazione brevissima</title> <quote>degl' aquisti dei stati di questa real casa di Savoja e de testamenti ed investiture de pren-</quote> S. 43-51 <quote>cipi della medema.</quote></msItem><msItem n="3"><quote>Relazione fatta dal cavagliere</quote> <author>Marco Foscarini</author>, <quote>imbasciatore straordinario alla repubblica di Venezia, nel suo ritorno fatto alla medema dalla corte di Torino a cui e stato mandato,</quote> 1743. <locus from="53" to="174">S. 53-174</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 26/18. 1743. 175 urspr. (z. T. fehlerhaft) bez. SS. Von einer einzigen Hand.</extent></supportDesc></objectDesc><additions><p>Hinten Inh.-verz.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 869.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/48f6b88b1e684d08a8de8321a5a27a26">Ms J 320: Kopienband zur Geschichte des Königreiches Sardinien</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

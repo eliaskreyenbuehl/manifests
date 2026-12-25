@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0663-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Drei Schriften Heinrich Bullingers.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0663-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 441</idno><altIdentifier type="catalog"><idno>G 441.</idno></altIdentifier></msIdentifier>
+<head><title>Drei Schriften Heinrich Bullingers.</title><origDate notBefore="1542" notAfter="1546">1542-46</origDate></head>
+<msContents><summary>Drei Schriften <author>Heinrich Bullinger</author>s.</summary><msItem n="1"><title>Contra anabaptistas consignata quaedam</title>, 1542. <locus from="1" to="78">Bl. 1-78</locus></msItem><msItem n="2"><title>De peccato et iustitia de fide item et operibus consignata</title>, 1546. <locus from="88" to="158">Bl. 88-158</locus></msItem><msItem n="3"><title>De ratione censuum</title>, 1530. <locus from="165" to="172">Bl. 165-172</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 16/11. Perg.-band. 1542-46. 172 urspr. bez. Bll. Durchwegs Autogr.</extent></supportDesc></objectDesc></physDesc><history><provenance>Vorn Inh.-verz. Frühere Besitzer: J. J. Hottinger (?), Prof. Hirzel; von diesem am 22. Juli 1800 dem zürch. Kirchenarchiv geschenkt (Vermerk von Antistes J. J. Hess auf dem Vorsatzbl.).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 663.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/cc133071578a4a25996bd2817fff5abb">Ms G 441: Drei Schriften Heinrich Bullingers</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Heinrich Bullingers</persName><note type="rolle">Verfasser (aut)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119087863">Hess, Johann Jakob</persName><persName type="druck" cert="high">J. J. Hess</persName><note type="rolle">Erwähnt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116916346">Hirzel, Heinrich</persName><persName type="druck" cert="medium">Hirzel</persName><note type="rolle">Erwähnt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117013463">Hottinger, Johann Jakob</persName><persName type="druck" cert="high">J. J. Hottinger</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

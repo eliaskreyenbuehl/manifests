@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1527-7">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefe B's an Schinz.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1527-7" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Jakob Bodmer</collection><idno>Ms Bodmer 14 | Ms Bodmer 15 | Ms Bodmer 16</idno><altIdentifier type="catalog"><idno>14-16:</idno></altIdentifier></msIdentifier>
+<head><title>Briefe B's an Schinz.</title></head>
+<msContents><summary>Briefe B's an Schinz. -</summary><msItem><note type="ueberlieferung">Originale.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>3 Schachteln.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1527.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b229fd5a7b1f473db507c0e6bec66ce0">Ms Bodmer 14: Briefe von Johann Jakob Bodmer an Johann Heinrich Schinz</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/70e231824ceb4af3a8debab94b840b76">Ms Bodmer 15: Briefe von Johann Jakob Bodmer an Johann Heinrich Schinz</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9f7517fada21428d8dcc17491bf93815">Ms Bodmer 16: Briefe von Johann Jakob Bodmer an Johann Heinrich Schinz</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="medium">Schinz</persName><note type="rolle">Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

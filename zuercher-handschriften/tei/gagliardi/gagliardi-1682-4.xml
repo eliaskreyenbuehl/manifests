@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1682-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Turicensia. Enthält u.a.:</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1682-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z I 362</idno><altIdentifier type="catalog"><idno>Z I 362.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Turicensia. Enthält u.a.:</title></head>
+<msContents><summary>Sammelmappe: Turicensia. Enthält u.a.:</summary><msItem n="1">Quittung von Joh. Rud. Dälliker über 17 Dublonen für Bilder, die an Joh. Escher geliefert wurden; Zürich, 26. Mai 1764.</msItem><msItem n="2">Ausgaben anlässlich des Besuches des Erbprinzen Friedrich Wilhelm von Preussen und des Prinzen Friedrich von Oranien, 8. Aug. 1819. -<note>Mit Belegen.</note></msItem><msItem n="3">Schriftstücke betr. das Schulwesen von Albisrieden, Fluntern, Oberstrass, St. Peter, Unterstrass, Witikon, Altstetten sowie der Distrikte Mettmenstetten und Regensdorf, 1799.</msItem><msItem n="4">Geburten, Todesfälle und Ehen im Gebiete der zürcherischen Kirche, 1793-94.</msItem><msItem n="5">Karte der ehemaligen Hochwachten im Kanton Zürich. -<note>Undat.</note></msItem><msItem n="6">Beurteilung der Mitglieder des Bezirksgerichtes Winterthur (Präsident : Goldschmied Sulzer). -<note>Undat.</note></msItem><msItem n="8">2 Kaufbriefe betr. das Haus zum Roten Stern (Oberer Hirschengraben 7), 1814 und 1835.</msItem><msItem n="10"><author>Joh. Hch Füssli</author>: <title>Aufruf an die Bürgerschaft</title>, 14. Jan. 1798.<note type="ueberlieferung">Entwurf; am Schlusse: Bitte um die Prüfung des Entwurfes, an einen Ungenannten gerichtet.</note></msItem><msItem n="17"><author>Bruno Kaiser</author>: <title>Die Schicksale der Bibliothek Georg Herweghs</title>; Entdeckungen in der Zürcher Zentralbibliothek. -<note type="ueberlieferung">In Maschinenschrift.</note></msItem><msItem n="23"><author>Dr. J. R. Köchlin</author>: <title>Bemerkungen zum Entwurfe einer Verfassung des Oetenbachs in Zürich</title>, 7. Juni 1827.</msItem><msItem n="24">Auszug aus einer Abhandlung a. Ratsherr Hirzels über das Neuamt.</msItem><msItem n="28">Pflichtenheft für Obervogteiamtsförster Salomon Wyss in Hegi, 1796.</msItem><msItem n="29">Notizen über die Landwirtschaft im Bezirk Affoltern. -</msItem></msContents><physDesc><objectDesc><supportDesc><extent>2 Bll. Undat.</extent></supportDesc></objectDesc></physDesc><history><provenance>Geschenk des Verfassers, 1944.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1682.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3ffedfb34f2947068da12b6c2b3d5698">Ms Z I 362: Schriftstücke zur Zürcher Geschichte</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

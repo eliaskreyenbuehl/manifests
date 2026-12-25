@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0740-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>J. J. Leu: Lexicon topographicum Tigu- rinum, das ist ein kurtze und grundtliche Beschreibung meist aller Stätten, Flekhen, Dörferen, Kirchen, Clösteren, Ambtheuseren, Schlößeren, alten Burgstählen, Dörflinen, Höfen, Flü- ßen, Bergen etc. in der Landtschaft loblicher Statt Zürich, in alphabetische Ordnung zusamen getragen von Hans Jacob Leuwen, stud. philos. in Zürich. Anno domini 1704.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0740-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 286</idno><altIdentifier type="catalog"><idno>H 286.</idno></altIdentifier></msIdentifier>
+<head><title>J. J. Leu: Lexicon topographicum Tigu- rinum, das ist ein kurtze und grundtliche Beschreibung meist aller Stätten, Flekhen, Dörferen, Kirchen, Clösteren, Ambtheuseren, Schlößeren, alten Burgstählen, Dörflinen, Höfen, Flü- ßen, Bergen etc. in der Landtschaft loblicher Statt Zürich, in alphabetische Ordnung zusamen getragen von Hans Jacob Leuwen, stud. philos. in Zürich. Anno domini 1704.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>J. J. Leu</author>: <title>Lexicon topographicum Tigu- rinum</title>, das ist ein kurtze und grundtliche Beschreibung meist aller Stätten, Flekhen, Dörferen, Kirchen, Clösteren, Ambtheuseren, Schlößeren, alten Burgstählen, Dörflinen, Höfen, Flü- ßen, Bergen etc. in der Landtschaft loblicher Statt Zürich, in alphabetische Ordnung zusamen getragen von Hans Jacob Leuwen, stud. philos. in Zürich. Anno domini 1704.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 23/17. (17..).</quote> <quote>73 später bez. Bll. Autogr. ; mit Korrekturen von J. J. Scheuchzer.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 740.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/e0846633d25446b6bc1d6deddb1d2a52">Ms H 83 - 150, 285 - 352, 366 - 367: Handschriften und Briefe aus dem Nachlass von Johann Jakob Scheuchzer (1672-1733)</ref></bibl></listBibl><listBibl><bibl><quote>Vgl. R. Steiger: Verz. des wiss. Nachlasses von J. J. Scheuchzer (1933) S. 29 Nr. 65.</quote></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

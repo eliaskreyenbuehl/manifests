@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-181">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Psalterium und Hymnar.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-181" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 155</idno><altIdentifier type="former"><idno>806</idno></altIdentifier><altIdentifier type="catalog"><idno>181</idno></altIdentifier></msIdentifier>
+<head><title>Psalterium und Hymnar.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary>Psalterium und Hymnar.</summary><msItem n="1">(<locus from="1r" to="114v">Bl. 1ʳ–114ᵛ</locus>) <title>Psalterium</title>. <note>Am Rande: Antiphonen für Matutin und Laudes (<bibl>vgl. MsC 8 a</bibl>).</note></msItem><msItem n="2">(<locus from="114v" to="126r">114ᵛ–126ʳ</locus>) <title>Cantica</title> mit: <title>Te Deum</title> <note>(Hs: <quote>Cantus angelorum</quote>).</note> <title>Gloria</title> <note>(Hs: <quote>Cantus</quote>),</note> <title>Pater</title>, <title>Symbolum</title>, <quote>Fides catholica: Quicumque.</quote></msItem><msItem n="3">(<locus from="126v" to="129v">126ᵛ–129ᵛ</locus>) <title>Allerheiligen-Litanei</title>.</msItem><msItem n="4">(<locus from="129v">129ᵛ</locus>) <title>Cursus sce Marie et sci Johannis ewangeliste</title> <note>(unvollständig).</note></msItem><msItem n="5">(<locus from="130r" to="136r">130ʳ–136ʳ</locus>) <title>Preces cotti- dianae</title> (<bibl>vgl. Ms C 8 a Bl. 1-5</bibl>).</msItem><msItem n="6">(<locus from="137r" to="151v">137ʳ–151ᵛ</locus>) <title>Totenoffizium</title>.</msItem><msItem n="7">(<locus from="152r" to="170r">152ʳ–170ʳ</locus>) <title>Hymnar</title>. Mit (<locus from="159v">159ᵛ</locus>) Hymnus <quote>de s. Karolo imperatore: O rex orbis</quote> (<bibl>RH. 13645</bibl>). <note>Nachgetragen: (<locus from="168v">168ᵛ</locus>) Fronleichnamshymnus (14./15. Jh.) und andere.</note></msItem></msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="170">170 Bl.</measure><dimensions unit="cm"><note>20,2x14,8 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc><p>Einige rote und grüne Initialen. Besonders: 1ʳ, 18ᵛ, 39ʳ, 39ᵛ, 50ʳ, 36r, 75ʳ, 88ʳ, 114ᵛ.</p></decoDesc><additions><p><provenance>Aus dem Grossmünster.</provenance> Auf dem ersten Schutzblatt: <provenance><quote>Ex Bibliotheca Dürsteleriana.</quote></provenance> —</p><p>Auf dem Innern des Deckels: (Hand J. J. Simmler): <quote>In H. Pfr. Dürstelers Bibl. befand sich ein altes Msc. Messbuch mit einer Ketten gebunden, in welchem die Litany an Carolus M. enthalt. Waser, ein Schwärmer, der in dem Waysen- hause verstorben, bediente sich dieses Heiligthums als eines Schlafküßis.</quote></p></additions><bindingDesc><p>Holzdeckel (wie bei Mss C 8ᵃ u. C 90/317) mit Pressung: Adler — Symbol Joh. Evang. Vier Buckel auf jedem Deckel, Reste zweier Schliessen, Ring für Kette.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 181, S. 70.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 364"><p>Nr. 181 (C 155, alte Nr. 806). Bruckner, Scriptoria IV, Taf. XXXIV reproduziert f. 39ʳ.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/9e767a63ccb44bb894ed4eb55d50a510">ZBcollections: Psalterium und Hymnar.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC9e767a63ccb44bb894ed4eb55d50a510">swisscollections: Psalterium und Hymnar.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

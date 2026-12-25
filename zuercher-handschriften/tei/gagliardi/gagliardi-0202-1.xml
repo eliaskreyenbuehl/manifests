@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0202-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband betreffend den alten Zürichkrieg und die Burgunderkriege, ca. 1436-77 (Haller V Nr. 167).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0202-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 77a</idno><altIdentifier type="former"><idno>574</idno></altIdentifier><altIdentifier type="catalog"><idno>B 77a (574).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband betreffend den alten Zürichkrieg und die Burgunderkriege, ca. 1436-77 (Haller V Nr. 167).</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband betreffend den alten Zürichkrieg und die Burgunderkriege, ca. 1436-77 (Haller V Nr. 167).</summary><msItem n="1"><author>Hch Bullinger</author>: Darstellung des alten Zürichkriegs <quote>(</quote><title>Epitome, kurtze wahrhaffte Verzeichnus des alten tödtlichen Zürichkriegs</title> <quote>...).</quote> - Kop. nach der Abschrift in B's ,Eidgenössischer Chronik', Ms A 14 Bl. 184ff., mit der dort vorausgehenden Vorrede. <locus from="1" to="27">Bl. 1-27</locus></msItem><msItem n="2"><author>Hch Bullinger</author>: Ausführlichere Erzählung des alten Zürichkriegs. -<note type="ueberlieferung">Kop. nach Ms A 14 Bl. 209 ff.</note><note>Hierauf (<locus from="61">Bl. 61 ff.</locus>) Kap. 1-5 der a.a.O. Bl. 239ff. sich findenden <quote>Historia des alten tödtlichen Zürich-Kriegs vollkomnere</quote> Bl. 28-63 <quote>Beschreibung</quote> ...</note></msItem><msItem n="3"><quote>Entreprises du duc Charles de Burgund contres [!] les Suisses, selon un original de Neuchatel.</quote> - Von dem Dr. in den ,Chroniques des chanoines de Neuchâtel (1884) S. 215 ff. und im Geschichtsforscher Bd VIII S. 217ff. stark abweichend.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 37/23. (17..). 63 + 28 später bez. Bll.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 202.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f349ac8c2f924b97830dbec561159fb5">Ms B 77a: Kopienband betreffend den alten Zürichkrieg und die Burgunderkriege, ca. 1436-77</ref></bibl></listBibl><listBibl><bibl>Ueber die Chronik s. J.-E. Bonhôte und Fritz Chablox: La chronique des entreprises du duc de Bourgogne im Musée Neuchatelois Bd 33 S. 197 ff. Die vorliegende Hs. scheint eher eine Bearbeitung, als eine Kop. zu sein. Bl. 1-28</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

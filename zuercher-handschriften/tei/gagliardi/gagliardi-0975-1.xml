@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0975-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Collectanea Helvetica, praeprimis resp. Lucernens., Suitzens., Underwaldens. atque Valesianens. concernentia ...: Auskünfte für das ,Lexicon' dem Bürgermeister Joh. Jak. Leu von Korrespondenten der betreffenden Orte zugesandt, ca. 1720-1760; zusammengestellt von Joh. Leu.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0975-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 107</idno><altIdentifier type="catalog"><idno>L 107.</idno></altIdentifier></msIdentifier>
+<head><title>Collectanea Helvetica, praeprimis resp. Lucernens., Suitzens., Underwaldens. atque Valesianens. concernentia ...: Auskünfte für das ,Lexicon' dem Bürgermeister Joh. Jak. Leu von Korrespondenten der betreffenden Orte zugesandt, ca. 1720-1760; zusammengestellt von Joh. Leu.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Collectanea Helvetica</title>, <quote>praeprimis resp. Lucernens., Suitzens., Underwaldens. atque Valesianens. concernentia</quote> ...: Auskünfte für das ,Lexicon' dem Bürgermeister Joh. Jak. Leu von Korrespondenten der betreffenden Orte zugesandt, ca. 1720-1760; zusammengestellt von Joh. Leu.</summary><msItem><note>552 später bez." Bll. Genealogisches, Regiments- und Aemterlisten, Ortsbeschreibung, Aktenstücke etc. Darunter einzelne Briefe.</note></msItem><msItem n="1">Luzern. -</msItem><msItem>Grösseres Stück: Bl. 1-29 &amp; 55-113: Regiments- und Aemterlisten, 1346-1753. -</msItem><msItem>Von Bl. 251 an: Genealogisches, mit Stammbäumen. Bl. 291 Dr.</msItem><msItem n="2">Schwyz. -Meist Genealogisches.<note>Zahlreiche Briefe (nur z. T. Orig.), ca. 1730-1761. <locus from="340" to="467">Bl. 340—467</locus></note></msItem><msItem n="3">Unterwalden. -<note>Wie in Nr. 2. <locus from="471" to="510">Bl. 471-510</locus></note></msItem><msItem n="4">Wallis. -<note>Beschreibungen, Domherren- und Regimentslisten etc. Vor Bl. 514 Dr. <locus from="513" to="552">Bl. 513—552</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 37/23. (17..).</extent></supportDesc></objectDesc><handDesc><p>Verschiedene Hände. -</p></handDesc><additions><p>Titelbl. von J. L'. Bl. 1-338</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 975.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/fa89e02193b0491caa823a50d90b9d41">Ms L 107: Collectanea Helvetica, praeprimis Resp. Lucernens., Suitzens., Underwaldens. atque Valesianens. concernentia [...]</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

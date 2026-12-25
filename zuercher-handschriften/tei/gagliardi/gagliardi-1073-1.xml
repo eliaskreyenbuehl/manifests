@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1073-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Commercium literarum cum amicis rei publicae Rhetiae, ca. 1720-70.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1073-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Korrespondenz von BM. J. J. Leu zur Vorbereitung seines Lexikons</collection><idno>Ms L 514</idno><altIdentifier type="catalog"><idno>L 514.</idno></altIdentifier></msIdentifier>
+<head><title>Commercium literarum cum amicis rei publicae Rhetiae, ca. 1720-70.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Commercium literarum cum amicis rei publicae Rhetiae</title>,  ca. 1720-70.</summary><msItem><note type="ueberlieferung"><quote>Originale, ohne durchgehende ' chronologische Ordnung.</quote></note></msItem><msItem><note><quote>Mit zahlreichen Beilagen:</quote> Catalogus ministrorum Rhaetiae <quote>(<locus from="243">S. 243ff.</locus>), Beamtenlisten, kirchliche Einteilung,</quote> Landßsatzungen und Pundts-Artickel <quote>( S. 367 ff.), Synodal- und andere Akten, Topographisches und Genealogisches (für das ,Helvetische Lexicon'), Verfassung und Geschichte der drei Bünde etc. S. 925 E.-Dr. -</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 23/18. (17..).</quote> <quote>2125 urspr. bez. SS. Korrespondenz von Bürgermeister J. J. Leu und Joh. Leu mit graubündnerischen Korrespondenten.</quote></extent></supportDesc></objectDesc><additions><p><quote>Auf dem Titelbl. Exlibris Nr. 1 J. Leu.</quote></p></additions><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1073.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/677d6eb2b0ca476aae93b9481918caca">Ms L 514: Commerciuum literarum cum amicis rei publicae Rhetiae</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

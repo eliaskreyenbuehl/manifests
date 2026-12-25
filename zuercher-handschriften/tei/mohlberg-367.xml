@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-367">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>L. C. F. Lactantius: Zwei Abhandlungen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-367" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. XV 103</idno><altIdentifier type="catalog"><idno>367</idno></altIdentifier></msIdentifier>
+<head><title>L. C. F. Lactantius: Zwei Abhandlungen.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary><author>L. C. F. Lactantius</author>: Zwei Abhandlungen.</summary><msItem n="1">(<locus from="1r">Bl. 1ʳ</locus>) <note>(Von späterer Hand: <title>Firmiani Lactantii libellus de opificio dei ad Demetriam</title>)</note>: <incipit>Quam minime sim quietus</incipit> ~ (<locus from="16v">16ᵛ</locus>) <explicit>ab errore liberatos ad iter celeste direxerit</explicit> (<bibl>M. 7, 9-78</bibl>)</msItem><msItem n="2">(<locus from="17r">17ʳ</locus>) <title>Firmiani Lactantii liber de ira Dei</title> <note>incipit feliciter</note>: <incipit>Animadverti sepe Donate, pluri- mos id existimare</incipit> ~ (<locus from="34v">34ᵛ</locus>) <explicit>et numquam vereamur iratum. Firmiani Lactantii ad Donatum de ira Dei explicit feliciter, et puto fuisse Donatum gramaticum qui floruit Rome tempore Constantii filii Constantii magni A. D. CCCL et Lactantius fratrem eius Crispum erudivit</explicit> (<bibl>M. 79-148</bibl>)</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="34">34 Bl.</measure><dimensions unit="cm"><note>19,3x14,1 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Blaue und rote Anfangsbuchstaben. —</p></decoDesc><additions><p>Auf der Innenseite des Umschlages: Otto Fridolinus Fritzsche, Theol. Lic. et Prof. P. Extraordinarius in Acad. Turicensi. Turici d. IV. m. Jul. a. MDCCCLI. Erat hic libellus ms. in librorum collectione qui ante hos duo (!) fere menses Francofurti ad M. auctione vendebantur. —</p></additions><additions><p>Kurze Beschreibung: <bibl>O. F. Fritzsche, Firmiani Lactantii opera II, in: Bibliotheca Patrum eccl. lat. selecta XI 2 (Lipsiae 1844) S. VI-VII.</bibl> HANDSCHRIFTEN DER ABTEI RHEINAU <choice><unclear source="#abbyy">iv</unclear><unclear source="#gemini">Das Bild ist leer. Es enthält keinen Text, der transkribiert werden könnte.</unclear></choice></p></additions><bindingDesc><p>Umschlag aus Pergament. —</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 367, S. 156.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/f40fd6c0e37d4d809fc62b6c5bc4af11">ZBcollections: L. C. F. Lactantius: Zwei Abhandlungen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCf40fd6c0e37d4d809fc62b6c5bc4af11">swisscollections: L. C. F. Lactantius: Zwei Abhandlungen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

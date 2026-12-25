@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1805-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Medizinische Vorlesungen von Joh. Heinrich Rahn und Paulus Usteri.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1805-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VII 241</idno><altIdentifier type="weitere"><idno>Ms Z VII 242</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 243</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 244</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 245</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 246</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 247</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 248</idno></altIdentifier><altIdentifier type="catalog"><idno>Z VII 241—248.</idno></altIdentifier></msIdentifier>
+<head><title>Medizinische Vorlesungen von Joh. Heinrich Rahn und Paulus Usteri.</title></head>
+<msContents><summary>Medizinische Vorlesungen von Joh. Heinrich Rahn und Paulus Usteri.</summary><msItem><note>Nachschriften von Hans Jak. Bänninger aus Rorbas. -</note></msItem><msItem><note>240: Pathologia specialis, von Rahn.</note></msItem><msItem><note>241-244: Therapia specialis, von Rahn.</note></msItem><msItem><note>245-248: Physiologia specialis, von Usteri.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>9 Bände.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1805.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/879d27ce33344959bc8b6f2844c7f5fa">Ms Z VII 240 - 248: Medizinische Vorlesungen von Johann Heinrich Rahn und Paulus Usteri. Nachschriften von Hans Jakob Bänninger</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118805371">Usteri, Paulus</persName><persName type="druck" cert="high">Paulus Usteri</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115599312">Rahn, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Heinrich Rahn</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

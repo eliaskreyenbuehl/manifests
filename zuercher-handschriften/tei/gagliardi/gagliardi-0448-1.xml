@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0448-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband zur Geschichte des 17. Jahrhunderts.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0448-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 238</idno><altIdentifier type="former"><idno>818</idno></altIdentifier><altIdentifier type="catalog"><idno>D 238 (818).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband zur Geschichte des 17. Jahrhunderts.</title><origDate notBefore="1600" notAfter="1799">(16../17..)</origDate></head>
+<msContents><summary>Sammelband zur Geschichte des 17. Jahrhunderts.</summary><msItem><note>Inhalt: Schriftstücke und Gedichte betr. die Nikodemiten zu Arth und den Rapperswilerkrieg (Nr. 2-4, 7-9, 13), den Bauernkrieg von 1653 (Nr. 14-15); Briefe betr. den katholischen Konvertiten Joh. Jak. Rüegg 1667-76 (Originale und Kopien, Nr. 16-17); Schriftstücke betr. die Wädenswiler Unruhen von 1646 (Nr. 19), Marbach und Balgach im Rheintal (Nr. 21-22), die Wigoltinger Unruhen (Nr. 23-28) ; Gespräch zwischen einem Kalvinisten und einem Katholiken, in Versen (Nr. 29) ; politische Satyre <quote>(Mira Wundriorum continuatio. Bärische Krankheit ...,</quote> Haller V Nr. 901 am Schluss unvollständig, Nr. 30) ; <quote>Eidgnößische schweitzerische Martirer</quote> (Nr. 31 ; vgl. Ms A 67 Nr. 7) ; Schriftstücke betr. Graubünden (Nr. 32), Ramsen (Nr. 33); Wahlordnungen und -eide (Nr. 34-35); zwei Reden von BM Hch Escher, 1687 und 1698 (Nr. 37 bis 38), etc. Hervorzuheben:</note></msItem><msItem n="1"><author>Werner Steiner</author>: <title>Die gross, wunderbar und merklich enderung im Christen glauben</title> <quote>...</quote><note>Reformationschronik 1517-34, grösstenteils auf der Chronik des Bernhard Wyss beruhend.</note><note type="ueberlieferung">Orig. verloren; die vorliegende Kop. von Ludw. Lavater, mit Zusätzen von ihm und Hospinian.</note><note type="ueberlieferung">Nach ihr ist die weitere Kop. in Ms S 203 Nr. 1b angefertigt, welche die Zusätze mit dem Texte verschmilzt.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/17. (16../17..). 325 später bez. Bll. Von verschiedenen Händen.</extent></supportDesc></objectDesc><additions><p>Auf dem Vorsatzbl. Notiz J. J. Simlers über Verf. und Kopisten.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><history><provenance>Auf dem Vorsatzbl.: <quote>Ex bibl. Dursteleriana.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 448.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/080bab507c7940ab8a35aff41cddab11">Ms D 238: Dokumente zur Geschichte des 17. Jahrhunderts. Sammelband</ref></bibl></listBibl><listBibl><bibl>(Haller III Nr. 66 und V Nr. 399). -</bibl></listBibl><listBibl>Vgl. <bibl>E. Egli in Zwingliana II (1908 S. 249ff.).</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

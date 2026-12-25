@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1146-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappen: Schriftstücke aus dem Nachlasse von Joh. Kasp. Schweizer († 1811).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1146-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 197</idno><altIdentifier type="weitere"><idno>Ms P 198</idno></altIdentifier><altIdentifier type="catalog"><idno>P 197-198.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappen: Schriftstücke aus dem Nachlasse von Joh. Kasp. Schweizer († 1811).</title></head>
+<msContents><summary>Sammelmappen: Schriftstücke aus dem Nachlasse von Joh. Kasp. Schweizer († 1811).</summary><msItem><note>Grösstenteils den geschäftlichen Verkehr Sch's mit J. Swan betreffend; ferner Pässe und Nachlassinventar Sch's sowie Vergleich zwischen David Hess und M. de St-Didier.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1146.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/c05681a1dd78458098a6ed900f06b4e9">Ms P 197-198, 2218-2219: Schriftstücke aus der Hinterlassenschaft von Johann Caspar Schweizer (1754-1811)</ref></bibl></listBibl><listBibl>Vgl. <bibl>M8 P 2218-19.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner aut rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/140703543">Schweizer, Johann Caspar</persName><persName type="druck" cert="medium">Schweizer</persName><note type="rolle">Bestandsbildner; Verfasser (aut); Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

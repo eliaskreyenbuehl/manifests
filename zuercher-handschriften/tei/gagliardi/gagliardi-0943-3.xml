@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0943-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Leu: Verzeichnis der in den Urkunden des Zürcher Staatsarchivs vorkommenden Persönlichkeiten und Orte, soweit die Urkunden im Gross- [und Fraumünster ?] aufbewahrt wurden, verbunden mit Regesten, über die Jahre 810-1520.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0943-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 24</idno><altIdentifier type="weitere"><idno>Ms L 25</idno></altIdentifier><altIdentifier type="catalog"><idno>L 24 &amp; 25.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Leu: Verzeichnis der in den Urkunden des Zürcher Staatsarchivs vorkommenden Persönlichkeiten und Orte, soweit die Urkunden im Gross- [und Fraumünster ?] aufbewahrt wurden, verbunden mit Regesten, über die Jahre 810-1520.</title><origDate notBefore="0810" notAfter="1520">über die Jahre 810-1520</origDate></head>
+<msContents><summary><author>Joh. Leu</author>: Verzeichnis der in den Urkunden des Zürcher Staatsarchivs vorkommenden Persönlichkeiten und Orte, soweit die Urkunden im Gross- [und Fraumünster ?] aufbewahrt wurden, verbunden mit Regesten, über die Jahre 810-1520.</summary><msItem><note>Unter dem Titel: <title>Verzeichnus der in der Stifft S. Felix und S. Regula</title><quote>'</quote> ... <quote>verwahrt ligenden Documenten ...</quote></note></msItem><msItem><note>Bd II: Ca. 1110-1521.</note></msItem><msItem><note>Unter dem Titel: <title>Verzeichnus einicher in allhiesigen Staats und Stifts-Archiven</title> <quote>... befindtlichen Documenten</quote> ... -</note></msItem><msItem><note>Ohne durchgehende chronol. Ordnung und mehr in Regestenform.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 34/20 Pappbände. 2 Bde. I: 404 später bez. Bll.; II: 440 später bez. Bll. Auf den Titelblättern Exlibris Nr. 1 von J. Leu. Wohl autogr. Bd I: 810-1359.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 943.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/6fab7da1cec74374b018730be20a050a">Ms L 24 &amp; 25: [Johannes Leu]: Verzeichnus der in der Stifft S. Felix und S. Regula zum Großen Münster in Zürich, oder in dortigen Chorherren Archiv und Sacristey aufbehaltenen und verwahrt ligenden Documenten, Inst</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">Joh. Leu</persName><note type="rolle">Zusammenstellender (com); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

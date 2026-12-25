@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1128-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Schweizergeschichtliche Werke von Joh. Hch Schweizer.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1128-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 43</idno><altIdentifier type="catalog"><idno>P 43.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Schweizergeschichtliche Werke von Joh. Hch Schweizer.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband: Schweizergeschichtliche Werke von <author>Joh. Hch Schweizer</author>.</summary><msItem n="1"><title>Von Rettung und Beschirmung eydtgenössischer Freyheit</title>. - Nur Buch V-VII. Je vor den einzelnen Büchern Inh.-verzeichnisse.<note type="ueberlieferung">Hinten Reg. Autogr. des Werkes: Ms A 45.</note></msItem><msItem n="2"><title>Von den Kriegen, so mit Hilff der Eydtgnossen in Italia sind geführt worden</title>. - Vor jedem der zwei Bücher ein Inh.-verz.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 36/22. (17..). 505 + 258 urspr. bez. SS. Perg.-band.</extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><additions><p>Hinten Reg.</p></additions></physDesc><history><provenance>Früherer Besitzer: Chrph Gessner, VDM, 1712.</provenance><provenance>Der Stadtbibl. geschenkt von Oberst Frdr. Bluntschli.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1128.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/687bcf0080214f5fb3b781d1ce4a8f86">Ms P 43: Schweizergeschichtliche Werke von Johann Heinrich Schinz (1725-1800). Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

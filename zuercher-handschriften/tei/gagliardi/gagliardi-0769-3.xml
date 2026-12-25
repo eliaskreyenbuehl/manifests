@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0769-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopien-, resp. Sammelbände betr. die Wädens- wiler Unruhen von 1646, aus dem Besitz und z. T. mit autographen Zusätzen von Landvogt Hans Konrad Grebel.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0769-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 38</idno><altIdentifier type="weitere"><idno>Ms J 39</idno></altIdentifier><altIdentifier type="catalog"><idno>J 38 &amp; 39.</idno></altIdentifier></msIdentifier>
+<head><title>Kopien-, resp. Sammelbände betr. die Wädens- wiler Unruhen von 1646, aus dem Besitz und z. T. mit autographen Zusätzen von Landvogt Hans Konrad Grebel.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Kopien-, resp. Sammelbände betr. die Wädens- wiler Unruhen von 1646, aus dem Besitz und z. T. mit autographen Zusätzen von Landvogt Hans Konrad Grebel.</summary><msItem><note>Bd I : <title>Grundtlicher Verlauff und Bericht</title>, <quote>was Gestalten der Herrschafft Wädeschwyl mehr theils Underthañen sich der jehrlichen uffnemenden Gůtstühr ze weigeren angefangen. ...</quote> - Hauptinhalt: Einleitung und Aktenstücke, z. T. mit verbindendem Text (März 1646 - Mai 1647).</note></msItem><msItem><note>Im ganzen chronol. geordnet.</note></msItem><msItem><note>Bd II : Sammelband, enthaltend <quote>Acta publica betr. die Wädischweiler Unruhen 1646, auch Jkr. Landvogt Grebels Privat Correspondenz</quote> (Hand von J. H. Schinz).</note></msItem><msItem><note>Bl. 1-101: Originalakten, meist an Landvogt Grebel gerichtet, ca. 1633-51. - Chronol. geordnet.</note></msItem><msItem><note>Bl. 103-241 : Briefe von BM. Sal. Hirzel, Ratsherr Hch Grebel, Unterschreiber Hans Kasp. Hirzel und andern an ihren Schwiegersohn, Sohn und Schwager Landvogt Grebel über die Wädenswiler Unruhen, Juli-Dez. 1646. -</note></msItem><msItem><note type="ueberlieferung">Originale, mit Beilagen etc. Im allgemeinen chronol. geordnet.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 34/21. (16..). 2 Bde; I: 346 urspr. bez. Bll. + 21 unbez. Bll.; II: 241 später bez. Bll. Ueber den Sammler s. die Notiz von Joh. Hch Schinz auf dem vorn eingehefteten Zettel in Ms J 38. -</extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><additions><p>Hinten Inh.-verz. von späterer Hand.</p></additions><bindingDesc><p>Orig.-einbände: Halbperg.</p></bindingDesc></physDesc><history><provenance>Frühere Besitzer: Hans Wilpert Zoller und Joh. Hch Schinz.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 769.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/d538a0b68b5c460db1bf38d8b3e4ad32">Ms J 38 - 39: Dokumente betreffend die Wädenswiler Unruhen von 1646</ref></bibl></listBibl><listBibl><bibl>(Haller V Nr. 1069).</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-627">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Weissagungen der Sibyllen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-627" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. D 157</idno><altIdentifier type="catalog"><idno>627</idno></altIdentifier></msIdentifier>
+<head><title>Weissagungen der Sibyllen.</title><origDate notBefore="1400" notAfter="1599">15./16. Jahrh.</origDate></head>
+<msContents><summary>Weissagungen der Sibyllen.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) [<title>Sibillen boich</title>]: | <incipit>Das ich war hab gesait dir</incipit> ~ (<locus from="16v">16ᵛ</locus>) <explicit>was</explicit> [deit der richt]er <explicit>im oberosten tron</explicit> | (= Vers 306-1009) (<bibl>gedr. in der niederdeutschen Fassung bei O. Schade, Geistliche Gedichte des XIV. und XV. Jahrhunderts, 1854, S. 307-331</bibl>).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="21">21 Bl.</measure><dimensions unit="cm"><note>22,0x15,5 cm.</note></dimensions></extent><collation><p>In der untern ist ein Zählfehler: <quote>XII</quote> ist zweimal gezählt.</p></collation><condition><p>Die Blätter haben durch Feuchtigkeit gelitten.</p></condition></supportDesc></objectDesc><bindingDesc><p>Sie sind einem Bande vorgebunden <quote>(Mis- cellanea Theologica),</quote> der im Katalog Gagliardi, Sp. 425-427 genau beschrieben ist. Alte Foliierung oben und unten auf dem Blatt: <quote>VIIII—XXIIII.</quote></p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 627, S. 291.</bibl></source></recordHist></adminInfo><listBibl>Vgl. <bibl>F. Vogt, Ueber Sibyllen-Weissagung, in: Beiträge zur Geschichte der deutschen Sprache und Literatur IV (1877) S. 48-100. In der hier gegebenen Aufzählung der Handschriften fehlt diese Zürcher.</bibl></listBibl><listBibl><bibl>Andere Hss bei K. Goedeke, Grundriss zur Geschichte der Deutschen Dichtung aus den Quellen I (1884) S. 240.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/4026">Handschriftencensus: Zürich, Zentralbibl., Ms. D 157</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/49fc413e8bb5481f84c75ac43312446c">ZBcollections: Vermischte, meist theologische Schriften. Sammelband</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC49fc413e8bb5481f84c75ac43312446c">swisscollections: Vermischte, meist theologische Schriften. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

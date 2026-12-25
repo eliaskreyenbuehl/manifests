@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0872-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Weissschwarzauf nahmen aus : [Hch v. Moos]: Merkwürdigkeiten des Jahres 1795, in dem sich der sogenañte Stäfner Handel ereignete, grundlich von einem Samler Historischer Merkwürdigkeiten Seiner Vatterstadt Zürich verzeichnet.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0872-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 331a</idno><altIdentifier type="catalog"><idno>J 331 a.</idno></altIdentifier></msIdentifier>
+<head><title>Weissschwarzauf nahmen aus : [Hch v. Moos]: Merkwürdigkeiten des Jahres 1795, in dem sich der sogenañte Stäfner Handel ereignete, grundlich von einem Samler Historischer Merkwürdigkeiten Seiner Vatterstadt Zürich verzeichnet.</title><origDate when="1928">1928</origDate></head>
+<msContents><summary>Weissschwarzauf nahmen aus : [<author>Hch v. Moos</author>]: <title>Merkwürdigkeiten des Jahres 1795</title>, <quote>in dem sich der sogenañte Stäfner Handel ereignete, grundlich von einem Samler Historischer Merkwürdigkeiten Seiner Vatterstadt Zürich verzeichnet.</quote></summary><msItem><note type="ueberlieferung">Autogr. Hch v. M' setzte seines Vaters David v. M'Zeitbücher“ fort.</note></msItem><msItem><note>Die von ihm geschriebenen Bände befinden sich, wie diejenigen seines Vaters (mit Ausnahme des vorangehenden Ms J 331), in der Preussischen Staatsbibl. Berlin; vgl. das zu Ms J 331 zit. Hss.verz. von H. Degering.</note></msItem><msItem><note>Die beiden das Jahr 1795 behandelnden Bände enthalten grösstenteils Aufzeichnungen über Ratsverhandlungen und -beschlüsse, Kopien amtlicher Dokumente (Proklamationen etc.), Urteile über die am Stäfner Handel Beteiligten usw., daneben Notizen über Witterung, Preise, Verbrechen etc. ; vgl. die Inh.-übers. auf den vorn eingehefteten Zetteln.</note></msItem><msItem><note>Photographiert wurden die ungedr. Gedichte und einige interessante Notizen.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/17½. 1928. 22 unbez.</extent></supportDesc></objectDesc><bindingDesc><p>Bll. Pappband mit Leinwandrücken.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 872.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ab1a50714a6843339e96b0ca29807618">Ms J 331a: Merkwürdigkeiten des Jahres 1795</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/108965295X">Moos, Hans Heinrich von, Grempler, Schulmeister</persName><persName type="druck" cert="high">Hch v. Moos</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

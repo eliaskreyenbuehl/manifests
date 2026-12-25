@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-206">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Die kleinen Propheten.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-206" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 183</idno><altIdentifier type="catalog"><idno>206</idno></altIdentifier></msIdentifier>
+<head><title>Die kleinen Propheten.</title><origDate notBefore="1100" notAfter="1299">12./13. Jahrh.</origDate></head>
+<msContents><summary>Die kleinen Propheten.</summary><msItem>(<locus from="4" to="39">S. 4-39</locus>) <incipit>Verbum domini quod factum ad Osee</incipit> ~ (<locus from="206" to="216">206-216</locus>) <explicit>Onus verbi ... in manu Mo- lachie.</explicit><note>Voraus: a) (1) <incipit>Jeronimus. In exponendis omnibus prophetis</incipit> ~ <explicit>quod honestum est;</explicit> b) (2) Prolog: <quote>Non idem ordo</quote> (<bibl>M. 28, 1071–1072</bibl>). Glossen (2): <quote>Ordo prophetarum secundum LXX.</quote></note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="108">108 Bl. (215 S.).</measure><dimensions unit="cm"><note>26,5x17,8 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer Hand. Rote Initialen (12. Jh.) bis Michäas.</p></handDesc><additions><p>Mit Scholien und Glossen auf beiden Seiten des Textes und zwischen den Zeilen.</p></additions><bindingDesc><p>Grauschwarzer Pappband.</p></bindingDesc></physDesc>
+<history><provenance>Von stud. med. C. Simmler der Stadtbibliothek geschenkt (Deckblatt).</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 206, S. 79.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/7b6bfa1e37904e73ba2ea55b1710c1f5">ZBcollections: Die kleinen Propheten.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC7b6bfa1e37904e73ba2ea55b1710c1f5">swisscollections: Die kleinen Propheten.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

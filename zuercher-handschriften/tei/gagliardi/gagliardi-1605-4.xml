@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1605-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Jak. Breitinger: Predigten, 1610-11.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1605-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. C 139</idno><altIdentifier type="catalog"><idno>Car. C 139.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Jak. Breitinger: Predigten, 1610-11.</title><origDate notBefore="1610" notAfter="1611">1610-11</origDate></head>
+<msContents><summary>Joh. Jak. Breitinger: Predigten, 1610-11.</summary><msItem><note>fragm.</note></msItem><msItem><note type="ueberlieferung">Autograph.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/16,5. Einband: Beschriebenes Perg.- 5 unbez. Bll. + 416 urspr. bez. Bll. Band 2, enthaltend die Predigten 49-90, gehalten vom 19. Sept. 1610 bis zum 11. Sept. 1611.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1605.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6deffa036c0543eaadbf1be9d82683cc">Ms Car C 139: Joh. Jak. Breitinger: Predigten</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

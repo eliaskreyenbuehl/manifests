@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0991-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Variaband: Schriftstücke zur europäischen Geschichte des ausgehenden 16. und beginnenden 17. Jahrhunderts: Dreissigjähriger Krieg, Eidgenössisches und Graubündnerisches, Hugenotten, sowie sonstige europäische Fragen politischer und kirchlicher Natur, ca. 1598-1621.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0991-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 122</idno><altIdentifier type="catalog"><idno>L 122.</idno></altIdentifier></msIdentifier>
+<head><title>Variaband: Schriftstücke zur europäischen Geschichte des ausgehenden 16. und beginnenden 17. Jahrhunderts: Dreissigjähriger Krieg, Eidgenössisches und Graubündnerisches, Hugenotten, sowie sonstige europäische Fragen politischer und kirchlicher Natur, ca. 1598-1621.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Variaband: Schriftstücke zur europäischen Geschichte des ausgehenden 16. und beginnenden 17. Jahrhunderts: Dreissigjähriger Krieg, Eidgenössisches und Graubündnerisches, Hugenotten, sowie sonstige europäische Fragen politischer und kirchlicher Natur, ca. 1598-1621.</summary><msItem><note>Exlibris Nr. 1 J. Leu. Besonders zahlreiche Stücke betr. den böhmischen Krieg; ferner betr. das Verhältnis zu Genf, Savoyen, Graubünden, dem Kaiser, den deutschen Fürsten, Frankreich, England, Niederlande, Dänemark, Kurland, Polen, Venedig, Ungarn, dem Sultan; Kirchengeschichtliches etc. Nicht durchgehend chronol. geordnet.</note></msItem><msItem><note>Zahlreiche Stücke lat., franz., ital. Meist Kopien. Vereinzelte Originale.</note></msItem><msItem><note>S. 1064ff. Dr.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 34/21. (16..). 1333 urspr. bez. SS. Verschiedene Hände.</extent></supportDesc></objectDesc><additions><p>Auf dem Titelbl.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 991.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/586178cefa8b4c3c8e26c4f96a397710">Ms L 122: Manuscripta varia inter quae et nonnulla Helvetica</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

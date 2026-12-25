@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0444-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Rud. Gwalther: SYMBOLA ORTHO/DO</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0444-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 226</idno><altIdentifier type="former"><idno>439</idno></altIdentifier><altIdentifier type="catalog"><idno>D 226 (439).</idno></altIdentifier></msIdentifier>
+<head><title>Rud. Gwalther: SYMBOLA ORTHO/DO</title><origDate when="1545">1545.</origDate></head>
+<msContents><summary>Rud. Gwalther: SYMBOLA ORTHO/DO-</summary><msItem><note>XAE FIDEI CON / TRA OMNES HAE <quote>/</quote> reses ex Synodis / et patribus / excerpta.</note></msItem><msItem><note>Joan.</note></msItem><msItem><note>Jacobi Wolphii 1628.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>1545. <quote>Pp. 13/18. 1545.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Lederband mit Pressung 100 später bez. Bll. Autogr. Auf dem Vorsatzbl.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 444.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8af9572455e5415bb21837fada0ef043">Ms D 226: Symbola Orthodoxae Fidei contra omnes Haereses ex Synodis et patribus excerpta</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

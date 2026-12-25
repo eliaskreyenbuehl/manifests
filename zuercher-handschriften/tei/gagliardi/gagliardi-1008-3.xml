@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1008-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Milites Bernenses, d.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1008-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 423</idno><altIdentifier type="catalog"><idno>L423.</idno></altIdentifier></msIdentifier>
+<head><title>Milites Bernenses, d.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><quote>Milites Bernenses,</quote> d.</summary><msItem><note>h. Verzeichnis bernischer Kriegshelden und Offiziere in in- und ausländischen Diensten.</note></msItem><msItem><note>Mit kurzen biographischen Notizen.</note></msItem><msItem><note>Zweiter Titel: <quote>Verzeichnus einicher Burgeren ... der Republic Bern, welche in Kriegs-Diensten ...</quote></note></msItem><msItem><note><quote>Ehren Titul u. Ämter erlangt.</quote></note></msItem><msItem><note><quote>Also zusamen getragen von J. R.</quote></note></msItem><msItem><note><quote>V.</quote></note></msItem><msItem><note><quote>C. R. E. C. P. P. 1735.</quote></note></msItem><msItem><note>Auf dem ersten Titelbl.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca.21/17. (17..). 267 später bez. Bll. Kop. von Joh. Leu. Alphabet, geordnet. -</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><history><provenance>Exlibris Nr. 1 J. L'.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1008.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/391e9d5a3c844977b6b78a6d6497a7f3">Ms L 423: Milites Bernenses. Abschrift</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

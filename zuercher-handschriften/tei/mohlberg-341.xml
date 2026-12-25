@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-341">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Petrus de la Sepieyra: De oculo morali.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-341" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 171</idno><altIdentifier type="catalog"><idno>341</idno></altIdentifier></msIdentifier>
+<head><title>Petrus de la Sepieyra: De oculo morali.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary><author>Petrus de la Sepieyra</author>: <title>De oculo morali</title>.</summary><msItem>[<author>Petrus de la Sepieyra</author>] <title>De oculo morali</title>: (<locus from="1r">Bl. 1ʳ</locus>) <incipit>Incipit tractatus moralis de oculo pro- batus: Si diligenter volumus in lege domini meditari</incipit> ~ (<locus from="53v">53ᵛ</locus>) <explicit>reges in solio collocat in perpetuum ... perducat qui sine fine ...</explicit><note>(Stücke daraus gedr. J. Werner, Aus Zürcher Handschriften, 1919, S. 77-80; vgl. Ms Car. C 92, Bl. 207ʳ–242ʳ).</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="53">53 Bl.²</measure><dimensions unit="cm"><note>18,5x13,5 cm.</note></dimensions></extent><collation><p>Alte (ausradierte) Lagenbezeichnung: (<locus from="18v">18ᵛ</locus>) II ~ (<locus from="45v">45ᵛ</locus>) <quote>V.</quote></p><p>Unbeschrieben: 54ᵛ.</p></collation></supportDesc></objectDesc><handDesc><p>Zwei verschiedene Hände: 1ʳ–6ᵛ, 7ʳ–53ᵛ.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben; (<locus from="1r">1ʳ</locus>) ein blauer Anfangsbuchstabe.</p></decoDesc><additions><p>Auf 54ʳ ein getilgter Text.</p></additions><bindingDesc><p>Nackter Holzdeckel mit Lederrücken und einer Lederschliesse.</p><p>Auf dem Vorderdeckel (innen) aufgeklebt: der Anfang des Werkes: [S]i <quote>dili- genter.</quote></p><p>Darüber: <quote>Item oculus moralis,</quote> und die alte Sign. <quote>D 59</quote> (gestrichen).</p><p>Unten: <quote>Berenberg.</quote></p><p>Auf dem zweiten Deckel aufgeklebt (<locus from="55r">55ʳ</locus>) ein medizinisches Rezept.</p></bindingDesc></physDesc>
+<history><provenance>(<locus from="1r">1ʳ</locus>) <quote>Liber Monasterii Celle beate Marie Montis fragorum prope Winterthur Constan. dyoc. Ordinis Canonicorum R. beati Augustini epi =</quote> Kloster der Augustiner-Steiger (Mariazell auf dem Beerenberg).</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 341, S. 141.</bibl></source></recordHist></adminInfo><listBibl>Vgl. <bibl>Histoire littéraire de la France 26 (1873) S. 460-467</bibl>; <bibl>B. Hauréau, Notices et extraits de quelques mscr. lat. VI (1893) S. 134. Beschreibung: J. Werner, S. 76-77</bibl>; <bibl>P. Lehmann, Mittelalterl. Bibliothekskataloge I (1918) S. 474.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/90638081317d4367ada4d1ac4aea40ce">ZBcollections: Petrus de la Sepieyra: De oculo morali</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC90638081317d4367ada4d1ac4aea40ce">swisscollections: Petrus de la Sepieyra: De oculo morali</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-099">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bibelbruchstück.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-099" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 69</idno><altIdentifier type="former"><idno>283</idno></altIdentifier><altIdentifier type="catalog"><idno>99</idno></altIdentifier></msIdentifier>
+<head><title>Bibelbruchstück.</title><origDate notBefore="0800" notAfter="0899">9. Jahrh.</origDate></head>
+<msContents><summary>Bibelbruchstück.</summary>Libri Machabaeorum:<msItem n="1">(<locus from="4r" to="55v">Bl. 4ʳ–55ᵛ</locus>) <title>Liber I.</title><note>Voraus: (<locus from="1r" to="4r">1ʳ–4ʳ</locus>) <quote>Capitula</quote> (I-LXI).</note></msItem><msItem n="2">(<locus from="58r" to="92r">58ʳ–92ʳ</locus>) <title>Liber II.</title><note>Voraus: (<locus from="56r" to="58r">56ʳ–58ʳ</locus>) <quote>Canones</quote> (I-LV).</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="92">92 Bl.</measure><dimensions unit="cm"><note>26,5x19,0 cm.</note></dimensions></extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc>
+<history><provenance>Aus St. Gallen: (<locus from="1r">1ʳ</locus>) <quote>liber s. Galli;</quote> (<locus from="92r">92ʳ</locus>) Klosterstempel.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 99, S. 40.</bibl></source></recordHist></adminInfo><listBibl>Vgl. <bibl>Katalog des 9. Jahrh.: <quote>Item Machabaeorum volumina duo;</quote></bibl> <bibl>Inventar von 1461: <quote>2 Liber Machabaeorum</quote></bibl> (<bibl>P. Lehmann, Mittelalterl. Bibliothekskataloge I, 1918, S. 72⁵–103¹⁹</bibl>).</listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="fachkatalog" source="#BStK"><ref target="https://glossen.germ-ling.uni-bamberg.de/manuscripts/13461">BStK Online Nr. 1019i: Zürich, ZB, Ms. C 69</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/ceb9dd4fd2954f50b5a393f2be3468e3">ZBcollections: Bibelbruchstück.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCceb9dd4fd2954f50b5a393f2be3468e3">swisscollections: Bibelbruchstück.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

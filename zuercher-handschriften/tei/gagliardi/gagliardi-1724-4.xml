@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1724-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>stud. theol. Joh. Jak. Meyer: Lebensbeschreibung des Antistes Johann Jakob Breitinger, 1681.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1724-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z II 693</idno><altIdentifier type="catalog"><idno>Z II 693.</idno></altIdentifier></msIdentifier>
+<head><title>stud. theol. Joh. Jak. Meyer: Lebensbeschreibung des Antistes Johann Jakob Breitinger, 1681.</title><origDate when="1681">1681</origDate></head>
+<msContents><summary>stud. theol. <author>Joh. Jak. Meyer</author>: <title>Lebensbeschreibung des Antistes Johann Jakob Breitinger</title>, 1681.</summary><msItem><note>Biographie (<locus from="1">S. 1 ff.</locus>) ; Synodalreden, 1613-44 (<locus from="190">S. 190 ff.</locus>); Fürträge, Bedenken und Erkanntnisse (<locus from="586">S. 586 ff.</locus>); Brief B's an Junker Hch Stapfer beim Tode seines Sohnes Marx Stapfer, 1619 (<locus from="976">S. 976</locus>); B's Testament (<locus from="982">S. 982 ff.</locus>); Brief von Joh. Kasp. Suter an Hch Oraeus in Hanau über B's Tod (Zürich, 5. Juli 1645). -</note></msItem><msItem><note type="ueberlieferung">Vermutlich Autograph.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21,5/16,5. 1681. 4 unbez. Bll. + 997 urspr. bez. SS. + 20 unbez. Bll. Pergamentband.</extent></supportDesc></objectDesc></physDesc><history><provenance>Früherer Besitzer.</provenance><provenance>Sal. Hess, 1786. III. Gesell</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1724.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ad4fc5ba4b814627b334c51fc7297cbd">Ms Z II 693: Joh. Jacobus Meierus: Läbens-Beschreibung des Herren Hans Jacob Breitingers</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089376952">Meyer, Hans Jakob</persName><persName type="druck" cert="high">Joh. Jak. Meyer</persName><note type="rolle">Verfasser (aut); Schreiber (scr)</note></person><person role="erwaehnt aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118659952">Breitinger, Johann Jakob</persName><persName type="druck" cert="high">Johann Jakob Breitinger</persName><note type="rolle">Erwähnt; Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

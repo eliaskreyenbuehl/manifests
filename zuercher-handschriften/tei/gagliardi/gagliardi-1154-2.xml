@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1154-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Melch. Schuler: Sammlungen zur Glarner Geschichte.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1154-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 2054</idno><altIdentifier type="catalog"><idno>P 2054.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Melch. Schuler: Sammlungen zur Glarner Geschichte.</title><origDate notBefore="1800" notAfter="1899">(18..)</origDate></head>
+<msContents><summary>Joh. Melch. Schuler: Sammlungen zur Glarner Geschichte.</summary><msItem><note type="ueberlieferung"><quote>Kopien und Auszüge betr. die Zeit von 1560 bis 1685, im allgemeinen chronol. geordnet.</quote></note></msItem><msItem><note><quote>Von einer einzigen Hand.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 36/32. (18..).</quote> <quote>95 urspr. bez. SS. (Rest leer).</quote></extent></supportDesc></objectDesc><additions><p><quote>Vorn Reg.</quote></p></additions><bindingDesc><p><quote>Halblederband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1154.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/2b22a458cf9b43e3b274ae1ea781f759">Ms P 2054: Kopien und Auszüge zur Glarner Geschichte / Sammlung von Johann Melchior Schuler (1779-1859)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100401716">Schuler, Johann Melchior</persName><persName type="druck" cert="medium">Schuler</persName><note type="rolle">Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

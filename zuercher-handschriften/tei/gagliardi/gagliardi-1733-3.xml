@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1733-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Friedrich Ludwig Keller: Vorlesungen über das zürcherische Partikularrecht, Sommersemester 1835.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1733-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 113</idno><altIdentifier type="catalog"><idno>Z IV 113.</idno></altIdentifier></msIdentifier>
+<head><title>Friedrich Ludwig Keller: Vorlesungen über das zürcherische Partikularrecht, Sommersemester 1835.</title><origDate notBefore="1830" notAfter="1839">(183.)</origDate></head>
+<msContents><summary><author>Friedrich Ludwig Keller</author>: <title>Vorlesungen über das zürcherische Partikularrecht</title>, Sommersemester 1835.</summary><msItem><note>Anschliessend : <quote>Vorlesungen ... vorgetragen ... von Dr. F' L' K'</quote> . . . <quote>im Sommersemester 1837, und vervollständigt mit seinen Vorträgen von den Jahren 1832 u. 1833. Zweiter Band.</quote></note></msItem><msItem><note>Enthält das allgemeine Erbrecht und die <quote>verschiedenen Particular Statuten;</quote> am Schlusse ebenfalls Inhaltsverzeichnis und Sachregister.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 40/25. (183.). 192 + 425 SS. Titel des ersten Teiles : <quote>Vorlesungen über das Wechselrecht, das Concursrecht und das Familienrecht;</quote> am Schlusse Inhaltsverzeichnis und Sachregister.</extent></supportDesc></objectDesc><bindingDesc><p>Halblederband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1733.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/857672c4cc9a496a9bfc46e0a6a26e7c">Ms Z IV 113: Friedrich Ludwig Keller: Vorlesungen über das Zürcherische Partikularrecht</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100177085">Keller, Friedrich Ludwig</persName><persName type="druck" cert="high">Friedrich Ludwig Keller</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

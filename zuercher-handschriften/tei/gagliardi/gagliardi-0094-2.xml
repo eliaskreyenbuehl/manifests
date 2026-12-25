@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0094-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband zur mittelalterlichen Literaturgeschichte: Volksbuch von Karl dem Grossen, Morgant der Riese.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0094-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 121</idno><altIdentifier type="former"><idno>111</idno></altIdentifier><altIdentifier type="catalog"><idno>A 121 (111).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband zur mittelalterlichen Literaturgeschichte: Volksbuch von Karl dem Grossen, Morgant der Riese.</title><origDate notBefore="1551" notAfter="1554">1551 und 1554</origDate></head>
+<msContents><summary>Kopienband zur mittelalterlichen Literaturgeschichte: Volksbuch von Karl dem Grossen, Morgant der Riese.</summary><msItem n="1">,<title>Das Buch vom heiligen Karl</title>'. -<note type="ueberlieferung">Teile des unter vorstehendem Titel von A. Bachmann und S. Singer in der Bibl. des litterar. Vereins in Stuttgart Bd 185 (1889) nach Ms Car. C 28 herausgegebenen Textes (s. die Einl. S. VI, XII und XXIV), und zwar S. 1-19 Z. 16; S. 20 Z. 6–S. 38 Z. 15; S. 94 Z. 7—S.105 Z. 17;S. 106 Z.14—S. 108 Z.12 des Dr. Die z. T. besseren Lesarten der vorliegenden Hs. a.a.O. S. 365—387. -</note></msItem><msItem n="2">,<title>Morgant der Riese</title>', in deutscher Uebersetzung des 16. Jh. -<note type="ueberlieferung">Unter vorstehendem Titel hg. von A. Bachmann a.a.O. Bd 189 (1890), nach der Hs. 41 der Bibl. Zurlauben in der Kantonsbibl. Aarau (s. die Einl. S. XIIIff.).</note><note type="ueberlieferung">Die vorliegende Kop. von 1551 (s. die Notiz auf S. 441) beschrieben in Bd 185 S. XII. Bl. 65-441</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 29/21. 1551 und 1554 (von derselben Hand).</extent></supportDesc></objectDesc><additions><p>Am Fuss von S. 1 das Datum <quote>1554.</quote> Bl. 1-64</p></additions><bindingDesc><p>Orig.-einband: Perg. 441 später bez. SS. (hinten 2 leere Bll, herausgeschnitten).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 94.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f3be0133a1e44c8c9b3e73a285053f91">Ms A 121: Kopienband zur mittelalterlichen Literaturgeschichte: Volksbuch von Karl dem Grossen, Morgant der Riese</ref></bibl><bibl type="census" source="#Handschriftencensus" cert="high"><ref target="https://handschriftencensus.de/4002">Handschriftencensus: Zürich, Zentralbibl., Ms. A 121</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

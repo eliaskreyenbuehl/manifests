@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-044">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Jahrzeitbuch des Grossmünsters.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-044" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 10e</idno><altIdentifier type="catalog"><idno>44</idno></altIdentifier></msIdentifier>
+<head><title>Jahrzeitbuch des Grossmünsters.</title><origDate notBefore="1300" notAfter="1599">14.-16. Jahrh.</origDate></head>
+<msContents><summary>Jahrzeitbuch des Grossmünsters.</summary><msItem>(<locus from="1r" to="15v">Bl. 1ʳ–15ᵛ</locus>) <incipit>Kal. Januarii Circumcisio Domini Mechthildis Tröbiua obiit</incipit> ~ (<locus from="167r" to="182r">167ʳ–182ʳ</locus>) <explicit>Kal. Decembris: Gerdrudis Nusboumina obiit.</explicit></msItem><note>Folgt: (<locus from="183r" to="184v">183ʳ–184ᵛ</locus>) Vier Stiftungsurkunden von 1358 bis 1400.</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="199">199 Bl.</measure><dimensions unit="cm"><note>30,0x21,5 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 182ᵛ, 184ʳ–199ʳ. Abschrift von Ms C 6. Vgl. <bibl>MGH. Necrol. I S. 548 ff. = Cod. C²</bibl>.</p></collation></supportDesc></objectDesc><bindingDesc><p>Einband: Pergamentbogen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 44, S. 18.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 348"><p>Nr. 44 (C 10e). Bruckner, Scriptoria IV, Taf. XLIII reproduziert f. 80ᵛ.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/90487bf0c6c1486f9fa0edf00336712c">ZBcollections: Jahrzeitbuch des Grossmünsters</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC90487bf0c6c1486f9fa0edf00336712c">swisscollections: Jahrzeitbuch des Grossmünsters</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

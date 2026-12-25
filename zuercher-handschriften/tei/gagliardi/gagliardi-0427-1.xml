@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0427-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Band IX-XXXIV des Nachlasses von Joh. Hch Heidegger.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0427-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Heinrich Heidegger</collection><idno>Ms D 158 | Ms D 159 | Ms D 160 | Ms D 161 | Ms D 162 | Ms D 163 | Ms D 164 | Ms D 165 | Ms D 166 | Ms D 167 | Ms D 168 | Ms D 169 | Ms D 170 | Ms D 171 | Ms D 172 | Ms D 173 | Ms D 174 | Ms D 175 | Ms D 176 | Ms D 177 | Ms D 178 | Ms D 179 | Ms D 180 | Ms D 181 | Ms D 182 | Ms D 183</idno><altIdentifier type="catalog"><idno>D 158-183:</idno></altIdentifier></msIdentifier>
+<head><title>Band IX-XXXIV des Nachlasses von Joh. Hch Heidegger.</title><origDate when="1682">1682</origDate></head>
+<msContents><summary> Band IX-XXXIV des Nachlasses von Joh. Hch Heidegger.</summary><msItem><note>Ueber die andern Bände vgl. Ms D 20 (= Bd I).</note></msItem><msItem><note>D 158 (<locus from="161">161</locus>).</note></msItem><msItem><note>[<author>Joh. Hch Heidegger</author>]: <quote>Historia papatus</quote> und Skizze zum Mysterium Babylonis Magnae.</note></msItem><msItem n="1"><quote>Nicandri é Hohenegg viri SS. Jesu</quote> <title>Historia papatus</title> ... <quote>reposita ... Amstelodami. Anno ultimae patientiae Dei MDCLXXXII.</quote><note type="ueberlieferung">Autogr. Druckms.</note><note type="ueberlieferung">Erschienen u. d. T. Joh. Henr. Heideggeri Historia papatus ... Amstelodami 1684". <locus from="1420">Bl. 1420</locus></note></msItem><msItem n="2"><title>Dissertationum de mysterio Babylonis Magnae ... breviarium</title>. - Autogr. <locus from="421" to="440">Bl. 421-440</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/17. 1682. 440 später bez. Bll.</extent></supportDesc></objectDesc><bindingDesc><p>Perg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 427.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/482876d3ab1c4db4b43427e6d814c268">Ms D 158 - 183: Nachlass von Johann Heinrich Heidegger (1633-1698)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

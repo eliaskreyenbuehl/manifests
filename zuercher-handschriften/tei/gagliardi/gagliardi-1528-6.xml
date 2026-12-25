@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1528-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>1.-2. Chronik der Gesellschaft der Mahler", und Materialien zu den Discoursen“.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1528-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Jakob Bodmer</collection><idno>Ms Bodmer 37</idno><altIdentifier type="catalog"><idno>37:</idno></altIdentifier></msIdentifier>
+<head><title>1.-2. Chronik der Gesellschaft der Mahler", und Materialien zu den Discoursen“.</title></head>
+<msContents><summary>1.-2. Chronik der Gesellschaft der Mahler", und Materialien zu den Discoursen“. -</summary><msItem n="3">Schriftstücke (Satzungen, Abhandlungen etc.) aus dem Besitze der Historisch-politischen Gesellschaft.</msItem><msItem n="4"><title>Ordnungen und Gesäze der Historisch-politischen Gesellschafft in Zürich</title>. <quote>Errichtet im Julio 1762;</quote> Vorträge und Abhandlungen; <quote>Problemata; Eintheilung der Schweizerischen Geschichten</quote> etc. -</msItem><msItem n="5">Schriftstücke aus dem Besitze der Moralischen Gesellschaft (Notizen über Entstehung und Zweck; Vorschläge; Fragen etc.). -</msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Mappe. <quote>N° 1.</quote> - 1 Mappe. 2 Umschläge ; mit Nr. 5 in derselben Mappe. 1 Umschlag.</extent></supportDesc></objectDesc><additions><p>Auf dem Rücken des Kartons : <quote>Historisch-politische Gesellschaft auf dem Bach.</quote></p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1528.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e800435142ad40a1bf9caca59488aa5d">Ms Bodmer 37: Gesellschaftsakten</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

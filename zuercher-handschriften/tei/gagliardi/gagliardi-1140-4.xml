@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1140-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Otto Anton Werdmüller: Otto-Werdmüllersche Familiengeschichte, fortgesetzt von Hans Georg Otto Werdmüller.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1140-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 149</idno><altIdentifier type="weitere"><idno>Ms P 149a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 149b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 149c</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 149d</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 149e</idno></altIdentifier><altIdentifier type="catalog"><idno>P 149 &amp; a-e.</idno></altIdentifier></msIdentifier>
+<head><title>Otto Anton Werdmüller: Otto-Werdmüllersche Familiengeschichte, fortgesetzt von Hans Georg Otto Werdmüller.</title><origDate when="1811">(1811)</origDate></head>
+<msContents><summary><author>Otto Anton Werdmüller</author>: <title>Otto-Werdmüllersche Familiengeschichte</title>, fortgesetzt von Hans Georg Otto Werdmüller.</summary><msItem>P 149: <title>Otto-Werdmüllerische Familiengeschichte, aus Quellen gesammelt</title> ... -<note>Enthält nach einer allgemeinen Einleitung die Biographien Nr. 1 (Otto, 1462) 31 (Heinrich, 1632).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 35/23. (1811). P 149: 274 urspr. bez. Bll.; P 149a: 392 z.T. urspr. bez. Bll.; P 149b: 390 urspr. bez. Bll.; P 149c: 450 z.T. urspr. bez. Bll. (Rest leer); P 149d: 235 z.T. urspr. bez. SS.; P 149e: 174 urspr. bez. SS. (Rest leer)</extent></supportDesc></objectDesc><additions><p>Auf Bl. 56ar und 57V Zusätze von E(milie) W(inkler-)W(erdmüller), der Besitzerin der Bände P 149 &amp; a-c und e, deren Gatte Pfr A. Winkler sie 1908 der Stadtbibliothek schenkte.</p></additions><bindingDesc><p>Halblederbände (P 149d Pappband mit Leinwandrücken).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1140.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/ad3d3a369dd647cea50b7f7215a7e3de">Ms P 149 &amp; a - e: Otto Anton Werdmüller; Hans Georg Otto Werdmüller: Otto-Werdmüllersche Familiengeschichte</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/12043265X">Werdmüller, Otto Anton</persName><persName type="druck" cert="high">Otto Anton Werdmüller</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0482-2-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Wappenbuch schweizerischer Adels- und Bür- gergeschlechter.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0482-2-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms E 89</idno><altIdentifier type="catalog"><idno>Ë 89.</idno></altIdentifier></msIdentifier>
+<head><title>Wappenbuch schweizerischer Adels- und Bür- gergeschlechter.</title><origDate when="1698">Ca. 1698</origDate></head>
+<msContents><summary>Wappenbuch schweizerischer Adels- und Bür- gergeschlechter.</summary><msItem><note>Ohne alphabetische Ordnung.</note></msItem><msItem>Im Anhang eingeheftet: Bl.167—172: <title>Schwyzerisches Wappenbuch</title>, ca. 1605. -<note>Vordrucke, mit Farbenangabe.</note></msItem><msItem>Bl. 173-203: Wappen meist süddeutscher und schweizerischer Adelsgeschlechter. -<note>Vordruck, kolor. Einzelne Exlibris.</note></msItem><msItem>Bl. 204-221: <author>H[ans] R[ud.] Äe[scher, s. Bl. 167ᵛ]</author>: <title>Wappen Büechli ettlicher Schaff - husser Geschlächten, so mertheils abgestorben</title> <quote>sind,</quote> 1604. -<note>Vordruck, mit Farbenangabe.</note></msItem><msItem>Bl. 223/24: Probedrucke von Wappen, Helmzierden etc. (Holzschnitte).</msItem><msItem>Bl. 225/26 : Wappen aus dem Haus zum Loch, 1761. -</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/19. Ca. 1698. 226 später bez. Bll. Teilweise kolorierte Federzeichnungen, fast ausnahmslos Vordruck.</extent></supportDesc></objectDesc><decoDesc><p>Zahlreiche Wappen unvollendet (Bleistiftvorzeichnung) oder unausgefüllt (Bl. 136v—156 leer).</p><p>Kolorierte Federzeichnungen. -</p></decoDesc><additions><p>Hinten Reg. -</p></additions><bindingDesc><p>Orig.-einband: Halbleder mit Pressung.</p></bindingDesc></physDesc><history><provenance>Früherer Besitzer: Hans Rud. Schmid, 1698 (s. das zweite Vorsatzblatt).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 483.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-0482-2 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ab85c6259083421b8e46e9aeafd2b9a4">Ms E 89: Wappenbuch schweizerischer Adels- und Bürgergeschlechter</ref></bibl></listBibl><listBibl>Vgl. <bibl>Hch Zeller-Werdmüller, MAGZ Bd 18, S. 107 ff.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

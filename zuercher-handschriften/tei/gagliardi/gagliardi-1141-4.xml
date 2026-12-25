@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1141-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Geschichte der Familie Werdmüller v: Elgg, fortgesetzt von Med. Dr. Hs Georg Otto Werdmüller v. Elgg (von anderer Hand hinzugefügt: 118. Mai 1886). - Biographien Nr. 84 (Hans Heinrich, † 1740) bis 152 (Philipp Otto, † 1891).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1141-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 149d</idno><altIdentifier type="catalog"><idno>P 149 d :</idno></altIdentifier></msIdentifier>
+<head><title>Geschichte der Familie Werdmüller v: Elgg, fortgesetzt von Med. Dr. Hs Georg Otto Werdmüller v. Elgg (von anderer Hand hinzugefügt: 118. Mai 1886). - Biographien Nr. 84 (Hans Heinrich, † 1740) bis 152 (Philipp Otto, † 1891).</title></head>
+<msContents><summary><title>Geschichte der Familie Werdmüller v: Elgg</title>, <quote>fortgesetzt von</quote> <author>Med. Dr. Hs Georg Otto Werdmüller v. Elgg</author> (von anderer Hand hinzugefügt: <quote>118. Mai 1886).</quote> - Biographien Nr. 84 (Hans Heinrich, † 1740) bis 152 (Philipp Otto, † 1891).</summary><msItem><note>Die ersten drei Biographien schon im vorangehenden Bande enthalten.</note></msItem><msItem><note type="ueberlieferung">Mit Ausnahme der letzten Biographie eigenhändiger Entwurf des Verfassers.</note></msItem><msItem><note type="ueberlieferung">Die Reinschrift befand sich nach einem Vermerk auf dem Titelblatt im Familienarchiv (heute im Schloss Elgg).</note></msItem></msContents><history><provenance>Dieser Band wurde der Zentralbibliothek aus dem Nachlasse von Frau Pfarrer Steinmann-Werdmüller geschenkt.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1141.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/ad3d3a369dd647cea50b7f7215a7e3de">Ms P 149 &amp; a - e: Otto Anton Werdmüller; Hans Georg Otto Werdmüller: Otto-Werdmüllersche Familiengeschichte</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/12043265X">Werdmüller, Otto Anton</persName><persName type="druck" cert="high">Otto Werdmüller</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

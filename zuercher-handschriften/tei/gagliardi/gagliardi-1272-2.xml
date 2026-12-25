@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1272-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammeiband: Schriftstücke betr. BM J. J. Leu und andere Angehörige der Familie Leu, ca.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1272-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 204i</idno><altIdentifier type="catalog"><idno>S 204 i.</idno></altIdentifier></msIdentifier>
+<head><title>Sammeiband: Schriftstücke betr. BM J. J. Leu und andere Angehörige der Familie Leu, ca.</title><origDate notBefore="1600" notAfter="1799">(16../17..)</origDate></head>
+<msContents><summary>Sammeiband: Schriftstücke betr. BM J. J. Leu und andere Angehörige der Familie Leu, ca.</summary><msItem><note>Hauptinhalt: Biographie des Bürgermeisters, seine Reden, sein Reisepass, seine Zeugnisse etc. Zahlreiche Briefe, vereinzelt auch an andere Adressaten ; z. T. nur im Auszuge.</note></msItem><msItem><note>Am Ende: gemalter Stammbaum mit Wappen, auf Perg.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>1620-1766. Pp. 38/22. (16../17..). 140 später bez. Bll. Von verschiedenen Händen.</extent></supportDesc></objectDesc><additions><p>Vorn Inhaltsverzeichnis.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1272.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/7bb9b438e6d14329bc175493bf2c262d">Ms S 1 - 266: Brief- und Dokumentensammlung von Johann Jakob Simler (1716-1788) zur Kirchengeschichte des 16.-18. Jahrhunderts (Simlersche Sammlung)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

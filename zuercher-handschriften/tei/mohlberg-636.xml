@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-636">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schutzbrief.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-636" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Schweizerisches Landesmuseum</repository><collection>Landesmuseum</collection><idno>LM. o. N</idno><altIdentifier type="catalog"><idno>636</idno></altIdentifier></msIdentifier>
+<head><title>Schutzbrief.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary>Schutzbrief.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Jesus autem transiens per medium illorum † hie mit gastu dur alle din viend an allen schaden † disen brif soltu bi dir tragen</incipit> ~ (<locus from="1v">1ᵛ</locus>) <explicit>et omnium sanctorum defendat me ab om- nibus malis. Amen.</explicit></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="1">1 Bl.</measure><dimensions unit="cm"><note>20,6x15,5 cm.</note></dimensions></extent><condition><p>Das Blatt (Langformat) hat Spuren von langem Gefaltetsein.</p></condition></supportDesc></objectDesc><decoDesc><p>Roter Anfangsbuchstaben.</p><p>Rote Kreuzchen.</p></decoDesc><additions><p>Am Schluß von späterer Hand (18. Jahrh.): <quote>Anno 1701 gefunden under den Sshriften des Edlen von Wellenberg.</quote></p></additions><bindingDesc><p>Grauer Pappumschlag mit der Etikette: <quote>Amulet. J. N° 351</quote> (durchgestrichen).</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 636, S. 300.</bibl></source></recordHist></adminInfo><listBibl>Vgl. <bibl>R. Stübe (†), Himmelsbrief, in: Handwörterbuch des Deutschen Aberglaubens IV (1931) S. 21-27. HANDSCHRIFTEN DES STAATSARCHIVS ZÜRICH</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

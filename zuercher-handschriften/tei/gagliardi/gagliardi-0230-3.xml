@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0230-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ausgabenverzeichnis, vermutlich von einem stift-st. gallischen Beamten stammend, ca.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0230-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 131</idno><altIdentifier type="former"><idno>326</idno></altIdentifier><altIdentifier type="catalog"><idno>B 131 (326).</idno></altIdentifier></msIdentifier>
+<head><title>Ausgabenverzeichnis, vermutlich von einem stift-st. gallischen Beamten stammend, ca.</title><origDate when="1706">Ca. 1706.</origDate></head>
+<msContents><summary>Ausgabenverzeichnis, vermutlich von einem stift-st. gallischen Beamten stammend, ca.</summary><msItem><note>(Konstanz 1706).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>1706. Pp. 19/15. Ca. 1706. 31 unbez. Bll. Eingetragen in das mit Papier durchschossene Exemplar von Georg Schrötter: Neuer und alter Schreibkalender ...</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 230.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-codices"><ref target="https://www.e-codices.unifr.ch/de/list/one/zbz/B0131">e-codices: Ms B 131</ref> · <ref type="iiif-manifest" target="https://e-codices.ch/metadata/iiif/zbz-B0131/manifest.json">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f756a1d8dd96415fbad506419b92d356">Ms B 131: Ausgabenverzeichnis, vermutlich von einem stift-st. gallischen Beamten stammend (Dauerleihgabe St. Gallen)</ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/9200211/en_list_one_zbz_B0131">Europeana: Zürich, Zentralbibliothek, Ms. B 131 : Register of expenditures, presumably recorded by a </ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/92004/object_CHZBZ_MS_B_131____11P99SA">Europeana: Zürich, Zentralbibliothek, Ms. B 131 : Register of expenditures, presumably recorded by a </ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

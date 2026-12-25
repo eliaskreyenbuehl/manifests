@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1349-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefwechsel von Landschreiber Joh. Kramer und seiner Familie.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1349-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 526</idno><altIdentifier type="weitere"><idno>Ms S 527</idno></altIdentifier><altIdentifier type="catalog"><idno>S 526-527.</idno></altIdentifier></msIdentifier>
+<head><title>Briefwechsel von Landschreiber Joh. Kramer und seiner Familie.</title><origDate notBefore="1651" notAfter="1694">Ca. 1651-94.</origDate></head>
+<msContents><summary>Briefwechsel von Landschreiber Joh. Kramer und seiner Familie.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/17. Ca. 1651-94. 2 Halbperg.-bände; 526: 131 Nummern; 527: 129 Nummern.</extent></supportDesc></objectDesc></physDesc><history><provenance>Die Bände stammen aus dem Besitze von Joh. Leu und gehörten einer grösseren Serie an; S 526 trägt auf dem Rücken die Bezeichnung <quote>T. XL</quote> (für gestrichenes <quote>No. VI),</quote> S 527 <quote>T. XLI</quote> (für gestrichenes <quote>No. V).</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1349.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/fad40b1fd85e407ebbb4916d6be05670">Ms S 526 - 527: Briefwechsel von Landschreiber Johannes Cramer (1629-1684) und seiner Familie</ref></bibl></listBibl></additional>
+<msPart n="Ms S 526"><msIdentifier><idno>Ms S 526</idno></msIdentifier><head>S 526: fast ausschliesslich Briefe von Pfr Joh. Hch Mörikofer und seiner Gattin Elisabeth geb. Deucher, 1654—89.</head></msPart><msPart n="Ms S 527"><msIdentifier><idno>Ms S 527</idno></msIdentifier><head>S 527: Hauptkorrespondenten: Pfr Joh. Blass, Winterthur; Hans Balth. Dietbold; J.J. Horner; Hch Im Thurn; Pfr J.J. Kramer, Elgg; Joh. Hch Mörikofer; Alex. Peyer; Pfr J. J. Rüegg, Stadel; J. J. und Joh. Kd v. Waldkirch; Joh. Ulr. Weber; Thomas Werdmüller; Joh. Wüscher; Franz Ernst Zwyer von Evibach u. a. Der Band enthält auch Briefe von Joh. Kramer selbst.</head></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

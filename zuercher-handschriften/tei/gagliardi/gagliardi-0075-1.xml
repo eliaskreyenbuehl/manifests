@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0075-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband zur Geschichte des Konzils zu Trient, ca. 1542-65, aus dem Besitz von Hch Bullinger.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0075-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 84</idno><altIdentifier type="former"><idno>B 15</idno></altIdentifier><altIdentifier type="former"><idno>85</idno></altIdentifier><altIdentifier type="catalog"><idno>A 84 (B 15; 85).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband zur Geschichte des Konzils zu Trient, ca. 1542-65, aus dem Besitz von Hch Bullinger.</title><origDate notBefore="1550" notAfter="1559">(155 ./6.)</origDate></head>
+<msContents><summary>Sammelband zur Geschichte des Konzils zu Trient, ca. 1542-65, aus dem Besitz von Hch Bullinger.</summary><msItem><note>Aktenstücke (Protokolle u. a.) in Kopien und Auszügen.</note></msItem><msItem><note>Teilweise lat. Z. T. von B's, z. T. von fremden Händen stammend.</note></msItem><msItem><note>Im allgemeinen chronol. geordnet.</note></msItem><msItem><note>Dazwischen zahlreiche auf das Konzil bezügliche Drucke, sowie vereinzelte Briefe.</note></msItem><msItem>S. 531 : Peter Simler an Hch Bullinger; Kappel, 8. Juli 1536, (Orig.).</msItem><msItem>S. 533: Th. Beza an denselben; Genf, 20. Nov. 1568, (mit Notizen B's, Orig. Lat.).</msItem><msItem>Im Anhang: S. 523: Stammbaum des hl. Ulrich, Bischofs zu Augsburg; S. 527-530: Tenor (Reformationslied; Anfang: <quote>Drum das wir hand die bott verachtt, die uns der herr geben hatt.</quote> Schluss: <quote>durch dinen heilgen namen zů allen zytten. Amen)</quote> einer mehrstimmigen Komposition des Cosmas Alderinus, 1540, in Mensuralnotation. -</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/22. (155 ./6.). 537 später bez. SS. Zu Ms A 43, 44, 65 und 66 gehörend.</extent><collation><p>S. auch Ms A 127 und A 128. Versetzungen vor S. 73, 77, 163, 381, 527.</p></collation></supportDesc></objectDesc><bindingDesc><p>Orig.-einband : Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 75.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3711cfdbaf474eb9924b93ae7c8c5f3e">Ms A 84: Sammelband zur Geschichte des Konzils zu Trient, ca. 1542-1565, aus dem Besitz von Hch Bullinger</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Schreiber (scr)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1019491752">Simler, Peter</persName><persName type="druck" cert="high">Peter Simler</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

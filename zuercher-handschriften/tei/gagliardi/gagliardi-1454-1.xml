@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1454-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Abscheids-Register,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1454-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms V 143</idno><altIdentifier type="weitere"><idno>Ms V 144</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 145</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 146</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 147</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 148</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 149</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 150</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 151</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 152</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 153</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 154</idno></altIdentifier><altIdentifier type="catalog"><idno>V 143-154.</idno></altIdentifier></msIdentifier>
+<head><title>Abscheids-Register,</title><origDate notBefore="1533" notAfter="1740">1533-1740</origDate></head>
+<msContents><summary>Abscheids-Register,</summary><msItem><note><quote>Alphabetisch nach Stichworten.</quote></note></msItem><msItem><note><quote>Lose Blätter in bandförmigen Schachteln (21/25 cm; Perg.).</quote></note></msItem><msItem><note><quote>V 143: A-C. V144: D-F. V145: G-K. V146: L-M. V147: N-P. V148: R. V149: S. V150: T. V151: U-V. V152: W. V153: Z. V154: leer.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc><extent> <quote>1533-1740.</quote></extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1454.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/4824e81a61c44f2f977a4f1ed2601358">Ms V 143 - 154: Abscheids-Register</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0476-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Esslinger: Conspectus Ministerii Turicensis ... zusammen getragen A° 1777 und in der Folge der Zeit fortgesetzt.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0476-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms E 47b</idno><altIdentifier type="catalog"><idno>E 47 b.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Esslinger: Conspectus Ministerii Turicensis ... zusammen getragen A° 1777 und in der Folge der Zeit fortgesetzt.</title><origDate when="1777">1777</origDate></head>
+<msContents><summary><author>Joh. Esslinger</author>: Conspectus Ministerii Turicensis ... zusammen getragen A° 1777 und in der Folge der Zeit fortgesetzt.</summary><msItem><note type="ueberlieferung"><quote>595 unbez. Bll. Die vorliegende Hs. bildete die Vorlage der beiden Bände Ms E 47 &amp; a und wurde, nachdem diese im Jahre 1787 nach ihr abgeschrieben waren, von J' E' dem Vikar Leonh.</quote></note></msItem><msItem><note><quote>Die Anhänge, von denen in Ms E 47 a der dritte fehlt, sind hier vollständig.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 35/21,5. 1777.</quote></extent></supportDesc></objectDesc><additions><p><quote>Zahlreiche kleinere Blätter mit Nachträgen eingeklebt oder eingelegt, ebenso viele Bilder (Kupferstiche etc.) von Geistlichen. -</quote></p></additions><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><history><provenance><quote>Brennwald in Kloten geschenkt (sein Billett an diesen, dat. 13. Hornung 1787, auf Bl. 1r aufgeklebt), von diesem fortgesetzt und 1818 an Pfr Joh. Kasp. Simmler in Trüllikon vermacht, der sie ebenfalls fortsetzte.</quote></provenance><provenance><quote>Die Erben von dessen Enkel Dekan Emanuel Simmler schenkten die Hs. 1929 der Zentralbibliothek. -</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 476.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7896e95b995e43e1bce86d4a72f6e913">Ms E 47b: Conspectus Ministerii Turicensis</ref></bibl></listBibl><listBibl><bibl><quote>Vgl. über die Hs. auch Kasp. Wirz : Etat des Zürcher Ministeriums, 1890, S. II.</quote></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089460805">Esslinger, Johannes</persName><persName type="druck" cert="high">Joh. Esslinger</persName><note type="rolle">Verfasser (aut)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/108958086X">Brennwald, Leonhard</persName><persName type="druck" cert="medium">Brennwald</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

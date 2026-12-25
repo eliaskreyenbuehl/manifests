@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1776-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Oberamtmann Dr. med. (Karl Emanuel) Steiner: Rede bei der Einsetzung von Joh. Hanhart, I. Stadtpfarrer in Winterthur, 31. Okt. 1819.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1776-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z V 681</idno><altIdentifier type="catalog"><idno>ZV 681.</idno></altIdentifier></msIdentifier>
+<head><title>Oberamtmann Dr. med. (Karl Emanuel) Steiner: Rede bei der Einsetzung von Joh. Hanhart, I. Stadtpfarrer in Winterthur, 31. Okt. 1819.</title><origDate notBefore="1800" notAfter="1899">(18..)</origDate></head>
+<msContents><summary>Oberamtmann Dr. med. (Karl Emanuel) Steiner: Rede bei der Einsetzung von Joh. Hanhart, I. Stadtpfarrer in Winterthur, 31. Okt. 1819.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 8". (18..). 52 SS. Der Name des Verfassers ist von Antistes J. J. Hess auf dem Titelblatte eingetragen.</extent></supportDesc></objectDesc><bindingDesc><p>Geheftet.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1776.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/0cad8534ff5b4209aeea3f6942e92d36">Ms Z V 681: Steiner: Rede bey der Einsetzung des Herrn Johannes Hanhart als ersten Stadt-Pfarrer zu Winterthur am 31sten Octobr. 1819</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1051853524">Steiner, Karl Emanuel</persName><persName type="druck" cert="medium">Steiner</persName><note type="rolle">Verfasser (aut)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116453346">Hanhart, Johannes</persName><persName type="druck" cert="high">Joh. Hanhart</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

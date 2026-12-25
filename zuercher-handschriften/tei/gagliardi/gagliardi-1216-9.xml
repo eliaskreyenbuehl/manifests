@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1216-9">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Haushaltungsbuch und Mobiliarverzeichnis aus dem Besitze von Pfr L. Moser in Altstätten.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1216-9" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6270</idno><altIdentifier type="weitere"><idno>Ms P 6271</idno></altIdentifier><altIdentifier type="catalog"><idno>P 6270-71.</idno></altIdentifier></msIdentifier>
+<head><title>Haushaltungsbuch und Mobiliarverzeichnis aus dem Besitze von Pfr L. Moser in Altstätten.</title><origDate notBefore="1878" notAfter="1882">1878-82</origDate></head>
+<msContents><summary>Haushaltungsbuch und Mobiliarverzeichnis aus dem Besitze von Pfr L. Moser in Altstätten.</summary><msItem><note>Das Haushaltungsbuch 1878-82 geführt; das Mobiliarverzeichnis von 1878.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/16. 1878-82. Halbleinwandbände. 96 urspr. bez. SS. bzw. 61 unbez. Bll. (Rest leer).</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1216.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ba6551f857d3429db533f2014bc48d19">Ms P 6270: Haushaltungsbuch, wohl aus dem Besitz von Pfarrer Laurenz Moser (1802-1886)</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7ad3ce375eb043758cee89895e82685c">Ms P 6271: Mobiliarverzeichnis, wohl aus dem Besitz von Pfarrer Laurenz Moser (1802-1886)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

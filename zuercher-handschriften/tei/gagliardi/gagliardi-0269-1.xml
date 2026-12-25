@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0269-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kollektaneenband zur Kirchen- und Schweizergeschichte, bis ca. 1660, angelegt von Joh. Kd Füssli.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0269-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 197</idno><altIdentifier type="former"><idno>731</idno></altIdentifier><altIdentifier type="catalog"><idno>B 197 (731).</idno></altIdentifier></msIdentifier>
+<head><title>Kollektaneenband zur Kirchen- und Schweizergeschichte, bis ca. 1660, angelegt von Joh. Kd Füssli.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kollektaneenband zur Kirchen- und Schweizergeschichte, bis ca. 1660, angelegt von Joh. Kd Füssli.</summary><msItem n="1">Bibliographisches zur Schweizergeschichte . <locus from="1" to="27">S. 1-27</locus></msItem><msItem n="2">Waldenserverfolgungen. Teil- - S.29—73 weise franz.</msItem><msItem n="3">Beziehungen der Eidgenossen zu Frank- S. 75-130 reich, 1649-58.</msItem><msItem n="4">Tagsatzungsabschiede, 1650-56. <locus from="131" to="221">S. 131-221</locus></msItem><msItem n="5"><title>Pro foedere Gallico et contra illud</title>, 1549 S. 222-251 und 1654. -<note>Deutsch.</note></msItem><msItem n="6"><title>Landsfriedliche Sachen</title>, 1655-58. <locus from="252" to="275">S. 252-275</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21,5/17. (17..). 275 urspr. bez. SS. Autogr.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 269.</bibl></source></recordHist><note type="bereinigung">zerfallene Absätze durch PP-OCR ersetzt (Druck gelesen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/99bf948f45904427897719af996809c4">Ms B 197: Kollektaneenband zur Kirchen- und Schweizergeschichte, bis ca. 1660, angelegt von Joh. Kd Füssli</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/104052481">Füssli, Johann Konrad</persName><persName type="druck" cert="high">Joh. Kd Füssli</persName><note type="rolle">Schreiber (scr); Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

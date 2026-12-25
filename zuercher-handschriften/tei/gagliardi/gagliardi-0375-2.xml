@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0375-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Kasp. Hagenbuch: Materialien zu einem Register über das Inschriftenwerk des Gudius.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0375-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 231</idno><altIdentifier type="former"><idno>Gal. XIX 24</idno></altIdentifier><altIdentifier type="catalog"><idno>C 231 (Gal. XIX 24).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Kasp. Hagenbuch: Materialien zu einem Register über das Inschriftenwerk des Gudius.</title><origDate when="1735">Nach 1735.</origDate></head>
+<msContents><summary><author>Joh. Kasp. Hagenbuch</author>: Materialien zu einem Register über das Inschriftenwerk des Gudius.</summary><msItem><note>Voran (<locus from="1" to="12">Bl. 1-12</locus>) Bemerkungen H's zum Appendix praefationis des Werkes.</note></msItem><msItem><note>Auch zu einzelnen der Inschriften Ausführungen H's.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/21. Nach 1735. 311 später bez. Bll. Die Notizen sind auf kleine Zettel geschrieben, aber nicht alphabetisch, sondern nach der Ordnung der Inschriften des Werkes eingeklebt.</extent></supportDesc></objectDesc><bindingDesc><p>Halbperg.-band.</p></bindingDesc></physDesc><history><provenance>H's Exemplar der Antiquae inscriptiones quum Graecae, tum Latinae, olim a Marquardo Gudio collectae ... a Francisco Hesselio editae ..." (Leovardiae 1731), von ihm 1735 erworben, jetzt unter der Signatur St 25" im Besitze der Zentralbibliothek.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 375.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/9219383f893a483c8a8601a86866fefa">Ms C 221-224, 231, 232, 240-264, 266-295, 298-336, 339, 361, 381-384, 391-393, 396-397: Schriften von Johann Caspar Hagenbuch (1700-1763)</ref></bibl></listBibl><listBibl><bibl>Ueber diese sowie über die folgenden epigraphischen Sammlungen H's s. Io. Casp. Orellius: Inscriptionum Latinarum selectarum amplissima collectio ... vol. I (Turici 1828) S. 7ff. (bes. S. 19/20).</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

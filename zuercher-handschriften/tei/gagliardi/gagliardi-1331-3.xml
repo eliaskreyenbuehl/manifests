@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1331-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Theologischer Sammelband.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1331-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 442</idno><altIdentifier type="catalog"><idno>S 442.</idno></altIdentifier></msIdentifier>
+<head><title>Theologischer Sammelband.</title><origDate notBefore="1400" notAfter="1699">(15. ./16..)</origDate></head>
+<msContents><summary>Theologischer Sammelband.</summary><msItem><note>225 später bez. Bll. Inhalt: Marien- und Rosenkranzgebete aus dem Besitze von Jak. Frey in Lützelsee, 1596 (Nr. 1); geistliche Reden von Hch Erni (<locus from="1622" to="62">1622; Bl. 62 ff.</locus>), J.J. Irminger (<locus from="1620" to="72">1620; Bl. 72 ff.</locus>), Hch Wolf (1580 und 1593; Bl. 100 ff. und 122ᵛ ff.), Joh. Rud. Lavater (<locus from="1621" to="134">1621 ; Bl. 134 ff.</locus>) sowie ungenannter Verfasser (Nr. 2) ; <quote>Eigentlicher Bericht</quote> über die Gründe des Glaubenswechsels von Caspar Martin, früher P. Sylvester, Kapuzinerguardian in Orange (Nr. 3).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 17/11. (15. ./16..).</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1331.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/2c9c7905ca034c69990b9b5f1ad177a6">Ms S 442: Theologische und religionshistorische Schriften sowie Gebete. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

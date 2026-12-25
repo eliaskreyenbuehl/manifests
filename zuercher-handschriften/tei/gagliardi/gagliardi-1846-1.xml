@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1846-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Beschreibung einer Schweizerreise, 11. Juli- 16. Aug. 1757.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1846-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IX 644</idno><altIdentifier type="catalog"><idno>Z IX 644.</idno></altIdentifier></msIdentifier>
+<head><title>Beschreibung einer Schweizerreise, 11. Juli- 16. Aug. 1757.</title><origDate notBefore="1700" notAfter="1799">(17 . .)</origDate></head>
+<msContents><summary>Beschreibung einer Schweizerreise, 11. Juli- 16. Aug. 1757.</summary><msItem><note><quote>Anno aetatis 18.</quote> Darauf die Namen der Reisegefährten: Prof. Bullinger (Leiter), Sal. v. Orelli, Leonhard Usteri, Hans Kaspar Ott (Bruder des Johann Konrad), Paulus Usteri, Schulthess beim Pflug, Joh. Rud. v. Grebel.</note></msItem><msItem><note type="ueberlieferung">Vgl. Ms L 444 Nr. 7 und Ms ZIX 648. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 24/18. (17 . .), Roter Lederband mit Goldpressung. 5 unbez. Bll. + 78 urspr. bez. + 1 unbez. SS. Auf dem Vorsatzblatt: <quote>Nro 16 Manuscriptorum Joannis Conradi Ottii.</quote> ..</extent></supportDesc></objectDesc><additions><p>Gegenüber eingeklebt: Billet Joh. Kaspar Lavaters (30. Aug. 1781), sowie das Billet eines ungenannten Lesers der Reisebeschreibung.</p></additions></physDesc><history><provenance>Geschenk von H. Leuzinger (Zollikon), 1947.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1846.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/14b27a63c46c47578549e14ebb1c6120">Ms Z IX 644: Joann Conrad Ott: Beschreibung einer Reise durch einige Cantons der Schweiz : vom 11. Julius bis zum 16. August anno 1757</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

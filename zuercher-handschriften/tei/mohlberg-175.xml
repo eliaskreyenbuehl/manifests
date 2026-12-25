@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-175">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Philipp der Karthäuser: Marienleben (unvollst.).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-175" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 148</idno><altIdentifier type="former"><idno>App. 45</idno></altIdentifier><altIdentifier type="catalog"><idno>175</idno></altIdentifier></msIdentifier>
+<head><title>Philipp der Karthäuser: Marienleben (unvollst.).</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary><author>Philipp der Karthäuser</author>: <title>Marienleben</title> (unvollst.)</summary>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Vrolich in engegen ging, Die gerten er von in enphieng</incipit> <bibl>(= Vers 1148-9 der Ausgabe H. Rückert, in: Bibliothek der deutschen Nationalliteratur 34, 1853, S. 32)</bibl> ~ (<locus from="128v">128ᵛ</locus>) <explicit>Der zu sinem munde buten und <choice><unclear source="#abbyy">brauchten</unclear><unclear source="#gemini">trachten</unclear></choice> in da mit die iuden</explicit> <bibl>(= Vers 8646-7)</bibl>.</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="128">128 Bl.</measure><dimensions unit="cm"><note>15,7x9,7 cm.</note></dimensions></extent><collation><p>Von einer Hand mit blauen und roten Anfangsbuchstaben und roten Überschriften. Blätter herausgerissen zwischen: 5/6, 6/7, 12/13, 23/24, 26/27, 48/49, 49/50, 60/61, 67/68, 68/69, 69/70, 80/81, 90/91, 97/98, 123/124. Vorne fehlen: Vers 1—1147, am Ende: 8648—10133. Die herausgeschnittenen Blätter enthielten die Verse: 1381—1524, 1573—1618, 1905—1951, 2465—2512, 2662—2755, 3793—3841, 3887—3932, 4452—4496, 4831—4876, 4924—5017, 5066—5111, 5712— 6225, 6706—6753, 7086—7130, 8362—8409. Die Hs enthält auch sonst weniger Verse als die Ausgabe bei Rückert und nur wenige mehr.</p></collation></supportDesc></objectDesc><bindingDesc><p>Pappband mit Pergament überzogen (Genesis, 15. Jh.).</p></bindingDesc></physDesc>
+<history><provenance>Auf dem ersten Vorblatt: Wolfgang Haller ver­ ehrt es den Herren der Bibliateck (!) den 12 Februari 1637. Darunter: Diese zu Anfang und Ende unvollständige Hs enthält das Marienleben von Bruder Philipp dem Karthäuser. Zürich 31. Mai 1852. Prof. Dr. Frz. Pfeiffer.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 175, S. 68.</bibl></source></recordHist></adminInfo><p><bibl>K. Goedeke, Grundriss I², S. 228 und Goedeke, Deutsche Dichtung im Mittelalter (² 1871) S. 130.</bibl></p><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/9515">Handschriftencensus: Zürich, Zentralbibl., Ms. C 148</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/642770399f8146aab62ce1bf61aa674f">ZBcollections: Philipp der Karthäuser: Marienleben</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC642770399f8146aab62ce1bf61aa674f">swisscollections: Philipp der Karthäuser: Marienleben</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

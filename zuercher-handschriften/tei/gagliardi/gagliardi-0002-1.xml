@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0002-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>B[ernh.] Sp[rüngli]: Beschribung beyder Cappler kriegen ouch was sich vor und nach den selbigen zůgetragen uñ begeben habe, ca. 1528-32.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0002-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 2a</idno><altIdentifier type="catalog"><idno>A 2a.</idno></altIdentifier></msIdentifier>
+<head><title>B[ernh.] Sp[rüngli]: Beschribung beyder Cappler kriegen ouch was sich vor und nach den selbigen zůgetragen uñ begeben habe, ca. 1528-32.</title><origDate notBefore="1530" notAfter="1539">Nach 153.</origDate></head>
+<msContents><summary><author>B[ernh.] Sp[rüngli]</author>: <quote>Beschribung beyder Cappler kriegen ouch was sich vor und nach den selbigen zůgetragen uñ begeben habe,</quote> ca. 1528-32.</summary><msItem><note type="ueberlieferung">Von Hch Bullinger für seine Reformationsgeschichte benutzt, s. E. Gagliardi in ,Zwingliana' 1915 S. 141 ff.; ib. über das Schicksal der Hs. Reinschrift, vielleicht von der Hand des jüngeren Bernh.</note></msItem><msItem><note>Über den sonstigen Inh. des Bandes a. das vorn in der Tasche beigelegte Verz.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/22. (Nach 153.). Bl. 50-87 des ursprünglichen Bandes (s. u.).</extent></supportDesc></objectDesc><handDesc><p>Sp'; Marginalien und Zusätze von einer weiteren?</p></handDesc><additions><p>Die Inh.-angaben am Rande von einer Hand des 17. Jh. Früherer Besitzer: Joh.</p></additions><bindingDesc><p>Moderner Halbleinwandband.</p></bindingDesc></physDesc><history><origin>Im Dezember 1532 verfasst (s. die Notiz am Ende).</origin><provenance>Grebel (s. das Titelbl.).</provenance><provenance>Aus einem im Besitze von Bezirksrichter Dr. Hans v. Grebel befindlichen Bande herausgelöst und der Stadtbibl. geschenkt.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 2.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d2e065321d434afcaa92429d5be68ad8">Ms A 2a: Bernh. Sprüngli: Beschribung beyder Cappler kriegen ouch was sich vor und nach den selbigen zuogetragen unn begeben habe, ca. 1528-32</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

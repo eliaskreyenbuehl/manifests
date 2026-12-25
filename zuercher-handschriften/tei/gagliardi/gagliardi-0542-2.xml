@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0542-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Bapt. Ott: Lebens-Beschreibung Meister Ulrich Zwinglins … Auß Oßwald Myconii Verzeichnuß verkürzt, auch auß Herrn Bullinger8 Manu-Scripto zusamen gesetzt und verteuscht [!] durch Herrn J. B. O. (Haller II Nr. 1694).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0542-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms F 139</idno><altIdentifier type="catalog"><idno>F 139.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Bapt. Ott: Lebens-Beschreibung Meister Ulrich Zwinglins … Auß Oßwald Myconii Verzeichnuß verkürzt, auch auß Herrn Bullinger8 Manu-Scripto zusamen gesetzt und verteuscht [!] durch Herrn J. B. O. (Haller II Nr. 1694).</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Joh. Bapt. <author>Ott</author>: <title>Lebens-Beschreibung Meister Ulrich Zwinglins</title> <quote>… Auß Oßwald Myconii Verzeichnuß verkürzt, auch auß Herrn Bullinger8 Manu-Scripto zusamen gesetzt und verteuscht</quote> [!] <quote>durch Herrn J. B. O.</quote> (Haller II Nr. 1694).</summary><msItem><note>584 urspr. bez. SS. + 5 unbez. Bll. Besonders im Anfang mehr eine Sammlung von zahlreichen auf Zwingli und die Reformation bezüglichen Notizen, Urkunden, Briefen und anderen Schriftstücken (z. T. apologetischer Natur), als eine eigentliche Biographie.</note></msItem><msItem><note>Ferner Exzerpte aus Reformationschroniken etc., sowie Kopien einzelner Schriften und Briefe Zwinglis etc. Im allgemeinen chronol. geordnet.</note></msItem><msItem><note>Teilweise lat.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 35/22,5. (17..).</extent></supportDesc></objectDesc><additions><p>Hinten Inh.-verz. Hand von Ms B 77 a ?</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 542.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/cd2fabbd32534ea9b516a9f102a6890a">Ms F 139: Lebens-Beschreibung Meister Ulrich Zwinglins</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/101117728">Ott, Johann Baptist</persName><persName type="druck" cert="medium">Ott</persName><note type="rolle">Bestandsbildner</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118637533">Zwingli, Ulrich</persName><persName type="druck" cert="medium">Zwingli</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1734-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Karl Schenk: Antrag an die Bundesversammlung betreffend Revision des Niederlassungsrechtes der Bundesverfassung, 1. Juni 1865.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1734-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 115</idno><altIdentifier type="catalog"><idno>Z IV 115.</idno></altIdentifier></msIdentifier>
+<head><title>Karl Schenk: Antrag an die Bundesversammlung betreffend Revision des Niederlassungsrechtes der Bundesverfassung, 1. Juni 1865.</title><origDate when="1865">1865</origDate></head>
+<msContents><summary>Karl Schenk: Antrag an die Bundesversammlung betreffend Revision des Niederlassungsrechtes der Bundesverfassung, 1. Juni 1865.</summary><msItem><note>Rückleinwandband.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 35,5/24,5. 1865. 19 Bll. Autograph.</extent></supportDesc></objectDesc><additions><p>Vorn der Vermerk : <quote>Gelesen von Hrn. B. Rth Frey-Herosé 7/VI/65.</quote></p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1734.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ca92014ea9dc4d96994e20599b799e15">Ms Z IV 115: Karl Schenk: Antrag an die Bundesversammlung betreffend Revision des Niederlassungsrechtes der Bundesverfassung</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut scr" source="#ZBcollections"><persName type="normiert">Schenk, Karl</persName><persName type="druck" cert="high">Karl Schenk</persName><note type="rolle">Verfasser (aut); Schreiber (scr)</note><note type="gnd">GND in ZBcollections hat eine falsche Prüfziffer, nicht verlinkt: 11722735</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136009662">Frey-Herosé, Friedrich</persName><persName type="druck" cert="medium">Frey-Herosé</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0230-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Abhandlungen über Weltgeschichte und Archäologie.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0230-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 130</idno><altIdentifier type="former"><idno>190</idno></altIdentifier><altIdentifier type="catalog"><idno>B 130 (190).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Abhandlungen über Weltgeschichte und Archäologie.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Kopienband: Abhandlungen über Weltgeschichte und Archäologie.</summary><msItem n="1"><author>J. J. Grynaeus</author>: <quote>Doctoris J'J'G' ...</quote> <title>Commonefactiones de historia in genere</title>, S. 1-6</msItem><msItem n="2"><author>J. J. Grynaeus</author>: <title>Chronologiae historiae mundi synopsis</title> <quote>per apopioμòv tra-</quote> S. 7-239 <quote>dita a ... J'J'G' ... 1579.</quote></msItem><msItem n="3"><author>Jak. Zwinger</author>: Sendschreiben an Prof. Jan Gruterus in Heidelberg, <title>De generali ac succincta antiquariae rei methodo</title> ...; Basel, 12. Mai 1602. -<note>Mit Kopien römischer Inschriften. <locus from="1" to="17">S. 1-17</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/15. (16..). 239 + 17 urspr. bez. SS.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 230.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1ef792afaca74e35a676fd287ed0f2cb">Ms B 130: Kopienband: Abhandlungen über Weltgeschichte und Archäologie</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119048957">Grynaeus, Johann Jakob</persName><persName type="druck" cert="high">J. J. Grynaeus</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116002735">Zwinger, Jakob</persName><persName type="druck" cert="high">Jak. Zwinger</persName><note type="rolle">Verfasser (aut)</note></person><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115672060">Gruterus, Janus</persName><persName type="druck" cert="high">Jan Gruterus</persName><note type="rolle">Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

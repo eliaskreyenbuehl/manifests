@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-041">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Statutenbuch des Grossmünsters.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-041" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 10b</idno><altIdentifier type="catalog"><idno>41</idno></altIdentifier></msIdentifier>
+<head><title>Statutenbuch des Grossmünsters.</title><origDate notBefore="1300" notAfter="1599">14.-16. Jahrh.</origDate></head>
+<msContents>
+<summary>Statutenbuch des Grossmünsters.</summary>
+<msItem n="1">(<locus from="2r" to="2r">Bl. <choice><unclear source="#abbyy">l r-2r)</unclear><unclear source="#gemini">1ʳ–2ʳ)</unclear></choice></locus> <incipit>De juribus et oneribus praepositi ecclesie Thuricensis: Ex antiqua et moderna con- suetudine</incipit> ~ (<locus from="173r" to="176v">173ʳ–176ᵛ</locus>) <explicit>De expedicionibus quas dat claustralis cellerarius in pane et vino rubeo in vigilia nativitatis Domini.</explicit> <note>Darunter Einzelnes: 19ʳ, 20ʳ, 44ᵛ, 58ᵛ (<bibl>gedr. Urkundenbuch der Stadt und Landschaft Zürich II, 1890, Nr. 1063; III, 1894, Nr. 1523; II, Nr. 857</bibl>)</note>
+<note>Voraus: (<locus from="1r">1ʳ</locus>) <quote>In nomine Domini Amen. Anno ab incarnatione domini 1346, VI° kl. Aprilis Indicione <choice><unclear source="#abbyy">X IIII3'.</unclear><unclear source="#gemini">XIIIIᵃ.</unclear></choice> Nos Růdolfus de Wartense ...</quote></note>
+</msItem>
+<note>Folgt:</note>
+<msItem n="a">(<locus from="178r" to="196r">178ʳ–196ʳ</locus>) Bestimmungen einzelner Pröpste, Bischöfe, Sixtus IV. (7. Juni 1477; 8. Juli 1479), Martin V. (17. Dez. 1417)</msItem>
+<msItem n="b">(<locus from="199r" to="199v">199ʳ–199ᵛ</locus>) Kanonikerliste von 1407 an</msItem>
+<msItem n="c">(<locus from="214v">214ᵛ</locus>) Kapitelsakt unter Jo. Mantz</msItem>
+<msItem n="d">(<locus from="215v">215ᵛ</locus>) Propstliste von Krafto (1324-1339) bis Felix Frij (1518).</msItem>
+</msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>217 Bl².<dimensions unit="cm"><note>38,0x24,6 cm.</note></dimensions></extent><collation>
+<p>Seite 1-190 von erster Hand foliiert (am Rande rechts): I~CLXXXX. Es fehlen: Bl. 93, 94, 96. Randleisten und Zierbuchstaben wie C 10a. Unbeschrieben: 12ʳ, 12ᵛ, 16ᵛ, 18ᵛ, 19ᵛ, 21ᵛ, 24ᵛ, 28ʳ, 28ᵛ, 31ᵛ, 37ʳ, 38ʳ, 43ᵛ, 63ʳ, 63ᵛ, 81ʳ, 81ᵛ, 85ᵛ–108ᵛ, 111ᵛ–124ʳ, 130ʳ–132ᵛ, 136ᵛ, 140ʳ 141ᵛ, 143ᵛ, 148ᵛ, 150ᵛ–156ᵛ, 159ᵛ–162ᵛ, 164ᵛ, 169ᵛ, 196ᵛ–198ᵛ, 200ᵛ–214ʳ, 215ʳ.</p>
+</collation>
+</supportDesc></objectDesc><bindingDesc>
+<p>Holzdeckel mit ursprünglich weissem (später rotgefärbtem) Leder überzogen (gepresst). Reste von drei Schliessen. Auf dem ersten Deckel (innen): 2 Tomus Der Stift altten Statuten Ab anno 1346; auf dem zweiten Deckel (innen): Bestimmungen.</p>
+</bindingDesc>
+</physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 41, S. 17.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 347"><p>Nr. 41 (C 10b). Auf dem zweiten Deckel (innen): Notiz von der Hand des Felix Hemmerli vom 1. Juli 1431: <hi rend="italic">Scriptum par me Felicem Hemerli Canonicum dictae ecclesiae Anno</hi> <hi rend="italic">MCCCCXXX primo, die sabbati prima mensis Julii.</hi> Auf dem ersten Deckel (innen): <hi rend="italic">2 Tomus</hi> <hi rend="italic">Der Stifft alten Statuten Ab anno 1346,</hi> von der Hand des L. Lavater (?). - Bruckner, Scriptoria IV S. 95: „Felix Hemmerli brachte in 10b, den er genauer studiert hat, zahlreiche Hände und auf dem Rückdeckel innen Einträge wie <hi rend="italic">per me Felicem Hemerli cantorem dicte ecclesie</hi> <hi rend="italic">1431,</hi> an“.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/d0fce7ae571c40088906178f20bffec8">ZBcollections: Statutenbuch des Grossmünsters</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCd0fce7ae571c40088906178f20bffec8">swisscollections: Statutenbuch des Grossmünsters</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

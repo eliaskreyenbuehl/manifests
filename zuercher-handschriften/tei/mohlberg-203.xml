@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-203">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Marienoffizien.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-203" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 180</idno><altIdentifier type="catalog"><idno>203</idno></altIdentifier></msIdentifier>
+<head><title>Marienoffizien.</title><origDate when="1513">16. Jahrh. (1513)</origDate></head>
+<msContents><summary>Marienoffizien.</summary><msItem n="1">(<locus from="1r" to="35r">Bl. 1ʳ–35ʳ</locus>) <title>Der Curß von Junckfrowen Maria</title>. <quote>Der engel gabriel ist ingangen.</quote><note>Folgt: (<locus from="35v" to="37r">35ᵛ–37ʳ</locus>) <title>Von unser frawen VII schmertzen zum ersten zu der Mettin etc.</title></note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="37">37 Bl.</measure><dimensions unit="cm"><note>15,3x10,6 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc><p>Von einer Hand mit roten, blauen, goldenen Anfangsbuchstaben. (1ʳ, 36ʳ) reiche Randverzierung. (1ᵛ) Miniatur.</p></decoDesc><additions><p>(37ʳ) Die Zahl 1513.</p></additions><bindingDesc><p>Holzdeckel mit weißem Leder überzogen. Spur einer Schliesse. Auf dem zweiten Deckel (innen): Wappen: Eule mit G[eorgius] S[chenck]. Darunter: Quisquis forte cupis lector cognoscere scribam / Librario nomen Schenckque Georgius est. / Nomen candidior signat clipeusque magistrum / Noctua conspicitur quando cucullifera. / Hec manibus scripsi Doctis iamiam subarata / Queque solecismi grammata picta carent /. 1513.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 203, S. 78.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11357">Handschriftencensus: Zürich, Zentralbibl., Ms. C 180</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/1e53cd6a18404a71a59213c8883816f0">ZBcollections: Marienoffizien.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC1e53cd6a18404a71a59213c8883816f0">swisscollections: Marienoffizien.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1119-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Tagebücher, 1827-41.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1119-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Jakob Stutz</collection><idno>Ms N 609 | Ms N 610 | Ms N 611 | Ms N 612</idno><altIdentifier type="catalog"><idno>N 609-612:</idno></altIdentifier></msIdentifier>
+<head><title>Tagebücher, 1827-41.</title><origDate notBefore="1827" notAfter="1841">1827-41.</origDate></head>
+<msContents><summary><title>Tagebücher</title>, 1827-41.</summary><msItem><note type="ueberlieferung">Autogr. 609:</note></msItem><msItem><note>18. März 16. Okt. 1827; - 610:</note></msItem><msItem><note>23. Okt. 1827 10. Aug. 1828. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 17/11. 1827-41. 609: 93 B11.; 610: 94 Bll.; 611: 100 Bll.; 612: 92 Bll. Foliierung später.</extent></supportDesc></objectDesc><bindingDesc><p>Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1119.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/b38ac5908fdb4908a3a988a6ec6321eb">Ms N 601 - 643b: Nachlass von Jakob Stutz (1801-1877)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

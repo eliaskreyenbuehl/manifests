@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1833-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Rud. Rordorf: Sammlung von Aufgaben zur Anwendung der reinen Geometrie auf die Vermessung, 1809 und 1814.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1833-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VIII 747</idno><altIdentifier type="catalog"><idno>Z VIII 747.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Rud. Rordorf: Sammlung von Aufgaben zur Anwendung der reinen Geometrie auf die Vermessung, 1809 und 1814.</title><origDate notBefore="1809" notAfter="1814">1809 und 1814</origDate></head>
+<msContents><summary>Joh. Rud. Rordorf: Sammlung von Aufgaben zur Anwendung der reinen Geometrie auf die Vermessung, 1809 und 1814.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 24/19,5. 1809 und 1814. 112 urspr. bez. SS. + 7 Tafeln + 10 Tabellen.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband mit Goldpressung.</p></bindingDesc></physDesc><history><provenance>Herkunft: wie 741.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1833.</bibl></source></recordHist><note type="bereinigung">Zeilen nach Zonen der Seite neu zugeteilt (Druck angesehen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/25c86e147d904b39b631eceacbf7eaff">Ms Z VIII 747: Kurzgefasste Sammlung derjenigen Aufgaben, welche die Anwendung der reinen Geometrie auf die Vermessung von Gegenden enthalten. Abschrift von Johann Rudolf Rordorf (1788-1854)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

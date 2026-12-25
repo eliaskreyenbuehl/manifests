@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0954-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Schriften von Franz Urs v. Balthasar, ca. 1744.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0954-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 50</idno><altIdentifier type="catalog"><idno>L50.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Schriften von Franz Urs v. Balthasar, ca. 1744.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband: Schriften von <author>Franz Urs v. Balthasar</author>, ca. 1744.</summary><msItem n="1">Vier Traktate, mit Nutzanwendung auf die Lage der Schweiz im Jahr 1744: <title>Vier Tractätlin betreffend den gegenwärtigen Zustand der Eydt[g]nosschafft im Jahr 1744</title> <quote>in dem Successions Krieg nach Absterben Keyser Caroli VI.</quote><msItem n="a">Betr. · Transgressionen Frankreichs. <locus from="1" to="46">S. 1-46</locus></msItem><msItem n="b">Auszug aus dem Badener Abschied vom 25. Febr. 1580 betr. das Defensionale (E.A. IV 2 S. 706ff.), mit Anmerkungen darüber (Haller V Nr. 582). <locus from="47" to="83">S. 47-83</locus></msItem><msItem n="c">Uebersetzung aus Trajanus Boccalinus: ,De' ragguagli di Parnaso', 2. Zenturie (Kap. 61), mit daran geknüpften <quote>reflexiones.</quote> <locus from="84" to="117">S. 84-117</locus></msItem><msItem n="d">An Stelle des vierten Traktate zwei Drucke.</msItem></msItem><msItem n="2">Denkschrift über den ,Trücklibund', 9. Mai 1715 <quote>(Anmerkungen über dene</quote> S.120-187 <quote>mit Ihro Majestet ...).</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 38/23. (17..). 187 urspr. bez. SS. Von der Hand Joh. Leus.</extent></supportDesc></objectDesc><additions><p>Auf der Rückseite des Titelblatts sein Exlibris Nr. 1.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 954.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b091ed0b8369412fb4ad1ed93784c1e4">Ms L 50: Schriften von Franz Urs v. Balthasar. Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/135854393">Balthasar, Franz Urs von</persName><persName type="druck" cert="high">Franz Urs v. Balthasar</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1291-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Briefe und andere Schriftstücke zur Geschichte des 17. Jahrhunderts, ca. 1629- 1690.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1291-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 312</idno><altIdentifier type="catalog"><idno>S 312.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Briefe und andere Schriftstücke zur Geschichte des 17. Jahrhunderts, ca. 1629- 1690.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Sammelband: Briefe und andere Schriftstücke zur Geschichte des 17. Jahrhunderts, ca. 1629- 1690.</summary><msItem><note>Die Briefe meist an Joh. Kd Wirz, Pfarrer zu Predigern, gerichtet; Absender u. a. dessen Sohn Pfr Joh. Kd Wirz in Uitikon und Richterswil.</note></msItem><msItem><note>Andere Stücke: Aktenstücke und Briefe betr. den Bauernkrieg und General Joh. Kd Werdmüller, 1653 (Nr. 40-96); Berichte (Kop.) von Hauptmann Joh. Rud. Simler etc. betr. die Unterstützung Strassburgs durch Zürich und Bern (Nr. 143-145); <quote>Eclipseos solaris anno 1590 mense Julio futurae epilogismus ... institutus a Joanne Jacobo Murero,</quote> ec- <quote>clesiae Tigurinae quae est Lythopoli ad Rhenum diacono</quote> (Nr. 368) ; <quote>Doctor Schmidtlins pratick, durch deß Herzogen von Wirtenberg schriben die Reformation, von Herzog Johanßen von Zweybrügken fürgenommen, zu verhinderen</quote> (Nr. 373) ; <quote>D. Schegkii terminorum et rerum explicatio, partinens ad intelligendum errorem ubiquitatis naturae humanae</quote> (Nr. 374) ; <quote>De proselytorum Arthensium e patria discessu ... succincta enarratio</quote> (Nr. 376) ; Briefe von oder betreffend Antistes Klingler (u. a. von Friedrich Spanheim).</note></msItem><msItem><note>Ferner Naturwissenschaftliches: <quote>Physica</quote> (Nr. 366); <quote>Tractatus de homine</quote> (Nr. 367); <quote>Optica</quote> (Nr. 369). -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/21. (16..). 418 Stücke.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-Halblederband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1291.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7ec6983c2e784165b810e095db4f3154">Ms S 312: Briefe und andere Schriftstücke zur Geschichte des 17. Jahrhunderts. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/121735060">Wirz, Hans Konrad</persName><persName type="druck" cert="high">Joh. Kd Wirz</persName><note type="rolle">Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

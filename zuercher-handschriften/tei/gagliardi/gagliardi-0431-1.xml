@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0431-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Rud. Stumpf: Loci communes. (Rük</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0431-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 188</idno><altIdentifier type="weitere"><idno>Ms D 189</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms D 190</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms D 191</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms D 192</idno></altIdentifier><altIdentifier type="former"><idno>230-234</idno></altIdentifier><altIdentifier type="catalog"><idno>D 188-192 (230-234).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Rud. Stumpf: Loci communes. (Rük</title><origDate when="1570">Ca. 1570.</origDate></head>
+<msContents><summary>Joh. Rud. Stumpf: Loci communes. (Rük-</summary><msItem><note>kentitel).</note></msItem><msItem><note>5 Perg.-bände.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/22. Ca. 1570.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 431.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/08bd4d31761a4a66a6f61a8022b4f668">Ms D 188 - 192: Loci communes. Auszüge und Notizen von Johann Rudolf Stumpf (1530-1592) zu verschiedenen Themen</ref></bibl></listBibl></additional>
+<msPart n="Ms D 188"><msIdentifier><idno>Ms D 188</idno></msIdentifier><head>D 188: 467 Bll.;</head></msPart><msPart n="Ms D 189"><msIdentifier><idno>Ms D 189</idno></msIdentifier><head>D 189: 404 Bll.;</head></msPart><msPart n="Ms D 190"><msIdentifier><idno>Ms D 190</idno></msIdentifier><head>D 190: 619 Bll.;</head></msPart><msPart n="Ms D 191"><msIdentifier><idno>Ms D 191</idno></msIdentifier><head>D 191: 475 Bll.;</head></msPart><msPart n="Ms D 192"><msIdentifier><idno>Ms D 192</idno></msIdentifier><head>D 192: 412 Bll. (in allen Bänden später bez.).</head><msContents><msItem><note type="ueberlieferung">Autogr. Auszüge und Notizen theologischen, historischen, philologischen, philosophischen, naturwissenschaftlichen etc. Inhaltes.</note></msItem><msItem><note>Lat. und deutsch.</note></msItem><msItem><note>Ohne scharfe Trennung des Inhaltes nach Bänden und ohne Reg.</note></msItem></msContents></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119842947">Stumpf, Johann Rudolf</persName><persName type="druck" cert="high">Joh. Rud. Stumpf</persName><note type="rolle">Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

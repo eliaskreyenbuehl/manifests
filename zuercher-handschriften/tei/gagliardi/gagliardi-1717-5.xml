@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1717-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefe von Friedrich Theodor Vischer an Karl Emil Franzos, 1886-87.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1717-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z II 628</idno><altIdentifier type="catalog"><idno>Z II 628.</idno></altIdentifier></msIdentifier>
+<head><title>Briefe von Friedrich Theodor Vischer an Karl Emil Franzos, 1886-87.</title><origDate notBefore="1886" notAfter="1887">1886-87</origDate></head>
+<msContents><summary>Briefe von Friedrich Theodor Vischer an Karl Emil Franzos, 1886-87.</summary><msItem><note>2 Briefe und 1 Postkarte; Beilage: 2 Gedichte Vischers. -</note></msItem><msItem><note>1 Band.</note></msItem><msItem><note>Escher.</note></msItem></msContents><history><provenance>Geschenk von Dr. Herrn.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1717.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/05eba5bf83024545bdeac0a0004fd346">Ms Z II 628: Briefe von Friedrich Theodor Vischer an Karl Emil Franzos</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11862721X">Vischer, Friedrich Theodor</persName><persName type="druck" cert="high">Friedrich Theodor Vischer</persName><note type="rolle">Schreiber (scr); Verfasser (aut)</note></person><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118702599">Franzos, Karl Emil</persName><persName type="druck" cert="high">Karl Emil Franzos</persName><note type="rolle">Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

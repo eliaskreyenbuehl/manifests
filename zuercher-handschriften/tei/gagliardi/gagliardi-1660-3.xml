@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1660-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Bullinger: Von den Tigurinern und der Stadt Zürich; Reformationsgeschichte.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1660-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Rh. hist. 37</idno><altIdentifier type="weitere"><idno>Ms Rh. hist. 38</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist. 39</idno></altIdentifier><altIdentifier type="catalog"><idno>Rh. hist. 37-39.</idno></altIdentifier></msIdentifier>
+<head><title>Hch Bullinger: Von den Tigurinern und der Stadt Zürich; Reformationsgeschichte.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary><author>Hch Bullinger</author>: <title>Von den Tigurinern und der Stadt Zürich</title>; Reformationsgeschichte.</summary><msItem><note>37: Buch 1-8. -</note></msItem><msItem><note>10 unbez. Bll. <quote>+</quote> 660 urspr. bez. SS. + 50 unbez. Bll. 38: Buch 9-14. -</note></msItem><msItem><note>Anschliessend (<locus from="639">S. 639ff.</locus>) : <quote>Von der Reformation der Propstey . . .</quote></note></msItem><msItem><note>19 unbez. Bll. + 777 urspr. bez. SS. + 14 unbez, Bll. 39: Reformationsgeschichte (= Historien . . . der Stadt Zürich" Buch 3-4). -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/20. (16..). 4 unbez. Bll. + 561 urspr. bez. SS.+ 10 unbez. Bll.+ 9 unbez. Bll.</extent></supportDesc></objectDesc><handDesc><p>Geschrieben von Joh. Kasp. Burgkhard, Bürger von Zürich, in Arbon, 1684.</p><p>Geschrieben von Hans Bernhard Burkhard, 1661 (Buch 3) bzw. 1659-60 (Buch 4).</p></handDesc><additions><p>Hinten Inhaltsverzeichnis und Register.</p><p>Vorn, nach der Vorrede, Inhaltsverzeichnis.</p><p>Hinten Register.</p><p>Am Ende jedes Buches ein Register.</p></additions><bindingDesc><p>3 Pergamentbände (Rh. hist. 39 mit Metallschliessen).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1660.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/3127e6fd7dde43dd8829b048083d5b4b">Ms Rh / Ms Rh hist: Handschriften aus dem Kloster Rheinau</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

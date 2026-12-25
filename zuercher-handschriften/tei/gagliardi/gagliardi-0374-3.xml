@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0374-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Kasp. Hagenbuch: Elico dux Orobio- rum seu historia 'αποικίας Helvetiorum in Italiam in qua Orobiorum nomine venerunt. Anno ae. v. MDCCXXII.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0374-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 224</idno><altIdentifier type="former"><idno>Gal. XIX 23</idno></altIdentifier><altIdentifier type="catalog"><idno>C 224 (Gal. XIX 23).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Kasp. Hagenbuch: Elico dux Orobio- rum seu historia 'αποικίας Helvetiorum in Italiam in qua Orobiorum nomine venerunt. Anno ae. v. MDCCXXII.</title><origDate notBefore="1721" notAfter="1722">1721-22</origDate></head>
+<msContents><summary><author>Joh. Kasp. Hagenbuch</author>: <title>Elico dux Orobio- rum seu historia</title> 'αποικίας Helvetiorum in Italiam in qua Orobiorum nomine venerunt. Anno ae. v. MDCCXXII.</summary><msItem><note><quote>167 später bez. Bll. Der Text der Abhandlung Bl. 49-149 (= S. 3-194); voran (<locus from="48">Bl. 48</locus>) der oben angegebene Titel und (<locus from="46">Bl. 46</locus>) das Inh.-verz. ; anschliessend (<locus from="152" to="167">Bl. 152-167</locus>) einige Seiten des Entwurfes mit einem 30 Jahre später geschriebenen Zusätze (<locus from="153r">Bl. 153r</locus>), ein</quote> Systema antiquitatum Helveticarum, <quote>d. h. Plan zu einem Werke über die Geschichte der Helvetier in 4 Bänden (<locus from="154">Bl. 154</locus>), die zweite Reinschrift des Inhaltsverzeichnisses sowie einiger Seiten des Textes, ferner eine Notiz betr. die (im Bande als Bl. 56 eingehefteten) Karten in Federzeichnung.</quote></note></msItem><msItem><quote>Voran (<locus from="1" to="35">Bl. 1-35</locus>) eine kürzere Abhandlung über dasselbe Thema u. d. T.</quote> <title>Orobii ex Helvetiis in Italiam breviarium</title> <quote>und je ein Brief von J'K'H' an Joh. Meister, N. Sigfrid, Joh. Jak. Reutlinger, Joh. Hch Hirzel, Dieth. Gyger, alle dat. Rutiaci 1721 (<locus from="36" to="45">Bl. 36-45</locus>).</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 35/23. 1721-22. Pappband.</quote></extent><collation><p><quote>Mit Ausnahme von Bl. 163-167 (zweite Reinschrift einiger Textseiten) ursprünglich paginiert: 1-219. Das Ganze scheint eine für den Druck bestimmte Reinschrift zu sein.</quote></p></collation></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 374.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/9219383f893a483c8a8601a86866fefa">Ms C 221-224, 231, 232, 240-264, 266-295, 298-336, 339, 361, 381-384, 391-393, 396-397: Schriften von Johann Caspar Hagenbuch (1700-1763)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0739-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefbände, enthaltend Briefe Verschiedener aus In- und Ausland, meist an Heinrich IV. Füssli ( 1755) gerichtet, ca. 1776-1829.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0739-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 280</idno><altIdentifier type="weitere"><idno>Ms H 281</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 282</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 283</idno></altIdentifier><altIdentifier type="catalog"><idno>H 280-283.</idno></altIdentifier></msIdentifier>
+<head><title>Briefbände, enthaltend Briefe Verschiedener aus In- und Ausland, meist an Heinrich IV. Füssli ( 1755) gerichtet, ca. 1776-1829.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Briefbände, enthaltend Briefe Verschiedener aus In- und Ausland, meist an Heinrich IV. Füssli ( 1755) gerichtet, ca. 1776-1829.</summary><msItem><note>Bd I (H 280): 1776-1793.</note></msItem><msItem><note>Bd II (H 281): 1793-1800.</note></msItem><msItem><note>Bd III (H 282): 1801-1818.</note></msItem><msItem><note>Bd IV (H283): 1819-1829.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 26/19. (17..). 4 Bde; I: 190 später bez. Bll.; II: 214 später bez. Bll.; III: 283 später bez. Bli.; IV: 280 später bez. Bll. Originale, in der Hauptsache chronol. geordnet.</extent></supportDesc></objectDesc><additions><p>Einblatt-Drucke eingeheftet.</p></additions><bindingDesc><p>Pappbände.</p></bindingDesc></physDesc><history><provenance>Von F. U. Lindinner an J..Horner und von diesem 1840 an die Stadtbibl. geschenkt (s. Ms H 280 Bl. 1).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 739.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/5ebc52d49f264f18bf6e3b3083b75949">Ms H 280 - 283: Briefe an Heinrich Füssli (1755-1829)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136012086">Füssli, Heinrich</persName><persName type="druck" cert="high">Heinrich IV. Füssli</persName><note type="rolle">Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

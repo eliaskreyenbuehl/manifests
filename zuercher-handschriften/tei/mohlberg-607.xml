@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-607">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bruchstücke zweier Papstbriefe.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-607" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. Z XIV 10</idno><altIdentifier type="catalog"><idno>607</idno></altIdentifier></msIdentifier>
+<head><title>Bruchstücke zweier Papstbriefe.</title><origDate notBefore="0800" notAfter="0999">9./10. Jahrh.</origDate></head>
+<msContents><summary>Bruchstücke zweier Papstbriefe.</summary><msItem n="1">(<locus from="1r">Bl. 1ʳ</locus>) [<title>Decreta Antheri</title> ... Optarem fratres carissimi, semper dilectionis et pacis vestrae ... canticis spiritualibus] <incipit>cantantes et psallentes in cordibus vestris</incipit> ~ <explicit>Omnipotens deus sua vos protectione ... Amen. Data XIII. Kal. April. Maximino et Africano vv. cc. conss.</explicit> (<bibl>Gedr. Decretales Pseudo-Isidorianae rec. P. Hinschius, 1863, S. 156; M. gr. 10, 174. Vgl. Jaffé-Wattenbach, Regesta Pontificum 235-236</bibl>).</msItem><msItem n="2">(<locus from="1r" to="1v">1ʳ–1ᵛ</locus>) <incipit>Incipiunt</incipit> <title>Decreta Fabiani papae</title>. <incipit>Dilectissimis ubique catholice aecclesiae coministris Fabianus salutem in Domino. Divinis praeceptis et apostolicis monemur institutis</incipit> ~ <explicit>Cum his nec cibum sumere quia et illi sicut et isti sunt pellendi</explicit> | (unvollständig. Gedr. P. Hinschius, S. 156-159; M. gr. 183-186. Vgl. Jaffé-Wattenbach 236-250).<note>Sehr guter Text, der sich hie und da der Hs St. Gallen 670 (10. Jahrh.) nähert.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="1">1 Bl.</measure><dimensions unit="cm"><note>19,7x15,4 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Kleine feine karolingische Minuskel.</p></handDesc><bindingDesc><p>Hinter Glas.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 607, S. 277.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 397"><p>Nr. 607 (Z XIV 10). Bruckner, Scriptoria IV, S. 42, Anm. 53a, stellt dieses Fragment (f. 1ʳ) „als paläographisch eng verwandt zusammen“ mit Rh. 51 (vgl. Nr. 418). Ebenda: Taf. IX ist f. 1ʳ reproduziert.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/3d5ebb009cf9492ab5e69c6dd09086c2">ZBcollections: Bruchstücke zweier Papstbriefe</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC3d5ebb009cf9492ab5e69c6dd09086c2">swisscollections: Bruchstücke zweier Papstbriefe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

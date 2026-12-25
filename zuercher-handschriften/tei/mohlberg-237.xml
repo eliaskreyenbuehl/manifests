@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-237">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>S. Augustinus: Enarrationes in psalmos LXXVII—CI.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-237" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 12</idno><altIdentifier type="catalog"><idno>237</idno></altIdentifier></msIdentifier>
+<head><title>S. Augustinus: Enarrationes in psalmos LXXVII—CI.</title><origDate notBefore="1000" notAfter="1199">11./12. Jahrh.</origDate></head>
+<msContents><summary><author>S. Augustinus</author>: <title>Enarrationes in psalmos LXXVII—CI.</title></summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Psalmus iste ea continet quae in veteri</incipit> ~ (<locus from="131r">131ʳ</locus>) <explicit>ad beatitudinem suam perducat ... seculorum. Amen. Expliciunt ...</explicit><note>Voraus: (<locus>Iᵛ</locus>) <quote>Incipit expositio Aurelii Augustini disertissimi presulis a psalmo septuagesimo septimo usque ad centesimum primum</quote> (<bibl>M. 36, 982-37, 1293</bibl>)</note><note>Folgt: (<locus from="131v">131ᵛ</locus>) Responsorium: <quote>Benedic Domine domum istam</quote> (neumiert, 10./11. Jh.)</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="131">131 Bl. + I.</measure><dimensions unit="cm"><note>33,2x26,2 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Dieselbe Hand wie in Ms Car. C 11. (Iᵛ) Roter Titel in Zierschrift. (1ʳ) Zierbuchstabe.</p></handDesc><bindingDesc><p>Holzdeckel wie Ms Car. C 10 und 11. Zwei Schliessen verloren. Auf dem Vorderdeckel: Aug' a LXXVIᵒ psᵒ usque ad centesimum primum.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 237, S. 97.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 368"><p>Nr. 236-239 (Car. C 11, 12, 13, 14). Bruckner, Scriptoria IV S. 72: „Sehr wahrscheinlich aus der Fraumünster-Bibliothek ... Hemmerli hat einige Bemerkungen darin angebracht“. Anm. 18c: „Die vorderen und hinteren Spiegelblätter aus der Mitte des 9. Jhs ‚touronisierende‘ Minuskel. An Initialen beachte Car. C 11, f. 1ʳ P (rot, Ranken); schöner Titelaufbau. Car. C 12, f. 1ʳ A, gleicher Titel wie in Car. C 11, vgl. auch in Car. C 13, f. 1ᵛ. Car. C 14, f. 1ᵛ Titel; f. 1ʳ A. Häufig ‚Hände‘ von Hemmerli, vgl. u. a. Car. C 14, f. 1ʳ. Paläographisch gemahnt das Werk an St. Gallen“.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/7735f7d71dbf4f78a9f2dc70d1c9ab81">ZBcollections: S. Augustinus: Enarrationes in psalmos LXXVII-CI</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC7735f7d71dbf4f78a9f2dc70d1c9ab81">swisscollections: S. Augustinus: Enarrationes in psalmos LXXVII-CI</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

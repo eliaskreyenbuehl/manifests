@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0649-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Rud. Wirth, Pfr am Fraumünster: Drey schöne predigen von der Gnaden Wal... gehalten ... den 22 Feb. den 1. und 8 tag Jm 1597 Jar.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0649-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 377</idno><altIdentifier type="catalog"><idno>G 377.</idno></altIdentifier></msIdentifier>
+<head><title>Rud. Wirth, Pfr am Fraumünster: Drey schöne predigen von der Gnaden Wal... gehalten ... den 22 Feb. den 1. und 8 tag Jm 1597 Jar.</title><origDate notBefore="1597" notAfter="1598">1597/98.</origDate></head>
+<msContents><summary><author>Rud. Wirth</author>, Pfr am Fraumünster: <title>Drey schöne predigen von der Gnaden Wal</title><quote>... gehalten</quote> ... <quote>den 22 Feb. den 1. und 8 tag Jm 1597 Jar.</quote></summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/15. 1597/98. Einband: spätgot. beschr. Perg.-fragm. geistlichen Inhaltes.</extent></supportDesc></objectDesc></physDesc><history><origin>39 später bez. Bll. Geschrieben von Wälty Schad, Studierender im Collegium zum Fraumünster, und Jkr Joh. Rud. Escher gewidmet, 24. März 1598.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 649.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/65af4b719f59409ca2a8af7b375f3ab2">Ms G 377: Drey schöne predigen von der Gnaden Wahl</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089468687">Schad, Valentin</persName><persName type="druck" cert="medium">Schad</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

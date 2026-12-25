@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-180">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Brevier aus Konstanz.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-180" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 154</idno><altIdentifier type="former"><idno>781</idno></altIdentifier><altIdentifier type="catalog"><idno>180</idno></altIdentifier></msIdentifier>
+<head><title>Brevier aus Konstanz.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Brevier aus Konstanz.</summary><msItem><locus from="1r" to="306v">(Bl. 1ʳ–306ᵛ)</locus> <title>Proprium de tempore</title> (<note>unvollständig</note>): Vom ersten Adventssonntag bis zum 25. Sonntag nach der Oktav von Fronleichnam.</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="306">306 Bl.</measure><dimensions unit="cm"><note>14,9x9,8 cm.</note></dimensions></extent><collation><p>Unbeschrieben: Bl. 16ʳ, 16ᵛ. Am Ende 8 freie Blätter.</p></collation></supportDesc></objectDesc><additions><p>Auf beiden Deckeln innen: liturgische Fragmente (13. Jh.): Officium B. M. V.; Te Deum, Fides catholica (Quicumque).</p></additions><bindingDesc><p>Starker Holzdeckel mit rosafarbenem Leder überzogen. Eine Schliesse.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 180, S. 70.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/54bf4e94f4ec418f8855d7c2b6dab0fc">ZBcollections: Brevier aus Konstanz</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC54bf4e94f4ec418f8855d7c2b6dab0fc">swisscollections: Brevier aus Konstanz</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

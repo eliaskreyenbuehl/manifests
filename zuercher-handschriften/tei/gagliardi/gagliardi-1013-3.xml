@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1013-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Joh. Rud. Gruner]: Berna literata, seu brevis et succincta descriptio eruditorum (Haller II Nr. 350).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1013-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 429</idno><altIdentifier type="catalog"><idno>L429.</idno></altIdentifier></msIdentifier>
+<head><title>[Joh. Rud. Gruner]: Berna literata, seu brevis et succincta descriptio eruditorum (Haller II Nr. 350).</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>[<author>Joh. Rud. Gruner</author>]: <title>Berna literata, seu brevis et succincta descriptio eruditorum</title> (Haller II Nr. 350).</summary><msItem><note type="ueberlieferung">Kop. von Joh. Leu, 1746.</note></msItem><msItem><note>Alphab. geordnet; z. T. deutsch.</note></msItem><msItem><note type="ueberlieferung">Von Ms L428 verschieden. -</note></msItem><msItem><note>Hierauf (<locus from="230">Bl. 230ff.</locus>) Spezialverzeichnisse, mit kurzen biographischen Notizen (je alphab. geordnet).</note></msItem><msItem>Bl. 230-387: <quote>Eruditi politici reip. Bernensis.</quote></msItem><msItem>Bl. 389-405: <title>Catalogus berühmter doctorum medicinae der Statt Bern</title>.</msItem><msItem>Bl. 407-411: <title>Catalogus berühmter Feurwerkeren, Ingenieuren, Stuck- und Artillerey Erfahrnen der Stadt Bern</title>.</msItem><msItem>Bl. 412—424: <title>Catalogus berühmten Architectorum, Bauw- und Werch-Meisteren der Stadt Bern</title>.</msItem><msItem>Bl. 426—437 : <title>Catalogus berühmter Mahleren der Stadt Bern</title>.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/17. (17..). 437 später bez. Bll. Verzeichnis der bernischen Schriftsteller, mit kurzen biographischen Notizen.</extent></supportDesc></objectDesc><additions><p>Auf dem ersten Titelbl. Exlibris Nr. 1 J. L'.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1013.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/fa8f244512694a6e95a7d89120715cd7">Ms L 429: Johannes Rodolphus Grunerus: Berna literata. Abschrift</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/130224138">Gruner, Johann Rudolf</persName><persName type="druck" cert="high">Rud. Gruner</persName><note type="rolle">Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0430-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kasp. Wyss, Prof. in Genf: Vorlesungen über Logik und Über Physik.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0430-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 184</idno><altIdentifier type="weitere"><idno>Ms D 185</idno></altIdentifier><altIdentifier type="former"><idno>281</idno></altIdentifier><altIdentifier type="former"><idno>303</idno></altIdentifier><altIdentifier type="catalog"><idno>D 184-185 (281; 303).</idno></altIdentifier></msIdentifier>
+<head><title>Kasp. Wyss, Prof. in Genf: Vorlesungen über Logik und Über Physik.</title><origDate notBefore="1656" notAfter="1659">1659 bezw. 1656-58.</origDate></head>
+<msContents><summary>Kasp. Wyss, Prof. in Genf: Vorlesungen über Logik und Über Physik.</summary><msItem><note>bände.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 27/18. 1659 bezw. 1656-58. Perg.-</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 430.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/4c149a199fc443ddad3b9bf977bc4a61">Ms D 184 - 185: Vorlesungen von Kaspar Wyss (1634-1668) über Logik und über Physik</ref></bibl></listBibl></additional>
+<msPart n="Ms D 184"><msIdentifier><idno>Ms D 184</idno></msIdentifier><head>D 184: 249 später bez. Bll.;</head></msPart><msPart n="Ms D 185"><msIdentifier><idno>Ms D 185</idno></msIdentifier><head>D 185: 202 später bez. Bll. Autogr., der Stadtbibl. geschenkt von Joh. Jak. Scheuchzer, 1702.</head><msContents><msItem><note>D184: <quote>Systema logicum, dictatum in Academia Genevensi A° 1659</quote> ... -</note></msItem><msItem><note>D 185 : <quote>Systema physicum, dictatum Genevae.</quote></note></msItem></msContents><physDesc><additions><p>Vorn Inh.-übersicht.</p></additions></physDesc></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1069611344">Wyss, Kaspar</persName><persName type="druck" cert="medium">Wyss</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

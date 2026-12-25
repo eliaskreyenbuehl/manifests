@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1670-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass von Staatsrat Paulus Usteri (2. Teil).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1670-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z I 106</idno><altIdentifier type="weitere"><idno>Ms Z I 107</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 108</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 109</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 110</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 111</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 112</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 113</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 114</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 115</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 116</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 117</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 118</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 119</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 120</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 121</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 122</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 123</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 124</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 125</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 126</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 127</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 128</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 129</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 130</idno></altIdentifier><altIdentifier type="catalog"><idno>Z I 106-130.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass von Staatsrat Paulus Usteri (2. Teil).</title></head>
+<msContents><summary>Nachlass von Staatsrat Paulus Usteri (2. Teil).</summary><msItem><note>Die Briefe an Usteri sind unter Ms V 471- 514 a aufgestellt.</note></msItem><msItem><note>Einzelne liegen auch bei den folgenden Materialien.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>27 Mappen.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1670.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/95473998f7204aaabc876286b7b6675c">Ms Z I 106 - 130 &amp; a - b: Usteri, Paulus (1768-1831) : Nachlass</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

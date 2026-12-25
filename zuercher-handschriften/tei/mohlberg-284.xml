@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-284">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Schriften von Felix Hemmerlin.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-284" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 119</idno><altIdentifier type="catalog"><idno>284</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Schriften von Felix Hemmerlin.</title><origDate when="1502">16. Jahrh. (1502)</origDate></head>
+<msContents><summary>Sammelband: Schriften von Felix Hemmerlin.</summary><msItem n="I"><note>Drucke von 1497:</note> <locus from="1r" to="177v">(A-C, 1ʳ-177ᵛ)</locus> <title>Clarissimi viri Jurisque doctoris <author>Felicis Hemmerlin</author> cantoris quondam Thuricensis varie oblectationis opuscula et tractatus.</title> <bibl>(Hain, 8424, 8425)</bibl></msItem><msItem n="II">(<locus from="1">S. 1</locus>) <incipit>Passionale magistri Felicis Hemerlin de Turego: Pacienciam habe in me</incipit> ~ (<locus from="32">32</locus>) <explicit>Dicam igitur Amen.</explicit> <bibl>(Auszugsweise gedr. B. Reber, Felix Hemerlin, Zürich 1846, S. 383- 401)</bibl> <note>Folgt: (<locus from="32" to="35">32-35</locus>) Notizen aus Schriften Hemmerlins.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent>177 + 18 Bl.<dimensions unit="cm"><note>27,2x29,5 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc><p>Mit rotem Titel und rotem Anfangsbuchstaben.</p></decoDesc><additions><p><bibl>B. Reber, S. 28-30, 377-401.</bibl></p></additions><bindingDesc><p>Holzdeckel mit schadhaftem Lederrücken. Gelber Schnitt, auf dem oben und unten: Hemerlin, Hemerly. Zum Binden ein (karol.) Missalfragment benützt. Rest einer Schliesse.</p></bindingDesc></physDesc>
+<history><origin>Geschrieben von Petrus Numagen: (<locus from="32">32</locus>) Scriptum manu Petri Numagen Treverensis, Capellani s. Leonardi prope Turegum et finitum Sabbato XVIIII Marcii Anno domini 1502. —</origin><provenance>Auf dem Vorderdeckel (innen): Liber Petri Numagen Treverensis, Capellani sancti Leonardi prope Turegum. —</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 284, S. 120.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="repertorium" source="#Geschichtsquellen"><ref target="https://geschichtsquellen.de/hs/39892">Geschichtsquellen: Zürich, Zentralbibliothek, Ms. Car. C 119</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/7603516eaff9483ab4d649b6bd31a782">ZBcollections: Sammelband: Schriften von Felix Hemmerlin</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC7603516eaff9483ab4d649b6bd31a782">swisscollections: Sammelband: Schriften von Felix Hemmerlin</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

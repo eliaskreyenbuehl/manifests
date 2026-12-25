@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1008-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Leu: Stematograhia Bernensis oder Beschreibung deren in ... Bern ... dermahlen noch florierenden Ehren-Geschlechteren...</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1008-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 421</idno><altIdentifier type="weitere"><idno>Ms L 422</idno></altIdentifier><altIdentifier type="catalog"><idno>L 421 &amp; 422.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Leu: Stematograhia Bernensis oder Beschreibung deren in ... Bern ... dermahlen noch florierenden Ehren-Geschlechteren...</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Joh. Leu</author>: <title>Stematograhia Bernensis</title> oder Beschreibung deren in ... Bern ... dermahlen noch florierenden Ehren-Geschlechteren...</summary><msItem><note><quote>Die beiden Bände alphab. geordnet, jeder ein in sich abgeschlossenes Alphabet enthaltend (inhaltlich nicht miteinander übereinstimmend).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 23/18 (17..).</quote> <quote>2 Bde; I: 878 später bez. Bll.; II: 617 später bez. Bll. Autogr. Einzelne Beilagen von andern Händen eingeheftet. -</quote></extent></supportDesc></objectDesc><additions><p><quote>Je vorn Exlibris Nr. 2 J.L'.</quote></p></additions><bindingDesc><p><quote>Pappbände.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1008.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/4333126460fb44d493a8cd1423237716">Ms L 421 &amp; 422: Stemmatographia Bernensis</ref></bibl></listBibl><listBibl><bibl><quote>(Haller II Nr. 2032).</quote></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

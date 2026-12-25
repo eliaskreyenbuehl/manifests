@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1536-1-u01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Mappe, enthaltend u. a. :</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1536-1-u01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 15.1-6a</idno><altIdentifier type="catalog"><idno>15.1-6a</idno></altIdentifier></msIdentifier>
+<head><title>Mappe, enthaltend u. a. :</title><origDate notBefore="1778" notAfter="1797">1778-79, 1782-92, 1797</origDate></head>
+<msContents><summary>Mappe, enthaltend u. a. :</summary><msItem n="1">Gedanken zum 20. Geburtstag; Autobiographisches (1778-79), Betrachtungen (1782-92); Verkaufsangebot des Physiognomischen Kabinetts, 1797 (Druck, mit handschriftlichem Zusatz) ; Anweisung Lavaters zur Verbrennung seiner versiegelten Schriften (undat. ; wohl aus der Deportation). -</msItem><msItem n="2">Zuschrift an die Eltern (1763), Brüderliche Erinnerungen an den Bruder Heinrich (1764), Grabschriften und ein gedr. Gedicht auf jung verstorbene Töchter, Gedanken am Begräbnistage des Vaters etc. -</msItem><msItem n="4">Beym <title>Sarge meines Herzensfreundes Heinr. Hess</title>, Junius 1770. -</msItem><msItem n="5"><title>Danklied nach der Erettung aus einem Sturm</title>, 19. Aug. 1773. -</msItem><msItem n="6">Unterhaltungen der nordischen Herrschaften Paul Petrowitz, Grossfürsten von Russland, und seiner Gemahlin Maria Feodorowna . . . mit Johann Caspar Lavater . .., 1782. -</msItem><msItem n="6a">6a. Ueber Lavater nach seinem Tode herausgekommen.<note>Verzeichnis von Nachrufen, von unbekannter Hand.</note></msItem><msItem n="7">7 &amp; a, b. Photokopien des Tagebuches von Anna Barbara von Muralt über Lavaters Leben. -</msItem></msContents><physDesc><objectDesc><supportDesc><extent>3 Umschläge. 7 Umschläge. 1 Heft. 6 Bll. Von unbekannter Hand. 1 Heft. 1 Heft. 3 Bände (7: 1769, 1780, 1778, 1779, 1782-84 ; 7a : 1785-86,1790-92 ; 7b: 1797-99).</extent></supportDesc></objectDesc><handDesc><p>Von unbekannter Hand.</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1536.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1536-1 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/2adf24c8b75440a5b198f5ab52374899">FA Lavater Ms 1-15i: Persönliches, Autobiographisches, Tagebücher</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-354">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Pergamentrolle: Arbor biblicae historiae.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-354" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 184</idno><altIdentifier type="catalog"><idno>354</idno></altIdentifier></msIdentifier>
+<head><title>Pergamentrolle: Arbor biblicae historiae.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Pergamentrolle: Arbor biblicae historiae.</summary><msItem>[<author>Petrus Pictaviensis</author>]: <incipit>Hec est Arbor Biblice hystorie in qua facile hystoria biblie incorda- tur: Considerans</incipit> <note>(Hs: cosiderans)</note> hystorie sacre prolixitatem nec non et difficultatem ~ <explicit>miserabilissima morte functus est. Explicit Arbor biblice hystorie per fratrem Gallum Kemli pres- biterum opidanum s. Galli et Conventualem s. Galli. In profesto s. Galli</explicit> <bibl>(gedr. H. Zwingli jun. M. Petri Pict. Galli Genealogia et Chronologia sanctorum Patrum, Basileae 1592, S. 1-12)</bibl></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>Rolle.<dimensions unit="cm"><note>433,0x30,7 cm.</note></dimensions></extent><collation><p>Pergamentrolle aus acht Stücken zusammengesetzt.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand (G. Kemli).</p></handDesc><bindingDesc><p>In einer Kapsel aus Karton.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 354, S. 152.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/a29192550e25468e9853daca0e6b6ba0">ZBcollections: Pergamentrolle: Arbor biblicae historiae</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCa29192550e25468e9853daca0e6b6ba0">swisscollections: Pergamentrolle: Arbor biblicae historiae</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-228">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bartolus de Saxoferrata super digesto veteri, pars I.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-228" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 3</idno><altIdentifier type="catalog"><idno>228</idno></altIdentifier></msIdentifier>
+<head><title>Bartolus de Saxoferrata super digesto veteri, pars I.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary><author>Bartolus de Saxoferrata</author> <title>super digesto veteri</title>, pars I.</summary>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Imperator Cesar Flavius Justinianus ... Rubrica hic simul cum constitutione</incipit> ~ (<locus from="224v">224ᵛ</locus>) <explicit>spacio XXX anno vel XL ab eo qui tytulo caret. Et sic est finis. Deo gracias.</explicit> (<note>= Liber I–XI</note>) (<bibl>Drucke: R. A. Peddie, Conspectus Incunabulorum, 1910, S. 87</bibl>)</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="224">224 Bl.²</measure><dimensions unit="cm"><note>43,2x28,5 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Schöne italienische Schrift. Rote, blaue, goldene Anfangsbuchstaben. Lagenbezeichnung: (1ʳ) A ~ (71ʳ) H; (184ʳ) beginnt eine Blattzählung (F 4) wie bei Ms Car. C 4.</p></handDesc><bindingDesc><p>Holzdeckel mit breitem weissen Lederrücken. Zwei Schliessen mit AVE. Auf dem Deckel (vorne): Bartho super ff. veteri pars una. Auf dem untern Schnitt: Pars I ff. veter. Bar.</p></bindingDesc></physDesc>
+<history><provenance>(Iᵛ) Liber egregii quondam viri D. Jo. Mantz. u. i. Doctoris, praepositi ecclesie Thuricen. († 1518) quem dominus Caspar germanus eius librarie dicte ecclesie dono dedit. (224ᵛ) Eine Besitzer-Notiz getilgt, vgl. Ms Car. C 4.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 228, S. 95.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 368"><p>Nr. 228 (Car. C 3). Zu dieser und den drei folgenden Hss (Nr. 229, 230, 231) vgl. J. L. J. Van de Kamp, Bartolus de Saxoferrata, 1313-1317. Leven, werken, inoloed, beteekenis (Amsterdam 1936). - Im Kleindruck: Statt: ,,(184r) beginnt“, lies: (181ʳ), und statt: <hi rend="italic">F 4,</hi> lies: <hi rend="italic">F 1.</hi></p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/5420a2b5a09b467eaea3cf026076411c">ZBcollections: Bartolus de Saxoferrata super digesto veteri, pars I.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC5420a2b5a09b467eaea3cf026076411c">swisscollections: Bartolus de Saxoferrata super digesto veteri, pars I.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

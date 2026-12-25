@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1593-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Manuskripte wissenschaftlicher Aufsätze und Bücher.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1593-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Oswald Heer</collection><idno>Nachl. O. Heer 109 | Nachl. O. Heer 110 | Nachl. O. Heer 111 | Nachl. O. Heer 112 | Nachl. O. Heer 113 | Nachl. O. Heer 114 | Nachl. O. Heer 115 | Nachl. O. Heer 116 | Nachl. O. Heer 117 | Nachl. O. Heer 118 | Nachl. O. Heer 119 | Nachl. O. Heer 120 | Nachl. O. Heer 121 | Nachl. O. Heer 122 | Nachl. O. Heer 123 | Nachl. O. Heer 124 | Nachl. O. Heer 125 | Nachl. O. Heer 126 | Nachl. O. Heer 127 | Nachl. O. Heer 128 | Nachl. O. Heer 129 | Nachl. O. Heer 130 | Nachl. O. Heer 131 | Nachl. O. Heer 132 | Nachl. O. Heer 133 | Nachl. O. Heer 134 | Nachl. O. Heer 135 | Nachl. O. Heer 136 | Nachl. O. Heer 137 | Nachl. O. Heer 138 | Nachl. O. Heer 139 | Nachl. O. Heer 140 | Nachl. O. Heer 141 | Nachl. O. Heer 142 | Nachl. O. Heer 143 | Nachl. O. Heer 144 | Nachl. O. Heer 145 | Nachl. O. Heer 146 | Nachl. O. Heer 147 | Nachl. O. Heer 148 | Nachl. O. Heer 149 | Nachl. O. Heer 150 | Nachl. O. Heer 151 | Nachl. O. Heer 152 | Nachl. O. Heer 153 | Nachl. O. Heer 154 | Nachl. O. Heer 155 | Nachl. O. Heer 156 | Nachl. O. Heer 157 | Nachl. O. Heer 158 | Nachl. O. Heer 159 | Nachl. O. Heer 160 | Nachl. O. Heer 161 | Nachl. O. Heer 162 | Nachl. O. Heer 163 | Nachl. O. Heer 164 | Nachl. O. Heer 165 | Nachl. O. Heer 166 | Nachl. O. Heer 167 | Nachl. O. Heer 168 | Nachl. O. Heer 169 | Nachl. O. Heer 170 | Nachl. O. Heer 171 | Nachl. O. Heer 172 | Nachl. O. Heer 173 | Nachl. O. Heer 174 | Nachl. O. Heer 175 | Nachl. O. Heer 176 | Nachl. O. Heer 177</idno><altIdentifier type="catalog"><idno>109-177 :</idno></altIdentifier></msIdentifier>
+<head><title>Manuskripte wissenschaftlicher Aufsätze und Bücher.</title></head>
+<msContents><summary>Manuskripte wissenschaftlicher Aufsätze und Bücher.</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1593.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/52baf4b6cab549f49bd89536ce663202">Nachl. O. Heer 1 - 244: Heer, Oswald (1809-1883) : Nachlass</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

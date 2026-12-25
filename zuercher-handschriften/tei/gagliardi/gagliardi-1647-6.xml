@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1647-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Abschriften mittelhochdeutscher Werke durch Ludwig Ettmüller.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1647-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. XV 122</idno><altIdentifier type="weitere"><idno>Ms Car. XV 123</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 124</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 125</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. XV 122-125.</idno></altIdentifier></msIdentifier>
+<head><title>Abschriften mittelhochdeutscher Werke durch Ludwig Ettmüller.</title></head>
+<msContents><summary>Abschriften mittelhochdeutscher Werke durch Ludwig Ettmüller.</summary></msContents><physDesc><objectDesc><supportDesc><extent>295 urspr. bez. SS. 123: <quote>Vâlentîn unde Nâmelos.</quote> - 1 Heft (8°). 89 urspr. bez. SS. 124: <quote>Fan deme holte des hilgen krûces.</quote> - 1 Heft (8°). 24 urspr. bez. SS. 125 : <quote>Von Sivride Sigemundes sune.</quote> - 1 Heft (<locus from="80">80</locus>). 22 unbez. Bll.</extent></supportDesc></objectDesc><bindingDesc><p>122: <quote>Von Akkers zerstoerunge.</quote> - Nach der Jenaer Handschrift 263. Pappband (20/8 cm).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1647.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/0397fba9aeb94dc6be139ecfcf6bae10">Ms Car XV 122 - 125: Abschriften mittelhochdeutscher Werke durch Ludwig Ettmüller</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

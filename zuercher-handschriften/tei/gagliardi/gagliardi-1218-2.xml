@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1218-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband philologischen Inhaltes.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1218-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6291</idno><altIdentifier type="catalog"><idno>P 6291.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband philologischen Inhaltes.</title><origDate notBefore="1649" notAfter="1650">1649/50</origDate></head>
+<msContents><summary>Sammelband philologischen Inhaltes.</summary><msItem><note>Inhalt: Abhandlung über lateinischen Stil <quote>(De vitiis sermonis collectanea),</quote> geschrieben in Groningen 1649; Auszüge aus den Lectiones Plautinianae" von Joh. Fred.</note></msItem><msItem><note>Gronovius; Auszüge aus den Briefen Ciceros. -</note></msItem><msItem><note>Orelli (s. die Einträge innen auf dem Vorderdeckel; dort auch Exlibris Künzli). ·</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 16/10. 1649/50. Perg.-band. 69 + 482 urspr. bez. SS. Von einer einzigen Hand.</extent></supportDesc></objectDesc></physDesc><history><provenance>Frühere Besitzer: Martin Künzli, 1737; Joh. Casp.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1218.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d1db3c3c37df4f90b56dd50330c46b83">Ms P 6291: Philologische Schriften. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

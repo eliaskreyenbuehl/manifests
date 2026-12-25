@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0749-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefbände: Briefe an Dr. Joh. v. Muralt, 1665-1706.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0749-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 372</idno><altIdentifier type="weitere"><idno>Ms H 373</idno></altIdentifier><altIdentifier type="catalog"><idno>H 372 &amp; 373.</idno></altIdentifier></msIdentifier>
+<head><title>Briefbände: Briefe an Dr. Joh. v. Muralt, 1665-1706.</title><origDate notBefore="1600" notAfter="1799">(16/17..)</origDate></head>
+<msContents><summary>Briefbände: Briefe an Dr. Joh. v. Muralt, 1665-1706.</summary><msItem><note>Verz. der Korrespondenten vorn in Bd I. Hauptkorrespondenten: F. C. Cregut, Hanau; J. Wüerner, Schwyz; Lucas Schröck, Augsburg; Jos. Dom. ab Yberg, Schwyz; Casp. Ludw. v. Schnorf, Baden; Pfr. Joh. Kasp. Hardmeyer, Bonstetten; Dav. Spleiss, Schaffhausen; Th. Zwinger, Basel; Ant. Künzli, Winterthur; Seb. Hoegger, Bonstetten; Casp. Müller, Frauenfeld; B. v. Muralt, Bern; J. A. Tillier, Gerzensee; Pfr. Roselius, Flims; Dr. Staeger, Basel.</note></msItem><msItem><note type="ueberlieferung">Originale, chronol. geordnet; z. T. lat. und franz. Bd I: 1665—1699; Bd II : 1700-1706.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 22/17. (16/17..). 2 Bde; I: 309 später bez. Bll.; II: 364 später bez. Bll. Enthält Briefe an M', und Briefentwürfe von ihm, sowie weitere Schriftstücke aus seinem Besitz, insgesamt 343 Nummern.</extent></supportDesc></objectDesc><bindingDesc><p>Pappbände.</p></bindingDesc></physDesc><history><provenance>Der Stadtbibl. geschenkt von Dr. Weidmann in Niederweningen, 1870.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 749.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/ede6a0e7526b4fa3a61efd7bb12875bf">Ms H 372-373: Briefe an Dr. Johann v. Muralt</ref></bibl></listBibl><listBibl><bibl>Ueber M' s. ,Aus den Briefen hervorragender Schweizer Aerzte des 17. Jahrhunderts' von Cd Brunner u. Wilh. v. Muralt (1919) S. 233ff. (und vorher).</bibl></listBibl><listBibl>Vgl. <bibl>ferner Ms ZII 608 &amp; a und Z VII 115-117, 121. -</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="rcp com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118585819">Muralt, Johann von</persName><persName type="druck" cert="high">Joh. v. Muralt</persName><note type="rolle">Adressat (rcp); Zusammenstellender (com); Schreiber (scr)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118057383">Weidmann, Felix</persName><persName type="druck" cert="medium">Weidmann</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

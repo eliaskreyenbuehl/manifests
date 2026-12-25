@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1666-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Theologisch-juristisches Handbuch.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1666-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Rh. hist. 202</idno><altIdentifier type="weitere"><idno>Ms Rh. hist. 203</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist. 204</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist. 205</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist. 206</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist. 207</idno></altIdentifier><altIdentifier type="catalog"><idno>Rh. hist. 202-207.</idno></altIdentifier></msIdentifier>
+<head><title>Theologisch-juristisches Handbuch.</title><origDate notBefore="1788" notAfter="1790">1788-90.</origDate></head>
+<msContents><summary>Theologisch-juristisches Handbuch.</summary><msItem><note>202 : <quote>Pars I. Isagogica de demonstratione religionis christianae...</quote> - 568 urspr. bez. SS.+ 35 unbez. Bll. 203: <quote>Pars II. Dogmatica seu Isagogica.</quote> - 634 urspr. bez. SS. + 25 unbez. Bll. 204: <quote>Pars II1... -</quote></note></msItem><msItem><note>Fortsetzung zu 203. 611 urspr. bez. SS. +19 unbez. Bll. 205: <quote>Pars IV. Moralis.</quote> - 668 urspr. bez. SS. + 26 unbez. Bll. 206: <quote>Pars V. Dogmatica, seu Isagogica.</quote> - 545 urspr. bez. SS. + 21 unbez. Bll. 207 : <quote>Par8 VI. Deductio juris naturae privati.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21,5/17,5. 1788-90. 6 Halblederbände. 501 urspr. bez. SS. + 24 unbez. Bll.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1666.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/3127e6fd7dde43dd8829b048083d5b4b">Ms Rh / Ms Rh hist: Handschriften aus dem Kloster Rheinau</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

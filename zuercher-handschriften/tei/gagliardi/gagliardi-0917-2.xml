@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0917-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Armorial des familles nobles. tant anciennes que nouvelles de la Suisse (Rückentitel).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0917-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms K 1</idno><altIdentifier type="weitere"><idno>Ms K 2</idno></altIdentifier><altIdentifier type="catalog"><idno>K I &amp; 2.</idno></altIdentifier></msIdentifier>
+<head><title>Armorial des familles nobles. tant anciennes que nouvelles de la Suisse (Rückentitel).</title><origDate notBefore="1800" notAfter="1899">(18..)</origDate></head>
+<msContents><summary><title>Armorial des familles nobles. tant anciennes que nouvelles de la Suisse</title>  (Rückentitel).</summary><msItem><note><quote>Verf. unbekannt.</quote></note></msItem><msItem><note><quote>Nach Kantonen und innerhalb dieser im ganzen alphab. geordnet.</quote></note></msItem><msItem><note><quote>Bd I: Zürich, Bern, Waadt, Luzern.</quote></note></msItem><msItem><note><quote>Bd II: Die übrigen Kantone (mit Ausnahme von Neuenburg, Tessin und Genf).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 44/32. (18..).</quote> <quote>2 Bde; I: 293 später bez. Bll.; II: 298 später bez. Bll. Je vorn Inh.-übersicht (neu).</quote></extent></supportDesc></objectDesc><decoDesc><p><quote>Die Wappen auf Vordruck in kolorierter Federzeichnung.</quote></p><p><quote>Zahlreiche Schilde, besonders des zweiten Bandes, unausgefüllt.</quote></p></decoDesc><bindingDesc><p><quote>Orig.-einbände: gepr. Leder.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 917.</bibl></source></recordHist><note type="bereinigung">Signatur aus der Reihe berichtigt (claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/0a92aac3ab5840faa8795fbde0edab37">Ms K 1 - 2: Armorial des families nobles. Tant anciennes que nouvelles de la Suisse</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

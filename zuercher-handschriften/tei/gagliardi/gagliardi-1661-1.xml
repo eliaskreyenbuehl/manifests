@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1661-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>P. Gregorius Moos: Monumenta veteris Thurgaugiae.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1661-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Rh. hist. 40</idno><altIdentifier type="weitere"><idno>Ms Rh. hist. 41</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist. 42</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist. 43</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist. 44</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist. 45</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist. 46</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist. 47</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist. 48</idno></altIdentifier><altIdentifier type="catalog"><idno>Rh. hist. 40-48.</idno></altIdentifier></msIdentifier>
+<head><title>P. Gregorius Moos: Monumenta veteris Thurgaugiae.</title><origDate notBefore="1792" notAfter="1804">1792-1804</origDate></head>
+<msContents><summary><author>P. Gregorius Moos</author>: <title>Monumenta veteris Thurgaugiae</title>.</summary><msItem><note>Vornehmlich Abschriften geschichtlicher Quellen und Auszüge aus solchen sowie Abhandlungen und Notizen darüber.</note></msItem><msItem><note>Betrifft grösstenteils die Klöster Rheinau, Reichenau, Petershausen, Feldbach, Magdenau und Fischingen.</note></msItem><msItem><note>Einzelnes auch Einsiedeln, Engelberg und Zurzach.</note></msItem><msItem><note>Ferner: Berichte über Ereignisse der Jahre 1796-99 (Band 4 S. 283 ff.) und Kritiken an der helvetischen Verfassung (ebenda S. 231 ff.); eine Liste von Büchern a. <quote>1800 iam deportata pro auctione</quote> (Band 5 S. 383 ff.); De <quote>jure collectandi in Jestetten et Altenburg</quote> (von P. Anselm Negele; Band 6 S. 210 ff.); <quote>Distributio archivii</quote> (mit Sachregister; ebenda S. 217 ff.); Mittel gegen eine Viehseuche (Band 8 S. 391 f.); <quote>Inventarium totius suppellectilis...,</quote> von P. Alberich Rasman, 1674 (ebenda S. 421 ff.).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 37/22. 1792-1804.</extent></supportDesc></objectDesc><bindingDesc><p>9 Halblederbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1661.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/3127e6fd7dde43dd8829b048083d5b4b">Ms Rh / Ms Rh hist: Handschriften aus dem Kloster Rheinau</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

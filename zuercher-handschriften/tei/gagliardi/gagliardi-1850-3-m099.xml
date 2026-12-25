@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1850-3-m099">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Lethe.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1850-3-m099" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Conrad Ferdinand Meyer</collection><idno>Ms CFM 97</idno><altIdentifier type="catalog"><idno>97</idno></altIdentifier></msIdentifier>
+<head><title>Lethe.</title></head>
+<msContents><summary><title>Lethe</title>.</summary><msItem n="1">Ohne Ueberschrift; gestrichene Titel: <quote>Im Traum</quote> (verbessert aus <quote>Der Traum)</quote> ; <quote>Der See</quote> (verbessert aus: <quote>Der stille See).</quote> - Autogr.</msItem><msItem n="2">Autogr. ohne Ueberschrift.<note>Anfang: <quote>Streue deine milde Gabe.</quote></note><note>Auf der Rückseite: <quote>Der schöne Brunnen.</quote></note></msItem><msItem n="3"><quote>Traumbild.</quote> - Betsys Hand.<note type="ueberlieferung">Vgl. CFM 177 Nr. 58.</note></msItem><msItem n="4"><quote>Lethe.</quote> - Betsys Hand.<note>Anschliessend : <quote>Winterabend,</quote> mit Korrekturen Meyers.</note><note type="ueberlieferung">Zum Winterabend“ vgl. CFM 177 Nr.</note></msItem><msItem n="5">22. 5.-6. Dasselbe von Betsys Hand.</msItem></msContents><physDesc><handDesc><p>Zu beiden Fassungen Korrekturen, die in Nr. 5 sicher, in Nr. 6 wahrscheinlich von Meyers Hand stammen.</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1860.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1850-3 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/fc39935d9a5440768176aadc7d99442e">Ms CFM 97: Lethe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118581775">Meyer, Conrad Ferdinand</persName><persName type="druck" cert="low">Meyers</persName><note type="rolle">Verfasser (aut)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118581759">Meyer, Betsy</persName><persName type="druck" cert="low">Meyers</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

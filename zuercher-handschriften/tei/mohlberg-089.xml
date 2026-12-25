@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-089">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>S. Aldhelmi opera.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-089" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 59</idno><altIdentifier type="former"><idno>274</idno></altIdentifier><altIdentifier type="catalog"><idno>89</idno></altIdentifier></msIdentifier>
+<head><title>S. Aldhelmi opera.</title><origDate notBefore="0800" notAfter="0899">9. Jahrh.</origDate></head>
+<msContents><summary><author>S. Aldhelmi</author> opera.</summary><msItem n="1">(<locus from="2r" to="54v">Bl. 2ʳ–54ᵛ</locus>) <title>de laudibus virginum.</title><note>Voraus:</note><msItem n="a">(<locus from="1r" to="1v">1ʳ–1ᵛ</locus>) Prologus (<bibl>M. 89, 237-280</bibl>)</msItem><msItem n="b">(<locus from="1v">1ᵛ</locus>) Capitula</msItem></msItem><msItem n="2">(<locus from="55r" to="62v">55ʳ–62ᵛ</locus>) <title>de octo principalibus vitiis</title> (<bibl>M. 281-290</bibl>).</msItem><note>Beide Abhandlungen mit Interlinear- u. Marginal-Glossen (<bibl>E. Steinmeyer u. E. Sievers, Die althochdeutschen Glossen IV, 1898, S. 677; II, 1882, S. 13-17 = DXVIa; S. 22-23 = DXIX</bibl>).</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="62">62 Bl.</measure><dimensions unit="cm"><note>29,2x18,3 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Mehrere Schreiber.</p></handDesc><decoDesc><p>Rote und grüne Initialen.</p></decoDesc><additions><p>Im Text grammatikalische Notizen.</p></additions><bindingDesc><p>Holzdeckel mit Leder überzogen. Zwei Schliessen verloren.</p></bindingDesc></physDesc>
+<history><provenance>Aus St. Gallen: (<locus from="1r">1ʳ</locus>) Klosterstempel. Im Katalog des 9. Jh. und im Inventar von 1461: <quote>Item Althelmi de laude virginum volumen I</quote> (<bibl>P. Lehmann, Mittelalterl. Bibliothekskataloge I, 1918,81r, 115r</bibl>).</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 89, S. 33.</bibl></source></recordHist></adminInfo><p>Beschr.: <bibl>R. Ehwald: MG. Auct. ant. XV, 2 S. 334/35</bibl>.</p><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="fachkatalog" source="#BStK"><ref target="https://glossen.germ-ling.uni-bamberg.de/manuscripts/13281">BStK Online Nr. 1002: Zürich, ZB, Ms. C 59</ref></bibl><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/5528">Handschriftencensus: Zürich, Zentralbibl., Ms. C 59</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/4160fd5230ad4e3f9ccde650ee080db8">ZBcollections: S. Aldhelmi opera</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC4160fd5230ad4e3f9ccde650ee080db8">swisscollections: S. Aldhelmi opera</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

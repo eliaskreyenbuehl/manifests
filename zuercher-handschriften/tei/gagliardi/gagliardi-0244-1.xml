@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0244-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband, enthaltend Schriften betr. das Toggenburg, bis ca. 1675.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0244-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 158</idno><altIdentifier type="former"><idno>608</idno></altIdentifier><altIdentifier type="catalog"><idno>B 158 (608).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband, enthaltend Schriften betr. das Toggenburg, bis ca. 1675.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Sammelband, enthaltend Schriften betr. das Toggenburg, bis ca. 1675.</summary><msItem n="1">Auszüge aus Aktenstücken und Urkunden, ca. 1399-1620.<note>Spezielles Inh.-verz. auf Bl. 1/2, mit der Notiz: <quote>Extracta J. H. Hottingeri.</quote> - Sehr mangelhaft geordnet, meist nach Materien. <locus from="1" to="32">Bl. 1-32</locus></note></msItem><msItem n="2"><title>Epitome und kurtzer Außzug Toggenburgischer Landtsachen</title>, <quote>in zwey Register verfaßt ... A° 1655.</quote><msItem n="a">Chronol. Register. <locus from="34" to="39">Bl. 34-39</locus></msItem><msItem n="b">Alphab. Sachregister, mit kurzen textlichen Ausführungen.</msItem><msItem n="a">Bl. 41-86 3.a) <title>Toggenburgische Beschwerden</title> Bl. 87-96 <quote>ad a. 1664.</quote></msItem><msItem n="b"><title>Kurtze Erzehlung, wie es mit H. Jeremias Braunen</title>, <quote>gewesnen evangelischen Pfahrer zů Liechtensteig, und mit Mr. Jakob Bräker, dem Balbierer auch daselbst, a.° 1663 har-</quote> Bl. 97-102 <quote>gangen.</quote></msItem></msItem><msItem n="4">Leonh. <author>Geering</author>, Pfr zu Lichtensteig: Memorial betr. die freie Religionsübung im Toggenburg. -<note>Letztgenannte Jahreszahl 1666. <locus from="103" to="116">Bl. 103-116</locus></note></msItem><msItem n="5"><title>Erbrecht des Gotteshauses Sant Gallen</title> <quote>und desßelbigen Graffschafft Doggenburg.</quote> - Kop. nach einem Dr. (Neu St. Johann, 1633). <locus from="119" to="136">Bl. 119-136</locus></msItem><msItem n="6"><title>Beschreibung der evangelischen Pfrunden in Toggenburg iarlichen Einkommen</title>. - Ca. 1674 verfasst.<note>Hierauf (Bl. 154/55): Kurze das Toggenburg betreffende Notizen. <locus from="139" to="155">Bl. 139-155</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp: 21/17. (16..). 155 später bez. Bll. Wohl Bd I einer Serie (auf dem Vorsatzblatt die Ueberschrift: <quote>Toggicorum liber I).</quote></extent></supportDesc></objectDesc><additions><p>Vorn Inh.-verz. Nr. 1-4 wohl von derselben Hand.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 244.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/567cc4eb730a4c84842421faccd1d10f">Ms B 158: Sammelband, enthaltend Schriften betr. das Toggenburg, bis ca. 1675</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

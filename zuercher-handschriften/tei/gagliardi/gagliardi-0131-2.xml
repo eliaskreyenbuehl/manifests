@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0131-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Waser: Beschrybung des Pundt- Schwůrs zwüschent König Ludwig XIV. zů Franckrych und Navarra und den XIII Orten, auch etlichen Zůgewandten lobl.r Eydgnoschafft, im Novembri A.ᵒ 1663, mit allem, was sich darby in den gemeinen und sonderbaren eydgnössischen Angelegenheiten verloffen, wie in nechst volgendem Register specificierlicher zů finden, zusammen getragen durch J’ H’ W’, Burgermeister zů Zürich.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0131-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 153</idno><altIdentifier type="former"><idno>A 151</idno></altIdentifier><altIdentifier type="former"><idno>506</idno></altIdentifier><altIdentifier type="catalog"><idno>A 153 (A 151; 506).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Waser: Beschrybung des Pundt- Schwůrs zwüschent König Ludwig XIV. zů Franckrych und Navarra und den XIII Orten, auch etlichen Zůgewandten lobl.r Eydgnoschafft, im Novembri A.ᵒ 1663, mit allem, was sich darby in den gemeinen und sonderbaren eydgnössischen Angelegenheiten verloffen, wie in nechst volgendem Register specificierlicher zů finden, zusammen getragen durch J’ H’ W’, Burgermeister zů Zürich.</title><origDate notBefore="1660" notAfter="1669">(166.)</origDate></head>
+<msContents><summary><author>Joh. Hch Waser</author>: <title>Beschrybung des Pundt- Schwůrs</title> <quote>zwüschent König Ludwig XIV. zů Franckrych und Navarra und den XIII Orten, auch etlichen Zůgewandten lobl.r Eydgnoschafft, im Novembri A.ᵒ 1663, mit allem, was sich darby in den gemeinen und sonderbaren eydgnössischen Angelegenheiten verloffen, wie in nechst volgendem Register specificierlicher zů finden, zusammen getragen durch J’ H’ W’, Burgermeister zů Zürich.</quote></summary><msItem><note type="ueberlieferung">Autogr. Grösstenteils aus Aktenkopien bestehend.</note></msItem><msItem><note type="ueberlieferung">Von Ms A 115 verschieden.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. (Titelbl.: Perg.). 20/14. (166.). 301 urspr. + 25 später bez. SS. (Rest des Bandes leer; vorn 4 unbez. Bll. Inh.-verz.).</extent></supportDesc></objectDesc><additions><p>Vorn Inh.-verz.</p></additions><bindingDesc><p>Orig.-einband: gepr. Leder mit Wappen und Initialen <quote>HHW.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 131.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b1ebc9f55f2340049fe6f8ceeff216b4">Ms A 153: Sammelband betr. das Bündnis mit Frankreich 1663</ref></bibl></listBibl><listBibl><bibl>(Haller V Nr. 1218).</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Waser</persName><note type="rolle">Schreiber (scr); Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0868-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Verzeichniß von Documenten, Bücheren, Protokollen und Schriften, welche in dem Archiv der [Stifts]Verwalterei auf- bewahrt sind, aufgenohmen zu Ende 1832.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0868-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 317</idno><altIdentifier type="catalog"><idno>J317.</idno></altIdentifier></msIdentifier>
+<head><title>Verzeichniß von Documenten, Bücheren, Protokollen und Schriften, welche in dem Archiv der [Stifts]Verwalterei auf- bewahrt sind, aufgenohmen zu Ende 1832.</title><origDate when="1832">1832</origDate></head>
+<msContents><summary>Verzeichniß von Documenten, Bücheren, Protokollen und Schriften, welche in dem Archiv der [Stifts]Verwalterei auf- bewahrt sind, aufgenohmen zu Ende 1832.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 24/19. 1832.</quote> <quote>148 später bez. Bll.</quote></extent></supportDesc></objectDesc><additions><p><quote>Vorn alphab.</quote></p><p><quote>Reg. Von einer einzigen Hand. -</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Halbleder.</quote></p></bindingDesc></physDesc><history><provenance><quote>Aus dem Besitz von L. Ziegler zum Egli (Aufschrift von seiner Hand).</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 868.</bibl></source></recordHist><note type="bereinigung">zerfallene Absätze durch PP-OCR ersetzt (Druck gelesen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b03f3e50998643308cd666ac210f861b">Ms J 317: Verzeichniß von Documenten, Bücheren, Protokollen und Schriften, welche in dem Archiv der [Stifts]Verwalterei aufbewahrt sind</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1069520616">Ziegler, Leonhard</persName><persName type="druck" cert="high">L. Ziegler</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

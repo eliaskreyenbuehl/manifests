@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1484-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Promptuar über die zürcherische Staatsverwaltung. ,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1484-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 39</idno><altIdentifier type="weitere"><idno>Ms W 39a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 40</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 41</idno></altIdentifier><altIdentifier type="catalog"><idno>W 39, 39a, 40, 41</idno></altIdentifier></msIdentifier>
+<head><title>Promptuar über die zürcherische Staatsverwaltung. ,</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Promptuar über die zürcherische Staatsverwaltung. ,</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 37/23. (17..).</extent></supportDesc></objectDesc><bindingDesc><p>4 Halblederbände.</p></bindingDesc></physDesc><history><origin>Angelegt von Stadtschreiber Salomon Hirzel; identisch mit FA Hirzel 32 &amp; a-c. Nach Jahren geordnet.</origin><provenance>Der Bibliothek geschenkt von Hermann Werdmüller, 1879.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1484.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/acbf2e66879e43f68598ec5016abe3b2">Ms W 39 - 41: Promptuar über die zürcherische Staatsverwaltung</ref></bibl></listBibl></additional>
+<msPart n="Ms W 39"><msIdentifier><idno>Ms W 39</idno></msIdentifier><head>W 39: Band I (1601-80). -</head><physDesc><objectDesc><supportDesc><extent>950 urspr. bez. SS. + 100 unbez. Bll. Register.</extent></supportDesc></objectDesc></physDesc></msPart><msPart n="Ms W 39a"><msIdentifier><idno>Ms W 39a</idno></msIdentifier><head>W 39a: Band II: (1680-99). -</head><physDesc><objectDesc><supportDesc><extent>668 urspr. bez. SS. + 141 unbez. Bll. Register.</extent></supportDesc></objectDesc></physDesc></msPart><msPart n="Ms W 40"><msIdentifier><idno>Ms W 40</idno></msIdentifier><head>W40: Band III (1700-20). -</head><physDesc><objectDesc><supportDesc><extent>737 urspr. bez. SS. + 162 unbez. Bll. Register.</extent></supportDesc></objectDesc></physDesc></msPart><msPart n="Ms W 41"><msIdentifier><idno>Ms W 41</idno></msIdentifier><head>W41: Band IV (1721-40). -</head><physDesc><objectDesc><supportDesc><extent>878 urspr. bez. SS. + 170 unbez. Bll. Register.</extent></supportDesc></objectDesc></physDesc></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

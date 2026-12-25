@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1178-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Turicensia.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1178-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 2224</idno><altIdentifier type="catalog"><idno>P 2224.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Turicensia.</title><origDate notBefore="1533" notAfter="1739">1536, 1533, 1600, 1603, 1631, 1633, 1640, 1714, 1732, 1739</origDate></head>
+<msContents><summary>Sammelmappe: Turicensia.</summary><msItem><note>Wichtigere Stücke:</note></msItem><msItem n="1">Gabenrodel von Jak. Walder (Sohn des Bürgermeisters), 1536.</msItem><msItem n="2">Verzeichnis der Gäste und Gabenrodel aus Anlass der Hochzeit von Junker Hans Thoman Wirtz, 1533.</msItem><msItem n="3">Speisenfolge eines Hochzeitsessens, 1600.</msItem><msItem n="4"><title>Ein Hochzyt spil oder Gaabeten von nün Personen</title>. - In Versen.<note>Gespielt 1603 an der Hochzeit von Arbogast Blarer.</note></msItem><msItem n="6">Kosten der Reise des Zeugherrn Schneeberger nach Rheineck, 1631.</msItem><msItem n="7">Quittung des Jochem Liechti für Reparatur der Uhr des St. Peter, 1633.</msItem><msItem n="9">Kosten der Reise von Hans Kd Gyger nach Sax, 1640.</msItem><msItem n="15">Friedensvertrag zwischen Zürich, Bern und dem Abt von St. Gallen, 1714. -<note type="ueberlieferung">Druck, mit handschriftlichen Bemerkungen Hans Wilpert Zollers.</note></msItem><msItem n="17">Manifest von Schwyz wegen der Gerüchte über beabsichtigte Feindseligkeiten gegen Zürich, 1732.</msItem><msItem n="18">Bemerkungen über das französische, Bündnis, 1739.</msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1178.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d8fd2aa5c56a4415b94b2fdbe8aafeca">Ms P 2224: Sammelmappe: Turicensia</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/143673416">Walder, Heinrich</persName><persName type="druck" cert="medium">Walder</persName><note type="rolle">Erwähnt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1030484473">Schneeberger, Johann Ludwig</persName><persName type="druck" cert="medium">Schneeberger</persName><note type="rolle">Erwähnt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/121024091">Gyger, Hans Konrad</persName><persName type="druck" cert="high">Hans Kd Gyger</persName><note type="rolle">Erwähnt</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zollers</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

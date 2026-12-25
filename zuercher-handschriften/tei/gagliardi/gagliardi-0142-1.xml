@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0142-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband, enthaltend nach der Erstürmung der Bastille zusammengelesene Schriftstücke.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0142-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 165</idno><altIdentifier type="catalog"><idno>A 165.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband, enthaltend nach der Erstürmung der Bastille zusammengelesene Schriftstücke.</title><origDate notBefore="1600" notAfter="1799">(16/17..)</origDate></head>
+<msContents><summary>Sammelband, enthaltend nach der Erstürmung der Bastille zusammengelesene Schriftstücke.</summary><msItem><note>Aerztliche und andere Zeugnisse, Polizeipapiere, Bittschriften, Briefe und obrigkeitliche Schreiben, Gesandtschaftskorrespondenzen, Protokolle etc. etc., ca. 1687 177 . ; Originale.</note></msItem><msItem><note>Franz.</note></msItem><msItem><note>Ein Dr. Im ganzen chronol. geordnet.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. ca. 32/21. (16/17..). 40 Stücke.</extent></supportDesc></objectDesc><bindingDesc><p>Moderner Halbleinwandband.</p></bindingDesc></physDesc><history><provenance>Durch Vermittlung eines gewissen Stocker von Joh. Jak. Hettlinger, Direktor der Porzellanmanufaktur von Sèvres, der Stadtbibl. geschickt.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 142.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9598af458dfa4979b651237f74397eb8">Ms A 165: Sammelband, enthaltend nach der Erstürmung der Bastille zusammengelesene Schriftstücke</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1026456711">Hettlinger, Johann Jakob</persName><persName type="druck" cert="high">Joh. Jak. Hettlinger</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

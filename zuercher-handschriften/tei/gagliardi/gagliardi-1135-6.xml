@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1135-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Diplome und Urkunden gelehrter Gesellschaften für Johannes Gessner, 1730-85. Teils Perg., teils Pp.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1135-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 114</idno><altIdentifier type="catalog"><idno>P 114.</idno></altIdentifier></msIdentifier>
+<head><title>Diplome und Urkunden gelehrter Gesellschaften für Johannes Gessner, 1730-85. Teils Perg., teils Pp.</title><origDate notBefore="1730" notAfter="1785">1730-85</origDate></head>
+<msContents><summary>Diplome und Urkunden gelehrter Gesellschaften für Johannes Gessner, 1730-85. Teils Perg., teils Pp. -</summary><msItem><note>14 St. 2 Drucke, die übrigen handschriftlich.</note></msItem><msItem><note>Briefe von und an Joh. G' sowie weiteres aus seinem Nachlasse sind aufgestellt: Ms M 18 Nr. 3-29.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1135.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/181b14ee365b425ebc0e35e945b0512d">Ms P 114: Diplome und Urkunden gelehrter Gesellschaften für Johannes Gessner (1709-1790)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119331136">Gessner, Johannes</persName><persName type="druck" cert="high">Johannes Gessner</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

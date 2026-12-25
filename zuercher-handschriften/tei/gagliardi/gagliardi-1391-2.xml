@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1391-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Reisen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1391-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 307</idno><altIdentifier type="catalog"><idno>T 307.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Reisen.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Sammelband: Reisen.</summary><msItem n="1"><title>Itinerarium oder Verzeichnus, wo unnd wie lanng wir, Hanns R. unnd Hanns G. Weerdmüller</title> <quote>sampt unnserem Preceptore ... unns ... aufgehalten,</quote> 24. Sept. 1627-4. Febr. 1633. -<note>Reise nach Genf–Lyon–Orléans–Paris–St-Malo-Paris-La Rochelle-Montauban-Toulouse- Marseille-Zürich.</note></msItem><msItem n="2"><title>Diarium itineris Oenipontini et Viennensis</title> <quote>... incepti die 10. Januarii 1678.</quote> - Geführt bis zum 19./29. April (Ankunft in Hirschau); anschliessend, datiert,,Montag“(ohne Monats- und Tagesangabe), Bericht über den Aufenthalt in Nürnberg und den Besuch bei Joachim Sandrart.</msItem><msItem n="3">-4. <title>Diarium der Inssbrugger und Wiener Reiss-Kösten</title>, 1678. -<note type="ueberlieferung">Nr. 3 ist Entwurf zu Nr. 4.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/15. (16..). 10 + 30 + 13 + 10 unbez. Bll.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1391.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/46cfe720d6324f1f9b8afd38e6d98aa4">Ms T 307: Sammelband: Reisen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/12352363X">Werdmüller, Johann Georg</persName><persName type="druck" cert="medium">G. Weerdmüller</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

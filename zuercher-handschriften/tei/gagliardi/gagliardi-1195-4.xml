@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1195-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schreibkalender und ein Notizbuch mit Einträgen von Dr. Ulrich Zehnder und seinen Angehörigen, 1835–—49.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1195-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6098</idno><altIdentifier type="weitere"><idno>Ms P 6099</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6100</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6101</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6102</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6103</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6104</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6105</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6106</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6107</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6108</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6109</idno></altIdentifier><altIdentifier type="catalog"><idno>P 6098-6109.</idno></altIdentifier></msIdentifier>
+<head><title>Schreibkalender und ein Notizbuch mit Einträgen von Dr. Ulrich Zehnder und seinen Angehörigen, 1835–—49.</title><origDate notBefore="1835" notAfter="1849">1835–—49</origDate></head>
+<msContents><summary>Schreibkalender und ein Notizbuch mit Einträgen von Dr. Ulrich Zehnder und seinen Angehörigen, 1835–—49.</summary><msItem><note>Ueber weitere Handschriften aus Z's Nachlass vgl. Ms P 85ff.</note></msItem><msItem>6098: Schreibkalender für 1835.</msItem><msItem>6099: Schreibkalender für 1837.</msItem><msItem>6100: Notizbuch ohne Vordruck, nach der Jahrzahl auf der Innenseite des Vorderdeckels 1839 verwendet. -</msItem><msItem>6101: Schreibkalender für 1843.</msItem><msItem>6102: Schreibkalender für 1844.</msItem><msItem>6103: Schreibkalender für 1845 aus dem Besitze von Carl Zehnder.</msItem><msItem>6104: Schreibkalender für 1845.</msItem><msItem>6105: Schreibkalender für 1848.</msItem><msItem>6106: Schreibkalender für 1848; Einträge anscheinend von der Gattin und einer Tochter.</msItem><msItem>6107: Schreibkalender für 1849.</msItem><msItem>6108 (6129): Notizbuch, nach einem Eintrag 1835 verwendet.</msItem><msItem>6109 (6287): Notizbuch; innen auf dem Vorderdeckel: <quote>1846.</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 8º.</extent></supportDesc></objectDesc><bindingDesc><p>10 Papp- bzw. Halblederbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1195.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/86edbeacb78c43a2b87f0ee7297e5b1c">Ms P 85 - 86, 98 - 100, 2096 - 2097, 6088, 6098 - 6109, 6279 - 6285, 6288-6289: Nachlass von Hans Ulrich Zehnder (1798-1877)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

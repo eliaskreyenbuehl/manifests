@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0084-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Bullinger: Reformationsgeschichte, 1519 bis 1533.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0084-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 96</idno><altIdentifier type="former"><idno>546</idno></altIdentifier><altIdentifier type="catalog"><idno>A 96 (546).</idno></altIdentifier></msIdentifier>
+<head><title>Hch Bullinger: Reformationsgeschichte, 1519 bis 1533.</title><origDate notBefore="1570" notAfter="1578">(157./8.)</origDate></head>
+<msContents><summary><author>Hch Bullinger</author>: <title>Reformationsgeschichte</title>, 1519 bis 1533.</summary><msItem><note type="ueberlieferung">Kop. in einem Band, von mehreren Händen, unter Mitwirkung B's angefertigt.</note></msItem><msItem><note>Zahlreiche Drucke: Bl. 182vff., 186ff., vor 221, vor 241, 318 ff. Von den Beilagen des Anhangs bei Hottinger und Vögeli finden sich einzig die dort Bd III S. 352/53 gedr. Aeusserungen der V Orte über ihre im zweiten Kappelerkrieg erreichten Erfolge; dagegen ist B's Testament beigefügt (vgl. Ms A 71 Nr. 17): der Band ist also nach 1575 geschrieben.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/21. (157./8.). 499 urspr. bez. Bll. (Rest leer).</extent></supportDesc></objectDesc><additions><p>(Auf Bl. 399ᵛ etc. Nachträge von seiner Hand, in Uebereinstimmung mit dem Orig. in Ms A 16 &amp; 17); aus dem Besitz von BM. Joh. Hch Waser.</p></additions><bindingDesc><p>Orig.-einband: gepr. Leder (Monogramm <quote>RW)</quote> mit Metallschliessen, Monogramm und Wappen <quote>H H W[aser].</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 84.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3cec0451ecb14c058dd307caabeffca4">Ms A 96: Reformationsgeschichte 1519 bis 1533</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

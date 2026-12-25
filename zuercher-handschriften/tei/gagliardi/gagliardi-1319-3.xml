@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1319-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Croneck von der stat costanntz.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1319-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 407</idno><altIdentifier type="catalog"><idno>S 407.</idno></altIdentifier></msIdentifier>
+<head><title>Croneck von der stat costanntz.</title><origDate when="1580">1580.</origDate></head>
+<msContents><summary><title>Croneck von der stat costanntz</title>.</summary><msItem><note type="ueberlieferung">Die Chronik beginnt (wie die Handschrift M 1 bei Ph. Ruppert: Die Chroniken der Stadt Konstanz I [1890] S. XXIX) Bl. 1ʳ: [A]llermenennlich <quote>sey zu wüssenn das die Statt Costenntz, Inn dem Jahr ... dreyhondert vnnd nünntenn,</quote> doch fehlen hier die Worte bis fünfzehen hundert und neun und sibenzig jar".</note></msItem><msItem><note>Die Darstellung reicht in teilweise chronologischer, teilweise sachlicher Gruppierung des Stoffes bis (<locus from="68v">Bl. 68v</locus>) 1527.</note></msItem><msItem><note>Bl. 69r—103v enthalten Vögelis Konstanzer Sturm" (vgl. Ms A 106 Nr. 2).</note></msItem><msItem><note>Bl.103ᵛ werden im Titel 14 <quote>ernstliche und erschrockenliche Exempla … zur … war[n]ung alle Mennschenn</quote> angekündigt; der Text bringt aber nur zehn davon, da zwischen Bl. 109 und 110 eine Lücke. besteht. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/16. 1580. 110 meist urspr. bez. Bll. Unter dem Titel der Zusatz <quote>Anno 1580 den 25. desember ann St. Gallenn.</quote></extent></supportDesc></objectDesc><bindingDesc><p>Orig.-Halbperg.-band.</p></bindingDesc></physDesc><history><provenance>Innen auf dem vorderen Deckel: <quote>Georgii Joachimi Schereri MDCCXX.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1319.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/800c2c54002e45c091dcbd65f5fae338">Ms S 407: Chronik der Stadt Konstanz</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

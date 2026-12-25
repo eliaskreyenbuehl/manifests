@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1765-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ausgabenbuch von Prof. J. J. Ochsner (†1849),</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1765-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 700</idno><altIdentifier type="catalog"><idno>Z IV 700.</idno></altIdentifier></msIdentifier>
+<head><title>Ausgabenbuch von Prof. J. J. Ochsner (†1849),</title><origDate notBefore="1808" notAfter="1826">1808-26</origDate></head>
+<msContents><summary>Ausgabenbuch von Prof. J. J. Ochsner (†1849),</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>1808-26. Pp. 17/10,5. 1808-26. Pappband. 138 Bll. Für einige Jahre auch Einnahmenbuch.</extent></supportDesc></objectDesc><additions><p>Vorn ein Verzeichnis der ausgeliehenen Bücher, 1807-08; hinten Jahresübersichten, 1808-14.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1765.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6a64d3069f8a44d09f7b3b4f233cb9f5">Ms Z IV 700: Ausgabenbuch von Prof. J. J. Ochsner</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1077001770">Ochsner, Hans Jakob</persName><persName type="druck" cert="high">J. J. Ochsner</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1215-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Toggenburgerkrieg.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1215-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6258</idno><altIdentifier type="catalog"><idno>P 6258.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Toggenburgerkrieg.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband: Toggenburgerkrieg.</summary><msItem n="1">[<author>Sal. Hirzel</author>]: <title>Beschreibung des Toggenburgerkrieges</title>. -<note>Mit zahlreichen Aktenstücken und eingeschobenen fremden Bestandteilen (K. L. Pünteners Beschreibung der Schlacht bei Villmergen etc.).</note><note type="ueberlieferung">Ident. mit Ms B 55 Nr. 2 etc. Der Vorbericht“ scheint aus Andreas Sulzers Kurzem Project" zu S. 1-282 stammen.</note></msItem><msItem n="2"><title>Die kriegende, bald aber wieder befriedigte Eydgnoßschafft, in einem kurtzen Schauspiel entworffen</title>. - Ident. mit Ms B 55 Nr. 3 etc. S.284—314</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/16. (17..). 317 urspr. bez. SS. Schreiber: Quartierhauptmann Hch Meyer, Stadelhofen (1732-1814).</extent></supportDesc></objectDesc><bindingDesc><p>Halbperg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1215.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/abb118cb26684931880a54dc4cab2d8f">Ms P 6258: Schriften betreffend den Toggenburgerkrieg. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089451288">Meyer, Heinrich</persName><persName type="druck" cert="high">Hch Meyer</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

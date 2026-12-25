@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1410-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Recht der zürcherischen Landschaft.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1410-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 429</idno><altIdentifier type="catalog"><idno>T 429.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Recht der zürcherischen Landschaft.</title></head>
+<msContents><summary>Sammelmappe: Recht der zürcherischen Landschaft.</summary><msItem><note>Hofrechte zu Dürnten (Nr. 1), zu Kappel, Beinwil und Uerzlikon (z. T. in Auszügen; Nr. 2); Offnung von Kloten, 1537 (Nr. 3); Auszüge aus den Herrschaftsrechten von Knonau (Nr. 4 ; <quote>wie</quote> Nr. 2 von der Hand von Joh. Hch Schinz); Offnung des Hofes zu Laufen (Nr. 5) ; Hofbrief der Gemeinde Männedorf, 1534 (Nr. 6) ; Urkunden betr. Meilen (Nr. 7; vgl. Ms Z IV 633); Offnungen von Maur (Nr. 8), Neftenbach (Nr. 8 a), Nürensdorf (1448; Nr. 9), des Amtes Regensdorf (1456; Nr. 10), des Hofes Stäfa (Nr. 11); Rechte der Vogtei Thalwil, ca. 1385 (Nr. 12); Offnung von Wiedikon (Nr. 13) ; Auszüge aus den Rechten des Gerichtsherrn von Uetikon, Ringlikon und Nieder-Urdorf (Nr. 14) ; Rechte der Herrschaft Wülflingen, 1528-85 (Nr. 15).</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1410.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ad639f631bb647789eb1ffb7666d60c1">Ms T 429: Recht der zürcherischen Landschaft, Sammelmappe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Schinz</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1577-8">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kleine Stücke und Fragmente.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1577-8" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Heinrich Pestalozzi</collection><idno>Ms Pestal. 500 | Ms Pestal. 501 | Ms Pestal. 502 | Ms Pestal. 503 | Ms Pestal. 504 | Ms Pestal. 505 | Ms Pestal. 506 | Ms Pestal. 507 | Ms Pestal. 508 | Ms Pestal. 509 | Ms Pestal. 510 | Ms Pestal. 511 | Ms Pestal. 512 | Ms Pestal. 513 | Ms Pestal. 514 | Ms Pestal. 515 | Ms Pestal. 516 | Ms Pestal. 517 | Ms Pestal. 518 | Ms Pestal. 519 | Ms Pestal. 520 | Ms Pestal. 521 | Ms Pestal. 522 | Ms Pestal. 523 | Ms Pestal. 524 | Ms Pestal. 525 | Ms Pestal. 526 | Ms Pestal. 527 | Ms Pestal. 528 | Ms Pestal. 529 | Ms Pestal. 530 | Ms Pestal. 531 | Ms Pestal. 532 | Ms Pestal. 533 | Ms Pestal. 534 | Ms Pestal. 535 | Ms Pestal. 536 | Ms Pestal. 537 | Ms Pestal. 538 | Ms Pestal. 539 | Ms Pestal. 540 | Ms Pestal. 541 | Ms Pestal. 542 | Ms Pestal. 543 | Ms Pestal. 544 | Ms Pestal. 545 | Ms Pestal. 546 | Ms Pestal. 547 | Ms Pestal. 548 | Ms Pestal. 549 | Ms Pestal. 550 | Ms Pestal. 551 | Ms Pestal. 552 | Ms Pestal. 553 | Ms Pestal. 554 | Ms Pestal. 555 | Ms Pestal. 556 | Ms Pestal. 557 | Ms Pestal. 558 | Ms Pestal. 559 | Ms Pestal. 560 | Ms Pestal. 561 | Ms Pestal. 562 | Ms Pestal. 563 | Ms Pestal. 564 | Ms Pestal. 565 | Ms Pestal. 566 | Ms Pestal. 567 | Ms Pestal. 568</idno><altIdentifier type="catalog"><idno>500-568:</idno></altIdentifier></msIdentifier>
+<head><title>Kleine Stücke und Fragmente.</title></head>
+<msContents><summary>Kleine Stücke und Fragmente.</summary><msItem><note>Darunter:</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1577.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/af2d51147a1c44659d339570bc648027">Ms Pestal 1 - 577: Pestalozzi, Johann Heinrich (1746-1827) : Nachlass</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

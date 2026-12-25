@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1736-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Wasch-Haus-Protocoll.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1736-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 138</idno><altIdentifier type="catalog"><idno>Z IV 138.</idno></altIdentifier></msIdentifier>
+<head><title>Wasch-Haus-Protocoll.</title><origDate notBefore="1727" notAfter="1874">1727-1874</origDate></head>
+<msContents><summary><quote>Wasch-Haus-Protocoll.</quote></summary><msItem><note>S. 1 : Namen der anteilberechtigten Hausbesitzer, beginnend mit Obmann Bernhard Kneull, dem Seiler (17. Hornung 1727), schliessend mit Hauptmann Hans Kaspar Wolf (15. Jenner 1753) ; S. 9 : neue Verordnungen für das Waschhaus auf dem Münzplatz, 1788; S. 15: revidiertes Verzeichnis der Anteilberechtigten, 1812; S. 27ff.: Rechnungen 1789-1863; S. 161 ff.: Protokolle, 1870-74.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 36/23. 1727-1874. 175 urspr. bez. SS. (Rest leer).</extent></supportDesc></objectDesc><bindingDesc><p>Halbpergamentband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1736.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/2095b9e08085437c83d34206ce0d8f38">Ms Z IV 138: Wasch-Haus-Protocoll</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

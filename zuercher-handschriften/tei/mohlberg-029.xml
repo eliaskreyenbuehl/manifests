@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-029">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Deutsche medizinische Abhandlungen aus Avicenna und Joh. Gamye.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-029" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 4a</idno><altIdentifier type="former"><idno>718</idno></altIdentifier><altIdentifier type="catalog"><idno>29</idno></altIdentifier></msIdentifier>
+<head><title>Deutsche medizinische Abhandlungen aus Avicenna und Joh. Gamye.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Deutsche medizinische Abhandlungen aus Avicenna und Joh. Gamye.</summary><p><author>Hesse der Judde</author> [Hesse von Salyns]: Übersetzungen aus Avicenna (<locus from="1r">Bl. 1ʳ</locus>) und Johannes Gamye (<locus from="40r">40ʳ</locus>) in 5 Büchern (<locus from="1v" to="278r">1ᵛ–39ᵛ, 39ᵛ–137ᵛ, 138ʳ–158ʳ, 158ʳ–200ʳ, 200ʳ–278ʳ</locus>). <note>Voraus: (<locus from="1r">1ʳ</locus>) Einleitung.</note> <note>Folgt: (<locus from="278v">278ᵛ</locus>) Computtafel von 1431 bis 1475 (<bibl>E. Zinner, Verzeichnis, Nr. 5638</bibl>).</note></p></msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent>278 Bl².<dimensions unit="cm"><note>40,2x28,0 cm.</note></dimensions></extent></supportDesc></objectDesc><bindingDesc><p>Einband wie Ms C 3.</p></bindingDesc></physDesc>
+<history><origin><p>Bis 177 alte Foliierung. (<locus from="278r">278ʳ</locus>) <quote>Johannes de Saulbenheym scrypsit illuminavit per manus meas proprias finivit.</quote> (<locus from="278v">278ᵛ</locus>) <quote>R. S. H.,</quote> darunter: <quote>1462.</quote></p></origin></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 29, S. 13.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 347"><p>Nr. 29 (C 4a, alte Nr. 718). Zu (278ᵛ): Computtafel von 1431 bis 1475, lies: bis 1519. Die Hs enthält auf Bl. 1ʳ und 39ʳ manche biographische Einzelheiten über den Juden Hesse von Salyns. Die Hs gehörte um die Mitte des 15. Jahrhunderts wahrscheinlich den Augustinern zu Zürich.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11339">Handschriftencensus: Zürich, Zentralbibl., Ms. C 4a</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/2855c70010ee431aa5c7aef09fcbe0fc">ZBcollections: Hesse, der Jüdde von Sallinß: Medizinisches Kompendium</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC2855c70010ee431aa5c7aef09fcbe0fc">swisscollections: Hesse, der Jüdde von Sallinß: Medizinisches Kompendium</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

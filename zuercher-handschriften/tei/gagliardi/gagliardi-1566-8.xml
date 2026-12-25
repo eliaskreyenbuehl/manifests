@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1566-8">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefe an und von Luise Lavater, an Anna Lavater-Schinz, an Nette Lavater, an und von Georg Gessner und seine Gattin, an und von Dekan Joh. Kasp. Grob und seine Gattin; Briefe Verschiedener an Verschiedene.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1566-8" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 600 | Lav. Ms 601 | Lav. Ms 602 | Lav. Ms 603 | Lav. Ms 604 | Lav. Ms 605 | Lav. Ms 606</idno><altIdentifier type="catalog"><idno>600-606 :</idno></altIdentifier></msIdentifier>
+<head><title>Briefe an und von Luise Lavater, an Anna Lavater-Schinz, an Nette Lavater, an und von Georg Gessner und seine Gattin, an und von Dekan Joh. Kasp. Grob und seine Gattin; Briefe Verschiedener an Verschiedene.</title></head>
+<msContents><summary>Briefe an und von Luise Lavater, an Anna Lavater-Schinz, an Nette Lavater, an und von Georg Gessner und seine Gattin, an und von Dekan Joh. Kasp. Grob und seine Gattin; Briefe Verschiedener an Verschiedene. -</summary><msItem><note>Nachlass von Joh. Heinr. Pestalozzi (t 1827) und Nachlässe seiner Mitarbeiter.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>7 Mappen.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1566.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/db977ddb7ba846a2ac0d94f24129fb88">FA Lavater Ms 501-606: Korrespondenz</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

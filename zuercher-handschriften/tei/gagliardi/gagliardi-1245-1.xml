@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1245-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Auszüge aus dem Liber Heremi und den Antiquitates; habsburgischer Pfandrodel von 1379/86; Vergleichung schweizerischer Chroniken betr. den Ursprung der Eidgenossenschaft; Vergleichung der verschiedenen Handschriften der Chronik der Stadt Zürich; alphabet. Namenreg. zum Solothurner Wochenblatt; Reg. zu den Ratserkenntnissen aus dem 14. Jahrh. in Lauffers Beiträgen“; Auszüge aus verschiedenen Handschriften, u. a. betr. die Schlacht bei Kappel; Urkundenkopien, -regesten und -verzeichnisse; Auszüge aus Jahrzeitbüchern; Offnung von Münstertal (Graubünden).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1245-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Wissenschaftlicher Nachlass von Georg von Wyss</collection><idno>Ms R 95 | Ms R 96 | Ms R 97 | Ms R 98 | Ms R 99 | Ms R 100 | Ms R 101 | Ms R 102 | Ms R 103 | Ms R 104 | Ms R 105 | Ms R 106</idno><altIdentifier type="catalog"><idno>R 95-106:</idno></altIdentifier></msIdentifier>
+<head><title>Auszüge aus dem Liber Heremi und den Antiquitates; habsburgischer Pfandrodel von 1379/86; Vergleichung schweizerischer Chroniken betr. den Ursprung der Eidgenossenschaft; Vergleichung der verschiedenen Handschriften der Chronik der Stadt Zürich; alphabet. Namenreg. zum Solothurner Wochenblatt; Reg. zu den Ratserkenntnissen aus dem 14. Jahrh. in Lauffers Beiträgen“; Auszüge aus verschiedenen Handschriften, u. a. betr. die Schlacht bei Kappel; Urkundenkopien, -regesten und -verzeichnisse; Auszüge aus Jahrzeitbüchern; Offnung von Münstertal (Graubünden).</title><origDate notBefore="1379" notAfter="1386">1379/86</origDate></head>
+<msContents><summary>Auszüge aus dem Liber Heremi und den Antiquitates; habsburgischer Pfandrodel von 1379/86; Vergleichung schweizerischer Chroniken betr. den Ursprung der Eidgenossenschaft; Vergleichung der verschiedenen Handschriften der Chronik der Stadt Zürich; alphabet. Namenreg. zum Solothurner Wochenblatt; Reg. zu den Ratserkenntnissen aus dem 14. Jahrh. in Lauffers Beiträgen“; Auszüge aus verschiedenen Handschriften, u. a. betr. die Schlacht bei Kappel; Urkundenkopien, -regesten und -verzeichnisse; Auszüge aus Jahrzeitbüchern; Offnung von Münstertal (Graubünden). -</summary><msItem><note>Anschliessend, gesondert aufgestellt:</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Mappe.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1245.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/02b23a2fd2a14df785c3581c50359182">Ms R 41 - 127s: Wissenschaftlicher Nachlass von Georg von Wyss (1816-1893)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

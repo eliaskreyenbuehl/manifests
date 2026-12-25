@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1070-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Commercium literarum cum amicis reipublicae Glaronensis, ca. 1710-65.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1070-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Korrespondenz von BM. J. J. Leu zur Vorbereitung seines Lexikons</collection><idno>Ms L 504</idno><altIdentifier type="catalog"><idno>L504.</idno></altIdentifier></msIdentifier>
+<head><title>Commercium literarum cum amicis reipublicae Glaronensis, ca. 1710-65.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><quote>Commercium literarum cum amicis reipublicae Glaronensis,</quote> ca. 1710-65.</summary><msItem><note type="ueberlieferung">Originale und zahlreiche Kopien, mit vielen Beilagen.</note></msItem><msItem><note>Z.T. lat. Einzelne Drucke (so S.576ff.).</note></msItem><msItem><note>Ohne chronologische Ordnung. -</note></msItem><msItem><note>Auf dem Titelbl.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 24/18. (17..). 965 urspr. bez. SS. Besonders genealogische Auskünfte für das ,Helvetische Lexicon' enthaltend.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><history><provenance>Exlibris Nr. 1 J. Leu.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1070.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7d0cdbfeddf6403d9392e725897f2adf">Ms L 504: Commercium literarum cum amicis reipublicae Glaronensis</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

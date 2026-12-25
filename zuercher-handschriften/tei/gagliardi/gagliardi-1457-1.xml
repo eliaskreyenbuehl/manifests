@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1457-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefe an Joh. Martin Usteri den Aelteren.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1457-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms V 308</idno><altIdentifier type="weitere"><idno>Ms V 309</idno></altIdentifier><altIdentifier type="catalog"><idno>V 308 309.</idno></altIdentifier></msIdentifier>
+<head><title>Briefe an Joh. Martin Usteri den Aelteren.</title></head>
+<msContents><summary>Briefe an Joh. Martin Usteri den Aelteren.</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1457.</bibl></source></recordHist><note type="bereinigung">Signatur nach Kopf und Nachbarn berichtigt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/4fe7c6c7cca54d0bb8f2800e21027405">Ms V 308 - 309: Briefe an Johann Martin Usteri (1738-1790)</ref></bibl></listBibl></additional>
+<msPart n="Ms V 308"><msIdentifier><idno>Ms V 308</idno></msIdentifier><head>V 308: Briefe von Chr. von Mechel. -</head><physDesc><objectDesc><supportDesc><extent>1 Mappe.</extent></supportDesc></objectDesc></physDesc></msPart><msPart n="Ms V 309"><msIdentifier><idno>Ms V 309</idno></msIdentifier><head>V 309 : Briefe von Verschiedenen. -</head><msContents><msItem><note>2 Mappen (Nr. 1-32, 33—62).</note></msItem></msContents></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116976659">Mechel, Christian von</persName><persName type="druck" cert="high">Chr. von Mechel</persName><note type="rolle">Verfasser (aut)</note></person><person role="bestandsbildner rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089449321">Usteri, Johann Martin</persName><persName type="druck" cert="high">Joh. Martin Usteri</persName><note type="rolle">Bestandsbildner; Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

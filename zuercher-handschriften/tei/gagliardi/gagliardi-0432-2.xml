@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0432-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Miszellaneenband: Reformationsgeschichte; Briefe von Prof. Kasp. Waser etc.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0432-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 197c</idno><altIdentifier type="former"><idno>812</idno></altIdentifier><altIdentifier type="catalog"><idno>D 197c (812).</idno></altIdentifier></msIdentifier>
+<head><title>Miszellaneenband: Reformationsgeschichte; Briefe von Prof. Kasp. Waser etc.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Miszellaneenband: Reformationsgeschichte; Briefe von Prof. Kasp. Waser etc.</summary><msItem n="1">Bericht des Justus Jonas etc. über den Tod Luthers; 18. Febr. 1546. -<note type="ueberlieferung">Kop. <locus from="1" to="3">Bl. 1-3</locus></note></msItem><msItem n="2">Bruchstücke einer Darstellung der Reformationsgeschichte. <locus from="4" to="39">Bl. 4-39</locus></msItem><msItem n="3"><title>Entwurff etlicher ... widerteuferischer irrtumen</title> ... <locus from="42" to="51">Bl. 42-51</locus></msItem><msItem n="4"><title>Von dem Kindertauf</title>. <locus from="52" to="59">Bl. 52-59</locus></msItem><msItem n="5">Genealogische Tabellen zum Alten Testament. <locus from="60" to="63">Bl. 60—63</locus></msItem><msItem n="6">Fragment einer Abhandlung über Edelsteine. -<note>Lat. Enthält Kap. IV-VIII; aus Kap. IX-XI nur kurze Notizen.</note><note>Wohl als Erläuterungen zu Bibelstellen. <locus from="65" to="72">Bl. 65-72</locus></note></msItem><msItem n="7">Briefe von Kasp. Waser an Verschiedene. -<note>Lat. und deutsch.</note><note type="ueberlieferung">Originale, Entwürfe und Kopien; autogr. Ohne ersichtliche Ordnung.</note><note type="ueberlieferung">Vgl. Ms F166-172d. Bl. 74-142</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/20. (16..). 142 später bez. Bll. Nr. 2-4 von derselben Hand, anscheinend der Kasp. Wasers.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 432.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e1b4a7a491444a53a9551bf1afe0d079">Ms D 197c: Reformationshistorische und theologische Schriften, Briefe von Kaspar Waser (1565-1625) und anderes. Miszellaneenband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

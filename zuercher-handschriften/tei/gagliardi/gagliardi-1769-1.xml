@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1769-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Der Graffschafft Kyburg Offnung, Recht und Alt Harkommen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1769-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 747</idno><altIdentifier type="catalog"><idno>Z IV 747.</idno></altIdentifier></msIdentifier>
+<head><title>Der Graffschafft Kyburg Offnung, Recht und Alt Harkommen.</title><origDate when="1764">1764</origDate></head>
+<msContents><summary><title>Der Graffschafft Kyburg Offnung, Recht und Alt Harkommen</title>.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/16,5. 1764. 192 urspr. bez. SS, + 9 unbez. BlI. Beginnt (<locus from="1">S. 1</locus>) mit dem vom 24. Juli 1578 datierten Vorbericht; schliesst (<locus from="189">S. 189</locus>) mit einem Abschnitte über das Erbrecht eines Mannes am Gute seiner verstorbenen Frau.</extent></supportDesc></objectDesc><additions><p>Am Schlusse Inhaltverzeichnis und verschiedene einschlägige Drucke.</p></additions><bindingDesc><p>Halbpergamentband.</p></bindingDesc></physDesc><history><origin>Geschrieben 1754 für Landrichter, Leutnant und Kirchenpfleger Hans Jakob Egg, Müller im Tal. -</origin><provenance>Aus dem Nachlasse von Prof. Friedrich Hegi (Exlibris im Vorderdeckel).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1769.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/58b30a344bf44c0d9bd2e5d88ce2987d">Ms Z I - XIV, LKR: Handschriftensammlung der Zentralbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

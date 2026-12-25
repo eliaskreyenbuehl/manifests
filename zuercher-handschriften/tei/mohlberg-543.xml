@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-543">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Livre d’heures aus Flandern.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-543" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 171</idno><altIdentifier type="catalog"><idno>543</idno></altIdentifier></msIdentifier>
+<head><title>Livre d’heures aus Flandern.</title><origDate notBefore="1400" notAfter="1599">15./16. Jahrh.</origDate></head>
+<msContents><summary>Livre d’heures aus Flandern.</summary><msItem n="1">(<locus from="7r" to="8v">Bl. 7ʳ–8ᵛ</locus>) <title>Officium de sancta cruce</title>.<note>Voraus: (<locus from="1r" to="6v">1ʳ–6ᵛ</locus>) Kalender mit Heiligen aus Flandern und England: <quote>Edwardi regis</quote> (18. März); <quote>Dunstani episcopi</quote> (19. Mai); <quote>Augustini ange- lorum</quote> (26. Mai); <quote>Mildride virginis</quote> (13. Juli); <quote>Bertini abbatis</quote> (5. Sept.); <quote>Remigii, Bavonis</quote> (1. Okt.); <quote>Edwardi regis</quote> <choice><unclear source="#abbyy">(13.0kt.);</unclear><unclear source="#gemini">(13. Okt.);</unclear></choice> <quote>Edmundi regis</quote> (20. Nov.); <quote>Thome archiepiscopi</quote> (rot 29. Dez.).</note></msItem><msItem n="2">(<locus from="9r" to="11v">9ʳ–11ᵛ</locus>) <quote>Incipit missa de sancta Maria: Introibo ad altare Dei.</quote><note>Folgt: (<locus from="11v" to="13v">11ᵛ–13ᵛ</locus>) Vier Evangelien.</note></msItem><msItem n="2">(<locus from="14r" to="52v">14ʳ–52ᵛ</locus>) Officium de beata Maria virgine (unvollständig und lückenhaft gegen das Ende).</msItem><msItem n="3">(<locus from="53r" to="58v">53ʳ–58ᵛ</locus>) die sieben Busspsalmen (unvollständig).<note>Folgt: (<locus from="59r" to="59v">59ʳ–59ᵛ</locus>) die Allerheiligenlitanei (unvollständig, beginnt: <quote>Per ieiunium tuum).</quote></note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="59">59 Bl.</measure><dimensions unit="cm"><note>19,9x14,4 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 23ᵛ, 39ᵛ, 42ᵛ, 47ᵛ.</p><p>Nach Bl. 13 und 58 zwei Blätter herausgeschnitten, ebenso je eines nach 23, 30, 36, 42 und mehrere nach 56. Grüner Pappband.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel.</p><p>Anfangsbuchstaben blau und golden.</p><p>Grosse Initialen • und Arabesken: 7ʳ, 9ʳ, 24ʳ, 31ʳ, 34ʳ, 37ʳ, 40ʳ, 43ʳ, 48ʳ, 53ʳ.</p></decoDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 543, S. 246.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 395"><p>Nr. 543 (Rh. 171). Statt: „2. (14ʳ–52ᵛ) … 3. (53ʳ–58ᵛ)“ ..., lies: 3. (14ʳ–52ᵛ) … 4. (53ʳ–58ᵛ)…</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/88a4361242bf498ba64d6379a686e5a6">ZBcollections: Livre d'heures aus Flandern</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC88a4361242bf498ba64d6379a686e5a6">swisscollections: Livre d'heures aus Flandern</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

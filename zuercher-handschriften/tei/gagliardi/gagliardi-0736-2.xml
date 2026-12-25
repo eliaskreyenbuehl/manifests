@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0736-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Poetica.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0736-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 267</idno><altIdentifier type="catalog"><idno>H 267.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Poetica.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband: <quote>Poetica.</quote></summary><msItem><note>224 später bez. Bll. Vorwiegend Gedichte, Sentenzen, Fabeln, Uebersetzungen etc. Deutsch, franz. und ital., z. T. mit Zensurvermerken und Zusätzen F's.</note></msItem><msItem>Grössere Bestandteile: Bl. 93ff.: <title>Über den Verkehr der Geschlechter</title>.</msItem><msItem>Bl. 130ff.: Fabeln.</msItem><msItem>Bl. 180ff.: <author>J. H. Füssli</author>: <title>Über das Epigramm</title> <quote>(Nach Herder, Leßing, Batteux und andern).</quote> - Autogr. Bl. 200ff.: [<author>Georg Christoph Lichtenberg</author>]: <title>Fragment von Schwänzen</title>, <quote>1783.</quote> - Satire auf Lavaters Physiognomik.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 25/19. (17..).</extent></supportDesc></objectDesc><handDesc><p>Verschiedene Hände.</p><p>Von der Hand F's, mit den Zeichnungen des Originals.</p></handDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><history><provenance>Aus dem Besitz von Joh. Hch Füssli.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 736.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/4729da6ed1a54c0a99055c755d15213a">Ms H 151 - 273; 401 - 445: Handschriften aus dem Nachlass von Johann Heinrich Füssli (1745-1832)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

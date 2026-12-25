@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0288-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gutachten der zürcherischen Geistlichkeit über die geplante Befestigung der Stadt, 1624. Memorial betreffend die Fortifikation einer loblichen Stadt Zürich.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0288-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 227</idno><altIdentifier type="catalog"><idno>B 227.</idno></altIdentifier></msIdentifier>
+<head><title>Gutachten der zürcherischen Geistlichkeit über die geplante Befestigung der Stadt, 1624. Memorial betreffend die Fortifikation einer loblichen Stadt Zürich.</title><origDate when="1645">(164 ./5.)</origDate></head>
+<msContents><summary>Gutachten der zürcherischen Geistlichkeit über die geplante Befestigung der Stadt, 1624. <title>Memorial betreffend die Fortifikation einer loblichen Stadt Zürich</title>.</summary><msItem><note type="ueberlieferung">Weitere Kopien: Ms B 229 Nr. 2d, B 229 Nr. 2e (Anfang fehlend), F 218, J318 Bl. 22 ff., L 406 Nr. 8, S 491 Nr. 2 (mit der Zuschrift der Geistlichkeit an BM und Rat, 5. Dez. 1624, aber ohne den 15. Abschnitt), S 492 Nr. 22, S 494 Nr. 17/19, S 550 Bl. 190 ff.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/16,5. (164 ./5.). 22 später bez. Bll. Unvollständige Kop.: der letzte (15.) Abschnitt fehlt.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Perg.- fragm., mit gotischen Minuskeln beschrieben.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 288.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7f07813dcbdb4d688fe29be982c024de">Ms B 227: Gutachten der zürcherischen Geistlichkeit über die geplante Befestigung der Stadt, 1624.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

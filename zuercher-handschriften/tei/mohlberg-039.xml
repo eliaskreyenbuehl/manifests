@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-039">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Jahrzeitbuch des Grossmünsters.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-039" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 10</idno><altIdentifier type="former"><idno>700</idno></altIdentifier><altIdentifier type="catalog"><idno>39</idno></altIdentifier></msIdentifier>
+<head><title>Jahrzeitbuch des Grossmünsters.</title><origDate notBefore="1300" notAfter="1599">14.-16. Jahrh.</origDate></head>
+<msContents><summary>Jahrzeitbuch des Grossmünsters.</summary><msItem>(<locus from="24r" to="112v">Bl. 24ʳ–112ᵛ</locus>) <incipit>Kal. Jan. Circumcisio dni: Elysabeth uxor Johannis de Seon obiit</incipit> ~ (<locus from="105r" to="112v">105ʳ– 112ᵛ</locus>) <explicit>Kal. Dec. Elougi (!) Epi. Johannes dictus Nitbrugger obiit.</explicit></msItem><note>Voraus: (<locus from="1r" to="20r">1ʳ–20ʳ</locus>) Urkunden (Abschriften von Jakob Roth, Chorherr und Notar) <quote>Nota quod ...</quote> <bibl>(vgl. Ms C 9)</bibl> <bibl>(gedr. bis 15. VII. 1336 Urkundenbuch der Stadt und Landschaft Zürich Bd V, VII, VIII, IX, X, XI)</bibl>.</note><note>Folgt: (<locus from="119v" to="121r">119ᵛ–121ʳ</locus>) Statuten vom 14. Aug. 1414 für Kapläne und Präbendare; Bestimmungen des Propstes von 1503.</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="123">123 Bl.</measure><dimensions unit="cm"><note>34,5x21,5 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 11ʳᵛ, 19ᵛ, 20ᵛ–23ᵛ, 113ʳ–119ʳ, 121ᵛ–122ᵛ.</p></collation></supportDesc></objectDesc><bindingDesc><p>Holzdeckel mit weissem Leder überzogen. Je fünf Kupferbuckel, zwei Rosetten (auf dem Vorderdeckel) als Spuren von Schliessen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 39, S. 16.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/f9688c4d15f842ccbd673ed82540c425">ZBcollections: Jahrzeitbuch des Grossmünsters</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCf9688c4d15f842ccbd673ed82540c425">swisscollections: Jahrzeitbuch des Grossmünsters</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

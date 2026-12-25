@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0085-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Joh. Stumpf] : Schweizerchronik bis zum Jahre 1514.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0085-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 97</idno><altIdentifier type="former"><idno>557</idno></altIdentifier><altIdentifier type="catalog"><idno>A 97 (557).</idno></altIdentifier></msIdentifier>
+<head><title>[Joh. Stumpf] : Schweizerchronik bis zum Jahre 1514.</title><origDate when="1536">1536</origDate></head>
+<msContents><summary>[<author>Joh. Stumpf</author>] : <title>Schweizerchronik</title> bis zum Jahre 1514.</summary><msItem><note>Vorrede <locus from="1" to="5">Bl. 1-5</locus>.</note></msItem><msItem n="1">Buch: biblische und germanische Urgeschichte, römisches Reich, erste Besiedlung der Waldstätte, deutsche Kaiser bis 1313. <locus from="7" to="88">Bl. 7-88</locus></msItem><msItem n="2">Buch : eidgenössische Geschichte bis 1434. <locus from="91" to="153">Bl. 91-153</locus></msItem><msItem n="3">Buch: alter Zürichkrieg, 1436-47. <locus from="157" to="196">Bl. 157-196</locus></msItem><msItem n="4">Buch: 1448-97. <locus from="201" to="250">Bl. 201-250</locus></msItem><msItem n="5">Buch: 1498-1514. ' Bl. 253-308 1536 vollendet (s. Bl. 14ʳ).<note>Die Darstellung bricht mit der Ueberschrift ab: <quote>Wie sich der Franzoß abermals rüstet Meyland zueroberen ...</quote></note><note type="ueberlieferung">Sie scheint, nach der Randbemerkung neben dem Titel der Vorrede, für den Druck bestimmt gewesen zu sein und ist kürzer als die grosse Chronik in Ms A 1 &amp; 2, greift aber noch mehr ins Allgemeine.</note><note type="ueberlieferung">Vgl. auch die Fassung in Ms A 41, sowie Müller: Quellen Stumpfs S. 26 ff. Autogr., mit häufiger Verwendung von Rot für Marginalien und Überschriften etc. Zahlreiche Korrekturen und Nachtragsblätter (vor Bl. 31 und 173 solche von der Hand Hch Brennwalds).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31,5/21,5. 1536.</extent><collation><p>Titel fehlt.</p></collation></supportDesc></objectDesc><decoDesc><p>In einzelnen Teilen Raum für Porträts ausgespart.</p></decoDesc><bindingDesc><p>Orig.-einband: Perg. 308 später bez. Bll. (vorn 10, hinten 9 Bll. leer).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 85.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/861904070937489c959b2bc04d94b963">Ms A 97: Schweizerchronik bis zum Jahre 1514</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118757555">Stumpf, Johannes</persName><persName type="druck" cert="medium">Stumpf</persName><note type="rolle">Verfasser (aut)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118659987">Brennwald, Heinrich</persName><persName type="druck" cert="high">Hch Brennwalds</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

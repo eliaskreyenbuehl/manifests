@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1806-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Medizinisches Rezeptbuch.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1806-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VII 283</idno><altIdentifier type="catalog"><idno>Z VII 283.</idno></altIdentifier></msIdentifier>
+<head><title>Medizinisches Rezeptbuch.</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Medizinisches Rezeptbuch.</summary><msItem><note>Bei manchen Rezepten wird erwähnt, wer sie erprobt habe: Meister Mathys Hirsgartner, Bruchschneider und oberster Wundarzt in Zürich (<locus from="2r">Bl. 2r</locus>) ; Hauptmann Meinrad (Meyratt) Tschudi in Glarus (<locus from="16r">16r</locus>); Jakob Stauber von Wäd(enswil ?) (<locus from="17r">17r</locus>); Hans Binder, Zürich (<locus from="17v">17ᵛ</locus>), Hans Schmid im Spital (ebenda); Jakob Müller, der Müller, Zürich (20v; 22ᵛ: <quote>uff dem Mülisteg);</quote> Junker Johannes Escher, Seckelmeister (1540-1628) (<locus from="27r">27r</locus>); Hans Wilpert Löw, Hufschmied, Zürich (<locus from="28r">28r</locus>) ; der Prädikant zu Gebistorf im Bernbiet (<locus from="27v">27ᵛ</locus>); Wilending von Bern (ebenda); Meister Boli, Nachrichter der Stadt Zürich (<locus from="28">28</locus>); Stallmeister Ringli (29r; 34r: Oelmacher); Hauptmann Ludwig Vögeli, des Rats (29ᵛ; Schwager des Schreibers) ; Baschli Wilhelm, Rychenburg (<locus from="30r">30r</locus>); Herr Yseli und Herr Wytnower, Basel (<locus from="30v">30v</locus>); ein ungarischer Feldschärer (<locus from="31r">31r</locus>); der Schmid (Schmied?) zu Stadelhofen (<locus from="32v">32v</locus>); Hans Ul (Uhl?), Hufschmied aus Württemberg, Wirt zum Pfauen nicht weit von Wil (<locus from="33v">33ᵛ</locus>); Anderes Edelmann, Bruch- und Wundarzt beim Wasser ob Nesslau (<locus from="37v">37v</locus>).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31/21. (15..). 40 Bll. Rezepte für Menschen- und Tierheilkunde.</extent></supportDesc></objectDesc><handDesc><p>Verschiedene Schreiber.</p></handDesc><bindingDesc><p>Moderner Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1806.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/0a47f604ec8048619bade4708b1a7b53">Ms Z VII 283: Medizinisches Rezeptbuch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

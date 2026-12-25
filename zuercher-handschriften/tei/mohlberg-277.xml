@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-277">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ovidius: Metarmophoseon Lib. I-X (unvollst.).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-277" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 112</idno><altIdentifier type="catalog"><idno>277</idno></altIdentifier></msIdentifier>
+<head><title>Ovidius: Metarmophoseon Lib. I-X (unvollst.).</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary><author>Ovidius</author>: <title>Metarmophoseon Lib. I-X</title> (unvollst.)</summary><note>Verschiedene Bruchstücke:</note><msItem n="1">(<locus from="1r" to="109v">Bl. 1ʳ–109ᵛ</locus>) Lib. I ~ VII 1-732; (<locus from="112r" to="112v">112ʳ–112ᵛ</locus>) 825-865.</msItem><msItem n="2">(<locus from="113r" to="131r">113ʳ–131ʳ</locus>) Liber VIII.</msItem><msItem n="3">(<locus from="131v" to="142r">131ᵛ–142ʳ</locus>) Lib. IX 1-510; (<locus from="145r" to="146r">145ʳ–146ʳ</locus>) 648-684; (<locus from="146v" to="148v">146ᵛ–148ᵛ</locus>) 703-796.</msItem><msItem n="4">(<locus from="148v" to="154r">148ᵛ–154ʳ</locus>) Lib. X 1-278; (<locus from="156r" to="158r">156ʳ–158ʳ</locus>) 382-647.</msItem><msItem n="5">(<locus from="162v" to="163v">162ᵛ–163ᵛ</locus>) Lib. XI 136-213.</msItem><note>Es fehlen: a) Lib. VII 733-824; b) Lib. IX 511-647; 685-702; c) Lib. X 279-381; 648-739; d) Lib. XI 1-135; 214-795; e) Lib. XII-XV.</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="163">163 Bl.</measure><dimensions unit="cm"><note>27,0x21,0 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 110ʳ–111ᵛ; 142ᵛ–144ᵛ; 154ᵛ–155ᵛ; 158ᵛ–162ʳ.</p></collation></supportDesc></objectDesc><handDesc><p>Verschiedene Schreiber.</p></handDesc><decoDesc><p>(Bl. 33ᵛ) Bizarre Zeichnung: Vogel- und Wildschweinjagd.</p></decoDesc><additions><p>Auf dem Rücken verklebt Mscr. 8.</p><p>Mit Glossen am Rande und zwischen den Linien.</p></additions><bindingDesc><p>Gepresster Renaissance-Einband. Reste von vier Bändern zum Zubinden.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 277, S. 118.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 372"><p>Nr. 277 (Car. C 112). Im Titel: Statt: Ovidius Metarmophosion Lib. I-X, lies: Ovidius Metamorphosion.</p></note></adminInfo><p>Beschr. O. F. Fritzsche, <bibl>Catalogi librorum Msscr. qui in bibliotheca reipublicae Turicensis adservantur, Part. I</bibl>, in: <bibl>Index lectionum... (Turici 1848)</bibl>.</p><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/47f0bea8930446b79c0e8a723f1934b8">ZBcollections: Ovidius: Metarmorphoseon Lib. I-X (unvollst.)</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC47f0bea8930446b79c0e8a723f1934b8">swisscollections: Ovidius: Metarmorphoseon Lib. I-X (unvollst.)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

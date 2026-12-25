@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-325">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Guillaume de Conches; Petrus Abaelardus.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-325" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 162</idno><altIdentifier type="catalog"><idno>325</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Guillaume de Conches; Petrus Abaelardus.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary>Kopienband: Guillaume de Conches; Petrus Abaelardus.</summary>
+<msItem n="1">[<author>Guilelmi de Conchis</author> <title>de philosophia mundi</title>]: (<locus from="1v">Bl. 1ᵛ</locus>) <incipit>Phylosophia est eorum</incipit> ~ (<locus from="22v">22ᵛ</locus>) <explicit>nec umquam plures mu</explicit> | <note>(unvollst.)</note> <note>(= Lib. I-IV c. 10)</note>. <note>Voraus:</note>
+<msItem n="a">(<locus>Aᵛ</locus>) Stammbaum der scientia (<bibl>gedr. J. Werner, Aus Züricher Handschriften, 1919, S. 47</bibl>)</msItem>
+<msItem n="b">(<locus from="1r">1ʳ</locus>) <quote>Incipit summa philosophie. Quoniam ut ait Tullius</quote> (<bibl>M. 172, 41-88D</bibl>).</msItem>
+</msItem>
+<msItem n="2">[<author>Petri Abaelardi</author>] <title>Sic et non</title> <note>(Auszüge):</note> (<locus from="27v">Bl. 27ᵛ</locus>) <incipit>Incipit sic et non: Gregorius in omelia XX: Sciendum</incipit> ~ (<locus from="38v">38ᵛ</locus>) <explicit>esset gloria resumpturus apud</explicit> | <note>(= I–LXXI)</note>. <note>Voraus: (<locus from="23r" to="27v">23ʳ–27ᵛ</locus>) <quote>Pro- logus in sic et non: Cum in tanta verborum multitudine</quote> (<bibl>M. 178, 1339–1442C</bibl>).</note>
+</msItem>
+</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="38">38 Bl. (1–22)².</measure><dimensions unit="cm"><note>20,5x13,8 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben. Federzeichnungen: 14ʳ–15ʳ, 18ᵛ–19ʳ, 21ᵛ.</p></decoDesc><additions><p>(Aʳ) Anno domini M°CCCC°XLVII. Iste liber est Jodoci Chůn Cappellani Ecclesie prepositure Thuricen. (Folgt radiert): et accomodavit ipsum venerabili Domino Abbati Rutinensi Anno MCCCCXLVII. Darunter alte Signatur: D 51 (gestrichen).</p></additions><bindingDesc><p>Grauer Pappband.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 325, S. 136.</bibl></source></recordHist><note type="corrigenda" subtype="Sammelhinweis" n="S. 345"><p>Bei Nr. 11, 12, 13, 19, 21, 23, 24, 45, 61, 66, 70, 73, 84, 86, 88, 91, 93, 94, 95, 98, 113, 124, 125, 136, 137, 138, 142, 148, 151, 155, 157, 159, 160, 163, 168, 173, 214, 221, 241, 243, 247, 248, 249, 251, 252, 253, 255, 257, 259, 286, 321, 325, 337, 360 ist das Wort „Kopienband“ durch „Sammelband“ zu ersetzen.</p></note><note type="corrigenda" subtype="Nachtrag" n="S. 377"><p>Nr. 325 (Car. C 162). Zu 2: [Petri Abaelardi] <hi rend="italic">Sic et non</hi> ... Der eigentliche Text beginnt (nach dem Prolog) nicht Bl. 27ᵛ, sondern Bl. 26ᵛ.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/d78e568aa40545f7b1fabaa07daccfc0">ZBcollections: Kopienband: Guillaume de Conches; Petrus Abaelardus</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCd78e568aa40545f7b1fabaa07daccfc0">swisscollections: Kopienband: Guillaume de Conches; Petrus Abaelardus</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

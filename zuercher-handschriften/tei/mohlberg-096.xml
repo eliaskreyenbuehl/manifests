@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-096">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Rudolfus de Liebegg: Pastorale novellum.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-096" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 66</idno><altIdentifier type="former"><idno>387</idno></altIdentifier><altIdentifier type="catalog"><idno>96</idno></altIdentifier></msIdentifier>
+<head><title>Rudolfus de Liebegg: Pastorale novellum.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary><author>Rudolfus de Liebegg</author>: <title>Pastorale novellum</title>.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <quote>Incipit pastorale novellum de sacramentis et aliis traditionibus ecclesiasticis: … De institutione sacramentorum cap. I.</quote> <note>Voraus: Prolog:</note> <incipit>Sanctorum sacra verba patrum decretaque Rome Pontificum variis diffuse tradita libris</incipit> ~ (<locus from="44v">44ᵛ</locus>) <explicit>Res tamen fit ad ecclesiam commixtio Christi Perpetuo sibi qui facia nos consociari.</explicit></msItem><msItem><note>Folgt: Conclusio operis:</note> <incipit>Finis adest, est equus sudore fluentus istic</incipit> ~ <explicit>Secula cuncta fuit, est modo, semper erit. Explicit pastorale novellum</explicit> R[udolfi]. <quote>Iste liber continet</quote> (Hs: conticent) 8675.</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>44 Bl².<dimensions unit="cm"><note>25,5x18,0 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc><p>Rote Titel bis Bl. 42ʳ. Raum für Initialen ausgespart. Die Einteilung in Bücher ist nur (9ʳ) für Liber II und III zu erkennen.</p></decoDesc><bindingDesc><p>Holzdeckel mit weissem Leder überzogen. Auf beiden Deckeln (innen): Hebräische Fragmente. Dazu vorne der Vermerk: Memoria Johannis comitis de Wintertur. Zwei Schliessen verloren.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 96, S. 38.</bibl></source></recordHist></adminInfo><listBibl>Kurze Beschreibung: <bibl>J. Werner, Aus Zürcher Handschriften (Zürich 1919) 41-42</bibl>. Andere Hss bei: <bibl>G. Morel, Rudolph von Liebegg, in: Der Geschichtsfreund 21 (1866) 134 f.</bibl>. Ausserdem: <bibl>St. Gallen 695</bibl>; <bibl>München clm 4370, 4371, 4702</bibl>; <bibl>Mich. Denis, Codd. mss theol. Vindob. II, 2 S. 1806-1809</bibl>; <bibl>Zürich Ms C 124 (unvollst.)</bibl>. Vgl. <bibl>Schumann, in: Allgemeine Deutsche Biographie 19 (1884) 802 f.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/416e7e3547384c2cbf73b96263a04f54">ZBcollections: Rudolfus de Liebegg: Pastorale Novellum.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC416e7e3547384c2cbf73b96263a04f54">swisscollections: Rudolfus de Liebegg: Pastorale Novellum.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

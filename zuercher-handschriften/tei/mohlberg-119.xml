@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-119">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Prisciani grammatici opuscula.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-119" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 88</idno><altIdentifier type="former"><idno>292</idno></altIdentifier><altIdentifier type="catalog"><idno>119</idno></altIdentifier></msIdentifier>
+<head><title>Prisciani grammatici opuscula.</title><origDate notBefore="1100" notAfter="1199">12. Jahrh.</origDate></head>
+<msContents><summary><author>Prisciani grammatici</author> opuscula.</summary><title>Institutionum grammaticarum: de constructionibus</title>: <msItem n="1">(<locus from="1r" to="35r">Bl. 1ʳ–35ʳ</locus>) Liber XVII <note>(Hs: XVI)</note> <bibl>(gedr. Grammatici latini III, 1859, S. 107-208 ex rec. M. Hertz)</bibl></msItem> <msItem n="2">(<locus from="35v" to="68v">Bl. 35ᵛ–68ᵛ</locus>) Liber XVIII <note>(Hs: XVII)</note> (unvollst.) bis: <quote>et iam bene a loco</quote> <bibl>(Hertz S. 210-377, 3)</bibl></msItem><note>Folgt: (69ʳ) Grammatikalisches (13. Jh.); (69ᵛ) Directorium chori (13. Jh.).</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="69">69 Bl.</measure><dimensions unit="cm"><note>21,8x14.5 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc><p>(1ʳ) Groteske, gut gezeichnete Initiale. Roter Titel.</p></decoDesc><bindingDesc><p>Starker Holzdeckel mit schadhaftem roten Lederrücken. Spur einer Schliesse. Auf dem ersten Vorblatt (Iʳ): Directorium chori: in natali pontificum (13. Jh.); (Iᵛ) Frankfurter Konstitution vom 11. Febr. 1234 <bibl>(gedr. MGH. Leg. Sect. IV, Bd II, S. 428 f.)</bibl>. Darunter: Resplendiente stella de albur (ital. oder provenc..)</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 119, S. 48.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/9805291bf9964bd7987c0247fc27923b">ZBcollections: Prisciani grammatici opuscula.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC9805291bf9964bd7987c0247fc27923b">swisscollections: Prisciani grammatici opuscula.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0943-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Waser : Acta von dem gehalte- nen grossen Tag in der Statt Lindauw im Septembri 1622, nach dem Uffstand der Prättigoüweren genannt der Brü- gel-Krieg.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0943-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 21</idno><altIdentifier type="catalog"><idno>L 21.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Waser : Acta von dem gehalte- nen grossen Tag in der Statt Lindauw im Septembri 1622, nach dem Uffstand der Prättigoüweren genannt der Brü- gel-Krieg.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary><author>Joh. Hch Waser</author> : Acta von dem gehalte- nen grossen Tag in der Statt Lindauw im Septembri 1622, nach dem Uffstand der Prättigoüweren genannt der Brü- gel-Krieg.</summary><msItem><note><quote>414 urspr. bez. SS. Aktenstücke über die Rechtsansprüche des Hauses Oesterreich im Gebiet der drei Bünde, besonders die Akten des Tages von Lindau, Sept. 1622 etc. Vgl. E.A.V2, S. 2095 ff. Mit den auf dem Tag von Lindau produzierten älteren Urkunden und Akten betr. die österreichischen Ansprüche (seit ca. 1289); ferner Schriftstücke über Verhandlungen zwischen den drei Bünden und Österreich betr. den Rückzug der österreichischen Besatzung (Innsbruck, Dez. 1623), sowie Weiteres betr. die Unruhen von 1624. -</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 32/21. (16..).</quote></extent></supportDesc></objectDesc><additions><p><quote>Auf dem Titelbl. Exlibris Nr. 1 von J. Leu.</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Perg. mit Goldpressung, Wappen W's und Initialen</quote> HHW.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 943.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9ee6d88a3d1c4cbdb58556a5c17093a6">Ms L 21: Acta von dem gehaltenen grossen Tag in der Statt Lindauw im Septembri 1622, nach dem Uffstand der Prättigoüweren genannt der Brügel-Krieg / Sammlung von Johann Heinrich Waser (1600-1669)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Waser</persName><note type="rolle">Zusammenstellender (com); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

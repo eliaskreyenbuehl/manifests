@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1757-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Verwaltung des Thurgaus.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1757-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 645</idno><altIdentifier type="catalog"><idno>Z IV 645.</idno></altIdentifier></msIdentifier>
+<head><title>Verwaltung des Thurgaus.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Verwaltung des Thurgaus.</summary><msItem><note>Beginnt (<locus from="3">S. 3</locus>) mit einer Beschreibung der Gerichtsbarkeiten; schliesst (<locus from="254">S. 254</locus>) mit dem Einkommen des Landweibels.</note></msItem><msItem><note>Darauf folgt (<locus from="257">S. 257 ff.</locus>) ein alphabetisches Ortsregister und (<locus from="277">S. 277 ff.</locus>) ein Verzeichnis aller Gerichtsherrlichkeiten und Freisitze nach der offiziellen Reihenfolge. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21,5/17. (17..). 289 urspr. bez. SS. (Rest leer).</extent></supportDesc></objectDesc><bindingDesc><p>Lederband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1757.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/786786e56297470ebb18dc496acef041">Ms Z IV 645: Verwaltung des Thurgaus</ref></bibl></listBibl><listBibl>Vgl. <bibl>Ms ZIV 638. Herkunft: wie 643.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

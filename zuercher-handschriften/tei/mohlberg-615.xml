@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-615">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Neun Psalterbruchstücke.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-615" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. Z XIV 18</idno><altIdentifier type="catalog"><idno>615</idno></altIdentifier></msIdentifier>
+<head><title>Neun Psalterbruchstücke.</title><origDate notBefore="1000" notAfter="1499">11.-15. Jahrh.</origDate></head>
+<msContents><summary>Neun Psalterbruchstücke.</summary><msItem n="1">(<locus from="1r" to="4v">Bl. 1ʳ–4ᵛ</locus>) Psalm 36, 11 ~ 36, 37; 44, 9 ~ 46, 3; 48, 8 ~ 50, 13.</msItem><msItem n="2">(<locus from="5r" to="5v">5ʳ–5ᵛ</locus>) Schluss des Te Deum; Magnificat; Nunc dimittis; Allerheiligenlitanei (unvollständig).</msItem><msItem n="3">(<locus from="6r" to="6v">6ʳ–6ᵛ</locus>) Psalm 77, 8-77, 30; (<locus from="7r" to="7v">7ʳ–7ᵛ</locus>) Psalm 81, 5 ~ 83, 1.</msItem><msItem n="4">(<locus from="8r" to="8v">8ʳ–8ᵛ</locus>) Psalm 46, 3-8 mit Glosse.</msItem><msItem n="5">(<locus from="9r" to="9v">9ʳ–9ᵛ</locus>) Psalm 55, 6 ~ 56, 10 mit Randglosse (11. Jahrh.).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="9">9 Bl.</measure><dimensions unit="cm"><note>Versch. Grösse.</note></dimensions></extent><condition><p>(<locus from="1" to="4">1-4</locus>) in der Breite am äussern Rande beschnitten.</p><p>(<locus from="5" to="9">5, 8, 9</locus>) das halbe Blatt verloren.</p></condition></supportDesc></objectDesc><bindingDesc><p>In Pappband gebunden.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 615, S. 280.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/25592">Handschriftencensus: Zürich, Zentralbibl., Ms. Z XIV 18</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/4addcbd0589042ea9472e89fc8039fea">ZBcollections: Neun Psalterbruchstücke</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC4addcbd0589042ea9472e89fc8039fea">swisscollections: Neun Psalterbruchstücke</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

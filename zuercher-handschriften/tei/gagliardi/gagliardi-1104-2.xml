@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1104-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelbände: Aktenstücke und Auszüge betr. die Grafschaft Baden. Nachrichtliche Schrifften, die Graffschaft Baden u. darinn gelegne Orter ... betr.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1104-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 857</idno><altIdentifier type="weitere"><idno>Ms L 858</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 859</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 860</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 861</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 862</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 863</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 864</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 865</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 866</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 867</idno></altIdentifier><altIdentifier type="catalog"><idno>L 857-867.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelbände: Aktenstücke und Auszüge betr. die Grafschaft Baden. Nachrichtliche Schrifften, die Graffschaft Baden u. darinn gelegne Orter ... betr.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelbände: Aktenstücke und Auszüge betr. die Grafschaft Baden. <title>Nachrichtliche Schrifften, die Graffschaft Baden u. darinn gelegne Orter ... betr</title>.</summary><msItem><note>Titelblätter Perg. Ohne chronolog. Ordnung.</note></msItem><msItem><note>Bd 9 enthält <quote>Rechte des nideren Gerichts der Graffschaft Baden;</quote> Bd 10: <quote>Dienliche Schriften um die Verwaltung der Vogtey Baden.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 16/11. (17..). 11 Bde; I: 25 unbez. Bll. + 717 SS. (Paginierung überall ursprünglich); II: 16 unbez. Bll. + 660 SS.; III: 624 SS.; IV: 836 SS.; V: 394 später bez. Bll.; VI: 762 SS.; VII: 814 SS.; VIII: 495 SS.; IX: 349 SS.; X: 125 SS.; XI: 45 später bez. Bll.</extent></supportDesc></objectDesc><handDesc><p>Teilweise von der Hand, von welcher der sog. Wasersche Handschriftenkatalog stammt.</p></handDesc><additions><p>Vorn jeweils Inhaltsverzeichnisse und Register.</p></additions><bindingDesc><p>Orig.-einbände: Perg. mit Metallschliessen.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1104.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/f1484b3507c242e59e338e6eaea51cb8">Ms L 857-867: Aktenstücke und Auszüge betreffend die Grafschaft Baden</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

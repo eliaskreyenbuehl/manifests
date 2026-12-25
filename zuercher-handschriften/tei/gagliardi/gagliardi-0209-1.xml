@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0209-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Ardüser: Aufzeichnungen und Exzerpte kriegstheoretischen Inhalts (ca. 166 .).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0209-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 83</idno><altIdentifier type="former"><idno>119</idno></altIdentifier><altIdentifier type="catalog"><idno>B 83 (119).</idno></altIdentifier></msIdentifier>
+<head><title>Hans Ardüser: Aufzeichnungen und Exzerpte kriegstheoretischen Inhalts (ca. 166 .).</title><origDate notBefore="1660" notAfter="1669">(166.)</origDate></head>
+<msContents><summary><author>Hans Ardüser</author>: Aufzeichnungen und Exzerpte kriegstheoretischen Inhalts (ca. 166 .).</summary><msItem>Bl. 1v—2r: <quote>Was führ Anfang des Kriegs zue bedencken und zue thun seye.</quote></msItem><msItem>Bl.8r—28v: Auszüge aus einer Schrift des <quote>Capitano Imperiale Cinuzzi Sanese</quote> über die Verwendung militärischer Funktionäre.</msItem><msItem>Bl.30r—53r: Ebenso aus Lodov. Melzo: Regole militari sopra il governo ... della cavalleria (Antwerpen 1611).</msItem><msItem>Bl.57v—58r: Tabellen zur Befestigungskunst.</msItem><msItem>Bl.58v—59v: Auszüge aus einer Schrift über die Umrechnung der Münzsorten.</msItem><msItem>Bl. 68r: Notiz <quote>von der Artigleria.</quote></msItem><msItem>Bl. 71v—72r: Geometrische Berechnungen.</msItem><msItem>Bl.72v—76v: Berechnungen über das Visieren.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31/20. (166.). 76 später bez. Bll. Autogr. Auf der Innenseite des vordern Deckels Exlibris Joh. A's mit Wappen, ferner autogr. (teilweise nicht eingehaltenes) Inhaltsschema, sowie Notizen einer späteren Hand über den Verf. Inhaltsübersicht: Bl. <quote>1r: Auß was Ursach und wan ein Krieg anzefangen.</quote></extent></supportDesc></objectDesc><bindingDesc><p>Orig.-heftung: Perg.-fragm. ; jetzt in modernen Halbleinwandband gebunden.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 209.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-49845">e-manuscripta: Ms B 83</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/1589570/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e8593d3d85dc45088d1d48cbcb6263d8">Ms B 83: Aufzeichnungen und Exzerpte kriegstheoretischen Inhalts (ca. 1660er)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/121810356">Ardüser, Johann</persName><persName type="druck" cert="high">Hans Ardüser</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

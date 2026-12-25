@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-404">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>St. Augustinus: De Trinitate libri XV.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-404" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 37</idno><altIdentifier type="catalog"><idno>404</idno></altIdentifier></msIdentifier>
+<head><title>St. Augustinus: De Trinitate libri XV.</title><origDate notBefore="1000" notAfter="1199">11./12. Jahrh.</origDate></head>
+<msContents><summary><author>St. Augustinus</author>: <title>De Trinitate libri XV.</title></summary><msItem>(<locus from="5v">Bl. 5ᵛ</locus>) <incipit>Incipit liber primus Aurelii Augustini de trinitate Dei: Lecturus hęc</incipit> (<note>= cap. I</note>) ~ (<locus from="92r">92ʳ</locus>) <explicit>et tu ignosce et tui. Amen. (—</explicit> <note>Lib. XV, c. 28:</note> <bibl>M. 42, 819-1098</bibl>).</msItem><note>Voraus: a) (<locus from="2r" to="4v">2ʳ–4ᵛ</locus>) <quote>Inci­ piunt capitula librorum s. Aurelii Augustini ep. de s. Trinitate: Capitula libri primi;</quote> b) (<locus from="5v">5ᵛ</locus>) <quote>Domino beatissimo ...: De Trinitate, que Deus</quote> (= Prologus: <bibl>M. 817-818</bibl>).</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="92">92 Bl. (178 S.).</measure><dimensions unit="cm"><note>27,7x19,5 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 1ʳ, 1ᵛ, (abgeschabt), 5ʳ.</p><p>Fehlerhafte Pagination: zwischen 118 und 119 zwei Seiten nicht gezählt, nach 119 eine.</p></collation><condition><p>Die Hs hat durch Wasser gelitten.</p></condition></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel und einzelne Zierbuchstaben: 5ᵛ, 35ʳ.</p><p>Von 42ᵛ an ist Raum für Initialen ausgespart: 42ᵛ (mit Bleistiftvorzeichnung), 46ᵛ, 50ᵛ, 54ᵛ, 59ʳ, 63ᵛ, 71ʳ, 78ᵛ, 92ʳ.</p></decoDesc><additions><p>(<locus from="1r">1ʳ</locus>) auf der abgeschabten Seite ein aufgeklebter Zettel mit Inhaltsangabe und der Signatur <quote>LXXXVII,</quote> korrigiert zu <quote>XXXVII.</quote></p></additions><bindingDesc><p>Pappband mit verlorenen Lederriemen zum Schliessen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 404, S. 176.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 384"><p>Nr. 404 (Rh. 37). Bruckner, Scriptoria IV S. 44, rechnet diese Hs zu einer Gruppe (Rh. 53, 69, 77, 89, 93, 108, 139), „die möglicherweise in Rheinau entstanden sind, was aber keineswegs sicher nachzuweisen ist. Ohne Zweifel süddeutsch-schweizerisch ... Die Initialen haben das für gewisse Kreise des 11. und 12. Jhs. so charakteristische Knollenmotiv, das vielleicht für Rheinau typisch ist“.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/5670558e94dd47988336778c1c4a8e90">ZBcollections: St. Augustinus: De Trinitate libri XV</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC5670558e94dd47988336778c1c4a8e90">swisscollections: St. Augustinus: De Trinitate libri XV</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

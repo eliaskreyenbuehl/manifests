@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0971-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Zusammenstellungen und Materialien über die in Händen Auswärtiger befindlichen Gefälle im Kanton Zürich. Nach dem Stand von 1712 in obrigkeitlichem Auftrag angelegt von Joh. Jak. Leu und von dessen Sohn Joh. Leu 1773 alphabetisch geordnet (Haller III Nr. 1126). Beschreibung derjenigen Renten, Gefällen und Einkomen ...</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0971-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 96</idno><altIdentifier type="catalog"><idno>L96.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Zusammenstellungen und Materialien über die in Händen Auswärtiger befindlichen Gefälle im Kanton Zürich. Nach dem Stand von 1712 in obrigkeitlichem Auftrag angelegt von Joh. Jak. Leu und von dessen Sohn Joh. Leu 1773 alphabetisch geordnet (Haller III Nr. 1126). Beschreibung derjenigen Renten, Gefällen und Einkomen ...</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband: Zusammenstellungen und Materialien über die in Händen Auswärtiger befindlichen Gefälle im Kanton Zürich. Nach dem Stand von 1712 in obrigkeitlichem Auftrag angelegt von <author>Joh. Jak. Leu</author> und von dessen Sohn <author>Joh. Leu</author> 1773 alphabetisch geordnet (Haller III Nr. 1126). <title>Beschreibung derjenigen Renten, Gefällen und Einkomen</title> <quote>...</quote></summary><msItem><note>Dazwischen und im Anhang die in den Vogteien und Aemtern ausgestellten Originallisten und andere Aktenstücke, sowie einzelne Briefe. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 38/22. (17..). 352 später bez. Bll. Grösstenteils von der Hand J. L's.</extent></supportDesc></objectDesc><additions><p>Auf dem Titelbl. vorn Exlibris Nr. 2, hinten Nr. 1 von J. L'.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 971.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6cb3f18356f04716b450c09f07afae23">Ms L 96: Hans Jacob Leu; Johannes Leu: Beschreibung derjenigen Renten, Gefällen und Einkommen so die Städte, Praelaten, Klöster, Spitaele etc. außen hiesigen Gerichten und Gebieths in der Landschafft Zürich ha</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="low">Joh. Jak. Leu</persName><note type="rolle">Schreiber (scr); Zusammenstellender (com)</note></person><person role="com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/12889010X">Leu, Hans Jacob</persName><persName type="druck" cert="low">Joh. Jak. Leu</persName><note type="rolle">Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

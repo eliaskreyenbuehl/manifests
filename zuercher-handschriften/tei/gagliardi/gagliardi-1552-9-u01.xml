@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1552-9-u01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bilder mit physiognomischen Erklärungen, z. T. in französischer Sprache.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1552-9-u01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 82a | Lav. Ms 82b | Lav. Ms 83 | Lav. Ms 83a | Lav. Ms 84 | Lav. Ms 84a | Lav. Ms 84b | Lav. Ms 84c | Lav. Ms 84d | Lav. Ms 84e | Lav. Ms 85</idno><altIdentifier type="catalog"><idno>82a-b, 83 &amp; a, 84 &amp; a—e, 85</idno></altIdentifier></msIdentifier>
+<head><title>Bilder mit physiognomischen Erklärungen, z. T. in französischer Sprache.</title></head>
+<msContents><summary>Bilder mit physiognomischen Erklärungen, z. T. in französischer Sprache. -</summary><msItem><note type="ueberlieferung">Autogr. 84e (früher 155) aus dem Besitze des Kunstgewerbemuseums.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>11 Mappen.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1552.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1552-9 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/26be7d0bc78649dead08b695f652ab6e">FA Lavater Ms 82: Teilmanuskript der "Physiognomischen Fragmente" und Radierungen der "Montague History of England"</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/24e7d8811d98411d86869925dbbc6f62">FA Lavater Ms 83: Umrahmte, kolorierte und annotierte Bilder</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/240cb7e6a06d4e798e40de98cf4626be">FA Lavater Ms 84: Tafeln aus "Die Welt im Kleinen" und diverse Umrissradierungen</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/196d974b1f344098ba224ba2679a3d94">FA Lavater Ms 85: Mittelformatige Porträt- und Szenenbilder sowie Tierbilder</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

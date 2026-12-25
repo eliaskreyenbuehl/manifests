@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-161">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sermones-Sammlung.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-161" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 134</idno><altIdentifier type="former"><idno>470</idno></altIdentifier><altIdentifier type="catalog"><idno>161</idno></altIdentifier></msIdentifier>
+<head><title>Sermones-Sammlung.</title><origDate notBefore="1200" notAfter="1399">13/14. Jahrh.</origDate></head>
+<msContents><summary>Sermones-Sammlung.</summary><msItem n="1"><summary>Incipiunt Sermones [de tempore] dominicales ewangeliorum et epistolarum:</summary> (<locus from="1r" to="1v">Bl. 1ʳ–1ᵛ</locus>) Dominica I adventus: <incipit>Hora est . . . Auctor assignat rationes</incipit> ~ (<locus from="36r" to="37r">36ʳ–37ʳ</locus>) Dominica V ante Natalem Dni: <explicit>Ecce dies . . . Circa diem iudicii.</explicit> —</msItem><msItem n="2"><summary>[de sanctis]:</summary> (<locus from="37r" to="37v">37ʳ–37ᵛ</locus>) <incipit>de Nativitate dni: In prin- cipio . . . In ewangelio isto</incipit> ~ (<locus from="63v" to="64v">63ᵛ–64ᵛ</locus>) <explicit>de s. Thoma: Quia vidisti . . . Legitur in ewangelio.</explicit> <note>Folgen:</note><msItem n="a">(<locus from="64v" to="71v">64ᵛ–71ᵛ</locus>) <quote>Sermo de dedicatione; in die penthecosten . . .; de beata; de virginibus; ad populum; de omnibus sanctis; pro defunctis;</quote></msItem><msItem n="b">(<locus from="71v" to="77r">71ᵛ–77ʳ</locus>) Exempel, Marienwunder, Leben der Väter.</msItem> —</msItem><msItem n="3">(<locus from="77r">77ʳ</locus>) <summary>Incipiunt Passiones sanctorum per circulum anni.</summary> <incipit>Passio s. Hylarii: Igitur b. Hylarius</incipit> ~ (<locus from="100r">100ʳ</locus>) <explicit>Passio s. Thome apostoli: Quia nobis appropinquat.</explicit> —</msItem><msItem n="4"><summary>Leben der Väter:</summary> (<locus from="100r" to="100v">100ʳ–100ᵛ</locus>) <incipit>Fuit quidam vir</incipit> ~ (<locus from="104r" to="104v">104ʳ–104ᵛ</locus>) <explicit>Fuit vir sanctus Helenus.</explicit></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="104">104 Bl.²</measure><dimensions unit="cm"><note>18,2x14,3 cm.</note></dimensions></extent><collation><p>Alte Lagenbezeichnung: (8ʳ) I ~ (104ʳ) XIII. —</p></collation></supportDesc></objectDesc><handDesc><p>Alles von einem Schreiber.</p></handDesc><additions><p>Vorblätter zu Anfang und am Ende: Deutsch-lateinische Urkundenfragmente.</p></additions><bindingDesc><p>Grauer Pappband mit Pergamentrücken und -ecken.</p></bindingDesc></physDesc>
+<history><provenance>Aus: St. Gallen: (104ᵛ) Klosterstempel; (1ᵛ) Liber monasterii s. Galli. —</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 161, S. 63.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/28d799d2028c4806a8246cdcc4401928">ZBcollections: Sermones-Sammlung.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC28d799d2028c4806a8246cdcc4401928">swisscollections: Sermones-Sammlung.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1318-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband betr. Kaspar Schwenckfeld, ca. 1553/54.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1318-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 404</idno><altIdentifier type="catalog"><idno>S 404.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband betr. Kaspar Schwenckfeld, ca. 1553/54.</title><origDate notBefore="1500" notAfter="1599">(15. .)</origDate></head>
+<msContents><summary>Kopienband betr. Kaspar Schwenckfeld, ca. 1553/54.</summary><msItem n="1"><title>Antwurt und / Gegenbericht auf die Drei / Schmachbuechlin</title>, <quote>so mathias</quote> [ Flacius Illyricus <quote>wider ... / Casparn Schwenckfeld von Ossing</quote> / ... <quote>hat lassen / ausgeen ...,</quote> 1554. Bl. 1-177 (urspr. bez.)</msItem><msItem n="2"><title>IUDICIUM</title> <quote>/</quote> <author>C. Schwenckfelds</author> / <quote>uber Herren Johan Brencii</quote> / <quote>lehr vom Nachtmal ...</quote> - Nach dem Drucke. Bl. 180-301 (später bez.)</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/16. (15. .). 301 z. T. urspr. bez. Bll.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-Perg.-band; Rücken mit einem beschriebenen Perg.-fragm. verstärkt.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1318.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ab0cd943b39c4a579d307f704f98fb34">Ms S 404: Schriften betreffend Caspar Schwenckfeld (1489-1561). Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118612190">Schwenckfeld, Caspar</persName><persName type="druck" cert="high">Kaspar Schwenckfeld</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

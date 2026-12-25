@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0662-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Zürcherische Satzungen und Ordnungen von</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0662-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 436</idno><altIdentifier type="catalog"><idno>G 436.</idno></altIdentifier></msIdentifier>
+<head><title>Zürcherische Satzungen und Ordnungen von</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Zürcherische Satzungen und Ordnungen von</summary><msItem><note><quote>Loblichen Ma- gistrat errichtet und revidiert worden.</quote> - S. 69 ff. : <quote>Gebätt und Wahl-Ordnungen bey eidt- lichen Wahlen</quote> ... <quote>wie auch halb-jährige Sat- zungen, wie alles 1713 und 1714 errichtet ... worden under Beat Holtzhalben Stattschreiber.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>1713-14. Pp. 16/11. (17..). 186 urspr. bez. SS. + 2 Bll. Reg. S. 1 ff : <quote>Die halb-jährigen Satzungen, so Anno 1713 und 1714 von einem Hoch.</quote></extent></supportDesc></objectDesc><bindingDesc><p>Halblederband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 662.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/cc16b36a9e2f41e295d17f561b70be8c">Ms G 436: Zürcherische Satzungen und Ordnungen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1578-6-u01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefkopierbücher, 1812-40.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1578-6-u01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johannes Niederer</collection><idno>Ms Pestal. 604 | Ms Pestal. 604a | Ms Pestal. 605 | Ms Pestal. 606 | Ms Pestal. 607 | Ms Pestal. 608 | Ms Pestal. 609 | Ms Pestal. 609a | Ms Pestal. 609b | Ms Pestal. 609c</idno><altIdentifier type="catalog"><idno>604 &amp; a, 605-609 &amp; a-c</idno></altIdentifier></msIdentifier>
+<head><title>Briefkopierbücher, 1812-40.</title><origDate notBefore="1812" notAfter="1840">1812-40</origDate></head>
+<msContents><summary>Briefkopierbücher, 1812-40. -</summary><msItem><note>Enthalten auch Tagebücher, Auszüge, Notizen usw. Verschiedene Schreiber.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>11 Bände.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1578.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1578-6 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/fb257b9ba0f843508f63feea5979a5db">Ms Pestal 604: Kopierbuch Briefe Johannes Niederer 1812 - 1817</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b60ca85d12d046449b5f0fa1fe4be1dc">Ms Pestal 605: Kopierbuch Briefe von Johannes Niederer</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/10393422b7e741f9906676a6495be52b">Ms Pestal 606: Kopierbuch Briefe von Johannes und Rosette Niederer</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/84c7ae33f3f54a228cd825ffd89d2a53">Ms Pestal 607: Kopierbuch Briefe des Instituts Niederer 1822-1826 mit Rapporten an Eltern über die Zöglinge 1811-1818</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/baccf1474d4d4dea9c65302a0011d067">Ms Pestal 608: Kopierbuch Briefe Johannes Niederer und andere Abschriften 1799-1832</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c5b53c49be0b4a2cb321f0e731b79e17">Ms Pestal 609: Kopierbuch Briefe des Niederschen Instituts</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

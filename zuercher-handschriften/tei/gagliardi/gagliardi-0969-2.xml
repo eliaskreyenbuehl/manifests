@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0969-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Rud. Steiner: Formularbuch, 1666.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0969-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 93</idno><altIdentifier type="catalog"><idno>L93.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Rud. Steiner: Formularbuch, 1666.</title><origDate when="1666">1666</origDate></head>
+<msContents><summary><author>Joh. Rud. Steiner</author>: Formularbuch, 1666.</summary><msItem><note>Orig.-einband: Perg. 640 z. T. urspr. bez. SS. Enthaltend Formeln zu Eingaben an die Obrigkeit, Gratulationen, Danksagungen, Ehewerbungen und -ablehnungen, Einladungen zur Hochzeit etc., zu Gevatter bitten, Abdankungen und vieles andere.</note></msItem><msItem><note>Mit Beilagen von z. T. anderer Hand.</note></msItem><msItem><note>Dazwischen einzelne Gedichte: Taufsprüche, Stammbuchverse etc.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 34/22. 1666.</extent></supportDesc></objectDesc><decoDesc><p>S. 418 ff. Kupferstich und Dr. -</p></decoDesc><additions><p>Hinten Reg. von der Hand Joh. Leus.</p><p>Einzelne Briefe eingeheftet (Orig.).</p><p>Auf der Innenseite des vorderen Deckels Exlibris J. R. St' (1666).</p><p>Titelbl. von Joh. Leu mit seinem Exlibris Nr. 1.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 969.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/eb8fe8d39bb64f0097ac58c7638bb613">Ms L 93: Johannes Rodolphus Steinerus: Formularbuch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">Joh. Leus</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

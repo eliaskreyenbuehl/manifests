@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0214-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband : Reise ins heilige Land, 1565-68.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0214-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 90</idno><altIdentifier type="former"><idno>A 115a</idno></altIdentifier><altIdentifier type="former"><idno>124</idno></altIdentifier><altIdentifier type="catalog"><idno>B 90 (A 115a; 124).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband : Reise ins heilige Land, 1565-68.</title><origDate notBefore="1560" notAfter="1569">(156./7.)</origDate></head>
+<msContents><summary>Sammelband : Reise ins heilige Land, 1565-68.</summary><msItem><note>Nr. 2 &amp; 3 Drucke.</note></msItem><msItem n="1"><author>Peter Villinger</author>, Pfr zu Arth: <title>Die Bilgerfahrt zu dem Heiligen Grab unseres Hailandts unnd Säligmachers Jhesu Christi</title><quote>...,</quote> 1565-68. -<note type="ueberlieferung">Gedr. u. d. T. : P' V': Bilgerfahrt und Beschreibung der Hierosolomitanischen Reise in das heylig Land (Konstanz 1603).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 29/18,5. (156./7.). 143 urspr. bez. Bll. (Rest Drucke). 143 urspr. bez. Bll.</extent><collation><p>Bl. 42 fehlt (Notiz von Joh. Ludw. Rahn darüber beigefügt).</p></collation></supportDesc></objectDesc><decoDesc><p>Orig. ?, mit zahlreichen farbigen Illustrationen, Ansichten von Venedig, Cypern, Gegenden in Palästina etc., z. T. nachträglich eingeklebt.</p></decoDesc><bindingDesc><p>Orig.-einband: gepr. Leder mit Metallschliessen.</p></bindingDesc></physDesc><history><provenance>Frühere Besitzer: F. Mich. Englin, 1589; Kloster Rheinau; von hier 1656 durch einen zürch. Soldaten verschleppt und 1672 von Joh. Ludw. Rahn der Stadtbibl. geschenkt (s. das Vorsatzbl., mit Wappen Englin und den Emblemen des Todes etc., in kolor. Federzeichnung).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 214.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/986416a9aede4ca1a0d9d172925fb7ea">Ms B 90: Sammelband: Reise ins heilige Land, 1565-68</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/130413771">Villiger, Peter</persName><persName type="druck" cert="medium">Peter Villinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

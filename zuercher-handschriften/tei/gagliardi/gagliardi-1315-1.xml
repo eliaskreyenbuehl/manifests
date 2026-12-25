@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1315-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>THEOLOGIA Das Ist Abtheilung und erklärung... der waaren Christenli- chen Religion ... durch ... Amandum Polanum à Polansdorf, ... vertütschet, in zwölff Bücher ... getheilt, einem jeden Christen gantz nützlich ... zu wüssen, 1597.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25, einzelne Stücke claude-opus-5-6), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1315-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 391</idno><altIdentifier type="catalog"><idno>S 391.</idno></altIdentifier></msIdentifier>
+<head><title>THEOLOGIA Das Ist Abtheilung und erklärung... der waaren Christenli- chen Religion ... durch ... Amandum Polanum à Polansdorf, ... vertütschet, in zwölff Bücher ... getheilt, einem jeden Christen gantz nützlich ... zu wüssen, 1597.</title><origDate when="1597">1597</origDate></head>
+<msContents><summary><title>THEOLOGIA Das Ist Abtheilung und erklärung... der waaren Christenli- chen Religion</title> <quote>... durch ...</quote> <author>Amandum Polanum à Polansdorf</author>, ... <quote>vertütschet, in zwölff Bücher</quote> ... <quote>getheilt, einem jeden Christen gantz nützlich</quote> ... <quote>zu wüssen,</quote> 1597.</summary><msItem><note type="ueberlieferung">Uebersetzung der Partitiones theologicae iuxta naturalis methodi leges conformatae" (1596) durch Pfr J. J. Wagner in Bäretswil.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/16. 1597. 10 unbez.+183 urspr. bez. Bll. + 7 unbez. Bll. Reg. (Rest leer).</extent></supportDesc></objectDesc><additions><p>Hinten Reg. Auf dem Titelbl. : <quote>Hans Geörg Escher. 1612;</quote> auf der Rückseite Exlibris Escher vom Luchs.</p></additions><bindingDesc><p>Orig. -Lederband mit Metallschliessen.</p></bindingDesc></physDesc><history><origin>Vorrede mit Widmung an Junker Marx Escher dat. 16. März 1597.; anschliessend Inhaltsverzeichnis.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1315.</bibl></source></recordHist><note type="bereinigung">zerfallene Absätze durch PP-OCR ersetzt (Druck gelesen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/18db11ae020245b1979c2f3df9a76d43">Ms S 391: Amandus Polanus von Polansdorf: Partitiones theologicae. Deutsche Übersetzung von Hans Jakob Wagner (-1620)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

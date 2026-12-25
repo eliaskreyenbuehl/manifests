@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0456-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Müller,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0456-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 296</idno><altIdentifier type="catalog"><idno>D296.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Müller,</title><origDate notBefore="1651" notAfter="1655">1651-55</origDate></head>
+<msContents><summary>Joh. Müller,</summary><msItem><note>V.D.M. (1629-84): <quote>Diarium itinerarii oder Beschreibung einer Reiß durch Franckreych, Niderland, Engelland und Teutschland ... vom 3.t. Aprilis 1651 bis auff den 15.t. Martis 1655.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>Pp. 1651-55. Einband: beschr. Perg.-fragm. 650 urspr. bez. SS. Eingeheftete Drucke: zwischen S. 104/05, 439/40,489/90,491/92,513/14. Auf der Innenseite des vorderen Deckels Exlibris Stockar ( ? ) sowie die Notiz : <quote>den Müllerischen Erben gehörend.</quote></extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 456.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/41d255dc29e44873b06d53e41c2219f8">Ms D 296: Diarium itinerarii. Reisebeschreibungen von Johann Müller (1629-1684)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/122584732">Müller, Johann</persName><persName type="druck" cert="high">Joh. Müller</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

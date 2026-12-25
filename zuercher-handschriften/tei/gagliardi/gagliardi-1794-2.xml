@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1794-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gschau-Akten, 1534-1804.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1794-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VII 16</idno><altIdentifier type="weitere"><idno>Ms Z VII 17</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 18</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 19</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 20</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 21</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 22</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 23</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 24</idno></altIdentifier><altIdentifier type="catalog"><idno>Z VII 16—24.</idno></altIdentifier></msIdentifier>
+<head><title>Gschau-Akten, 1534-1804.</title><origDate notBefore="1534" notAfter="1804">1534-1804</origDate></head>
+<msContents><summary>Gschau-Akten, 1534-1804.</summary><msItem><note>Aus Ms Z VII 18 Einzelnes gedruckt bei G. A. Wehrli: Die Krankenanstalten . . . im alten Zürich (Mitt. der Antiquar. Gesellschaft 31 II, 1934) S. 53 und 59.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>9 Bände.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1794.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/58b30a344bf44c0d9bd2e5d88ce2987d">Ms Z I - XIV, LKR: Handschriftensammlung der Zentralbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

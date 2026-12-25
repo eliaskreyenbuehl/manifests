@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0808-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Joh. Oeri ?]: Aufzeichnungen über zürcherische und andere Tagesereignisse, familiäre Begebenheiten, Wetternachrichten, Tagebuchnotizen etc. der Jahre 1657-—67. Memorial vom 5. Meyen anno 1657 biß uff den 16. Junii 1658, resp. 1667.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0808-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 137</idno><altIdentifier type="catalog"><idno>J 137.</idno></altIdentifier></msIdentifier>
+<head><title>[Joh. Oeri ?]: Aufzeichnungen über zürcherische und andere Tagesereignisse, familiäre Begebenheiten, Wetternachrichten, Tagebuchnotizen etc. der Jahre 1657-—67. Memorial vom 5. Meyen anno 1657 biß uff den 16. Junii 1658, resp. 1667.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>[<author>Joh. Oeri</author> ?]: Aufzeichnungen über zürcherische und andere Tagesereignisse, familiäre Begebenheiten, Wetternachrichten, Tagebuchnotizen etc. der Jahre 1657-—67. <title>Memorial vom 5. Meyen anno 1657 biß uff den 16. Junii 1658</title>, resp. 1667.</summary><msItem><note>Der ungenannte, anscheinend im zürcherischen Rat sitzende Verf. ist im Mai 1657 von Embrach nach Zürich gezogen (s. Bl. 1v) und steht auch nachher mit Embrach in häufiger Verbindung. Er scheint Oeri zu heissen (s. Bl. 110). Ein Joh. Oeri (1604-1667) war 1651-57 Amtmann zu Embrach.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 33/21. (16..). 124 später bez. Bll. Von einer einzigen Hand.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 808.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3085a957411f4dce9ed5b199d54d70f5">Ms J 137: Aufzeichnungen über zürcherische und andere Tagesereignisse, familiäre Begebenheiten, Wetternachrichten, Tagebuchnotizen und anderes</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

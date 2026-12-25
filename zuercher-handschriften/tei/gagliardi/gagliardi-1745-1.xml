@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1745-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Regimentbuchs ander Theil..., auf be- gehren Herren Johann Hessen . . . durch Hans Jacob Bürgkli Pfr zu Maur, 1675.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1745-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 372</idno><altIdentifier type="catalog"><idno>Z IV 372.</idno></altIdentifier></msIdentifier>
+<head><title>Regimentbuchs ander Theil..., auf be- gehren Herren Johann Hessen . . . durch Hans Jacob Bürgkli Pfr zu Maur, 1675.</title><origDate when="1675">1675</origDate></head>
+<msContents><summary><title>Regimentbuchs ander Theil</title><quote>..., auf be- gehren Herren Johann Hessen . . . durch</quote> <author>Hans Jacob Bürgkli</author> <quote>Pfr zu Maur,</quote> 1675.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. (Titelbl. Perg.). 31,5/20,5. 1675. 4 unbez. Bll. + 362 urspr. bez. Bll. + 10 unbez. Bll. Vgl. den ebenfalls von Pfr Bürkli stammenden 2. Teil eines Regimentsbuches von 1677 in Ms W 15. Der dort am Schlusse stehende Auszug aus dem Stadtgerichtsbuch fehlt hier; umgekehrt stehen hier am Anfang die Geschworenen Briefe, die dort fehlen.</extent></supportDesc></objectDesc><decoDesc><p>Auf dem Titelblatt koloriertes Wappen Hess ; am Rande des Textes Wappen der Vogteien und Aemter. -</p></decoDesc><bindingDesc><p>Einband : Holzdeckel, mit Leder überzogen.</p></bindingDesc></physDesc><history><provenance>Besitzer: Pfr Salomon Hess am St. Peter, 1830; Dr. A. Gessner.</provenance><provenance>Von diesem 1929 geschenkt.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1745.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e32648a538f745d5ac1bd9fed27b1999">Ms Z IV 372: Regimentsbuchs Anderer Theil : Oder Verzeichnus der Geschwornen Brieffen, [...] Ordnungen, Statt Satzungen, besonderen Eiden, Häubteren, Ehrenstände, Inner- und Usseren Vögten, Obmann, Ambtlüthen, Pfl</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089513267">Bürkli, Hans Jakob</persName><persName type="druck" cert="medium">Bürkli</persName><note type="rolle">Zusammenstellender (com)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116768851">Hess, Salomon</persName><persName type="druck" cert="high">Salomon Hess</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

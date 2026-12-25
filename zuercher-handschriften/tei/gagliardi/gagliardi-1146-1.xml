@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1146-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Protokoll, Akten, Pläne etc. betreffend das Schweizerpsalmdenkmal, 1907-11.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1146-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 192</idno><altIdentifier type="weitere"><idno>Ms P 193</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 194</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 195</idno></altIdentifier><altIdentifier type="catalog"><idno>P 192-195.</idno></altIdentifier></msIdentifier>
+<head><title>Protokoll, Akten, Pläne etc. betreffend das Schweizerpsalmdenkmal, 1907-11.</title><origDate notBefore="1907" notAfter="1911">1907-11</origDate></head>
+<msContents><summary>Protokoll, Akten, Pläne etc. betreffend das Schweizerpsalmdenkmal, 1907-11.</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1146.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/949b9ced9d3c41cfb15f459b749281d5">Ms P 192 - 195: Protokoll, Akten, Pläne und andere Dokumente betreffend das Schweizerpsalmdenkmal</ref></bibl></listBibl></additional>
+<msPart n="Ms P 192"><msIdentifier><idno>Ms P 192</idno></msIdentifier><head>P 192: Protokoll, 1907-11. -</head><physDesc><objectDesc><supportDesc><extent>139 urspr. bez. SS. Beiliegend: Notizbuch.</extent></supportDesc></objectDesc></physDesc></msPart><msPart n="Ms P 193"><msIdentifier><idno>Ms P 193</idno></msIdentifier><head>P 193: Kopienbuch des Komites, 1907-08. -</head><msContents><msItem><note>P 194-195 : Schriftstücke betr. Organisation des Komites, Finanzierung, Pläne, Entwürfe, Wettbewerb, Einweihung etc. -</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>502 urspr. bez. SS. (nur bis S. 30 beschrieben). 2 Mappen.</extent></supportDesc></objectDesc></physDesc></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

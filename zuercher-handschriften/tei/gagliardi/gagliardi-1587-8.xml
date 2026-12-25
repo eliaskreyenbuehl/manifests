@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1587-8">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Chronik der ehemaligen Freyherrschaft Wädenschwyl... - 3 Bände; 47: bis 1524; 48: 1525-1624; 49: 1625-47, mit Nachträgen zu 1576-1624.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1587-8" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Felix Ulrich Lindinner</collection><idno>Ms Lind 47 | Ms Lind 48 | Ms Lind 49</idno><altIdentifier type="catalog"><idno>47-49:</idno></altIdentifier></msIdentifier>
+<head><title>Chronik der ehemaligen Freyherrschaft Wädenschwyl... - 3 Bände; 47: bis 1524; 48: 1525-1624; 49: 1625-47, mit Nachträgen zu 1576-1624.</title></head>
+<msContents><summary><quote>Chronik der ehemaligen Freyherrschaft Wädenschwyl...</quote> - 3 Bände; 47: bis 1524; 48: 1525-1624; 49: 1625-47, mit Nachträgen zu 1576-1624.</summary><msItem><note>50 75 durch Ernst Gagliardi neu geordnet:</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1587.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/ed8f7f42d9014a0eaa6f5b1d9c936542">Ms Lind 1 - 101: Lindinner, Felix Ulrich (1762-1854) : Nachlass</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

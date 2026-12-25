@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0218-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kaspar Schwertter: Chronik der Stadt Zürich, bis zum Jahre 1605.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0218-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 97c</idno><altIdentifier type="former"><idno>A121c</idno></altIdentifier><altIdentifier type="former"><idno>667</idno></altIdentifier><altIdentifier type="catalog"><idno>B970 (A121c; 667).</idno></altIdentifier></msIdentifier>
+<head><title>Kaspar Schwertter: Chronik der Stadt Zürich, bis zum Jahre 1605.</title><origDate when="1607">1607</origDate></head>
+<msContents><summary><author>Kaspar Schwertter</author>: <title>Chronik der Stadt Zürich</title>, bis zum Jahre 1605.</summary><msItem><note>Zahlreiche Raumaussparungen nebst einzelnen Zusätzen und Streichungen.</note></msItem><msItem><note>Vom 22. Kapitel des zweiten Buches an (beim Jahr 1605) unvollendet.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 28/21. 1607.</extent><collation><p>Titelbl. herausgeschnitten.</p></collation></supportDesc></objectDesc><decoDesc><p>Einzelne Wappen in Tusch- und Federzeichnung ausgeführt.</p></decoDesc><additions><p>Nachträge von späterer Hand bis ca. 1678.</p><p>Auf dem Vorsatzbl. Notiz für den Buchbinder.</p></additions><bindingDesc><p>Orig.-einband: Perg. 249 urspr. bez. Bll. Autographes Orig. 1607 verfasst.</p></bindingDesc></physDesc><history><origin>Ebenfalls dem Landvogt Joh. Ulr. Wolf gewidmet (s. die Vorrede).</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 218.</bibl></source></recordHist><note type="bereinigung">Signatur berichtigt (claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/003f8b9709964b1da4d04d3aac5130c8">Ms B 97c: Chronik der Stadt Zürich bis zum Jahr 1605</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1025377745">Schwerter, Kaspar</persName><persName type="druck" cert="medium">Kaspar Schwertter</persName><note type="rolle">Verfasser (aut)</note></person><person role="dte" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1075816289">Wolf, Hans Ulrich</persName><persName type="druck" cert="high">Joh. Ulr. Wolf</persName><note type="rolle">Widmungsempfänger (dte)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

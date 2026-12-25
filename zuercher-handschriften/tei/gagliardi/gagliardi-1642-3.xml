@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1642-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Reden, Gedichte und Abhandlungen von Zürchern des 17.-18. Jahrhunderts.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1642-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. XV 70o</idno><altIdentifier type="weitere"><idno>Ms Car. XV 70p</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. XV 70 o—p.</idno></altIdentifier></msIdentifier>
+<head><title>Reden, Gedichte und Abhandlungen von Zürchern des 17.-18. Jahrhunderts.</title><origDate notBefore="1600" notAfter="1799"></origDate></head>
+<msContents><summary>Reden, Gedichte und Abhandlungen von Zürchern des 17.-18. Jahrhunderts.</summary><msItem><note>Verfasser: 70 o : Joh. Rud. Balber (1675), Joh. Ulr. Engeler (1633), Hch Erni (1651), Benjamin Faesi (1664), Joh. Kasp. Hofmeister (1685-1710), Kd Hottinger (1705), Joh. Jak. Irminger (1623-29), Peter Meyer, Joh. Moritz Mohr (1733).</note></msItem><msItem><note>70 p: Joh. Jak. Schaedler (1659-61), Kd Scheuchzer (1710), Leonhard Schopfer (1652), Joh. Hch Schweizer (1703), Christoph Taubenmann (1625), Kasp. Waser (1615), Pfr Bernh. Werdmüller (1698-1703), Joh. Wirz (1615, 1641,1651), Joh. Kasp. Wolf (1681-85), Hartmann Wonlich (1645), Felix Wyss (1640-48), Pfr Joh. Hch Zeller (1694), Kasp. Ziegler (1645-48).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Kleinquart. 2 Mappen.</extent></supportDesc></objectDesc><handDesc><p>Teilweise autograph. -</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1642.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/8106e11a8cb1448da66b3f20620bf946">Ms Car XV: Ms Car XV</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

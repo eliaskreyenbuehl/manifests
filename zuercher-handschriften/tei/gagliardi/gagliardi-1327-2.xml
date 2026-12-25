@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1327-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Juris naturalis compendium secundum ordinem Puffendorfii.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1327-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 431</idno><altIdentifier type="catalog"><idno>S 431.</idno></altIdentifier></msIdentifier>
+<head><title>Juris naturalis compendium secundum ordinem Puffendorfii.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Juris naturalis compendium secundum ordinem Puffendorfii</title>.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 21/17. (17..).</quote></extent></supportDesc></objectDesc><additions><p><quote>475 später bez. Bll. Unten auf Bl.1r, anscheinend aus einem Katalog ausgeschnitten, der Titel ,Principes du droit naturel, par J. J. Burlamaqui. 2 Tom. 1 vol. 8 à Genève 748" aufgeklebt.</quote></p><p><quote>Auf dem Vorsatzblatt lateinisches Gedicht auf den Tod von Burlamaqui, von J. Vernet (aus dem Mercure suisse, April 1748).</quote></p></additions><bindingDesc><p><quote>Orig.-Halbperg.-band.</quote></p></bindingDesc></physDesc><history><provenance><quote>Innen auf dem vorderen Deckel von J. J. Simlers Hand:</quote> Ex Bibl. nobilissimi viri Meyeri a Knonau.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1327.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b5b7f640812946cdb316b584ab90112e">Ms S 431: Juris naturalis compendium secundum ordinem Puffendorfii</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

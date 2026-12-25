@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1850-3-m005">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Liederseelen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1850-3-m005" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Conrad Ferdinand Meyer</collection><idno>Ms CFM 4</idno><altIdentifier type="catalog"><idno>4</idno></altIdentifier></msIdentifier>
+<head><title>Liederseelen.</title></head>
+<msContents><summary><title>Liederseelen</title>. -</summary><msItem n="1"><title>Frühlingsgespenster</title>.<note type="ueberlieferung">Autograph.</note></msItem><msItem n="2">Dasselbe von Betsys Hand.</msItem><msItem n="3">Ebenso; mit Korrekturen Meyers.<note>Auf der Rückseite: <quote>Frühlingssegen</quote> (von unbekannter Hand in <quote>Mai</quote> korrigiert); Betsys Hand.</note></msItem><msItem n="4">Dasselbe von Betsys Hand; auf der Rückseite Entwurf eines Briefes von ihr.</msItem><msItem n="5"><title>Liederseelen</title>. - Betsys Hand.</msItem><msItem n="6"><title>Lenznacht</title>. - Autograph, datiert 1. März 1870.</msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1849.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1850-3 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/44577abd129b4715b27b3aea81041bfa">Ms CFM 4: Liederseelen (Frühlingsgespenster)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118581775">Meyer, Conrad Ferdinand</persName><persName type="druck" cert="low">Meyers</persName><note type="rolle">Verfasser (aut)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118581759">Meyer, Betsy</persName><persName type="druck" cert="low">Meyers</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-010">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Konrad Justinger: Berner Chronik.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-010" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. A 120 a</idno><altIdentifier type="former"><idno>T 554</idno></altIdentifier><altIdentifier type="catalog"><idno>10</idno></altIdentifier></msIdentifier>
+<head><title>Konrad Justinger: Berner Chronik.</title><origDate notBefore="1450" notAfter="1450">15. Jahrh. (1450/60)</origDate></head>
+<msContents><summary><author>Konrad Justinger</author>: <title>Berner Chronik</title>.</summary><msItem>(<locus from="1">S. 1</locus>) <incipit>Es ist je kuntlich</incipit> ~ (<locus from="2">2</locus>) <explicit>wond er sie daran wider rechts</explicit> <bibl>(vgl. G. Studer, Die Berner- Chronik des C. Justinger, 1871, S. 12-13, Z. 20)</bibl>; (<locus from="3">3</locus>) <incipit>do seiten sie ime</incipit> ~ (<locus from="6">6</locus>) <explicit>warbe er an Kunig hein</explicit> | <bibl>(Studer, S. 7 Z. 14-S. 10 Z. 12)</bibl>; (<locus from="7">7</locus>) <incipit>der von Stretlingen den kampf</incipit> ~ (<locus from="286">286</locus>) <explicit>angegangen und gerüret hat</explicit> <bibl>(Studer, S. 16 Z. 27-S. 243)</bibl>.</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="pagesCount" quantity="288">288 S. (+ 2 Bl. vorn).</measure><dimensions unit="cm"><note>26,6x19,4 cm.</note></dimensions></extent><collation><p>Die ersten Blätter falsch gebunden. Richtige Blattfolge: S. 3—6; 237—238; 1—2. Lücke: 7-236; 239-288. Anfang und Schluss (drei Blätter angerissen) der Hs. verloren.</p></collation><condition><p>Text unvollständig und nie verwendet.</p></condition></supportDesc></objectDesc><bindingDesc><p>Perg.-einband mit Linienverzierung. Auf dem Rücken: Justinger Berner Chronik (Ms) 121. Spuren von vier Lederriemen zum Schliessen.</p></bindingDesc></physDesc>
+<history><provenance>Besitzer: (Vorblatt IIʳ) Camerarius Joh. Conr. Reutlinger, Pfarrhelfer in Altstetten (22. Okt. 1733); (Innenseite des Vorderdeckels) Joh. H. Schulthess zur Limmatburg; Dr. Ludwig Ettmüller, 1834; Bibliothek der Antiquarischen Gesellschaft in Zürich (Etikette auf dem Vorderdeckel).</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 10, S. 5.</bibl></source></recordHist></adminInfo><listBibl>Beschr. <bibl>E. Gagliardi, Eine weitere Justingerhandschrift, in: Anz. f. Schweizer Gesch. 11 (1910/13), S. 419f.</bibl>; <bibl>Katalog Gagliardi, Sp. 94.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11330">Handschriftencensus: Zürich, Zentralbibl., Ms. A 120a</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/579f3331df3a4652a19374e74028dcea">ZBcollections: Konrad Justinger: Berner Chronik bis zum Jahre 1418</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC579f3331df3a4652a19374e74028dcea">swisscollections: Konrad Justinger: Berner Chronik bis zum Jahre 1418</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

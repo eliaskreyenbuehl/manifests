@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1744-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Recht der Grafschaft Kyburg, von Marthalen und Uhwiesen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1744-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 364</idno><altIdentifier type="catalog"><idno>Z IV 364.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Recht der Grafschaft Kyburg, von Marthalen und Uhwiesen.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband: Recht der Grafschaft Kyburg, von Marthalen und Uhwiesen.</summary><msItem><note>64vff.</note></msItem><msItem><note><quote>Copia der Grichts Herrlichen Offnung zu Marthalen Anno 1678;</quote> Bl. 72rff.</note></msItem><msItem><note>Erbrecht des Amtes Uhwiesen.</note></msItem><msItem><note>Bl. 95r Beglaubigung der nach dem Original erfolgten Abschrift durch Unterstadtschreiber Jakob Wirz in Zürich.</note></msItem><msItem><note>Danach der Vermerk <quote>Nach geschriben Ano 1796.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34,5/22. (17..). 184 Bll. Beginnt Bl. 1 mit den <quote>Eydt auf daß Landt;</quote> Bl.</extent></supportDesc></objectDesc><bindingDesc><p>Halblederband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1744.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/68b52414c3bf433d82f3b812f6ffbca9">Ms Z IV 364: Kopienband: Recht der Grafschaft Kyburg, von Marthalen und Uhwiesen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

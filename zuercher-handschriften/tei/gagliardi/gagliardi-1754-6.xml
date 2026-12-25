@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1754-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bernhard Friedrich Kuhn: Abhandlung Über das bernische Privatrecht.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1754-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 631</idno><altIdentifier type="weitere"><idno>Ms Z IV 631a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IV 631b</idno></altIdentifier><altIdentifier type="catalog"><idno>Z IV 631 &amp;a, b.</idno></altIdentifier></msIdentifier>
+<head><title>Bernhard Friedrich Kuhn: Abhandlung Über das bernische Privatrecht.</title><origDate when="1791">1791.</origDate></head>
+<msContents><summary>Bernhard Friedrich Kuhn: Abhandlung Über das bernische Privatrecht.</summary><msItem><note>Lederbände.</note></msItem><msItem><note>631: 11 unbez. Bll. + 244 urspr. bez. SS.; 631a: 11 unbez. Bll. + 477 urspr. bez. SS.; 631 b: 14 unbez. Bll. + 474 urspr. bez. SS. Frühere Besitzer : R. v. Sinner v. Bipp ; Prof. Friedrich von Wyss.</note></msItem><msItem><note>631 : Einleitung.</note></msItem><msItem><note>631a: 1.-2. Teil.</note></msItem><msItem><note>631b: 3.-5. Teil.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 25/19. 1791.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1754.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/53d1a87ba7fc4618a145d19d0bdaff99">Ms Z IV 631 &amp; a-b: Bernhard Friedrich Kuhn: Abhandlung über das Bernerische Privat-Recht</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100615171">Kuhn, Bernhard Friedrich</persName><persName type="druck" cert="high">Bernhard Friedrich Kuhn</persName><note type="rolle">Verfasser (aut)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117349518">Wyss, Friedrich von</persName><persName type="druck" cert="high">Friedrich von Wyss</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

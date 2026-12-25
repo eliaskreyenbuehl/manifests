@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0435-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Zwei theologische Schriften von Hch Bullinger.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0435-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 200</idno><altIdentifier type="former"><idno>485</idno></altIdentifier><altIdentifier type="catalog"><idno>D 200 (485).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Zwei theologische Schriften von Hch Bullinger.</title><origDate notBefore="1521" notAfter="1528">1521-28</origDate></head>
+<msContents><summary>Sammelband: Zwei theologische Schriften von <author>Hch Bullinger</author>.</summary><msItem n="1"><title>Welches das einig, unbetrogē /, vollkommen und oberist gůt</title> / <quote>sye und worin der mensch in</quote> / <quote>disem läben rechte růw und / ware frôud finde,</quote> 1528. -</msItem><msItem n="2"><title>Vollkomne underrichtung des / christenlichen Eestands</title>, <quote>wie / er möge und sölle in allē stuckē / mitt Gott, nutz eer und fröud</quote> / <quote>gschicktlich volfůrtt wer/den; geschrybē durch Hein.</quote> <author>Bullinger</author>, 1527. <locus from="31" to="128">Bl. 31-128</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 16/11. 1521-28. Einband: gepr. Leder mit Metallschliessen.</extent></supportDesc></objectDesc><handDesc><p>Hand B's. Bl. 1-29</p></handDesc></physDesc><history><provenance>128 später bez. Bll. Autogr. Von V.D.M. Joh. Nabholz 1707 der Stadtbibl. geschenkt, s. den vorn eingeklebten Zettel.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 435.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8fbcc03b88754e078326329b3e77e931">Ms D 200: Theologische Schriften von Heinrich Bullinger (1504-1575)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

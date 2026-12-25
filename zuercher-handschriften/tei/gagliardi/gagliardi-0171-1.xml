@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0171-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bund- und Satzungsbuch aus dem Besitz von Hch Bullinger.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0171-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 27</idno><altIdentifier type="former"><idno>B 17 a</idno></altIdentifier><altIdentifier type="former"><idno>568</idno></altIdentifier><altIdentifier type="catalog"><idno>B 27 (B 17 a; 568).</idno></altIdentifier></msIdentifier>
+<head><title>Bund- und Satzungsbuch aus dem Besitz von Hch Bullinger.</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Bund- und Satzungsbuch aus dem Besitz von Hch Bullinger.</summary><msItem><note>Z. T. blosse Regesten und Auszüge.</note></msItem><msItem><note>Hauptinhalt: Bündnisse, zürch. Verfassung (geschworene Briefe, Mandate, Satzungen, Polizei- und Gerichtsordnungen, Kaufbriefe etc.).</note></msItem><msItem><note>106. Mehrere Drucke; Verz. vorn im Bande.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/22. (15..).</extent><collation><p>Versetzung: vor Bl.</p></collation></supportDesc></objectDesc><handDesc><p>Titelbl. von B's Hand: <quote>Der Gsatzten, Rächten | und Mandaten, der | Pündtnussen, Verkom/nussen und Brü/chen Bůch.</quote></p><p><quote>Ich bin Heinrychen Bul/lingers zü Zü/rych.</quote> - Die einzelnen Stücke meist von fremden Händen, jedoch von B' mit Ueberschriften versehen.</p></handDesc><additions><p>Inh.-verz. von der Hand von Joh. Hch Schinz vorn eingeheftet. -</p></additions><bindingDesc><p>Orig.-einband: Perg. 477 später bez. Bll. (einzelne Gruppen von B' foliiert).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 171.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/37183e9ef49841a8acd70414ec4f32d8">Ms B 27: Bund- und Satzungsbuch aus dem Besitz von Hch Bullinger</ref></bibl></listBibl><listBibl>Vgl. <bibl>über den Band Müller: Quellen Stumpfs S. 183ff.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Beteiligt</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Schinz</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

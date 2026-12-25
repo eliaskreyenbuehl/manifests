@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0391-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Traité de la commodité de l’architecture, concernant la distribution [et] les proportions des édifices.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0391-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 372</idno><altIdentifier type="catalog"><idno>C 372.</idno></altIdentifier></msIdentifier>
+<head><title>Traité de la commodité de l’architecture, concernant la distribution [et] les proportions des édifices.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Traité de la commodité de l’architecture</title>, concernant la distribution [et] les proportions des édifices.</summary><msItem><note><quote>Lose in Tasche:</quote></note></msItem><msItem><note><quote>a) Ein Brief von Fréd. Du Bois an Pfr Ladame in La Chaux-de- Fonds betr. Erbauung der dortigen deutschen Kirche; Peseux, 13. Okt. 1843; und zwei Briefe von L' an D'; La Chaux-de-Fonds, 13. und 30. Dez. 1843. - b) 5 Pläne und Grundrisse zu Gebäuden.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 42,5/28. (17..).</quote> <quote>270 meist später bez. SS. Rückentitel</quote> Cours d’archite[cture].</extent></supportDesc></objectDesc><bindingDesc><p><quote>Lederband mit gepr. Rücken.</quote></p></bindingDesc></physDesc><history><provenance>Tom. II. <quote>- Verf. unbekannt ; der Stadtbibl. geschenkt von Frédéric Dubois de Montperreux in Neuchâtel. -</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 391.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/24c0f8d50ce3419594e29fc739fa3bcc">Ms C 372: Traité de la commodité de l'architecture</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

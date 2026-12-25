@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1739-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Juristischer Sammelband.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1739-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 317</idno><altIdentifier type="catalog"><idno>Z IV 317.</idno></altIdentifier></msIdentifier>
+<head><title>Juristischer Sammelband.</title><origDate notBefore="1500" notAfter="1699">(15 . .—16 . .)</origDate></head>
+<msContents><summary>Juristischer Sammelband.</summary><msItem><note>Inhalt:</note></msItem><msItem n="1"><title>Ordnungen und satzungen des stattgrichts Zürich</title> .... -</msItem><msItem n="2"><title>Etliche allte rächdt uß des ... keyser Justinianus vnnd annderen Bücheren getzogenn</title>. <quote>1557.</quote> <locus from="33" to="42">Bl. 33-42</locus></msItem><msItem n="3"><title>Ordnung über daz Blut zurichten</title>. <locus from="43" to="52">Bl. 43-52</locus></msItem><msItem n="4">Listen der Bürgermeister (bis Johannes Kambli) und der Räte (bis 1584). <locus from="53v" to="72">Bl. 53v—72</locus></msItem><msItem n="5">Kopien von Gmächts- und Kaufbriefen, ca. 1590-1617 (nicht chronologisch geordnet). <locus from="73" to="90">Bl. 73-90</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21. (15 . .—16 . .). 90 Bll. Von verschiedenen Schreibern.</extent></supportDesc></objectDesc><additions><p>Vorn Inhaltsverzeichnis. Bl. 1-32</p></additions><bindingDesc><p>Lederband mit Pressung.</p></bindingDesc></physDesc><history><provenance>Aus der Juristischen Bibliothek.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1739.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-188878">e-manuscripta: Ms Z IV 317</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/5533881/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/0f05c7c03439440082295719bb0a0635">Ms Z IV 317: Juristischer Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

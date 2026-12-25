@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-520">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Deutsches Gebetbuch des Hans Christof Köllher von Schleitheim.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-520" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 148</idno><altIdentifier type="catalog"><idno>520</idno></altIdentifier></msIdentifier>
+<head><title>Deutsches Gebetbuch des Hans Christof Köllher von Schleitheim.</title><origDate notBefore="1500" notAfter="1699">16./17. Jahrh.</origDate></head>
+<msContents>
+<summary>Deutsches Gebetbuch des Hans Christof Köllher von Schleitheim.</summary>
+<msItem n="1">
+<title>Morgen- und Abendgebete</title>: <locus from="4r">(4ʳ)</locus> <incipit>So du morgen oder aubents betten wilt sprich zum An- fang also: O Herr Allmechtiger</incipit> ~ <locus from="10v">(10ᵛ)</locus> <explicit>oder bewegt werden vom weg der Waarhaitt durch deinen lieben sun unnsern Herrenn Jesum Christum. Amen.</explicit>
+<note>Voraus: Rezepte:</note>
+<msItem n="a"><locus from="1v">(1ᵛ)</locus> <quote>Hertzog Fride- rich Wilhelms zu pestelentzeitten: 4 Hendvol Recholderber;</quote></msItem>
+<msItem n="b"><locus from="2r">(2ʳ)</locus> <quote>Recept für den Reisenden Stein: Nemmendt ain hasen.</quote></msItem>
+<note>Folgt:</note>
+<msItem n="a"><locus from="10v" to="14v">(10ᵛ–14ᵛ)</locus> <quote>So du in die Kürchen geest, sprich ..., dem­ nach sprich dise offne Beicht;</quote></msItem>
+<msItem n="b"><locus from="14v" to="16v">(14ᵛ–16ᵛ)</locus> <quote>Ain andechtig Gepeth zu Gott dem herren in allerlay anligen Gnad unnd hilff mitzuthaillenn: Erbarm dich meiner.</quote></msItem>
+</msItem>
+<msItem n="2">
+<locus from="16v">(16ᵛ)</locus> <incipit>Hernach volgen die siben Buoßpsalmen mit schönen gepetten. Darvor unnd darnach auch vor unnd nach ainem jeden insonnderhait zu sprechenn. Unnd vor dem ersten Buoßpsalmen beth also: O Du Allmechtiger ewiger Gott</incipit> ~ <locus from="30v">(30ᵛ)</locus> <explicit>göttlichenn willen unnd gefallen leben, unnd dardurch das Ewig erlanngen muge. Durch ...</explicit>
+<note>Folgt:</note>
+<msItem n="a"><locus from="30v" to="32v">(30ᵛ–32ᵛ)</locus> <quote>Darauff sprich sannct Gregorien genadreiche gepetlin die er zu Christo unnserm hailannd gepetet hat;</quote></msItem>
+<msItem n="b"><locus from="32v" to="34v">(32ᵛ–34ᵛ)</locus> <quote>Sybenn dannckhsagunngen umb die hai- ligsten siben Bluotvergiessungen wider die sibenn toudsünden zu pethenn.</quote></msItem>
+</msItem>
+<msItem n="3">
+<title>Passionsgebete</title>: <locus from="35r">(35ʳ)</locus> <incipit>Gepeth zum einganng der Passion Predig unnsers Herren Jesu Christi: O Herr Jesu Christi</incipit> ... ~ <locus from="43v">(43ᵛ)</locus> <explicit>Gepet zu Gott dem hailigen Gaist: O Gott hailiger Gaist ...</explicit> mit <locus from="38v" to="42r">(38ᵛ–42ʳ)</locus> einem <quote>Ge­ peth uber die siben letzte Wort des herrn am Creutz.</quote>
+<note>Folgt: <locus from="44r" to="45v">(44ʳ–45ᵛ)</locus> Kommuniongebete.</note>
+</msItem>
+</msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="45">45 Bl.</measure><dimensions unit="cm"><note>12 2 x14,0 cm.</note></dimensions></extent><collation>
+<p>Unbeschrieben: 2ᵛ, 3ʳ, 3ᵛ. Nach (45) sind vier Blätter ausgeschnitten.</p>
+</collation>
+</supportDesc></objectDesc><handDesc>
+<p>Schöne gotische Schrift, bis <locus from="43v">(43ᵛ)</locus> von einer einzigen Hand, <locus from="44r" to="45v">(44ʳ–45ᵛ)</locus> von anderer Hand.</p>
+</handDesc>
+<decoDesc>
+<p>Schwarze (vielleicht ursprünglich rote) Titel und Initialen.</p>
+</decoDesc>
+<bindingDesc>
+<p>Brauner Lederband mit Pressung. Sechs Bänder zum Zubinden verloren.</p>
+</bindingDesc>
+</physDesc>
+<history>
+<provenance><locus from="1v">(1ᵛ)</locus> Hans Christof. Köllher von <choice><unclear source="#abbyy">Schleiften.</unclear><unclear source="#gemini">Schleithen.</unclear></choice> Nach P. German: „Fuit is parens dominae Margarithae Agathae a Schleitheim, uxoris praenobilis domini Caroli ab Offtringen, ultimi huius stemmatis surculi, qui monasterium nostrum, ubi in juventute sua studiis vacavit, testamento ex asse scripsit heredem. Migravit e vita anno <choice><unclear source="#abbyy">1678i</unclear><unclear source="#gemini">1678,</unclear></choice> die 27. Junii actatis 59. Uxor vero, quae etiam monasterium suae dotis nominavit heredem, anno 1679, die 10. Februarii.“</provenance>
+</history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 520, S. 235.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/2b149dc088094abe8e4fbfc6b7138aeb">ZBcollections: Deutsches Gebetbuch des Hans Christof Köllher von Schleitheim</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC2b149dc088094abe8e4fbfc6b7138aeb">swisscollections: Deutsches Gebetbuch des Hans Christof Köllher von Schleitheim</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

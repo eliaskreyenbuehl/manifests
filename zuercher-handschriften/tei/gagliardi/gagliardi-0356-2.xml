@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0356-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Ott: Lateinische Uebersetzungen aus rabbinischen Werken.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0356-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 25</idno><altIdentifier type="weitere"><idno>Ms C 26</idno></altIdentifier><altIdentifier type="former"><idno>67-68</idno></altIdentifier><altIdentifier type="catalog"><idno>C 25-26 (67-68).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Ott: Lateinische Uebersetzungen aus rabbinischen Werken.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary><author>Joh. Hch Ott</author>: Lateinische Uebersetzungen aus rabbinischen Werken.</summary><msItem><note>Zitiert werden u. a. Pellikan und die Bibliotheca Rabbinica J. Buxtorfs.</note></msItem><msItem><note>Im zweiten Bande einige hebräische Briefe und 2 Drucke (darunter ein hebräischer), sowie ein Bl. aus einem arabischen Koran. (14,5/9,5 cm). Vgl. Ms C 113 a-b.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33,5/21,5. (16..). einbände: Perg. 2 Bde: I: 74 später bez. Bll.; II: 134 später bez. Bll. (Rest leer).</extent></supportDesc></objectDesc><handDesc><p>Verschiedene Hände, darunter (z. B. Bl. 1 ff.) diejenige O's.</p></handDesc><bindingDesc><p>Orig.-</p></bindingDesc></physDesc><history><origin>Im ersten Bande findet sich bei mehreren Traktaten die Jahrzahl 1662 als Datum der Niederschrift und Bl. 1ʳ 1663, wohl als Datum des Abschlusses dieses Bandes.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 356.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/e450999c303346e7a38849e564fbf5c6">Ms C 25-26: Lateinische Übersetzungen aus rabbinischen Werken</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100249485">Ott, Hans Heinrich</persName><persName type="druck" cert="high">Joh. Hch Ott</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

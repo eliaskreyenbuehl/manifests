@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0394-12">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Jak. Hottinger: Reden und philologischer Nachlass.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0394-12" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 431</idno><altIdentifier type="weitere"><idno>Ms C 432</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 433</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 434</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 435</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 436</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 437</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 438</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 439</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 440</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 441</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 442</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 443</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 444</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 445</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 446</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 447</idno></altIdentifier><altIdentifier type="catalog"><idno>C 431-447.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Jak. Hottinger: Reden und philologischer Nachlass.</title><origDate notBefore="1777" notAfter="1804">1777-1804</origDate></head>
+<msContents><summary><author>Joh. Jak. Hottinger</author>: Reden und philologischer Nachlass.</summary></msContents><physDesc><objectDesc><supportDesc><extent>Pp. 431-441: Halbperg.-bände; 442-447: Pappschachteln. 431: 17/10. 1777-1804. 120 später bez. Bll. - 432: 17/11. 1808-10. 91 später bez. Bll. - 433—434: 20/12. 1809-12. 128 urspr. bez. SS. + 77 später bez. Bll. - 435: 17,5/11. (18..). 252 urspr. bez. SS. - 436:18/11. 1805. 111 später bez. Bll. - 437: 18/10,5. 1811-12. 99 später bez. Bll. - 438: 19 11,5. 1811. 227 urspr. bez. SS. - 439-441 : 19/11,5. 1803. 210 + 251 + 229 urspr. bez. SS. - 442-447: 4º- und 8º-Konvolute.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 394.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/cba2745f527e47fab8753335dd953b74">Ms C 431 - 447: Philologischer Nachlass von Johann Jakob Hottinger (1750-1819)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

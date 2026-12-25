@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-028">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kanonistische Abhandlungen: Martinus Laudensis; Ludovicus Fractanus.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-028" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 4</idno><altIdentifier type="former"><idno>221</idno></altIdentifier><altIdentifier type="catalog"><idno>28</idno></altIdentifier></msIdentifier>
+<head><title>Kanonistische Abhandlungen: Martinus Laudensis; Ludovicus Fractanus.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary><author>Martinus Laudensis</author>; <author>Ludovicus Fractanus</author>. Kanonistische Abhandlungen</summary><msItem n="1"><locus from="1r" to="104r">(Bl. 1ʳ–104ʳ)</locus> <author>Martinus Laudensis</author>: <title>Rubrica de feudis</title>: <quote>Quia de. Dividitur totum praesens opusculum in tres libros.</quote></msItem><msItem n="2"><locus from="109r" to="141r">(109ʳ–141ʳ)</locus> <quote>Incipiunt singularia ... domini <author>Ludovici Fractani</author> de Roma in unum redacta ... secundum ordinem ... decretalium sec. D. Lat. de Palazolis ...: Licitum est alicere aliquem per pecuniam.</quote></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent>141 Bl².<dimensions unit="cm"><note>40,5x28,0 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 104ᵛ–108ᵛ.</p></collation></supportDesc></objectDesc><handDesc><p>Nr. 1 von einer Hand (wie Ms C 3). Nr. 2 von anderer Hand. (104ʳ) Nicolaus scripsit.</p></handDesc><decoDesc><p>In Nr. 1 rote und blaue, in Nr. 2 nur rote Initialen.</p></decoDesc><bindingDesc><p>Grauer Pappband mit grünlichen Ecken u. Rücken (wie Ms C 3).</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 28, S. 13.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/4b35b5fc2103414aa4dca544298bd6bc">ZBcollections: Kanonistische Abhandlungen: Martinus Laudensis; Ludovicus Fractanus</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC4b35b5fc2103414aa4dca544298bd6bc">swisscollections: Kanonistische Abhandlungen: Martinus Laudensis; Ludovicus Fractanus</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

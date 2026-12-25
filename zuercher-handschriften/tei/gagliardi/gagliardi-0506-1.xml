@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0506-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Hch Bullinger]: Kurtze / Beckanntnuß und / und [!] Einfallte Erlüterung des / råchten, waren gloubens / allgemeiner leeren und artickel/ der reinen christenlichen Reli/gion, sampt Erklárug der kyr/chen diensten, die in den Kyr/chen, so dem Evangelio Christi / in der Eydgnoschafft anhängig/, geleert, gloubt und gebrucht wer/dent, dorum fürgestellt, das christ/- glôubige lüth darvon ur/teylind, 1566.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0506-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms F 10</idno><altIdentifier type="catalog"><idno>F 10.</idno></altIdentifier></msIdentifier>
+<head><title>[Hch Bullinger]: Kurtze / Beckanntnuß und / und [!] Einfallte Erlüterung des / råchten, waren gloubens / allgemeiner leeren und artickel/ der reinen christenlichen Reli/gion, sampt Erklárug der kyr/chen diensten, die in den Kyr/chen, so dem Evangelio Christi / in der Eydgnoschafft anhängig/, geleert, gloubt und gebrucht wer/dent, dorum fürgestellt, das christ/- glôubige lüth darvon ur/teylind, 1566.</title><origDate when="1566">1566</origDate></head>
+<msContents><summary>[<author>Hch Bullinger</author>]: <title>Kurtze / Beckanntnuß und / und [!] Einfallte Erlüterung</title> <quote>des / råchten, waren gloubens / allgemeiner leeren und artickel/ der reinen christenlichen Reli/gion, sampt Erklárug der kyr/chen diensten, die in den Kyr/chen, so dem Evangelio Christi</quote> / <quote>in der Eydgnoschafft anhängig/, geleert, gloubt und gebrucht wer/dent, dorum fürgestellt, das christ/- glôubige lüth darvon ur/teylind,</quote> 1566.</summary><msItem><note type="ueberlieferung">45 z. T. urspr. bez. Bll. Autographes Druckmanuskript zu der 1566 bei Froschauer erschienenen Schrift: ,Bekanntnuss des waaren Gloubens' ... (Rudolphi: Froschauer Nr. 627), ohne die Vorrede etc. Mit Setzerzeichen.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. ca. 29/21. 1566.</extent><collation><p>Zwischen Bl. 32 und 33 Lücke; Bl. 45 defekt. -</p></collation></supportDesc></objectDesc><additions><p>Der oben gegebene Titel ist überklebt und durch einen andern ersetzt worden.</p></additions><bindingDesc><p>Moderner Pappdeckel und Papphülle.</p></bindingDesc></physDesc><history><provenance>Der Stiftsbibl. 1754 von Alumnatsinspektor Joh. Jak. Simler geschenkt (s. den Vermerk auf dem Titelbl.).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 506.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a1b53c60845f4f988e34c7eff54acd83">Ms F 10: Kurtze Beckanntnuss und und Einfalte Erlüterung des rächten, waren gloubens</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

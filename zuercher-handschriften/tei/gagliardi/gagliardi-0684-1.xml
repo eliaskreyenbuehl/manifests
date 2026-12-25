@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0684-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hanns Jacob Frieß: Allerley gedechtnuß</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0684-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 40</idno><altIdentifier type="catalog"><idno>H 40.</idno></altIdentifier></msIdentifier>
+<head><title>Hanns Jacob Frieß: Allerley gedechtnuß</title><origDate notBefore="1500" notAfter="1699">(15/16..)</origDate></head>
+<msContents><summary>Hanns Jacob Frieß: Allerley gedechtnuß</summary><msItem><note>wirdige newe Zeytungen <quote>... aus der Eidgenossenschaft und dem Auslande in den Jahre i 1554-77.</quote></note></msItem><msItem><note type="ueberlieferung"><quote>Autogr.; z. T. Konzept.</quote></note></msItem><msItem><note><quote>Ohne durchgehende sachliche und chronol.</quote></note></msItem><msItem><note><quote>Ordnung.</quote></note></msItem><msItem><note><quote>Der Hauptinhalt betrifft die Jahre 1561-64.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 32/22. (15/16..).</quote> <quote>264 später bez. Bll. Darstellung, mit zahlreichen Aktenstücken.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 684.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/23c2ca7b05d04e668d6ac5637b8c2005">Ms H 1 - 40: Beiträge zur Geschichte der schweizerischen Eidgenossenschaft / Dokumentensammlung von Johann Heinrich Füssli (1745-1832)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

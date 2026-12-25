@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-065">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schwabenspiegel, Chroniken usw.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-065" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 31</idno><altIdentifier type="former"><idno>720</idno></altIdentifier><altIdentifier type="catalog"><idno>65</idno></altIdentifier></msIdentifier>
+<head><title>Schwabenspiegel, Chroniken usw.</title><origDate when="1436">15. Jahrh. (1436)</origDate></head>
+<msContents>
+<summary>Schwabenspiegel, Chroniken usw.</summary>
+<msItem n="1">
+<summary>Der Schwabenspiegel:</summary>
+<msItem n="a">
+<title>Das Landrecht</title> (<locus from="1r">Bl. 1ʳ</locus>) <incipit>Heryot himelscher vatter durch din milte</incipit> ~ (<locus from="93v">93ᵛ</locus>) <explicit>Die muren haissent wir hailig ... und mit wiser lütt rautt.</explicit> <bibl>(Gedr. W. Wackernagel, Das Landrecht des Schwabenspiegels, Zürich 1840, S. 3-140)</bibl>
+</msItem> —
+<msItem n="b">
+(<locus from="95v">95ᵛ</locus>) <incipit>Hie hebet sich an das edel lehen bůch: Wer lehenrecht kunden well</incipit> ~ (<locus from="125r">125ʳ</locus>) <explicit>Der an sins herrn ungenoß gewißt württ: Lanttrecht mag man nit über werden ... als hievor gesprochen ist.</explicit> <bibl>(Vgl. Druck: J. Schilteri Codex Juris Alemannici feudalis, Strassburg 1728, S. 1-86)</bibl>
+</msItem>
+<note>Voraus: (<locus from="93v" to="95r">93ᵛ–95ʳ</locus>) <quote>Registrum.</quote></note>
+<note>Folgt: (<locus from="125v">125ᵛ</locus>) <quote>Hie haut diß lehen buch ein end.</quote></note>
+</msItem>
+<msItem n="2">
+<summary>Prosaversionen der Kaiserchronik:</summary>
+<msItem n="a">
+<summary>von Julius bis Konrad III.:</summary>
+(<locus from="126v">126ᵛ</locus>) <title>[Der kunige buoch niuwer ê]</title>: <incipit>Wir lesen an der alten geschrifft</incipit> ~ (<locus from="179v">179ᵛ</locus>) <explicit>Also enpfächen uns die engel och. Amen.</explicit>
+<note>Voraus: (<locus from="125v" to="126r">125ᵛ–126ʳ</locus>) Register.</note>
+</msItem> —
+<msItem n="b">
+<summary>von Joseph dem Patriarchen bis Alexander und Antiochus:</summary>
+(<locus from="180r">180ʳ</locus>) <title>Der Kunig bůch</title> [alter ê]: <incipit>Wir sollend dis bůch beginnen</incipit> ~ (<locus from="209r">209ʳ</locus>) <explicit>erschlugen das volk und was da groß jamer.</explicit>
+<note>Voraus: (<locus from="179v">179ᵛ</locus>) Register.</note>
+</msItem>
+<msItem n="c">
+... (<locus from="209v">209ᵛ</locus>) <incipit>der Künege bůch Machabaorum: By den zyten was ain bidersman</incipit> ~ (<locus from="224r">224ʳ</locus>) <explicit>vnd gott der hailig gaist. Amen.</explicit>
+<note>Voraus: (<locus from="209r">209ʳ</locus>) Register.</note>
+</msItem>
+</msItem>
+<msItem n="3">
+(<locus from="225r">225ʳ</locus>) <incipit>Das sind die zwölff tugent der hailigen mesß: Diß ist die hailig meß: Du sollt wis­ sen</incipit> ~ (<locus from="229v">229ᵛ</locus>) <explicit>volbrächt saligkeit und ain äwige fraid. Amen.</explicit>
+<note>Voraus: (<locus from="224v">224ᵛ</locus>) Einleitung: <quote>Bern- hardus spricht die erst tugent.</quote></note>
+</msItem>
+<msItem n="4">
+<summary>Nachträge:</summary>
+<msItem n="a">
+(<locus from="229v">229ᵛ</locus>) [<author>Gast</author>; Hs:] <incipit>Diß haut gemacht Süßkind ain Jud: Waz sol ain keyser án reht</incipit> ~ <explicit>der nit recht richten wil.</explicit> <bibl>(gedr. K. Bartsch, Die Schweizer Minnesänger, in: Bibliothek älterer Schriftwerke der deutschen Schweiz VI, 1886, S. 161f.)</bibl>;
+</msItem>
+<msItem n="b">
+(<locus from="230r">230ʳ</locus>) <incipit>Ain frydsam hertz ist ain closter</incipit> ~ <explicit>ist der kyrchhoff;</explicit>
+</msItem>
+<msItem n="c">
+(<locus from="230r">230ʳ</locus>) <quote>Zwölff gassen haut der tüffel: Alt lütt torhait;</quote>
+</msItem>
+<msItem n="d">
+(<locus from="233v" to="236r">233ᵛ–236ʳ</locus>) <summary>Die zehn Gebote, die Werke der Barmherzigkeit;</summary>
+</msItem>
+<msItem n="e">
+(<locus from="236v" to="237r">236ᵛ–237ʳ</locus>) <summary>Medizinische Rezepte.</summary>
+</msItem>
+</msItem>
+</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent>237 Bl².<dimensions unit="cm"><note>31,0x21,2 cm.</note></dimensions></extent><collation>
+<p>Unbeschrieben: 230ᵛ–233ʳ.</p>
+</collation>
+</supportDesc></objectDesc><handDesc>
+<p>(1ʳ–229ᵛ, 233ᵛ–236ʳ) von einer einzigen Hand.</p>
+</handDesc>
+<decoDesc>
+<p>Rote Titel und Anfangsbuchstaben.</p>
+</decoDesc>
+<bindingDesc>
+<p>Starker Holzdeckel mit rosa Leder überzogen. Auf dem Vorderdeckel (innen) Abdruck eines abgelösten deutschen Textes. Je vier Kupferbuckel auf jedem Deckel. <choice><unclear source="#abbyy">—</unclear><unclear source="#gemini">---</unclear></choice></p>
+</bindingDesc>
+</physDesc>
+<history>
+<origin>
+<p>(<locus from="224r">224ʳ</locus>) <quote>Finitus est liber iste in vigilia Epephonie Anno domini millessimo qua- dringentessimo tricessimo sexto. Scriptus per me Johannem Balinger tempore prefixo rectorem scolarum in Urach. —</quote></p>
+</origin>
+</history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 65, S. 23.</bibl></source></recordHist></adminInfo>
+<listBibl>Zu Nr. 1: <bibl>L. Rockinger, Die handschriftliche Grundlage der Ausgabe des kaiserlichen Land- und Lehenrechtes, in: Abh. der kgl. bayer. Akademie der Wissensch., phil.-hist. Kl. 26. Bd, 5. Abh. (1913)</bibl>. <bibl>Derselbe, Berichte über die Untersuchung von Handschriften des sog. Schwabenspiegels, in: Sitzungsber. der Kais. Akad. der Wissensch. in Wien, phil.-hist. Kl. 136. Bd. (1897)</bibl>. Zu Nr. 2: <bibl>H. F. Massmann, Der Keiser und der Kunige buoch, in: Bibliothek der gesamten deutschen National-Literatur IV 3 (1854) S. 50-60</bibl>. Zu Nr. 4 <bibl>Derselbe, S. 72, 73</bibl>. Nr. 6 sonst einem Dichter namens Gast zugeschrieben, vgl. <bibl>J. Baechtold, Geschichte der deutschen Literatur in der Schweiz, 1892, S. 154</bibl> und <bibl>Bartsch, S. CIf.</bibl>; über „Süßkind von Trimberg“, vgl. <bibl>Allg. deutsche Biographie 37 (1894) S. 334-336</bibl>.</listBibl>
+<listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11342">Handschriftencensus: Zürich, Zentralbibl., Ms. C 31</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/481b3b60f77449c28bdfc8d6a94c2156">ZBcollections: Schwabenspiegel, Chroniken usw.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC481b3b60f77449c28bdfc8d6a94c2156">swisscollections: Schwabenspiegel, Chroniken usw.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

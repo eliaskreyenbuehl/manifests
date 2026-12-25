@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0891-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Wilpert Zoller: Register über zer</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0891-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 407</idno><altIdentifier type="catalog"><idno>J407.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Wilpert Zoller: Register über zer</title><origDate when="1729">1729.</origDate></head>
+<msContents><summary>Hans Wilpert Zoller: Register über zer-</summary><msItem><note>schiedene die Grafsch.</note></msItem><msItem><note>Kyb[urg] u.a.m. betreffende Sachen, anno 1729.</note></msItem><msItem><note><quote>Nach dem Tite Zettel von der Hand von Joh. Hch Schinz:</quote> Dises Register dienet zu den Tomis A-N in 8vo <quote>[= Ms J 394—406], I—VI</quote> in 4to <quote>[= Ms J 232-236],</quote> davon aber Tomus I manglet.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 17/10. 1729.</quote> <quote>156 später bez. Bll. Autogr. Alphab. geordnet.</quote></extent></supportDesc></objectDesc><additions><p><quote>Hinten: statistische Tabellen über Einnahmen, 1700- 1747.</quote></p><p><quote>Vorn Exlibris Z' herausgelöst.</quote></p></additions><bindingDesc><p><quote>Orig.-einband: gepr. Leder mit Metallschliessen.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 891.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e16369e160c940c1add3030ac5c07fff">Ms J 407: Register über zerschiedene die Grafsch. Kyb[urg] u.a.m. betreffende Sachen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zoller</persName><note type="rolle">Verfasser (aut)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Schinz</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

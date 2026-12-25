@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0225-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband zur Kirchengeschichte: Konzilien; Benediktinerorden.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0225-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 115</idno><altIdentifier type="former"><idno>297</idno></altIdentifier><altIdentifier type="catalog"><idno>B 115 (297).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband zur Kirchengeschichte: Konzilien; Benediktinerorden.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband zur Kirchengeschichte: Konzilien; Benediktinerorden.</summary><msItem n="1"><title>Historia omnium conciliorum generalium</title>, <quote>auctore</quote> <author>R. P. Joanne Baptista Truillotto</author> <quote>... Accessit: Syllabus praecipuarum difficultatum, quae in lectione conciliorum et sanctorum patrum occurrunt, auctore</quote> <author>R. P.Joanne Mabillonio</author> <quote>... -</quote><note type="ueberlieferung">Nach der lat. Uebersetzung der beiden franz. Originale, 1700.</note></msItem><msItem n="2">S. 1-88 und 89-121 ' 2. <title>Epitome historiae ordinis S. Benedicti</title> <quote>... Per quendam congregationis S. Mauri monachum gallice conscripta et in latinum translata per H. S. M. S. G[alli ?].</quote> <locus from="125" to="312">S. 125-312</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/16. (17..).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Perg. 312 z. T. später bez. SS.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 225.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-codices"><ref target="https://www.e-codices.unifr.ch/de/list/one/zbz/B0115">e-codices: Ms B 115</ref> · <ref type="iiif-manifest" target="https://e-codices.ch/metadata/iiif/zbz-B0115/manifest.json">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c28ce8712d404aca8ad60c1b0f748945">Ms B 115: Kopienband zur Kirchengeschichte: Konzilien; Benediktinerorden (Dauerleihgabe St. Gallen)</ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/9200211/en_list_one_zbz_B0115">Europeana: Zürich, Zentralbibliothek, Ms. B 115 : Copies of works on Church history: Councils, Benedi</ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/92004/object_CHZBZ_MS_B_115____05RUXL1">Europeana: Zürich, Zentralbibliothek, Ms. B 115 : Copies of works on Church history: Councils, Benedi</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0920-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Diplomatum Helveticorum index chro- nologicus. Chronologische Ordnung der zur helvetischen Histori dienenden Documenten, Bullen, Freyheitsbrieffen, Käuffen, Pündtnußen, Verträgen, Vergabungen etc. D. J. J. S[cheuchzer], 1725.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0920-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms K 5</idno><altIdentifier type="weitere"><idno>Ms K 6</idno></altIdentifier><altIdentifier type="catalog"><idno>K 5 &amp; 6.</idno></altIdentifier></msIdentifier>
+<head><title>Diplomatum Helveticorum index chro- nologicus. Chronologische Ordnung der zur helvetischen Histori dienenden Documenten, Bullen, Freyheitsbrieffen, Käuffen, Pündtnußen, Verträgen, Vergabungen etc. D. J. J. S[cheuchzer], 1725.</title><origDate when="1725">1725</origDate></head>
+<msContents><summary><quote>Diplomatum Helveticorum index chro- nologicus.</quote> <title>Chronologische Ordnung der zur helvetischen Histori dienenden Documenten</title>, <quote>Bullen, Freyheitsbrieffen, Käuffen, Pündtnußen, Verträgen, Vergabungen etc. D.</quote> <author>J. J. S[cheuchzer]</author>, 1725.</summary><msItem><note>2 Bde; I: 245 später bez. Bll.; II: 200 später bez. Bll. Chronol. geordnetes Urkundenregister zur Schweizergeschichte, teilweise über Kopien der Scheuchzer'schen Sammlung in Ms K12ff. ausserdem über Herrgott, Tschudi, Waldkirch etc. Kop. mit Ergänzungen von Joh. Hch Füssli, von dem auch die Aufschrift auf Bd I. Bd I: Bis 1499.</note></msItem><msItem><note>Bd II: 1532-1719. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/20. 1725.</extent></supportDesc></objectDesc><additions><p>Hinten (<locus from="196">Bl. 196 ff.</locus>) Einträge Joh. Hch Füssli's über die Jahre 1719-35.</p></additions><bindingDesc><p>Broschiert.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 920.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/8fee4dfb7368484bad224da991b7a07e">Ms K 5 - 6: Diplomatum Helveticorum index chronologicus</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118607308">Scheuchzer, Johann Jacob</persName><persName type="druck" cert="medium">Scheuchzer'schen</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

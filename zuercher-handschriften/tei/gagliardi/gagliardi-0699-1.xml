@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0699-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>J. J. Scheuchzer: Index hist[oriae] Capituli Thuricensis.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0699-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 144</idno><altIdentifier type="weitere"><idno>Ms H 144a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 144b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 144c</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 144d</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 144e</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 144f</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 144g</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 144h</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 144i</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 144j</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 144k</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 144l</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 144m</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 144n</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 144o</idno></altIdentifier><altIdentifier type="catalog"><idno>H 144 &amp; a—0.</idno></altIdentifier></msIdentifier>
+<head><title>J. J. Scheuchzer: Index hist[oriae] Capituli Thuricensis.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>J. J. Scheuchzer</author>: <title>Index hist[oriae] Capituli Thuricensis</title>.</summary><msItem><note><quote>Index realis et specialissimus in diplomata, quae pertinent ad annales ecclesiae et capituli Thuricensis aliorumque monasteriorum hujus urbis,</quote> d. h. alphab. geordnete Personal- und Sachnotizen etc. betr. die zürcherischen Klöster u. a., mit Verweisen auf die Dokumentensammlung in Ms. K 12ff., meist auf eingeklebten Zetteln.</note></msItem><msItem><note>46. Bd I (H 144): A-Cellarius.</note></msItem><msItem><note>Bd II (H 144 a): Cellatio-Gossower.</note></msItem><msItem><note>Bd III (H 144 b): Gotelubon-Luphin.</note></msItem><msItem><note>Bd IV (H 144 c): Lütpriester-Rüti.</note></msItem><msItem><note>Bd V (H 144 d): S-Ueberstüre.</note></msItem><msItem><note>Bd VI (H144e): Udalricus-Z.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 34/21. (17..). 6 Bde; I: 132 Bll.; II: 149 Bll.; III: 152 Bll.; IV: 182 Bll.; V: 152 Bll.; VI: 104 Bll. (Foliierung überall später).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einbände: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 699.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/e0846633d25446b6bc1d6deddb1d2a52">Ms H 83 - 150, 285 - 352, 366 - 367: Handschriften und Briefe aus dem Nachlass von Johann Jakob Scheuchzer (1672-1733)</ref></bibl></listBibl><listBibl>Vgl. <bibl>R. Steiger a.a.O. S. 27 Nr.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

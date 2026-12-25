@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1850-3-m182">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Handschriften zu Romanzen und Bilder".</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1850-3-m182" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Conrad Ferdinand Meyer</collection><idno>Ms CFM 174</idno><altIdentifier type="catalog"><idno>174</idno></altIdentifier></msIdentifier>
+<head><title>Handschriften zu Romanzen und Bilder".</title></head>
+<msContents><summary>Handschriften zu Romanzen und Bilder".</summary><msItem n="1">Entwurf eines Inhaltsverzeichnisses. -</msItem><msItem n="2"><title>Der Landschafter</title>. -Autogr., datiert: 1860. -<note>Anschliessend, ohne Ueberschrift, Jedes Ding hat seine Zeit".</note><note>Auf der Rückseite: <quote>Spielzeug.</quote></note></msItem><msItem n="3">Ohne Ueberschrift; beginnt <quote>Sei willkommen, Waldesschweigen.</quote> -Autogr. 4,4a, 4b, 5,5a, 5b,</msItem><msItem n="4">6. Jungfrau. -Nr.4 <quote>(Nachtlandschaft),</quote> 4 a und 5 <quote>(Nächtliche Wanderung)</quote> sowie 5 a <quote>(Jungfrau)</quote> sind Autographen; 4b (mit Vermerk <quote>Aeltere Redaktion),</quote> 5 b und 6 stammen von Betsys Hand.</msItem><msItem n="7">Interlaken. -<note type="ueberlieferung">Autogr.</note></msItem><msItem n="8">Spätjahr. -<note type="ueberlieferung">Autogr. ohne Ueberschrift.</note><note>Anschliessend, ebenfalls ohne Ueberschrift, der Text des Gedichtes Der Erntewagen".</note></msItem><msItem n="9">Verse Karls IX. an Ronsard. -<note type="ueberlieferung">Autogr. ; gestrichen.</note><note>Auf der Rückseite : <quote>Karl IX. an Ronsard.</quote></note></msItem><msItem n="10"><quote>(Aus dem Französischen.)</quote> 10.-13. Schon heut? Erst morgen! - Nr. 10 Autogr., mit textlich veränderter Wiederholung von Betsys Hand; Nr. 11-13 von Betsys Hand.<note>(13 mit Korrekturen Meyers; 12 ist das englische Original).</note></msItem><msItem n="14">-15. Jedes Ding hat seine Zeit. -<note type="ueberlieferung">Nr. 14 Autogr. ; Nr. 15 von Betsys Hand.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>4 a und 5 sind datiert (13. bzw. 15. Juni 1869).</extent></supportDesc></objectDesc><handDesc><p>Betsys Hand.</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1868.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1850-3 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1274a4b748a24fb2980d4cacb54abd07">Ms CFM 174: Romanzen und Bilder</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118581775">Meyer, Conrad Ferdinand</persName><persName type="druck" cert="low">Meyers</persName><note type="rolle">Verfasser (aut)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118581759">Meyer, Betsy</persName><persName type="druck" cert="low">Meyers</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

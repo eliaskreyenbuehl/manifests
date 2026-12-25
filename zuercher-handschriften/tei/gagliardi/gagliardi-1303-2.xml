@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1303-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Theologica. Historica. Epistolica.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1303-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 349</idno><altIdentifier type="catalog"><idno>S 349.</idno></altIdentifier></msIdentifier>
+<head><title>Theologica. Historica. Epistolica.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Theologica. Historica. Epistolica</title>.</summary><msItem><note><quote>Hauptinhalt: Kontroverse zwischen Dr. theol. Zimmermann und Pfr Schmuz wegen Schmuzens Dissertation De s. coena" (<locus from="1" to="51">Bl. 1-51</locus>); Reden, u.a. von Christoph Hochreutiner (1663) (<locus from="52" to="73">Bl. 52-73</locus>); Hch Prignitz:</quote> Von dem Wachsthume, Fortpflantzung und geschwinder Vermehrung des gemeinen Goldes ..., <quote>1762 (<locus from="90" to="103">Bl. 90-103</locus>); Schriftstücke (z.T. Originalbriefe) betr. Jak. Redinger, darunter Autographen R's, 1676-84 (Bl. 104-113 und 149-354); Schriftstücke betr. Diakon Joh. Kasp. Grob in Bischofszell, 1735—37 (Bl. 355 bis 363).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 23/18. (17..).</quote> <quote>363 später bez. Bll. Verschiedene Schreiber.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1303.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f3d2b75858e148e88b15d33f6bb23501">Ms S 349: Theologica. Historica. Epistolica.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

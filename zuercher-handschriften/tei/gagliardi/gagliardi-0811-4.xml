@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0811-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband zur Zürcher Geschichte, angelegt von Joh. Rud. Rordorf.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0811-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 148</idno><altIdentifier type="catalog"><idno>J 148.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband zur Zürcher Geschichte, angelegt von Joh. Rud. Rordorf.</title><origDate notBefore="1800" notAfter="1899">(18..)</origDate></head>
+<msContents><summary>Sammelband zur Zürcher Geschichte, angelegt von <author>Joh. Rud. Rordorf</author>.</summary><msItem n="1"><author>J. R. R'</author>: <title>Lexikon über veraltete Wörter und Ausdrücke</title>. -<note>Alphab. geordnet.</note><note>Mit Vorwort. <locus from="1" to="16">Bl. 1-16</locus></note></msItem><msItem n="2"><author>Fel. Ulr. Lindinner</author>: <title>Skizze einer Abhandlung über das Nothwendigste, so ein Geschichtsforscher des Mittelalters</title> <quote>von chronologischen Angaben verstehen sollte.</quote> - Mit chronól.<note type="ueberlieferung">Tabellen etc. Kop. von R', 1829. <locus from="17" to="33">Bl. 17-33</locus></note></msItem><msItem n="3"><title>Extract aus dem Original eines Jahr zeitbuchs des Klosters Selnau</title>, <quote>das sich 1849 noch im Archiv des Klosters Rheinau befindet.</quote> - Von J. R. R'.<note>Vorn Beschreibung des jetzt in der Zentralbibl. (Rh. 173) befindlichen Ori- Bl. 34—40 ginals.</note></msItem><msItem n="4">Verzeichnis, Regesten und Kopien zürcherischer Urkunden etc., ca. 810-1513. -<note type="ueberlieferung">Teilweise aus dem Stiftsarchiv im Grossmünster und aus dem Archiv der Antiquarischen Gesellschaft.</note><note>Ohne chronol. Ordnung. <locus from="41" to="64">Bl. 41—64</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 35/22. (18..). 64 später bez. Bll. (Rest des Bandes leer).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><history><origin>Angelegt von J. R. R' (1838-47).</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 811.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/dcdeb51c70c040429ced8f7b19675a8c">Ms J 148 - 159, 167, 170 - 171, 308 - 311, 313 - 316: Dokumente zur Zürcher- und Schweizergeschichte sowie zur Geschichte Familie Rordorf / Sammlung von Johann Rudolf Rordorf (1788-1854)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0643-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Joh. Jud]: DE VITA ET OBITU:</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0643-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 329</idno><altIdentifier type="catalog"><idno>G 329.</idno></altIdentifier></msIdentifier>
+<head><title>[Joh. Jud]: DE VITA ET OBITU:</title><origDate when="1574">1574</origDate></head>
+<msContents><summary>[Joh. Jud]: DE VITA ET OBITU:</summary><msItem><note>DE GENERE &amp; FAMILIA, liberis denique et nepotibus ...</note></msItem><msItem><note>Leonis Judae ... farrago.</note></msItem><msItem><note>Anno Domini 1574 <quote>...</quote></note></msItem><msItem><note><quote>(Haller II 1037).</quote></note></msItem><msItem><note><quote>fragm.</quote></note></msItem><msItem><note><quote>bll. geistl.</quote></note></msItem><msItem><note><quote>Inhalts.</quote></note></msItem><msItem><note><quote>Wohl autogr. Gedr. in Miscellanea Tigur.</quote></note></msItem><msItem><note><quote>III (1734), 1 S. 10-82. Bl. 2-3 mit Notizen über die Unruhen in Mülhausen (1578).</quote></note></msItem><msItem><note><quote>Bl. 56ff.</quote></note></msItem><msItem><note><quote>Aufzeichnungen J' J's über sein Leben und seine Familie.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 20/15. 1574.</quote> <quote>92 unbez. Bll. spätgot. beschr. Perg.-</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Einband: beschr. Perg.-</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 643.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8798aade7a044b1881f1f5ef47e0b249">Ms G 329: Johannes Jud: De vita et obitu, de genere et familia [...] Leonis Judae</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118558528">Jud, Leo</persName><persName type="druck" cert="low">Jud</persName><note type="rolle">Erwähnt</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/137666608">Jud, Johannes</persName><persName type="druck" cert="low">Jud</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

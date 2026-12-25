@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1156-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bundbuch: Verträge der Eidgenossen unter sich und mit Auswärtigen, ca. 1200-1707.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1156-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 2073</idno><altIdentifier type="weitere"><idno>Ms P 2074</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2075</idno></altIdentifier><altIdentifier type="catalog"><idno>P 2073-75.</idno></altIdentifier></msIdentifier>
+<head><title>Bundbuch: Verträge der Eidgenossen unter sich und mit Auswärtigen, ca. 1200-1707.</title><origDate when="1711">(1711)</origDate></head>
+<msContents><summary>Bundbuch: Verträge der Eidgenossen unter sich und mit Auswärtigen, ca. 1200-1707.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/21. (1711).</extent></supportDesc></objectDesc><bindingDesc><p>Lederband mit Goldpressung.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1156.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/21f08d292fa948de9a56bc4090c1d8a1">Ms P 2073 - 2075: Verträge der Eidgenossen unter sich und mit Auswärtigen</ref></bibl></listBibl></additional>
+<msPart n="Ms P 2073"><msIdentifier><idno>Ms P 2073</idno></msIdentifier><head>P 2073: S. 1-559;</head></msPart><msPart n="Ms P 2074"><msIdentifier><idno>Ms P 2074</idno></msIdentifier><head>P 2074: S. 560 1125;</head></msPart><msPart n="Ms P 2075"><msIdentifier><idno>Ms P 2075</idno></msIdentifier><head>P 2075: S. 1126-1653; Paginierung durchwegs urspr. Von einer einzigen Hand.</head><msContents><msItem><note>Ohne chronol.</note></msItem><msItem><note>Ordnung.</note></msItem></msContents><physDesc><additions><p>Vorn in Ms P 2073 Reg.</p></additions></physDesc></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

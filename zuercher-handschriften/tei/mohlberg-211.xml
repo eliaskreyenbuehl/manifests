@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-211">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gründungsgeschichte des Allerheiligenklosters zu Schaffhausen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-211" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 215 a. [</idno><altIdentifier type="catalog"><idno>211</idno></altIdentifier></msIdentifier>
+<head><title>Gründungsgeschichte des Allerheiligenklosters zu Schaffhausen.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Gründungsgeschichte des Allerheiligenklosters zu Schaffhausen.</summary><msItem>(<locus from="215" to="270">Ms C 215, Bl. 270</locus>: <title>Historia Fundationis Monasterii Omnium Sanctorum in Civ. Schaphusense</title>) (<locus from="1">S. 1</locus>) <incipit>Es ist ein alt gewonheit das man dik</incipit> ~ (<locus from="77">77</locus>) <explicit>helf uns got vatter sun und heiliger geist. amen.</explicit> (<bibl>gedr. F. J. Mone, Leben des Grafen Eberhart III. von Nellenburg, in: Quellensammlung der badischen Landesgeschichte I, 1848, S. 83-98</bibl>). <note>Folgt: (<locus from="78">78</locus>) Epilog: <quote>Also habent ir von der heiligen</quote> (<bibl>Mone, S. 98, Anm. f</bibl>).</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="78">78 Bl.]</measure><dimensions unit="cm"><note>22,2x15,5 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Schrift wie Ms C 215, 216, mit denen sie früher zusammen war.</p></handDesc><additions><p>Schwarzweiss-Photographie (in Pappband) der Originalhs: Schaffhausen, Histor. ant. Verein Nr. 149.</p></additions></physDesc>
+<history><origin><p>(<locus from="28">28</locus>) ... <quote>Dis [bůch] ward och angevangen of der pfaffenfasnacht abent und ward volendet uf Donstag vor der alten vas­ nacht im LXVII jar.</quote> Jo[hannes] T[rechsel]. <quote>Deo gratias.</quote></p></origin><provenance><p>Aus dem S. Agneskloster in Schaffhausen kam die Hs zur Zeit der Reformation nach Rheinau, von hier (1864) durch H. W. Harder nach Schaffhausen (<bibl>E. Wüscher-Becchi, Die Abtei Allerheiligen zu Schaffhausen, 1917, S. 22</bibl>).</p></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 211, S. 83.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 366"><p>Nr. 211 (C 215 a). Im Kleindruck: Statt: „Notizen von H. Werner ...“, lies: ... J. Werner. — Die ‚Historia Fundationis‘: <hi rend="italic">Dis ist der stiffter leben graf Eberhartes von Nellenburg,</hi> hat in der (Nr. 210) genannten Schrift von K. Schib S. (1-19) eine Neuausgabe gefunden. — Im Kleindruck: Statt: „Vgl. A. Bächtold ... S. 1099/2000“, lies: ... S. 1099/1100.</p></note></adminInfo><listBibl>Vgl. <bibl>A. Bächtold, Chronik von J. J. Rüeger, II (1892) S. 1099/2000, und die vorgehefteten Notizen von H. Werner und H. Weber</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

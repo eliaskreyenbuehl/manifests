@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1656-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienbände: Geschichte des Thurgaus, von Ittingen und von St. Maurice.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1656-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Rh. hist 16a</idno><altIdentifier type="weitere"><idno>Ms Rh. hist 16b</idno></altIdentifier><altIdentifier type="catalog"><idno>Rh. hist. 16a-b.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienbände: Geschichte des Thurgaus, von Ittingen und von St. Maurice.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienbände: Geschichte des Thurgaus, von Ittingen und von St. Maurice.</summary><msItem><note>16a: <author>K d F ä s i</author> : <title>Geschichte der Landgrafschaft Thurgau bis 1712</title>.</note></msItem><msItem><note>1 unbez. Bl. +363 urspr. bez. SS. + 9 unbez. Bll. 16b: <quote>Pars secunda Turgoviensis historiae...</quote></note></msItem><msItem><note><quote>Item pars tertia scriptorum ven. P. Henrici Mureri in qua continentur Chronicon... Ittingense, historia monasterii S. Mauritii item monasterii 00. SS. Schaffhusii nec non quaedam chartae de Rhenaugensis arcis destructione...</quote> - Abgeschrieben 1785.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 35/21. (17..). 6 unbez. Bll. + 171 + 331 urspr. bez. SS.</extent></supportDesc></objectDesc><handDesc><p>Abgeschrieben von P. Othmar Forster in Mammern.</p></handDesc><additions><p>Vorn Exlibris von Abt Bonaventura.</p></additions><bindingDesc><p>2 Halblederbände.</p></bindingDesc></physDesc><history><origin>Vom Verfasser zur Abschrift zur Verfügung gestellt 1784.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1656.</bibl></source></recordHist><note type="bereinigung">Signatur nach Kopf und Nachbarn berichtigt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/3127e6fd7dde43dd8829b048083d5b4b">Ms Rh / Ms Rh hist: Handschriften aus dem Kloster Rheinau</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

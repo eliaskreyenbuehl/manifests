@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1382-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Rechtsverhältnisse.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1382-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 122</idno><altIdentifier type="catalog"><idno>T 122.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Rechtsverhältnisse.</title><origDate notBefore="1535" notAfter="1783">1535–1783</origDate></head>
+<msContents><summary>Sammelmappe: Rechtsverhältnisse.</summary><msItem><note>Urteilsbrief betr. die Benutzung der Eulach in Winterthur, 1535 (Nr. 1); erbrechtliche Erläuterungen von 1629 und 1638 (Nr. la); Ratserkenntnis von Bremgarten wegen der Bewässerungsverhältnisse von Oberwil, 1633 (Nr. 1 b) ; Urkunde (Entwurf) betr. den Rechtshandel von Elisabeth Väldtmann, 1652 (Nr. 1c); Schuldbrief auf Frau Anna Huber geb. Salutz, 1682 (Nr. 1d); Kaufbrief um das Haus zur gelben Ilge (von Hans Ulr. Bodmer erworben), 1712 (Nr. 1 e) ; Auszüge betr. Grenzverhältnisse an der Reuss, bis 1760 (Nr. 2); Schriftstücke betr. den Wartauerhandel, 1695 (Nr. 3); Silbergabenrodel des Stadtgerichtes von 1719 und 1746 (Nr. 4-5); Joh. Hch Füssli: Ehesatzungen (Notizen), 1601-1783 (Nr. 6); Schriftstücke betr. die Erbschaftslage von Anna Helene Meyenberg geb. Egloff gegen Maria Helena Kaufmann geb. Forster, undat. (Nr. 8) und betr. das Erbrecht von Eglisau, Rafz, Wil, Hüntwangen, Wasterkingen etc. (Nr. 9); Hauptmann Holzhalb: Denkschrift betr. Verschärfung der Polizeistrafen für gewisse Vergehen, 1606 (Nr. 11); Schriftstücke betr. den Streit der Gemeinde Männedorf mit dem Abt von Einsiedeln, 1641 (Nr. 12), etc.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1382.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4a23d837b2cc4a6abb9a633d6653e0d4">Ms T 122: Rechtsverhältnisse, Sammelmappe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1259382613">Bodmer, Hans Ulrich</persName><persName type="druck" cert="high">Hans Ulr. Bodmer</persName><note type="rolle">Beteiligt</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118694162">Füssli, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Füssli</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

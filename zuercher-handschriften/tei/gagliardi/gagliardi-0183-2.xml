@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0183-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Beschreibung des Außzugs der Evan- gelischen von Ardt</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0183-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 39</idno><altIdentifier type="former"><idno>A 68</idno></altIdentifier><altIdentifier type="former"><idno>107</idno></altIdentifier><altIdentifier type="catalog"><idno>B 39 (A 68; 107).</idno></altIdentifier></msIdentifier>
+<head><title>Beschreibung des Außzugs der Evan- gelischen von Ardt</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Beschreibung des Außzugs der Evan- gelischen von Ardt</summary><msItem><note>im Land Schweytz am Zuger-See und des darauff erfolgeten Rap- perschwillerkriegs, Anno 1655.</note></msItem><msItem><note><quote>(Haller V Nr. 1146.)</quote></note></msItem><msItem><note type="ueberlieferung"><quote>Weitere Kopien, z. T. mit Ergänzungen, in Ms B 231 bis 233, E 101 Nr. 2, J 40 Nr. 1 und Ms L 479; unvollständige Kopien in Ms B 263 Nr. 4 und J 74a; Auszug in Ms E 104 Nr. 12.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 33/20. (16..).</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Orig.-einband: Perg. 204 später bez. Bil. Mit zahlreichen Aktenstücken. -</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 183.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d74ade94439241c7868a19967a337b9c">Ms B 39: Beschreibung des Außzugs der Evangelischen von Ardt im Land Schweytz am Zuger-See und des darauff erfolgeten Rapperschwillerkriegs, Anno 1655</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1348-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Variabände zur Schweizergeschichte aus dem Besitze von Joh. Leu.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1348-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 523</idno><altIdentifier type="weitere"><idno>Ms S 524</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 525</idno></altIdentifier><altIdentifier type="catalog"><idno>S 523-525.</idno></altIdentifier></msIdentifier>
+<head><title>Variabände zur Schweizergeschichte aus dem Besitze von Joh. Leu.</title><origDate notBefore="1600" notAfter="1799">(16..-17..)</origDate></head>
+<msContents><summary>Variabände zur Schweizergeschichte aus dem Besitze von Joh. Leu.</summary><msItem><note>Hauptinhalt: S 523: Beziehungen zu Frankreich (Nr. 2- 3 und 12); bürgerliche Reformation von 1713 (Nr. 4; vgl. Ernst Saxer: Die zürcherische Verfassungsreform vom Jahre 1713, S. VI Nr. 2 b); Aufzeichnungen über Zeitereignisse, ca. 1689-92 (Nr. 5); Gründe für den Bau einer reformierten Kirche in Azmoos, 1715 (Nr. 6); Notizen über die evangelische Pfarrei in Arbon (Nr. 7).</note></msItem><msItem><note>S 524: Chronologische Bibliographie zur schweizerischen Landeskunde, 1620-1760 (Nr. 1); Bibliographie von Biographien und Leichenreden für Schweizer des 16. und</note></msItem><msItem><note>17. Jahrhunderts (Nr. 2). ' S 525 : Huldigung für Landvogt J. J. Leu von Kiburg, 1736 (Ansprache des Landvogtes, Huldigungspredigten in verschiedenen Gemeinden; Nr.la—l); Abschiedspredigt für denselben in Kiburg, 1742 (Nr. Im); Huldigungspredigten für Landvogt J. J. Leu in Grüningen, 1690 (Nr. 2).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/18. (16..-17..). 3 Pappbände; 523: 185 Bll.; 524: 139 Bll.; 525: 158 Bll. Foliierung in allen Bänden modern.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1348.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/13c5210dd092412d834ae1b41b5f3406">Ms S 523 - 525: Variabände zur Schweizer Geschichte aus dem Besitz von Johannes Leu (1714-1782)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

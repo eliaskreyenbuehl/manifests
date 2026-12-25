@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1654-3-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Aegidius Tschudis und Junker Joh. Golders Be</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1654-3-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Rh. hist. 11</idno><altIdentifier type="catalog"><idno>Rh. hist. II.</idno></altIdentifier></msIdentifier>
+<head><title>Aegidius Tschudis und Junker Joh. Golders Be</title><origDate when="1794">1794</origDate></head>
+<msContents><summary>Aegidius Tschudis und Junker Joh. Golders Be-</summary><msItem><note>schreibungen des Kappelerkrieges.</note></msItem><msItem><note>Vorlage : <quote>Ms. bibliothecae nostrae N.</quote></note></msItem><msItem><note><quote>CXXIV.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 35/22,5. 1794. 3 unbez. Bil. + XLII + 297 gròsstenteils urspr. bez. SS. Abgeschrieben durch P. Moriz (Hohenbaum) van der Meer.</extent></supportDesc></objectDesc><bindingDesc><p>Halblederband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1655.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1654-3 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/3127e6fd7dde43dd8829b048083d5b4b">Ms Rh / Ms Rh hist: Handschriften aus dem Kloster Rheinau</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

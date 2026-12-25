@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0760-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Stammbuch von Hofrat Joh. Büel in Wien, seit 1783.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0760-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 549</idno><altIdentifier type="catalog"><idno>H 549.</idno></altIdentifier></msIdentifier>
+<head><title>Stammbuch von Hofrat Joh. Büel in Wien, seit 1783.</title><origDate notBefore="1700" notAfter="1899">(17..+ 18..)</origDate></head>
+<msContents><summary>Stammbuch von Hofrat Joh. Büel in Wien, seit 1783.</summary><msItem><note>355 grösstenteils urspr. bez. SS. + 4 unbez. Bll. Reg. Einträge von Beethoven (1806), C. Czerny, Gall, Ant. Graff, J. G. Jacobi, Kotzebue, J. C. Lavater, J. G. Müller und Joh. v. Müller, Jean Paul, Hch Pestalozzi, Schiller (1802), Barbara Schulthess, Ph. A. Stapfer u. a.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 11/18. (17..+ 18..).</extent></supportDesc></objectDesc><decoDesc><p>Titelbl. Federzeichnung (ebenso Bl. 240 b); Bl. 268 und letztes Bl. Bleistiftzeichnungen.</p><p>Zwischen Bl. 338/39 Aquarell.</p></decoDesc><additions><p>Hinten alphab. Verzeichnis.</p></additions><bindingDesc><p>Orig.-einband: Leder mit gepresstem Goldrand.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 760.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-81911">e-manuscripta: Ms H 549</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/2299341/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/fa4b4131ac2d4cb1ad9df71dcaae33f2">Ms H 549: Stammbuch von Johannes Büel</ref></bibl></listBibl><listBibl><bibl>Ueber die Einträge, sowie über Ms H 550 &amp; 551 vgl. J. Bächtold: Aus Hofrath Büel's Stammbüchern, im Zürcher Taschenbuch 1892 S. 132 ff.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/135655811">Büel, Johannes</persName><persName type="druck" cert="high">Joh. Büel</persName><note type="rolle">Zusammenstellender (com)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118508288">Beethoven, Ludwig van</persName><persName type="druck" cert="medium">Beethoven</persName><note type="rolle">Schreiber (scr)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118607626">Schiller, Friedrich</persName><persName type="druck" cert="medium">Schiller</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

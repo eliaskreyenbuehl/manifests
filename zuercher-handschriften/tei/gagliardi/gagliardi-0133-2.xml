@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0133-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Waser: Descritione d'un viaggio da Zurigho a Napoli et d'un altro da Napoli a Zurigo ... insieme de gli ordinarii che partono ogni settimana delle principali città ... et delle monete che vi si spendono con altre menutie, 1617.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0133-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 157</idno><altIdentifier type="former"><idno>815</idno></altIdentifier><altIdentifier type="catalog"><idno>A 157 (815).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Waser: Descritione d'un viaggio da Zurigho a Napoli et d'un altro da Napoli a Zurigo ... insieme de gli ordinarii che partono ogni settimana delle principali città ... et delle monete che vi si spendono con altre menutie, 1617.</title><origDate when="1617">1617</origDate></head>
+<msContents><summary><author>Joh. Hch Waser</author>: <title>Descritione d'un viaggio da Zurigho a Napoli</title> et d'un altro da Napoli a Zurigo ... insieme de gli ordinarii che partono ogni settimana delle principali città ... et delle monete che vi si spendono con altre menutie, 1617.</summary><msItem><note type="ueberlieferung"><quote>Autogr.</quote></note></msItem><msItem><note type="ueberlieferung"><quote>Inhalt und Beilagen den entsprechenden Teilen von Ms G1 ähnlich, doch weniger reichhaltig.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 20,5/16. 1617.</quote> <quote>612 urspr. bez. SS. + 11 unbez. Bll. Reg. (Rest des Bandes leer).</quote></extent></supportDesc></objectDesc><decoDesc><p><quote>Kupferstichrahmen aufgeklebt, Schriftraum ausgeschnitten.</quote></p><p><quote>Zahlreiche Beilagen: Karten in Federzeichnung und Kupferstich, Pläne, Ansichten, Reproduktionen von Statuen und Gemälden, Trachtenbilder, Bauten etc. in Holzschnitt, Kupferstich und getuschter Federzeichnung.</quote></p></decoDesc><additions><p><quote>Hinten Reg. Auf dem Titelbl.</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Perg. mit Wappen und Initialen</quote> HHW.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 133.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a298b09c558c49e0b73b9603f27c6a14">Ms A 157: Descritione d'un viaggio da Zurigho a Napoli et d'un altro da Napoli a Zurigo</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Waser</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

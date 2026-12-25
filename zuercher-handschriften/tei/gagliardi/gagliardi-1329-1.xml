@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1329-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband, anscheinend aus dem Besitze von Joh. Ulr. Bachofen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1329-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 436</idno><altIdentifier type="catalog"><idno>S 436.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband, anscheinend aus dem Besitze von Joh. Ulr. Bachofen.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Sammelband, anscheinend aus dem Besitze von Joh. Ulr. Bachofen.</summary><msItem><note>Hauptinhalt: Lateinische Schulrede, gehalten am Carolinum,</note></msItem><msItem><note>16. Dez. 1673 (Verfasser nicht genannt; Nr. 1); Auszüge aus Briefen von Joh. Hch Schweizer in Hanau an J. U. Bachofen in Zürich, Dez. 1665-Dez. 1667 (Nr. 2); Reise eines Ungenannten nach Kassel zur Hochzeit des Prinzen Christian von Dänemark mit der Prinzessin Amalie von Hessen, 1666 (Nr. 3); Briefe (meist Kopien) von J. U. Bachofen an Gerold Edlibach, J. J. Ganteswil, Joh. Hch Grebel, Joh. Hegi, Joh. Rud. Hess, Joh. Kd Hoffmeister, Joh. Hch Holzhalb, Rud. Hospinian, J. H. Hottinger, Pfr J. J. Lavater (Gachnang), Joh. Hch Ott, Pfr Joh. Ryff (Gossau), Hch Schiegg (Steinfurt), Kd, Joh., J. J. und Rud. Scheuchzer, Joh. Hch Schweizer, Ulr. Stampfer (Ponteville), Felix Steinbrüchel, Jak. Wonlich, Pfr J. J. Zeller (Seengen) etc., u. a. betr. den Wigoltingerhandel (Nr. 4) ; Memorial über Erziehung (in Nr. 4: Bl. 151); Brief (Orig.) von J. U. Bachofen an Rittmeister Escher,</note></msItem><msItem><note>20. Mai 1704 (nach Nr. 4) ; 2 Briefe (Originale) des Landgrafen Wilhelm von Hessen-Kassel und der Gräfin Hedwig Sophie an Graf Wilhelm von Solms und die verwitwete Gräfin von Solms-Greifenstein,</note></msItem><msItem><note>27. März und</note></msItem><msItem><note>9. Nov. 1667 (Nr. 7) ; Schriftstücke betr. die Erziehung des jungen Grafen von Solms-Greifenstein, 1667/68 (Nr. 13, 14, 19, 20); Briefe (z.T. Originale) von, an und über Joh. Ulr. Bachofen, ca. 1668-97.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/17. (16..). 367 später bez. Bll. Verschiedene Schreiber.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-Perg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1329.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4e53b2a9e98d4c86bcc729e51ccf7ca3">Ms S 436: Sammelband, wohl aus dem Besitz von Johann Ulrich Bachofen (1643-1700)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

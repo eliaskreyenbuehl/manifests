@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0615-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Anonyme Zürcher- und Schweizerchronik von ca. 1540, mit Nachträgen bis 1567.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0615-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 216</idno><altIdentifier type="catalog"><idno>G 216.</idno></altIdentifier></msIdentifier>
+<head><title>Anonyme Zürcher- und Schweizerchronik von ca. 1540, mit Nachträgen bis 1567.</title><origDate notBefore="1600" notAfter="1799">(16../17..)</origDate></head>
+<msContents><summary>Anonyme Zürcher- und Schweizerchronik von ca. 1540, mit Nachträgen bis 1567.</summary><msItem><note type="ueberlieferung">Gesch. Bd 32 S. 139ff.; vgl. auch P. Schweizer in den Zwingliana Bd III S. 261 ff. Die vorliegende Kopie geht auf eine von Felix Schwytzer († 1570) spätestens 1567 geschriebene Vorlage zurück.</note></msItem><msItem><note type="ueberlieferung">Sie enthält <quote>z.T.</quote> mehr, <quote>z.T.</quote> weniger als die anderen Kopien G 401 a, L 447 Nr. 2, S 409 Nr. 1 und S 427 und die weiteren Luginbühl bekannten Hss und hat alle Nachrichten chronologisch durcheinander gewirrt. Der Eingang der Vorlage scheint verloren gewesen zu sein.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/18. (16../17..). 153 urspr. bez. SS. Beschrieben und auszugsweise hg. von R. Luginbühl im Jahrb. f. schweiz.</extent></supportDesc></objectDesc><bindingDesc><p>Halbleinwandband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 615.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e2ddd10a77be46ce922b32ecb8fa4f2c">Ms G 216: Anonyme Zürcher- und Schweizerchronik</ref></bibl></listBibl><listBibl><bibl>Die auf die Eroberung von Yverdon (1536) bezügliche Stelle ist französisch wiedergegeben in der Revue hist. vaudoise 42 (1934) S. 340 f.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

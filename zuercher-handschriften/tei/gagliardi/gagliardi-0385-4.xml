@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0385-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Kasp. Hagenbuch: Bibliotheca Epi- graphica.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0385-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 304</idno><altIdentifier type="weitere"><idno>Ms C 305</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 306</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 307</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 308</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 309</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 310</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 311</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 312</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 313</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 314</idno></altIdentifier><altIdentifier type="former"><idno>Gal. XIX 115-125</idno></altIdentifier><altIdentifier type="catalog"><idno>C 304-314 (Gal. XIX 115-125).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Kasp. Hagenbuch: Bibliotheca Epi- graphica.</title><origDate notBefore="1750" notAfter="1759">(175.)</origDate></head>
+<msContents><summary><author>Joh. Kasp. Hagenbuch</author>: <title>Bibliotheca</title> Epi- graphica.</summary><msItem><note type="ueberlieferung"><quote>Autogr. Der Titel ist in der Sammlung selbst nicht enthalten, aber H' bezeichnet sie so am Anfang der folgenden Sammlung (Ms C 315 S. 3). -</quote></note></msItem><msItem><note><quote>Enthält neben den Herausgebern epigraphischer Werke alle Personen und Körperschaften, welche als Mitarbeiter, Förderer, Besitzer von Inschriften etc. etc. genannt werden, mit Angaben über ihre Persönlichkeit, ihre Werke, deren Benutzung durch H' etc. etc. In allen Bänden viel freier Raum.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 21/17. (175.).</quote> <quote>11 Bde; 304: 775 SS.; 305: 775 SS.; 306: 779 SS.; 307: 792 SS.; 308: 794 SS.; 309: 793 SS.; 310: 791 SS.; 311: 779 SS; 312: 800 SS.; 313: 772 SS.; 314: 295 SS. (überall von H' bez.; Rest leer).</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Halbperg.-bände.</quote></p></bindingDesc></physDesc><history><provenance><quote>Vorn in C 304:</quote> Casp. Hagenbuchii 1754.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 385.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/9219383f893a483c8a8601a86866fefa">Ms C 221-224, 231, 232, 240-264, 266-295, 298-336, 339, 361, 381-384, 391-393, 396-397: Schriften von Johann Caspar Hagenbuch (1700-1763)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

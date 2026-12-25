@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1850-3-m217">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Zusammenstellung von Titeln für eine zweibändige Sammlung:</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1850-3-m217" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Conrad Ferdinand Meyer</collection><idno>Ms CFM 205c</idno><altIdentifier type="catalog"><idno>205 c</idno></altIdentifier></msIdentifier>
+<head><title>Zusammenstellung von Titeln für eine zweibändige Sammlung:</title></head>
+<msContents><summary>Zusammenstellung von Titeln für eine zweibändige Sammlung:</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1876.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1850-3 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ca02fdbe449c4a52b88b36fcbb22ba5e">Ms CFM 205: Fragment zu einem Drama "Heinrich IV."</ref></bibl></listBibl></additional>
+<msPart n="1"><msIdentifier><idno>1</idno></msIdentifier><head>I.</head><msContents><msItem n="1"><title>Die Kraft des Prodeüs</title>.</msItem><msItem n="2"><title>Conrad Grebel</title>.</msItem><msItem n="3"><title>Der Markese von Pescara</title>.</msItem></msContents></msPart><msPart n="2"><msIdentifier><idno>2</idno></msIdentifier><head><quote>II.</quote></head><msContents><msItem n="1"><title>Das Ende eines Klosters</title>.</msItem><msItem n="2"><title>Madame</title>.</msItem><msItem n="3"><title>Pseudoisidorus</title>. - Autogr.</msItem></msContents></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

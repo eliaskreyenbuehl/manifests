@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-313">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Evangelium secundum Johannem.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-313" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 148 a</idno><altIdentifier type="catalog"><idno>313</idno></altIdentifier></msIdentifier>
+<head><title>Evangelium secundum Johannem.</title><origDate notBefore="1100" notAfter="1199">12. Jahrh.</origDate></head>
+<msContents><summary>Evangelium secundum Johannem.</summary>(<locus from="2v">Bl. 2ᵛ</locus>) <incipit>In principio</incipit> ~ (<locus from="73r">73ʳ</locus>) <explicit>qui scribendi sunt libros.</explicit><note>Voraus: (<locus from="1v" to="2v">1ᵛ–2ᵛ</locus>) Prolog: <quote>Hic est Johannes</quote> (<bibl>M. 92, 633-636</bibl>).</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="73">73 Bl.</measure><dimensions unit="cm"><note>23,5x15,7 cm.</note></dimensions></extent><collation><p>Alte Lagenbezeichnungen: (8ᵛ) A ~ (65ᵛ) G.</p></collation><condition><p>Am obern Rande durch Nässe geschädigt.</p></condition></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand mit ausgesparten breiten Rändern für Glossen.</p></handDesc><decoDesc><p>Rote Anfangsbuchstaben.</p></decoDesc><bindingDesc><p>Moderner grauer Karton mit Lederrücken. Mit Rückentitel: Evangelium Johannis latine.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 313, S. 131.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/b1c19acd8b544356a3fb5bc845dc3e83">ZBcollections: Evangelium secundum Johannem</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCb1c19acd8b544356a3fb5bc845dc3e83">swisscollections: Evangelium secundum Johannem</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1591-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Registerarbeiten zu Manuskripten Lindinners und zu Zeitschriften; Urkunden . . . nebst Betrachtungen . .. wie Collatur und Decimatur in der Kirchgemeinde Seengen .. .an . . . Zürich gekommen . . ., 1836 (Autogr.) ; Beiträge zur Geschichte des Canton Baden, 1798-99 (Autogr.) ; kleinere Abhandlungen Lindinners über Eigentum, über Kampf der Willkür gegen Menschenrecht; Brief von Hch Zschokke an L' (Aarau, 4. Okt. 1831); zwei Tuschskizzen von Felix Christoph Fuchs, Stadtschreiber in Rapperswil, zu Lindinners Erzählung Mathilde von Liebenberg"; Schriftstücke betr. Lindinners amtliche Tätigkeit, ca. 1805-35.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1591-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Felix Ulrich Lindinner</collection><idno>Ms Lind 75</idno><altIdentifier type="catalog"><idno>75 :</idno></altIdentifier></msIdentifier>
+<head><title>Registerarbeiten zu Manuskripten Lindinners und zu Zeitschriften; Urkunden . . . nebst Betrachtungen . .. wie Collatur und Decimatur in der Kirchgemeinde Seengen .. .an . . . Zürich gekommen . . ., 1836 (Autogr.) ; Beiträge zur Geschichte des Canton Baden, 1798-99 (Autogr.) ; kleinere Abhandlungen Lindinners über Eigentum, über Kampf der Willkür gegen Menschenrecht; Brief von Hch Zschokke an L' (Aarau, 4. Okt. 1831); zwei Tuschskizzen von Felix Christoph Fuchs, Stadtschreiber in Rapperswil, zu Lindinners Erzählung Mathilde von Liebenberg"; Schriftstücke betr. Lindinners amtliche Tätigkeit, ca. 1805-35.</title><origDate notBefore="1798" notAfter="1836">1798-99, 1836, ca. 1805-35</origDate></head>
+<msContents><summary>Registerarbeiten zu Manuskripten Lindinners und zu Zeitschriften; <quote>Urkunden . . . nebst Betrachtungen .</quote> .. <quote>wie Collatur und Decimatur in der Kirchgemeinde Seengen .. .an . . . Zürich gekommen . .</quote> ., 1836 (Autogr.) ; <quote>Beiträge zur Geschichte des Canton Baden,</quote> 1798-99 (Autogr.) ; kleinere Abhandlungen Lindinners über Eigentum, über Kampf der Willkür gegen Menschenrecht; Brief von Hch Zschokke an L' (Aarau, 4. Okt. 1831); zwei Tuschskizzen von Felix Christoph Fuchs, Stadtschreiber in Rapperswil, zu Lindinners Erzählung Mathilde von Liebenberg"; Schriftstücke betr. Lindinners amtliche Tätigkeit, ca. 1805-35. -</summary></msContents><physDesc><objectDesc><supportDesc><extent>1 Mappe.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1591.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/ed8f7f42d9014a0eaa6f5b1d9c936542">Ms Lind 1 - 101: Lindinner, Felix Ulrich (1762-1854) : Nachlass</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

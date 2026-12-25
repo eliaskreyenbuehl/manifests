@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-026">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Federzeichnungen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-026" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 2</idno><altIdentifier type="former"><idno>B 2</idno></altIdentifier><altIdentifier type="former"><idno>219</idno></altIdentifier><altIdentifier type="catalog"><idno>26</idno></altIdentifier></msIdentifier>
+<head><title>Federzeichnungen.</title><origDate notBefore="1600" notAfter="1699">17. Jahrh.</origDate></head>
+<msContents><summary>Federzeichnungen.</summary><msItem n="1">(<locus from="1r" to="3r">1ʳ–3ʳ</locus>) Drei Reiterbilder.</msItem><msItem n="2">(<locus from="4r" to="108r">4ʳ–108ʳ</locus>) Zeichnungen von Pferdegebissen etc.</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="108">108 Bl.</measure><dimensions unit="cm"><note>40,0x31,0 cm.</note></dimensions></extent><collation><p>Alle Verso-Seiten unbeschrieben. Vorne Blätter herausgerissen.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer Hand mit leichter Tusche.</p></handDesc><additions><p>Ausserdem (auf dem zweiten Deckel: Missalfragment mit Neumen (14. Jahrh.); auf dem Vorderdeckel (innen): <quote>questo libro e di me Gouanno Pagano.</quote></p></additions><bindingDesc><p>Perg.-band aus Passionarblättern (13. Jh.).</p><p>Als Vorderdeckel: <quote>pars insigniter sacre christianitatis ~ Inde venerabilis dei cultor Emmerammus episcopus corde</quote> | (<bibl>gedr. MGH.SS. rer. meroving. IV, S. 472¹¹–475⁵</bibl>), als zweiter Deckel: | <quote>tus Vitalis sacerdos in urbe eadem qua corpus ~ habitatoribus eiusdem de membris innotuit</quote> (<bibl>MGH., S. 492¹⁵–495¹⁶</bibl>).</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 26, S. 13.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 347"><p>Nr. 26 (C 2, alte Nr. B 2; 219). Statt: „Von einer Hand“, lies: Von einer einzigen Hand.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/3878b8501b404a29bbe6db86df1f7afb">ZBcollections: Federzeichnungen von Trensen, Kandaren und weiteren Bestandteilen des Zaumzeugs</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC3878b8501b404a29bbe6db86df1f7afb">swisscollections: Federzeichnungen von Trensen, Kandaren und weiteren Bestandteilen des Zaumzeugs</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

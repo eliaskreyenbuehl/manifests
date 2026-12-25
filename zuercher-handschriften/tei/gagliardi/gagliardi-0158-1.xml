@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0158-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bernhard Lindauer (Lindover): ANNALES oder kurtze verzeichnußen chronicwirdiger geschichten von der Statt Winterthur ..., ca. 1244-1581 (Haller IV Nr. 400 und 600).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0158-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 13</idno><altIdentifier type="former"><idno>A 43</idno></altIdentifier><altIdentifier type="former"><idno>29</idno></altIdentifier><altIdentifier type="catalog"><idno>B 13 (A 43; 29).</idno></altIdentifier></msIdentifier>
+<head><title>Bernhard Lindauer (Lindover): ANNALES oder kurtze verzeichnußen chronicwirdiger geschichten von der Statt Winterthur ..., ca. 1244-1581 (Haller IV Nr. 400 und 600).</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary><author>Bernhard Lindauer</author> (Lindover): <title>ANNALES oder kurtze verzeichnußen chronicwirdiger geschichten von der Statt Winterthur</title> <quote>...,</quote> ca. 1244-1581 (Haller IV Nr. 400 und 600).</summary><msItem><note type="ueberlieferung">Orig., grösstenteils autogr. (s. A. Hafner im Nbl. Stadtbibl. Winterthur 1880 S. 20).</note></msItem><msItem><note>Zunächst zusammenhangslose Auszüge aus Stumpf, Laur. Bosshart u. a., mit kürzeren eigenen Notizen, ohne jede chronol. Ordnung (<locus from="1" to="33">Bl. 1-33</locus>).</note></msItem><msItem><note>Hierauf ungeordnete Materialien zur Geschichte Winterthurs : Blutgerichtsordnung, Urkunden, Mandate, Kirchen- und Schulordnungen, Briefe, Flugblätter, Zeitungen etc., vorzugsweise über die Jahre 1540-81, wieder mit zahlreichen Einzelnotizen durchsetzt (einzelnes bei Hafner S. 20ff. gedr.).</note></msItem><msItem><note>Neben den lokalen Ereignissen auch die europäischen Geschehnisse: Schmalkaldischer Krieg, Tridentinum, Hugenottenkriege, sowie die allgemeinen schweiz. Angelegenheiten berücksichtigend (Tagsatzungsabschiede, Gedichte etc.).</note></msItem><msItem><note>Das Ganze eher eine ungeordnete Materialsammlung, als eine Chronik.</note></msItem><msItem><note>Einzelne Stücke lat.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33,5/21,5. (15..).</extent><collation><p>Am Ende z. T. falsch eingebunden.</p></collation></supportDesc></objectDesc><decoDesc><p>Vereinzelte Federzeichnungen (Kometen, Visionen etc.).</p></decoDesc><bindingDesc><p>Orig.-einband: Perg. 246 später bez. Bll. (Rest des Bandes leer).</p></bindingDesc></physDesc><history><origin>Zwischen 1563-81 gesammelt.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 158.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/40d5adb8e14d429a8603b11fbcd14d2d">Ms B 13: ANNALES oder kurtze verzeichnußen chronicwirdiger geschichten von der Statt Winterthur..., ca. 1244-1581</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

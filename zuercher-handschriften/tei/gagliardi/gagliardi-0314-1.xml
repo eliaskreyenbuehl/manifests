@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0314-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Schriftstücke zur Geschichte des Stäfner Handels, 1794-1796.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0314-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 272</idno><altIdentifier type="catalog"><idno>B 272.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Schriftstücke zur Geschichte des Stäfner Handels, 1794-1796.</title><origDate notBefore="1790" notAfter="1899">179 ./18..</origDate></head>
+<msContents><summary>Kopienband: Schriftstücke zur Geschichte des Stäfner Handels, 1794-1796.</summary><msItem n="1">Ueber die einzelnen Bestandteile s. Inh.- verz. von Sal. A. Voegelin hinten (nach S. 194).</msItem><msItem>Wichtigere Stücke: S. 1-40: Sog. <title>Stäfner Memorial</title>. -</msItem><msItem>Gedr. in den Quellen zur Schweizer Gesch. Bd 17 S. 233 ff. S. 41-81: Sog. <title>Waldmann'scher Spruchbrief für die Gemeinden am Zürichsee</title>, 9. Mai 1489. -<note type="ueberlieferung">Nach dem vidimierten Exemplar vom 28. Juni 1525.</note></msItem><msItem>S.83-96: <title>Kappeler Brief</title>, 3. Febr. 1532.</msItem><msItem>S. 97-128: [<author>Joh. Hch Schinz</author>]: <title>Historische Beleuchtung über den sogenañ- ten Waldmannischen Brief de anno 1489 und sein Vidimus de anno 1525</title>, <quote>desgleichen über den sogenannten Cappeler Brief vom Jahr 1532.</quote> - Gedr. a.a.O. S. 300ff.</msItem><msItem>S. 129-194: Allerlei Aktenstücke.</msItem><msItem n="2">Chronologisch geordnete Sammlung der Strafurteile, Verhöre, Proklamationen etc. im Stäfner Handel, 16. April 1794 bis 2. Sept. 1795.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34,5/21. (179 ./18..). 195 + 165 urspr. bez. SS. In zwei Abteilungen. 165 urspr. bez. SS.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 314.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c2a359d3c5e141358bac1f333328bf33">Ms B 272: Kopienband: Schriftstücke zur Geschichte des Stäfner Handels 1794-1796.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

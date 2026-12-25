@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0823-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Geschlechter-Buch der Statt Zürich, innhaltende eine Verzeichnus aller deren, so auß iedem Geschlecht das Regimentt und darvon abhangende Stellen verwaltet haben, von Anno 1111 biß auff ietzige Zythen ...</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0823-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 196</idno><altIdentifier type="catalog"><idno>J196.</idno></altIdentifier></msIdentifier>
+<head><title>Geschlechter-Buch der Statt Zürich, innhaltende eine Verzeichnus aller deren, so auß iedem Geschlecht das Regimentt und darvon abhangende Stellen verwaltet haben, von Anno 1111 biß auff ietzige Zythen ...</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Geschlechter-Buch der Statt Zürich</title>, innhaltende eine Verzeichnus aller deren, so auß iedem Geschlecht das Regimentt und darvon abhangende Stellen verwaltet haben, von Anno 1111 biß auff ietzige Zythen ...</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 21/16. (17..).</quote> <quote>13 unbez. B. Reg. + 892 urspr. bez. SS. Nach Geschlechtern alphab. geordnet. Ueber den Fortsetzer s. das Titelbl. und Eintrag auf S. 212.</quote></extent></supportDesc></objectDesc><handDesc><p><quote>In der Hauptsache von der Hand von Ms J 195. Titel, Reg. und Aufschriften von der Hand von Hans Wilp. Zoller.</quote></p></handDesc><additions><p><quote>Vorn Inh.-verz., resp. Register.</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Halbperg.</quote></p></bindingDesc></physDesc><history><origin><quote>Fortgesetzt von</quote> <author>Hans Kasp. Heß</author> <quote>zum Leuwenstein, bis ca. 1740.</quote></origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 823.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b166ce93c38a40109b4e908082db89f3">Ms J 196: Geschlechter-Buch der Statt Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="medium">Zoller</persName><note type="rolle">Beteiligt</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089449097">Hess, Hans Kaspar, Postdirektor</persName><persName type="druck" cert="medium">Heß</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

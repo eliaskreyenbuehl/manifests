@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0748-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Brief bände: Joh. Jakob Hottingers, des ältern Briefwechsel, ca. 1670-1735.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0748-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 356</idno><altIdentifier type="weitere"><idno>Ms H 357</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 358</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 359</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 360</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 361</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 362</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 363</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 364</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 364a</idno></altIdentifier><altIdentifier type="catalog"><idno>H 356 364 &amp; a.</idno></altIdentifier></msIdentifier>
+<head><title>Brief bände: Joh. Jakob Hottingers, des ältern Briefwechsel, ca. 1670-1735.</title><origDate notBefore="1600" notAfter="1799">(16..— 17..)</origDate></head>
+<msContents><summary>Brief bände: <quote>Joh. Jakob Hottingers, des ältern Briefwechsel,</quote> ca. 1670-1735.</summary><msItem><note>Teilweise lat. und franz. Ohne ersichtliche Ordnung; z. T. falsch eingebunden.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 25/17 (Reg.-bd: 38,5/25). (16..— 17..). 9 Briefbände; I: 147 Stücke; II: 188 St.; III: 168 St.; IV: 151 St.; V: 132 St.; VI: 126 St.; VII: 302 später bez. Bll.; VIII: 140 St. (Zählung, wie in I-VI, urspr.); IX: ` 250 später bez. Bll., Reg.-bd: 120 später bez. Bll. Originale, meist von ausländischen Korrespondenten.</extent></supportDesc></objectDesc><additions><p>Der Registerband enthält ein alphab. Reg. aus aufgeklebten Streifen.</p><p>In Bd I-III je vorn ein Verz. der Schreiber von J. M. Usteri.</p></additions><bindingDesc><p>Orig.-einbände: Halbperg.</p><p>(Reg.-bd: Pappband).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 748.</bibl></source></recordHist><note type="bereinigung">Signatur nach Kopf und Nachbarn berichtigt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/b3bd1e27101b44c0992fae3b7ef560f6">Ms H 356- 364 &amp; a: Briefe an Johann Jakob Hottinger (1652-1735)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117013463">Hottinger, Johann Jakob</persName><persName type="druck" cert="high">Joh. Jakob Hottingers</persName><note type="rolle">Bestandsbildner; Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

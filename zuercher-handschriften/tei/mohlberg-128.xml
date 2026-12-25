@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-128">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sedulii Scotti Commentum in Eutychis artem.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-128" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 99</idno><altIdentifier type="former"><idno>422</idno></altIdentifier><altIdentifier type="catalog"><idno>128</idno></altIdentifier></msIdentifier>
+<head><title>Sedulii Scotti Commentum in Eutychis artem.</title><origDate notBefore="0800" notAfter="0899">9. Jahrh.</origDate></head>
+<msContents><summary><author>Sedulii Scotti</author> <title>Commentum in Eutychis artem</title>.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>De grammatica: [Q]uoniam in arte Euticis grammatici</incipit> ~ (<locus from="31v">31ᵛ</locus>) <explicit>de nominibus sint traducta</explicit> (<bibl>gedr. H. Hagen, Anecdota Helvetica, 1870, S. 1-38</bibl>)</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="31">31 Bl.</measure><dimensions unit="cm"><note>20,7x15,2 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer Hand.</p></handDesc><bindingDesc><p>Pappband mit Pergamentecken und -rücken (wie Ms C 98).</p></bindingDesc></physDesc>
+<history><provenance>Aus St. Gallen?</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 128, S. 52.</bibl></source></recordHist></adminInfo><listBibl>Vgl. <bibl>Mario Esposito, Hiberno-latin Mss in the libraries of Switzerland II, in: Proceedings of the Royal Irish Academy, Vol. XXX, Sect. C Nr. 1 (1912) S. 9 f.</bibl></listBibl><listBibl>Vgl. <bibl>J. J. Scheuchzer in Ms C 366, Bl. 112, Nr. 466: De Grammatica. Perg. 4°.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/49f56c7c968142ba8c732b9d6814134a">ZBcollections: Sedulii Scotti Commentum in Eutychis artem.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC49f56c7c968142ba8c732b9d6814134a">swisscollections: Sedulii Scotti Commentum in Eutychis artem.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

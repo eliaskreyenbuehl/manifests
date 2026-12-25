@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0764-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Aktenstücke über Abschluss und Durchführung des Rorschacher Friedens (1714), gesammelt von Gesandtschaftssekretär Hans Wilpert Zoller.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0764-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 21</idno><altIdentifier type="catalog"><idno>J21.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Aktenstücke über Abschluss und Durchführung des Rorschacher Friedens (1714), gesammelt von Gesandtschaftssekretär Hans Wilpert Zoller.</title><origDate when="1714">1714</origDate></head>
+<msContents><summary>Kopienband: Aktenstücke über Abschluss und Durchführung des Rorschacher Friedens (1714), gesammelt von Gesandtschaftssekretär Hans Wilpert Zoller.</summary><msItem><note>Orig.-einband : Perg. 15 unbez. Bll. Inh.-verz. + 423 urspr. bez. Bl. Relationen, Missive, Berichte, statistische Aufstellungen, Rechnungen, Briefe u.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 33/21. 1714.</extent></supportDesc></objectDesc><handDesc><p>a. Von einer einzigen Hand.</p></handDesc><decoDesc><p>Vorn Inh.-verz. Zwischen Bl. 173 &amp; 174 Federzeichnungen: Ansichten und Pläne von Befestigungen des Abts von St. Gallen. -</p></decoDesc></physDesc><history><provenance>Früherer Besitzer: Joh. Hch Schinz?</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 764.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8f63e7d1f29d4192bb7f825a39869dfe">Ms J 21: Dokumente über Abschluss und Durchführung des Rorschacher Friedens. Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zoller</persName><note type="rolle">Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

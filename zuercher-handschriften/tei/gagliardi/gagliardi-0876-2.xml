@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0876-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Geschichte der Stadt Zürich, im Zusammenhang der allgemeinen Geschichte, bis 1708.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0876-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 358</idno><altIdentifier type="weitere"><idno>Ms J 359</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 360</idno></altIdentifier><altIdentifier type="catalog"><idno>J 358-360.</idno></altIdentifier></msIdentifier>
+<head><title>Geschichte der Stadt Zürich, im Zusammenhang der allgemeinen Geschichte, bis 1708.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Geschichte der Stadt Zürich</title>, im Zusammenhang der allgemeinen Geschichte, bis 1708.</summary><msItem><note>Orig-einbände: Perg. Eher eine Materialsammlung mit Quellenzitaten, als zusammenhängende Darstellung.</note></msItem><msItem><note>Verf. ungenannt.</note></msItem><msItem><note>Bd I ( J 358) : Bis 1476.</note></msItem><msItem><note>S. 1-650 Bd II (J 359): Bis 1650.</note></msItem><msItem><note>S. 651-1211 Bd III (J360): Bis 1708.</note></msItem><msItem><note>S. 1212-1575 + 116 später bez. Bll. In Bd III ferner (von gleicher Hand) : Verzeichnis der Aebtissinnen des Fraumünsters und der Pröbste des Chorherrenstifts (von Hans Wilpert Zollers Hand) ; Verzeichnis der benutzten Quellen; Sach- und Personenregister, mit Jahreszahlen.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>3 Bände. Pp. Ca. 18/11. (17..).</extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p><p>Nur die Ueberschriften von Z's Hand.</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 876.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/91f9e71381d74cdb892240801cc588f2">Ms J 358-360: Geschichte der Stadt Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zollers</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

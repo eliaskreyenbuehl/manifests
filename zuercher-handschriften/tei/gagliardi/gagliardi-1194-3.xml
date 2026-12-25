@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1194-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Notizen aus den Jahren 1820 - 1842. Handschriften eines Unbekannten (Rük- kentitel).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1194-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6083</idno><altIdentifier type="weitere"><idno>Ms P 6083a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6083b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6083c</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6083d</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6083e</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6083f</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6083g</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6083h</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6083i</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6083j</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6083k</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6083l</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6083m</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6083n</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6083o</idno></altIdentifier><altIdentifier type="catalog"><idno>P 6083 &amp; a—0.</idno></altIdentifier></msIdentifier>
+<head><title>Notizen aus den Jahren 1820 - 1842. Handschriften eines Unbekannten (Rük- kentitel).</title><origDate notBefore="1820" notAfter="1842">(17.. bzw. 1820-42)</origDate></head>
+<msContents><summary><title>Notizen aus den Jahren 1820 - 1842</title>. <quote>Handschriften eines Unbekannten</quote> (Rük- kentitel).</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 18/12. (17.. bzw. 1820-42). P 6083: 275 unbez. Bll.; P 6083a: 526 grösstenteils urspr. bez. SS.; P 6083b: 71 unbez. Bll.; P 6083c: 292 unbez. Bll. Betrachtungen und Notizen meist erbaulicher Art, <quote>z.</quote> T. (P 6083 &amp; a, c) auf den leeren Seiten eines historisch-biographischen Promptuariums des 17. Jahrhunderts. -</extent></supportDesc></objectDesc><decoDesc><p>In Ms P 6083 b zahlreiche Holzschnitte, Druckausschnitte, Kupferstiche (z. T. kolor.) eingeklebt. -</p></decoDesc><bindingDesc><p>Lederbände mit Metallschliessen (P 6083 b geheftet).</p></bindingDesc></physDesc><history><provenance>Früherer Besitzer: Joh. Girsberger.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1194.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/f7ca96385a384e3ebf8c924b1fe968c3">Ms P 6083 &amp; a - c: Notizen aus den Jahren 1820-1842. Handschriften eines Unbekannten</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/67ec4dbe8a6f4995820588944daa298d">Ms P 1 - 6489: Signaturengruppe Ms P: Vermischte Handschriften der Stadtbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

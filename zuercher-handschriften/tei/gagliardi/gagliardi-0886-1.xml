@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0886-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Wilpert Zoller : Kauff- und Lehen- Brieff umb einiche oberkeittliche Herr- schafften, Zehenden u. a. m. ... Zusamen getragen ... anno 1706, vor und nacher, ca. 1300-1614.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0886-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 388</idno><altIdentifier type="catalog"><idno>J388.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Wilpert Zoller : Kauff- und Lehen- Brieff umb einiche oberkeittliche Herr- schafften, Zehenden u. a. m. ... Zusamen getragen ... anno 1706, vor und nacher, ca. 1300-1614.</title><origDate when="1706">1706</origDate></head>
+<msContents><summary><author>Hans Wilpert Zoller</author> : <title>Kauff- und Lehen- Brieff umb einiche oberkeittliche Herr- schafften, Zehenden</title> u. a. m. ... Zusamen getragen ... anno 1706, vor und nacher, ca. 1300-1614.</summary><msItem><note><quote>Vorzugsweise Urkunden des 14. (z. T. auch des 15.) Jahrh.'s betr. das zürcherische,</quote> z. <quote>T. auch das außerzürcherische Gebiet.</quote></note></msItem><msItem><note><quote>Ohne chronol. Ordnung.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 16/10. 1706.</quote> <quote>4 unbez. Bll. Inh.-verz. + 428 urspr. bez. SS. (Rest des Bandes leer).</quote></extent></supportDesc></objectDesc><decoDesc><p><quote>Eingeklebte Wappenschilder (unausgefüllt).</quote></p></decoDesc><additions><p><quote>Vorn Inh.-verz. (wie die einzelnen Ueberschriften autogr.), sowie Exlibris Zoller.</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Halbperg.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 886.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/f32401063b394559b5f712bd7ae58b17">Ms J 388-389: Sammlung von Urkundenabschriften u.ä.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zoller</persName><note type="rolle">Zusammenstellender (com); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

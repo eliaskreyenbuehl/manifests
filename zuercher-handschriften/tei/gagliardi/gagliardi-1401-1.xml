@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1401-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Genealogisches.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1401-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 411</idno><altIdentifier type="catalog"><idno>T 411.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Genealogisches.</title><origDate notBefore="1101" notAfter="1597">1101-1597</origDate></head>
+<msContents><summary>Sammelmappe: Genealogisches.</summary><msItem><note>Darunter: <quote>Stamm- und Geschlechter Büchlin, darinn beschriben sinnd die rittermeßigen ...geschle̊cht, weliche mit der Statt Zürich inn Pündtnuß, auch mit Burgrecht verpflichtet, item alda</quote> ... <quote>såßhafft geweßt sinndt.,</quote> 1101-1597 (Nr. 2; mit 93 Wappen in Federzeichnung); Notizen betr. die Familie Hohensax, bis ca. 1745 (Nr. 4) und die Familie Effinger von Wildegg, bis 1735 (Nr. 5) ; Stammbaum der Familie Wegmann, bis 1826 (Nr. 6); Joh. Conrad Vögelin: <quote>Nachrichten sammt Stammbuch von der</quote> ... <quote>Familie Pestalutz</quote> ..., 1821 (Nr. 7; mit Nachträgen bis 1827).</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1401.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ac441c864299413f989fc475b23ae208">Ms T 411: Genealogisches, Sammelmappe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089626037">Vögelin, Johann Conrad, Pastetenbäcker, Zoller, Geschichtsschreiber</persName><persName type="druck" cert="high">Joh. Conrad Vögelin</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

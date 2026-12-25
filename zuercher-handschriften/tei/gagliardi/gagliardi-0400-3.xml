@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0400-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Predigten über das Evangelium Matthäus.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0400-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 16</idno><altIdentifier type="former"><idno>240</idno></altIdentifier><altIdentifier type="catalog"><idno>D 16 (240).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Predigten über das Evangelium Matthäus.</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Sammelband: Predigten über das Evangelium Matthäus.</summary><msItem n="1"><author>Joh. Rud. Stumpf</author>: <title>IN SACRO- SANCTUM</title> <quote>... EVAN/GELIUM SECUN- DUM MATHAEUM</quote> / <quote>HOMILIARUM SYLVA.</quote> 1564. -<note>183 Predigten, gehalten zu Kilchberg.</note></msItem><msItem>Autogr. Im Anhang (Bl. 600/01): <title>Collatio Evangelistarum De Extremo Die</title><quote>...</quote> von der Hand von <author>Joh. Stumpf</author> (Vater). <locus from="1" to="597">Bl. 1-597</locus></msItem><msItem n="2"><author>M ureri</author> <title>Homiliae aliquot in Matthaeum</title>. - 82 Predigten. <locus from="604" to="693">Bl. 604-693</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/22. (15..). 693 später bez. Bll. Einband: beschr. Perg.-fragm.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 400.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7e796352043548408ed65b1cbecc6429">Ms D 16: Predigten über das Evangelium Matthäus. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119842947">Stumpf, Johann Rudolf</persName><persName type="druck" cert="high">Joh. Rud. Stumpf</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

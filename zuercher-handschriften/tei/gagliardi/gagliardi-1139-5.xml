@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1139-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlassinventare und Teilrödel aus Solothurn.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1139-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 144</idno><altIdentifier type="catalog"><idno>P 144.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlassinventare und Teilrödel aus Solothurn.</title></head>
+<msContents><summary>Nachlassinventare und Teilrödel aus Solothurn.</summary><msItem><note>Betr.</note></msItem><msItem><note>Landvogt Franz Ludwig Gibelin (1695); Chorherr Urs Viktor Wagner (1706); Anna Marg. Sury geb. Wagner (1729); Joh. Bapt. Sept. Zuermatten (1734); Joh. Georg Glutz (1740); Maria Elisabeth Vogelsang (1761); Joh. Georg Glutz und Frau Anna geb. Glutz (1773); F. J. D. Baron v. Roll v. Emmenholz (1793); Maria Anna Jos. Elisab. Sus. Gibelin geb. Vigier (1798); Elisabeth Vigier v. Steinbrugg (1795); Chevalier Victor Gibelin; Maria Jos. v. Roll geb. Gibelin (1808); Schultheiss Tugginer. -</note></msItem><msItem><note>Beiliegend: Aufstellung über Vorschüsse an die Kompagnie von Hauptmann Daniel Gibelin (undat.) ; Kirchenrechnungen aus Büsserach, Erschwil, Rohr, Lützel, Bärschwil, abgenommen 1698 und 1699 usw.; <quote>Catalogue des livres de</quote> la Bibliothèque <quote>du Chevalier de Gibelin, Conseiller d'Etat, 1810.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Mappe (20+16 St. + 1 Bd).</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1139.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/433b9efd8d1a4e37abbf76255ca780cf">Ms P 144: Nachlassinventare und Teilrödel aus Solothurn</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

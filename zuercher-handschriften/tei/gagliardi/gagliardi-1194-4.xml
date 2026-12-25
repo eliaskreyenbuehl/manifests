@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1194-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bâle, Babel, c'est à dire Histoire veri- table de l'Etat très-confus ... de la Ville de Bâle, contenant un détail de la necessisté d'une reforme ..., comme elle ait pris son .. . commencement l'an 1690 . .., mais aussi ... de quelle manière . . . on traita ... l'an 1692 . .. Mr. Jacques Henry Pierre ..., publié ... par le même Dr. Pierre, ... 1693.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1194-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6084</idno><altIdentifier type="catalog"><idno>P 6084.</idno></altIdentifier></msIdentifier>
+<head><title>Bâle, Babel, c'est à dire Histoire veri- table de l'Etat très-confus ... de la Ville de Bâle, contenant un détail de la necessisté d'une reforme ..., comme elle ait pris son .. . commencement l'an 1690 . .., mais aussi ... de quelle manière . . . on traita ... l'an 1692 . .. Mr. Jacques Henry Pierre ..., publié ... par le même Dr. Pierre, ... 1693.</title><origDate notBefore="1600" notAfter="1799">(16../17..)</origDate></head>
+<msContents><summary><title>Bâle, Babel, c'est à dire Histoire veri- table de l'Etat très-confus</title> ... <quote>de la Ville de Bâle, contenant un détail de la necessisté d'une reforme ..., comme elle ait pris son .. . commencement l'an 1690 . .., mais aussi</quote> ... de <quote>quelle manière . . . on traita ... l'an 1692 . .. Mr. Jacques Henry Pierre ..., publié</quote> ... <quote>par le même</quote> <author>Dr. Pierre</author>, ... <quote>1693.</quote></summary><msItem><note>SS. Mit <quote>Additions au traité precedent.</quote> - Früherer Besitzer: Joh. Girsberger.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/16. (16../17..). 327 + 96 urspr. bez.</extent></supportDesc></objectDesc><bindingDesc><p>Halbperg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1194.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/fcf17b5e3ba8488986108bd348da9904">Ms P 6084: Bâle, Babel, c'est à dire Histoire veritable de l'Etat très-confus [...] de la Ville de Bâle [...]</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0923-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>J. J. S[cheuchzer]: Register über die zur helvetischen Histori dienenden Diplomata, 1725.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0923-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms K 31</idno><altIdentifier type="weitere"><idno>Ms K 32</idno></altIdentifier><altIdentifier type="catalog"><idno>K 31 &amp; 32.</idno></altIdentifier></msIdentifier>
+<head><title>J. J. S[cheuchzer]: Register über die zur helvetischen Histori dienenden Diplomata, 1725.</title><origDate when="1725">1725</origDate></head>
+<msContents><summary><author>J. J. S[cheuchzer]</author>: <title>Register über die zur helvetischen Histori dienenden Diplomata</title>, 1725.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 38/23. 1725. 2 Bde; I: 244 später bez. Bll.; II: 226 später bez. Bil. Nach Ortschaften und Persönlichkeiten alphab. und innerhalb der einzelnen Schlagworte chronol. aufgeführt.</extent></supportDesc></objectDesc><handDesc><p>Nur z. T. autogr. Vgl. R. Steiger a.a.O. S. 25 Nr. 30. Bd I: A-0. Bd II: P - Z .</p></handDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 923.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/1edec7c13e9f491b9fdb6b5052068954">Ms K 12 - 29 &amp; 30 - 32: Diplomata Helvetica / Dokumentensammlung von Johann Jakob Scheuchzer (1672-1733)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

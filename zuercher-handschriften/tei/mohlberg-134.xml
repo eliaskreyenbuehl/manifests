@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-134">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Aszetische Abhandlungen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-134" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 102 c</idno><altIdentifier type="former"><idno>T 620</idno></altIdentifier><altIdentifier type="catalog"><idno>134</idno></altIdentifier></msIdentifier>
+<head><title>Aszetische Abhandlungen.</title><origDate when="1394">14. Jahrh. (1394)</origDate></head>
+<msContents><summary>Aszetische Abhandlungen.</summary><msItem n="1"><summary>Dialog über die zehn Gebote (unvollst.):</summary> (<locus from="1r">Bl. 1ʳ</locus>) | <quote>jrme grunde. Daz sú got nut genennen getürent.</quote> (<locus from="71r">71ʳ</locus>) <quote>die schos des vatters und enpfohet die ewige geburt alle stunde. Amen.</quote></msItem><msItem n="2"><summary>Von den zwölf Früchten der Messe:</summary> (<locus from="72r">72ʳ</locus>) <incipit>Audi filia ... Ach ewige wisheit wie sint din züge so minnenrich</incipit> ~ (<locus from="114r">114ʳ</locus>) <explicit>in iemerwerend glorie und almehtikeit Amen.</explicit></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="114">114 Bl.</measure><dimensions unit="cm"><note>21,2x15,0 cm.</note></dimensions></extent><collation><p>Es fehlen Blätter zu Anfang und vor und nach Bl. 12. Unbeschrieben: (71ᵛ).</p></collation></supportDesc></objectDesc><decoDesc><p>Rote Anfangsbuchstaben und Titel.</p></decoDesc><additions><p>Alte Lagenzeichen: (13ʳ) b ~ (61ʳ) f.</p></additions><bindingDesc><p>Pappband mit Rückenschild: Deutsche Predigten vom J. 1394 Msc. Vorne Schild: Bibliothek der Antiquarischen Gesellschaft in Zürich.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 134, S. 54.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/2473">Handschriftencensus: Zürich, Zentralbibl., Ms. C 102c</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/cdf2d94a20ac419eb195d66f27b8abbc">ZBcollections: Marquard von Lindau: Dekalogerklärung und Eucharistie-Traktat</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCcdf2d94a20ac419eb195d66f27b8abbc">swisscollections: Marquard von Lindau: Dekalogerklärung und Eucharistie-Traktat</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

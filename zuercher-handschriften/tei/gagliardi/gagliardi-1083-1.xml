@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1083-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband, enthaltend Numismatisches. Von der Hand von Joh. Leu.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1083-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 533</idno><altIdentifier type="catalog"><idno>L533.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband, enthaltend Numismatisches. Von der Hand von Joh. Leu.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband, enthaltend Numismatisches. Von der Hand von Joh. Leu.</summary><msItem n="1"><title>Nachricht von eint und anderen Eydtgenößischen Medaillen</title> ... -Auszüge aus Joh. Hier.<note type="ueberlieferung">Lochner: ,Samlung merckwürdiger Medaillen' (1737-1744), aus dem ,Thesaurus numismaticus numismatum modernorum' (1700) etc. Vorangestellt (3 Bll. von anderer Hand): Münzstüke, <quote>die gesucht werden und die Schweiz betreffen.</quote></note><note>Auf Bl. 23 Druckausschnitt. <locus from="1" to="24">Bl. 1-24</locus></note></msItem><msItem n="2">Beschreibung von Münzen, Bracteaten etc. Zürichs und der andern eidgenössischen Orte. <locus from="25" to="172">Bl. 25—172</locus></msItem><msItem n="3"><title>Extract aus Herren Prof. Köhlers</title> <quote>kostbahren in XXII Tom. in 4to bestehender historischen Müntzbelustigungen, so vill die Eydgenößischen-Schweitzerischen Medaillen, Schaustücke und Müntzen etc. etc. ansihet und betrifft;</quote> sowie aus einem Frankfurter Auktionsverzeichnis von 1767 und Christian Schlegel: ,Biblia in nummis' (1703). -<note>Hierauf ein Dr. <locus from="173" to="260">Bl. 173—260</locus></note></msItem><msItem n="4"><title>Catalogus numismatum antiquorum et recentiorum ad Helvetiam spectanctium</title>, <quote>quae in keimeliotheca Tigurina asservantur.</quote> <locus from="261" to="278">Bl. 261-278</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 24/19. (17..). 278 später bez. Bll.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1083.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f1bdf7e861424bd7beb008bc92b2a79d">Ms L 533: Sammelband, enthaltend Numismatisches</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">Joh. Leu</persName><note type="rolle">Zusammenstellender (com); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

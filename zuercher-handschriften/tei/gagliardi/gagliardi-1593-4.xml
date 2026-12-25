@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1593-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Tagebücher 1823-83.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1593-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Oswald Heer</collection><idno>Nachl. O. Heer 50 | Nachl. O. Heer 51 | Nachl. O. Heer 52 | Nachl. O. Heer 53 | Nachl. O. Heer 54 | Nachl. O. Heer 55 | Nachl. O. Heer 56 | Nachl. O. Heer 57 | Nachl. O. Heer 58 | Nachl. O. Heer 59 | Nachl. O. Heer 60 | Nachl. O. Heer 61 | Nachl. O. Heer 62 | Nachl. O. Heer 63 | Nachl. O. Heer 64 | Nachl. O. Heer 65 | Nachl. O. Heer 66 | Nachl. O. Heer 67 | Nachl. O. Heer 68 | Nachl. O. Heer 69 | Nachl. O. Heer 70 | Nachl. O. Heer 71 | Nachl. O. Heer 72 | Nachl. O. Heer 73 | Nachl. O. Heer 74 | Nachl. O. Heer 75 | Nachl. O. Heer 76 | Nachl. O. Heer 77 | Nachl. O. Heer 78 | Nachl. O. Heer 79 | Nachl. O. Heer 80 | Nachl. O. Heer 81 | Nachl. O. Heer 82 | Nachl. O. Heer 83 | Nachl. O. Heer 84 | Nachl. O. Heer 85 | Nachl. O. Heer 86 | Nachl. O. Heer 87 | Nachl. O. Heer 88 | Nachl. O. Heer 89 | Nachl. O. Heer 90 | Nachl. O. Heer 91 | Nachl. O. Heer 92 | Nachl. O. Heer 93 | Nachl. O. Heer 94 | Nachl. O. Heer 95 | Nachl. O. Heer 96 | Nachl. O. Heer 97 | Nachl. O. Heer 98 | Nachl. O. Heer 99 | Nachl. O. Heer 100 | Nachl. O. Heer 101 | Nachl. O. Heer 102 | Nachl. O. Heer 103 | Nachl. O. Heer 104 | Nachl. O. Heer 105 | Nachl. O. Heer 106 | Nachl. O. Heer 107 | Nachl. O. Heer 108</idno><altIdentifier type="catalog"><idno>50-108:</idno></altIdentifier></msIdentifier>
+<head><title>Tagebücher 1823-83.</title><origDate notBefore="1823" notAfter="1883">1823-83</origDate></head>
+<msContents><summary>Tagebücher 1823-83.</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1593.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/52baf4b6cab549f49bd89536ce663202">Nachl. O. Heer 1 - 244: Heer, Oswald (1809-1883) : Nachlass</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

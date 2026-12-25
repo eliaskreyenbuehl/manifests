@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1517-7">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband betr. ungarische und deutsche Bergwerke.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1517-7" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 408</idno><altIdentifier type="catalog"><idno>W408.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband betr. ungarische und deutsche Bergwerke.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Sammelband betr. ungarische und deutsche Bergwerke.</summary><msItem><note>183 später bez. Bll. Inhalt: Beschreibung der ungarischen Bergstädte Schemnitz, Kremnitz und Neusohl, 1692 (nach einem Drucke; S. 1ff.); Reise dorthin, 1693 (<locus from="30">S. 30ff.</locus>); Reise nach Freiberg i. S., 1694 (<locus from="83">S. 83ff.</locus>); Reise nach Mansfeld-Eisleben, 1694 (<locus from="125">S. 125 ff.</locus>) ; <quote>Vom Saltzsieden zu Hall in Sachsen,</quote> 1694 (<locus from="141">S. 141 ff.</locus>); Beschreibung von Goslar und der Bergwerke im Harz, 1694 (<locus from="145">S. 145 ff.</locus>).</note></msItem><msItem><note>Anhang: weitere Drucke und Schriftstücke betr. das Bergwesen.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/16. (16..).</extent></supportDesc></objectDesc><decoDesc><p>Mit Federzeichnungen.</p></decoDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><history><provenance>Aus dem Besitze und teilweise von der Hand Hans Wilpert Zollers.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1517.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/0d3b9898154b4e11be9edb21c1b2948f">Ms W 408: Schriften betreffend ungarische und deutsche Bergwerke. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0601-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Henry Comte de Boulainvilliers: Abrégé d'histoire générale (Altertum).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0601-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 84</idno><altIdentifier type="catalog"><idno>G 84.</idno></altIdentifier></msIdentifier>
+<head><title>Henry Comte de Boulainvilliers: Abrégé d'histoire générale (Altertum).</title><origDate notBefore="1700" notAfter="1799">(17 ..)</origDate></head>
+<msContents><summary><author>Henry Comte de Boulainvilliers</author>: <title>Abrégé d'histoire générale</title> (Altertum).</summary><msItem>Einzelne Bestandteile : <title>Division des ajes du monde</title> (<locus from="5">Bl.5 ff.</locus>).</msItem><msItem><title>Histoire de la creation du monde</title> etc. (<locus from="12">Bl.12 ff.</locus>).</msItem><msItem><title>Histoire du 2e age, appellé tems fabuleux</title> (<locus from="40">Bl. 40 ff.</locus>).</msItem><msItem><title>Histoire d'Egypte</title> (<locus from="103">Bl. 103 ff.</locus>).</msItem><msItem><title>His- toire des Patriarches</title> ... (<locus from="194">Bl. 194 ff.</locus>). -<note type="ueberlieferung">Kop. Vgl. die Hs. 1579 (1703) <quote>der Bibl. Mazarine in Paris: Abrégé d'histoire universelle, tome premier qui comprend depuis la création du monde jusqu'à l'Exode" (s. A. Molinier, Cat. des Mss de la B. M. II 123).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 34/22. (17 ..). 254 später bez. Bll. Mit chronologischen Tabellen.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: gepr. Leder.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 601.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/01f25ff427e54fde99d6480f09ab04ff">Ms G 84: Henry Comte de Boulainvilliers: Abrégé d'histoire générale. Teilkopie</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11885674X">Boulainvilliers, Henri de</persName><persName type="druck" cert="medium">Boulainvilliers</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

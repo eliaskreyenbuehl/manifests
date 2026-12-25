@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0814-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Rud. Rordorf: Variaband zur Chronologie, sowie zur Geschichte des (vorzugsweise zürcherischen) Münz- und Steuerwesens.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0814-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 159</idno><altIdentifier type="catalog"><idno>J 159.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Rud. Rordorf: Variaband zur Chronologie, sowie zur Geschichte des (vorzugsweise zürcherischen) Münz- und Steuerwesens.</title><origDate notBefore="1800" notAfter="1899">(18..)</origDate></head>
+<msContents><summary><author>Joh. Rud. Rordorf</author>: Variaband zur Chronologie, sowie zur Geschichte des (vorzugsweise zürcherischen) Münz- und Steuerwesens.</summary><msItem n="1"><title>Chronologisches</title> <quote>von</quote> <author>J. R. Rordorf</author>. - Notizen, Berechnungsaufgaben, Tagesbestimmungen, Theoretisches etc. Von Bl. 30 an: Regesten, Auszüge, historische Notizen etc. <locus from="1" to="35">Bl. 1—35</locus></msItem><msItem n="2"><title>Auszüge aus den alten Steuerbüchern der Stadt Zürich</title> <quote>von</quote> <author>J. R. Rordorf</author>, ca. 1357- 1442. -<note>Mit vergleichenden Zusammenstellungen für die verschiedenen Jahre. <locus from="36" to="56">Bl. 36-56</locus></note></msItem><msItem n="3"><title>Collectanea betreffend das Münzwesen</title>, <quote>von</quote> <author>J. R. Rordorf</author>. - Auszüge aus Urkunden und Ratsbeschlüssen des 13.-16. Jahrh.'s, der ,Neuen Zürcher Zeitung' (1825), aus Werken über das Münzwesen und seine Geschichte, aus den Grossratsprotokollen (1846), sowie aus Manuskripten der Stadtbibl. etc. <locus from="59" to="127">Bl. 59-127</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 37/23. (18..). 127 später bez. Bll.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 814.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/dcdeb51c70c040429ced8f7b19675a8c">Ms J 148 - 159, 167, 170 - 171, 308 - 311, 313 - 316: Dokumente zur Zürcher- und Schweizergeschichte sowie zur Geschichte Familie Rordorf / Sammlung von Johann Rudolf Rordorf (1788-1854)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

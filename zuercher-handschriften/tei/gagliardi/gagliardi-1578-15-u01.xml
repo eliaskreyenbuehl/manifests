@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1578-15-u01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Aufsätze religiösen Inhaltes, Vorbereitungen für den Religionsunterricht, Predigten, Reden.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1578-15-u01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johannes Niederer</collection><idno>Ms Pestal. 690 | Ms Pestal. 690a | Ms Pestal. 691 | Ms Pestal. 691a | Ms Pestal. 692 | Ms Pestal. 693 | Ms Pestal. 694</idno><altIdentifier type="catalog"><idno>690 &amp; a, 691 &amp; a, 692-694</idno></altIdentifier></msIdentifier>
+<head><title>Aufsätze religiösen Inhaltes, Vorbereitungen für den Religionsunterricht, Predigten, Reden.</title></head>
+<msContents><summary>Aufsätze religiösen Inhaltes, Vorbereitungen für den Religionsunterricht, Predigten, Reden. -</summary></msContents><physDesc><objectDesc><supportDesc><extent>Teilweise autogr. 7 Mappen.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1578.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1578-15 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/93f6815f9f594794a9947bd49aaf5aa8">Ms Pestal 600 - 777: Niederer, Johannes (1779-1843) : Nachlass</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

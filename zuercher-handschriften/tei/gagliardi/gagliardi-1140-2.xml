@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1140-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappen: Briefe, meist von oder an Glieder der Familie Glutz-Blotzheim, ca. 1643 bis 1816.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1140-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 146</idno><altIdentifier type="weitere"><idno>Ms P 147</idno></altIdentifier><altIdentifier type="catalog"><idno>P 146-147.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappen: Briefe, meist von oder an Glieder der Familie Glutz-Blotzheim, ca. 1643 bis 1816.</title><origDate notBefore="1643" notAfter="1816">ca. 1643 bis 1816</origDate></head>
+<msContents><summary>Sammelmappen: Briefe, meist von oder an Glieder der Familie Glutz-Blotzheim, ca. 1643 bis 1816.</summary><msItem><note>Alphabetisch nach Absendern geordnet.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1140.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/3cc145ae91e34e7ab2162c828a5a5bee">Ms P 146 - 147: Briefe von und an Mitglieder der Familie Glutz von Blotzheim</ref></bibl></listBibl></additional>
+<msPart n="Ms P 146"><msIdentifier><idno>Ms P 146</idno></msIdentifier><head>P. 146: A-Glutz, F. (88 Briefe);</head></msPart><msPart n="Ms P 147"><msIdentifier><idno>Ms P 147</idno></msIdentifier><head>P 147: Glutz, G.-Z (102 Briefe und Beilagen).</head><msContents><msItem><note>Wichtigste Briefschreiber: Bernh.</note></msItem><msItem><note>Jos. Glutz, 1761-62; Franz Glutz, 1759-63; Franz Jak. Alexis Glutz, 1727-30; Marianne Glutz, 1780—86; Schrimer-Gonzenbach, 1811-16.</note></msItem></msContents></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1205924418">Glutz, Bernhard Joseph Malachias Sebastian</persName><persName type="druck" cert="high">Jos. Glutz</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1048589293">Glutz, Franz Philipp Ignaz</persName><persName type="druck" cert="high">Franz Glutz</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1206203684">Glutz, Anna Maria</persName><persName type="druck" cert="high">Marianne Glutz</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

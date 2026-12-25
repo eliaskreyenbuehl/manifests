@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-225">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Zwei Fragmente: Isidor von Sevilla, Synonima (M. 83, S. 834ff.).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-225" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. RP 5-6</idno><altIdentifier type="catalog"><idno>225</idno></altIdentifier></msIdentifier>
+<head><title>Zwei Fragmente: Isidor von Sevilla, Synonima (M. 83, S. 834ff.).</title><origDate notBefore="0600" notAfter="0699">7. Jahrh.</origDate></head>
+<msContents><summary>Zwei Fragmente: <author>Isidor von Sevilla</author>, <title>Synonima</title> (<bibl>M. 83, S. 834ff.</bibl>).</summary><msItem n="1">16,0x13,5 cm. (<locus from="1r">Bl. 1ʳ</locus>) <incipit>inalienoluctononsisduros, non — tam..d</incipit> (= 19 Zeilen) ~ (<locus from="1v">1ᵛ</locus>) <explicit>non.. bonumestimessi- bonusprae ... anmusenimincorporis habeto</explicit> (= 17 Zeilen) <bibl>(gedr. J. P. Postgate, On some Papyrus Fragments of Isidore at Zurich, in: Transactions of the Cambridge Philological Society, V 4, 1902, S. 190-191)</bibl></msItem><msItem n="2">11,0x4,5 cm. (<locus from="1r">1ʳ</locus>) <incipit>... nonappetosecon</incipit> ~ <explicit>sentit, sicontemnislaud</explicit> (= 2 Zeilen) <bibl>(J. P. Postgate, S. 191)</bibl></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Papyrus.</support><extent /><condition><p>Hinter eingerahmtem Glas: 26,1x21,6 cm (= 1); 21,2x13,5 cm ( = 2).</p></condition></supportDesc></objectDesc><handDesc><p>In Unzialschrift <bibl>(vgl. die Liste bei L. Traube, Vorlesungen u. Abhandl. I, München, 1909, S. 186 u. 260)</bibl>.</p></handDesc></physDesc>
+<history><provenance>Gehört zu den Fragmenten von St. Gallen;</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 225, S. 90.</bibl></source></recordHist></adminInfo><listBibl>vgl. <bibl>G. Scherrer, Verzeichniss der Handschriften der Stiftsbibliothek von St. Gallen, Halle 1875, Nr. 226</bibl>; <bibl>K. Wotke, Isidors Synonima (II, 50—103) im Papyrus Nr. 226 der Stiftsbibliothek von St. Gallen, in: Sitzungsberichte der K. Akademie der Wissensch., Phil. hist. Kl. 127 (Wien, 1892) S. 1—18</bibl>.</listBibl><p>Abbildung von 1: 1ʳ bei: J. P. Postgate.</p><p>v ¦ HANDSCHRIFTEN DER STIFTSBIBLIOTHEK</p></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1307-3-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Rapperswiler und Toggenburger Krieg.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1307-3-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 363</idno><altIdentifier type="catalog"><idno>§ 363.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Rapperswiler und Toggenburger Krieg.</title><origDate notBefore="1600" notAfter="1799">(16..-17..)</origDate></head>
+<msContents><summary>Sammelband: Rapperswiler und Toggenburger Krieg.</summary><msItem n="1"><author>[Andreas Sulzer]</author>: <title>Beschreibung des Toggenburger Krieges</title>, 1712. -<note type="ueberlieferung">Anfang verloren, der Beginn des erhaltenen Textes stimmt überein mit Ms B 222 Bl. 25 V. Bl. 1-175</note></msItem><msItem n="2"><title>Die kriegende, bald aber wieder befriedigte Eydtgnoßschafft</title> ... -<note type="ueberlieferung">Vgl. Ms B 55 Nr.</note></msItem><msItem n="3">Bl. 179-200 3. <title>Eidtgnössischer Krieg zwüschen den refor- mierten und papistischen Orthen, a° 1655 und</title> <quote>1656.</quote> - Teilweise übereinstimmend mit Ms B 39. <locus from="201" to="311">Bl. 201-311</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/17. (16..-17..). 311 später bez. Bll.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1308.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1307-3 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8114265c6360444fbbbaa13af04efa93">Ms S 363: Beschreibungen des Rapperswiler und Toggenburger Kriegs. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-517">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Heinrich Seuse: Büchlein der ewigen Weisheit (unvollständig).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-517" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 145 c</idno><altIdentifier type="catalog"><idno>517</idno></altIdentifier></msIdentifier>
+<head><title>Heinrich Seuse: Büchlein der ewigen Weisheit (unvollständig).</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary><author>Heinrich Seuse</author>: <title>Büchlein der ewigen Weisheit</title> (unvollständig)</summary><msItem>(<locus from="1">S. 1</locus>) | <incipit>vatter. Trag minen bittern tod</incipit> <bibl>(= c. 15: gedr. H. Seuse. Deutsche Schriften, hg. von K. Bihlmeyer, 1907, S. 262, 3)</bibl> ~ (<locus from="132">132</locus>) <explicit>hie stat berůbet werden von der ewigen Wisheit.</explicit> <bibl>(= Nachwort des separaten Büchleins der ewigen Weisheit: Bihlmeyer S. 325, 27)</bibl>. <note>Die Ordnung der Blätter ist gestört. Die richtige Textfolge nach Bihlmeyers Ausgabe: (5-6) = c. 2 (B. 206,8–207, 7); (7-8) = c. 5, 6 (B. 215, 23-216, 18); (9-12) = c. 11 (B. 238,12-240,3); (13-16) = c. 12,13 (B. 247,25-249,20); (1-2) = c. 15,16 (B. 262,3-263,1); (3-4) = c. 17 (B. 269,19-270,11); (17-96) = c. 17-24 (B. 271,1-305,19); (97-98) = c. 24 (B. 307,9-307,32); (99-104) = c. 24 (B. 308,25-311,14); (105-107) = c. 24 (B. 313,8-314,7); (107-125) = die hundert Betrachtungen (B. 314,8-322,20); (126-132) = Nachwort (B. 322,21-325,27).</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="66">66 Bl.²</measure><dimensions unit="cm"><note>13,0x9,7 cm.</note></dimensions></extent><collation><p>Es fehlen viele Blätter.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel, rote und blaue Initialen.</p></decoDesc><bindingDesc><p>Brauner Lederband mit zwei Lederriemchen zum Schliessen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 517, S. 233.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/9523">Handschriftencensus: Zürich, Zentralbibl., Ms. Rh. 145c</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/4d1baed5c5ea489f8032abe32841264a">ZBcollections: Heinrich Seuse: Büchlein der ewigen Weisheit (unvollständig)</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC4d1baed5c5ea489f8032abe32841264a">swisscollections: Heinrich Seuse: Büchlein der ewigen Weisheit (unvollständig)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

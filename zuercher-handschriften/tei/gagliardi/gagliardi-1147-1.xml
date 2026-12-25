@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1147-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Schinz: Sammlung von Aktenstükken betr. das zürcherische Münzwesen, 1344</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1147-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 201</idno><altIdentifier type="weitere"><idno>Ms P 202</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 203</idno></altIdentifier><altIdentifier type="catalog"><idno>P 201-203.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Schinz: Sammlung von Aktenstükken betr. das zürcherische Münzwesen, 1344</title><origDate notBefore="1344" notAfter="1786">1344- 1786</origDate></head>
+<msContents><summary>Joh. Hch Schinz: Sammlung von Aktenstükken betr. das zürcherische Münzwesen, 1344-</summary><msItem><note>Teilweise Kopien (einige von der Hand Sch's), teilweise Drucke. " P 201: 1344-1623. -</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>1786. 3 Mappen. 52+47 St.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1147.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/df0e90d05194442e8b3398ffd45d86db">Ms P 201 - 203: Aktenstücke betreffend das zürcherische Münzwesen / Sammlung von Johann Heinrich Schinz (1725-1800)</ref></bibl></listBibl></additional>
+<msPart n="Ms P 202"><msIdentifier><idno>Ms P 202</idno></msIdentifier><head>P 202: 1623-78. -</head><physDesc><objectDesc><supportDesc><extent>80 St.</extent></supportDesc></objectDesc></physDesc></msPart><msPart n="Ms P 203"><msIdentifier><idno>Ms P 203</idno></msIdentifier><head>P 203: 1678-1786. -</head><physDesc><objectDesc><supportDesc><extent>42+40 St.</extent></supportDesc></objectDesc></physDesc></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Schinz</persName><note type="rolle">Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

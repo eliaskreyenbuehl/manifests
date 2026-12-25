@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1651-19">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Urkunden und Beylagen zu der Ge- schichte des fürstlichen Stifts Sekingen. 1790.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1651-19" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Rh. hist. 2</idno><altIdentifier type="catalog"><idno>Rh. hist. 2.</idno></altIdentifier></msIdentifier>
+<head><title>Urkunden und Beylagen zu der Ge- schichte des fürstlichen Stifts Sekingen. 1790.</title><origDate when="1790">1790</origDate></head>
+<msContents><summary><title>Urkunden und Beylagen</title> zu der Ge- schichte des fürstlichen Stifts Sekingen. 1790.</summary><msItem><note><quote>938 später bez. SS. Inhalt : Leben des hl. Fridolin</quote> aus dem Lateinischen des Balthers gezogen <quote>(<locus from="1">S. 1 ff.</locus>); Urkunden (S. 51 ff.; chronologisches Verzeichnis vorn S. Vff.); Anhang (S. 639 ff.; enthält S. 641 ff.</quote> Vita Sancti Fridolini.. .); <quote>Uebersetzung einiger Urkunden (<locus from="683">S. 683 ff.</locus>); Auszüge aus dem alten säckingischen Jahrzeitenbuch (<locus from="755">S. 755 ff.</locus>); nicht für den Druck bestimmte Urkunden (<locus from="785">S. 785 ff.</locus>). -</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 36/23. 1790.</quote></extent></supportDesc></objectDesc><handDesc><p><quote>Verschiedene Schreiber.</quote></p></handDesc><bindingDesc><p><quote>Halblederband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1651.</bibl></source></recordHist><note type="bereinigung">Zeilen nach Zonen der Seite neu zugeteilt (Druck angesehen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/3127e6fd7dde43dd8829b048083d5b4b">Ms Rh / Ms Rh hist: Handschriften aus dem Kloster Rheinau</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-079">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ovidii P. Nasonis opera.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-079" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 47</idno><altIdentifier type="former"><idno>App. 2</idno></altIdentifier><altIdentifier type="catalog"><idno>79</idno></altIdentifier></msIdentifier>
+<head><title>Ovidii P. Nasonis opera.</title><origDate when="1459">15. Jahrh. (1459)</origDate></head>
+<msContents><summary>Ovidii P. Nasonis opera.</summary>
+<msItem n="1">[<title>Heroidum epistolarum libri</title>]:
+<msItem n="I"><title>Penelope</title> <note>(Hs: Penolpe)</note> Ulixi: <incipit>Hanc tua Penelope</incipit> ~ (<locus from="37r">37ʳ</locus>)</msItem>
+<msItem n="XIV"><title>Ypermestre ad Lynceum</title>: <quote>Mittit Ypermestra;</quote> (<locus from="39r">39ʳ</locus>)</msItem>
+<msItem n="XVI"><title>Helena ad Priamidem</title>: <incipit>Hanc tibi</incipit> ~ (<locus from="60v">60ᵛ</locus>)</msItem>
+<msItem n="XXI"><title>Cidipi ad Concium</title>: <quote>Pertimui ... Quos verreor</quote> <note>(V. 13)</note>.</msItem>
+</msItem>
+<msItem n="2">(<locus from="61r" to="101r">61ʳ–101ʳ</locus>) <title>de arte amandi</title> libri I—III.</msItem>
+<msItem n="3">(<locus from="61v" to="115v">61ᵛ–115ᵛ</locus>) <title>de remedio amoris</title> libri I—II.</msItem>
+<msItem n="4">(<locus from="115v" to="160v">115ᵛ–160ᵛ</locus>) <title>de sine titulo</title> <note>[= Amorum]</note> libri III. <note>(Elegia V des III. B. steht nach der El. V des II. B. 134ʳ–135ʳ).</note> <note>Voraus: (<locus from="115v">115ᵛ</locus>) Epigramm: <quote>Qui modo Nasonis.</quote></note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="160">160 Bl. (+7).</measure><dimensions unit="cm"><note>33,8x22,8 cm.</note></dimensions></extent><collation><p>Einer (61ʳ) herausgeschnitten. (161ʳ–168ᵛ) unbeschrieben.</p></collation></supportDesc></objectDesc><handDesc><p>Schöne Schrift von einer Hand (Humanist).</p></handDesc><decoDesc><p>Blaue Titel. Rote Initialen, bei denen hie und da ein A für D oder E, O statt A gezeichnet ist. Zierbuchstaben: Bl. 1ʳ, 101ᵛ, 115ᵛ.</p></decoDesc><additions><p>Auf dem Vorderdeckel (innen) von der Hand J. J. Ochsner: Hunc quidem codicem haud pessimae notae conferre se scripsit in litteris ad Abr. Gronovium datis Tiguri Idib. Octob. 1726. J. C. Hagenbuchius.</p></additions><bindingDesc><p>Starker Holzdeckel mit weissem gepresstem Leder überzogen. Spuren von zwei Schliessen.</p></bindingDesc></physDesc>
+<history><origin>(<locus from="160v">160ᵛ</locus>) Finitum et completum per me Alar- dum De Bruckhusen Anno Domini Millesimo Quadricentesimo Quinquagesimo Nono Die septima mensis septembris hora vesperorum. —</origin></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 79, S. 28.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/1afe070c9ef0447691c284bc4dec6b6c">ZBcollections: Ovidii P. Nasonis opera.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC1afe070c9ef0447691c284bc4dec6b6c">swisscollections: Ovidii P. Nasonis opera.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

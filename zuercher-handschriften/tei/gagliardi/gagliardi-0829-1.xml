@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0829-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Die Graffschaft Toggen- burg betreffende Schrifften.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0829-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 209</idno><altIdentifier type="catalog"><idno>J209.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Die Graffschaft Toggen- burg betreffende Schrifften.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband: Die Graffschaft Toggen- burg betreffende Schrifften.</summary><msItem><note><quote>Beschreibungen (u. a. eine solche von J. J. Scheuchzer); Genealogie der Grafen von Toggenburg, mit biographischen und historischen Notizen; Satzungen und Ordnungen; Auszüge aus den zürcherischen Ratsprotokollen betr. das Toggenburg (1703); Aktenstücke betr. die Streitigkeiten (bis 1719); Denkschriften, Vorschläge u. A., besonders über die Privilegien und Rechte des Toggenburgs.</quote></note></msItem><msItem><note><quote>Ohne chronologische oder sachliche Ordnung.</quote></note></msItem><msItem><note><quote>Von Bl. 305 an Drucke.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 21/17. (17..).</quote> <quote>305 später bez. Bll. (ohne die Drucke).</quote></extent></supportDesc></objectDesc><decoDesc><p><quote>Titelbl. Kupferstich (wie in Ms J177ff.).</quote></p></decoDesc><additions><p><quote>Vorn Inh.-verz. Verschiedene Hände, z. T. diejenige von Hans Wilpert Zoller (vorn sein Exlibris).</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Halbperg.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 829.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d4a7b054cceb4b98b53b66db68567a95">Ms J 209: Sammelband zur Grafschaft Toggenburg und zum Toggenburgerkrieg</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118607308">Scheuchzer, Johann Jacob</persName><persName type="druck" cert="high">J. J. Scheuchzer</persName><note type="rolle">Verfasser (aut)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zoller</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

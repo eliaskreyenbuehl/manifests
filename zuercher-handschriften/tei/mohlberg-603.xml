@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-603">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Aurelii Cassiodori expositio in psalterium (Bruchstück).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-603" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. Z XIV 6</idno><altIdentifier type="catalog"><idno>603</idno></altIdentifier></msIdentifier>
+<head><title>Aurelii Cassiodori expositio in psalterium (Bruchstück).</title><origDate notBefore="0800" notAfter="0999">9./10. Jahrh.</origDate></head>
+<msContents><summary><author>Aurelii Cassiodori</author> <title>expositio in psalterium</title> (Bruchstück).</summary><msItem n="1">(<locus from="1r">Bl. 1ʳ</locus>) | <incipit>[Dix]erunt quis videbit nos. Verbum malum firmaverunt</incipit> ~ <explicit>et in opere cogi- tationis sue mens maligna</explicit> | (= Ps. 63 M. 70, 440C-441A).</msItem><msItem n="2">(<locus from="1v">1ᵛ</locus>) | [secun]de <incipit>sententiae: Ascen[det</incipit> homo] <incipit>ad cor altum</incipit> ~ <explicit>Quid enim levius quidue inanius, quam verum</explicit> | (M. 441 B-D).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="1">1 Bl.</measure><dimensions unit="cm"><note>21,3x15,5 cm.</note></dimensions></extent></supportDesc></objectDesc><bindingDesc><p>Das Blatt hat als Bucheinband gedient (12,4x7,5 cm jeder Deckel, 2,5 cm der Rücken), mit dem Titel: <quote>Gerhardi Meditationes sacrae.</quote></p><p>In einer Papiertasche in schwarzer Mappe.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 603, S. 276.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 397" resp="#zuordnung" ana="Nr. 606 im Druck, Signatur Z XIV 6 = Mohlberg Nr. 603: nach Signatur zugeordnet"><p>Nr. 606 (Z XIV 6). 2 (1ᵛ): Statt: <hi rend="italic">devoni,</hi> lies: <hi rend="italic">devovi.</hi></p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/f80a525d1dd84b5b879c13a0ca91575f">ZBcollections: Aurelii Cassiodori expositio in psalterium. Fragment</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCf80a525d1dd84b5b879c13a0ca91575f">swisscollections: Aurelii Cassiodori expositio in psalterium. Fragment</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

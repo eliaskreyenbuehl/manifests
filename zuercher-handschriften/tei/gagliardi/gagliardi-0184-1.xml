@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0184-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefband, enthaltend Korrespondenzen grösstenteils betreffend die Familie von Bürgermeister Joh. Hch Waser, ca. 1586-1632.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0184-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 42</idno><altIdentifier type="former"><idno>683</idno></altIdentifier><altIdentifier type="catalog"><idno>B 42 (683).</idno></altIdentifier></msIdentifier>
+<head><title>Briefband, enthaltend Korrespondenzen grösstenteils betreffend die Familie von Bürgermeister Joh. Hch Waser, ca. 1586-1632.</title><origDate notBefore="1500" notAfter="1699">15/16..</origDate></head>
+<msContents><summary>Briefband, enthaltend Korrespondenzen grösstenteils betreffend die Familie von Bürgermeister Joh. Hch Waser, ca. 1586-1632.</summary><msItem><note>Vorangestellt (<locus from="1" to="3">Bl. 1,1-3</locus>) einige nicht zugehörige Stücke: Brief Peter Simlers an den Rat (Kappel, 19. Febr. 1555), Markus Beumlers an H. Heinzelius von Augsburg, in Zürich (Neuhausen, 7. April 1586), sowie Schuldbrief auf Hch Wolf (1. Dez. 1587).</note></msItem><msItem><note>Hierauf : Briefe Rud. Simlers und Joh. Ulr. Wolfs an ihre Mutter und Schwester Magdal. Wolf (1586-94 und 1602), J. J.Kolers an Joh. Ulr. Wolf (1594), Kasp. Wasers an seine Schwiegermutter Magd. Wolf und seine Söhne Josias und Joh. Hch (1596 und 1615-19), J. R. Osterwalds an Kasp. W' (1618), Joh. Wasers an seine Brüder Joh. Hch und Josias, seine Grossmutter Wolf und seinen Vater Kasp. (1613-17), Josias Wasers an seine Grossmutter Wolf, seinen Vater Kasp. und seinen Bruder Joh. Hch (1614-21), Joh. Hch Wasers an seine Grossmutter Wolf, seinen Vater Kaspar, seinen Bruder Josias und einzelne Auswärtige (1613-21), Kasp. Wasers d. j . an seinen Bruder Joh. Hch (1631/32), ferner Briefe Verschiedener an Joh. Hch Waser (ca. 1614-25), sowie Konzepte und Kopien von dessen Briefen an Verschiedene (1619/20, s. das Inh.-verz. vorn im Band).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. ca. 34/21. (15/16..). 243 später bez. Bll. Originale, z. T. lat., franz. und ital. Einzelne Gedichte.</extent></supportDesc></objectDesc><additions><p>Inh.-verz. und Notizen über die Verwandtschaftsbeziehungen der Schreiber, von der Hand Ant. Sal. Voegelins, vorn im Bande. -</p></additions><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 184.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/27d27c0b019048d18664388c10a7a47b">Ms B 42: Briefband, enthaltend Korrespondenzen grösstenteils betreffend die Familie von Bürgermeister Joh. Hch Waser, ca. 1586-1632</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

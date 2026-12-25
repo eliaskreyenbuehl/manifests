@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0395-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Frdr. Aug. Wolf, Prof. in Halle: Vorlesungen über die griechische Literatur,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0395-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 448</idno><altIdentifier type="weitere"><idno>Ms C 449</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 450</idno></altIdentifier><altIdentifier type="catalog"><idno>C 448-450.</idno></altIdentifier></msIdentifier>
+<head><title>Frdr. Aug. Wolf, Prof. in Halle: Vorlesungen über die griechische Literatur,</title><origDate when="1800">1800</origDate></head>
+<msContents><summary>Frdr. Aug. Wolf, Prof. in Halle: Vorlesungen über die griechische Literatur,</summary><msItem><note>nachgeschrieben von Kd v. Orell, Wintersemester 1799/1800.</note></msItem><msItem><note>3 Hefte; 448: 58 urspr. bez. Bll.; 449: 95 urspr. bez. Bll.; 450: 108 urspr. bez. Bll. + 3 unbez. Bll. Reg.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23,5/19,5. 1800.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 395.</bibl></source></recordHist><note type="berichtigung">Berichtigungen und Ergänzungen, Sp. 395 (Ms C 448-450): es handelt sich nicht um Nachschriften, sondern um Auszüge aus Kollegheften Wolfs; vgl. O. Hunzikers Artikel in der Allg. Deutsch. Biogr. 24 S. 416.</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/009aa7633fcc46bc8ce7cbe39093db33">Ms C 448-450: Vorlesungen über die griechische Literatur</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/104124970">Orelli, Johann Konrad von</persName><persName type="druck" cert="medium">Kd v. Orell</persName><note type="rolle">Schreiber (scr)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117444154">Wolf, Friedrich August</persName><persName type="druck" cert="high">Aug. Wolf</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

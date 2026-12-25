@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0255-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Schriften von Franz Urs und Joh. Karl v. Balthasar.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0255-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 182</idno><altIdentifier type="former"><idno>624</idno></altIdentifier><altIdentifier type="catalog"><idno>B 182 (624).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Schriften von Franz Urs und Joh. Karl v. Balthasar.</title><origDate notBefore="1700" notAfter="1799">(17 ..)</origDate></head>
+<msContents><summary>Kopienband: Schriften von Franz Urs und Joh. Karl v. Balthasar.</summary><msItem n="1">[<author>Franz Urs v. Balthasar</author>:] ,<title>Kurzer historischer Begriff von dem Lucernerischen Staat</title>, nebst einigen patriotischen Vorschlägen zu desselben Verbesserung'. -<note>Titel fehlt, hier nach Haller VI Nr. 1694 wiedergegeben.</note><note>Bestandteile: Vorrede an seinen Sohn (Bl.1 bis 5), Beschreibung des luzernischen Staates (<locus from="6" to="24">Bl.6—24</locus>), <quote>Anmerckungen über Stands und Policey Wesen</quote> (<locus from="25" to="58r">Bl. 25—58ʳ</locus>). <locus from="1" to="58r">Bl. 1—58r</locus></note></msItem><msItem n="2"><author>Joh. Karl v. Balthasar</author>: <title>Gespräch um die von einer hohen Obrigkeit des Standes Lucern</title> <quote>... erkennte Steür, zwuschen H. N., einem der Stadt Lucern Burgeren, und W. N., einem Landsäßen oder lucernischen Underthan, so geschehen anno 1690.</quote><note>Ueber den Verf. s. die biographische Skizze seines Sohnes Franz Urs v. B' in dessen Vorrede zu Nr. 1. <locus from="58v" to="84">Bl. 58v—84</locus>.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/17. (17 ..). 84 später bez. Bll. Hand von Ms B 142, also ebenfalls aus dem Besitz Joh. Kd Füsslis.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 255.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3a3ad35317ff40998eb73a22962e5491">Ms B 182: Kopienband: Schriften von Franz Urs und Joh. Karl v. Balthasar</ref></bibl></listBibl><listBibl><bibl>(Haller VI Nr. 1697). -</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/135854393">Balthasar, Franz Urs von</persName><persName type="druck" cert="high">Franz Urs v. Balthasar</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1051782341">Balthasar, Johann Karl</persName><persName type="druck" cert="high">Joh. Karl v. Balthasar</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

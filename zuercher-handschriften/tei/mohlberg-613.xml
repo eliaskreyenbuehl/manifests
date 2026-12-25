@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-613">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bibel: zehn Bruchstücke.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-613" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. Z XIV 16</idno><altIdentifier type="catalog"><idno>613</idno></altIdentifier></msIdentifier>
+<head><title>Bibel: zehn Bruchstücke.</title><origDate notBefore="0800" notAfter="1399">9.-14. Jahrh.</origDate></head>
+<msContents><summary><title>Bibel</title>: zehn Bruchstücke.</summary><msItem n="1">(<locus from="1r" to="1v">Bl. 1ʳ–1ᵛ</locus>) Ps. 44, 9-15 mit Glossen (<bibl>vgl. Walahfridi Glossa ordinaria. M. 113, 909-911</bibl>).</msItem><msItem n="2">(2aʳ–2aᵛ) I Esdras 4, 22 ~ 7, 11; (2bʳ–2bᵛ) III Esdras 4, 23 ~ 5, 31.</msItem><msItem n="3">(3aʳ– 3aᵛ) Deuteronomium 2, 32 ~ 3, 18; (3bʳ–3bᵛ) 4, 34 ~ 5, 9 (9.-10. Jahrh.).</msItem><msItem n="4">(<locus from="4r" to="4v">4ʳ–4ᵛ</locus>) Galater 4, 13 ~ 6, 12.</msItem><msItem n="5">(5aʳ–5aᵛ) Numeri 28, 13 ~ 31, 8; (5bʳ–5bᵛ) 31, 19 ~ 32, 32.</msItem><msItem n="6">(6aʳ–6aᵛ) Matthäus 25, 24 ~ 26, 39; (6bʳ–6bᵛ) Marcus 1, 1 ~ 2, 9.<note>Voraus: Prologus (unvollständig). (M. 103, 279).</note></msItem><msItem n="7">(7aʳ–7aᵛ) Exodus 16, 21 ~ 17, 7; (7bʳ–7bᵛ) 17,7 ~ 18, 16 (9.-10. Jahrh.).</msItem><msItem n="8">(<locus from="8r" to="8v">8ʳ–8ᵛ</locus>) Prophetia Jeremiae 13, 10 ~ 13, 26 mit Glossen.</msItem><msItem n="9">(9aʳ– 9aᵛ) Leviticus 2, 7 ~ 3, 1; (9bʳ–9bᵛ) 4, 7 ~ 4, 24 mit Glossen (zitiert die Glossa ordinaria Walahfrids).</msItem><msItem n="10">(10aʳ) I Paralipomenon 19, 11 ~ 21, 1; (10bʳ) 26, 25 ~ 27, 14.</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="17">17 Bl.</measure><dimensions unit="cm"><note>Versch. Grösse.</note></dimensions></extent><condition><p>Von 5a ist nur eine Hälfte, von 6a nur ein Viertel des Blattes erhalten.</p><p>(<locus from="7">7</locus>) und (<locus from="10">10</locus>) sehr stark beschädigt.</p></condition></supportDesc></objectDesc><handDesc><p>Die Blätter 2, 4, 5, 6, 10 zweispaltig.</p></handDesc><decoDesc><p>(6b) Farbige Initiale.</p></decoDesc><bindingDesc><p>In Pappband gebunden.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 613, S. 279.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 397"><p>Nr. 613 (Z XIV 16). Die Fragmente 3 und 7 sind membra disiecta zu dem Exodusblatt im Einband von Nr. 290 (Car. C 125).</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/1134a4a64b3442da8dd29b21bf340fff">ZBcollections: Bibel. Zehn Fragmente</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC1134a4a64b3442da8dd29b21bf340fff">swisscollections: Bibel. Zehn Fragmente</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

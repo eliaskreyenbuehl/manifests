@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-597">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Livre d’heures (aus Oberitalien?).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-597" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. Z XI 601</idno><altIdentifier type="catalog"><idno>597</idno></altIdentifier></msIdentifier>
+<head><title>Livre d’heures (aus Oberitalien?).</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary><title>Livre d’heures</title> (aus Oberitalien?).</summary><msItem n="1">(<locus from="14r" to="94v">Bl. 14ʳ–94ᵛ</locus>) <quote>Incipit</quote> <title>officium beate Marie virginis</title> <quote>secundum ordinem et consuetudinem Romane Curie. Ad matutinum.</quote><note>Voraus: (<locus from="1r" to="12v">1ʳ–12ᵛ</locus>) <title>Kalender</title> (die gewöhnlichen Feste).</note></msItem><msItem n="2">(<locus from="97r" to="126r">97ʳ– 126ʳ</locus>) <quote>Incipit</quote> <title>officium crucis magnum</title>. <quote>Ad matutinum.</quote></msItem><msItem n="3">(<locus from="128r" to="174r">128ʳ–174ʳ</locus>) <quote>Incipit</quote> <title>officium de- functorum</title>. <quote>Ad vesperas.</quote></msItem><msItem n="4">(<locus from="177r" to="191v">177ʳ–191ᵛ</locus>) <quote>Incipiunt</quote> <title>septem psalmi penitentiales</title>.<note>Folgt: (<locus from="191v" to="203r">191ᵛ–203ʳ</locus>) <quote>Incipiunt</quote> <title>letanie</title> (Allerheiligenlitanei und Preces).</note></msItem><msItem n="5">(<locus from="204r" to="208r">204ʳ–208ʳ</locus>) <quote>Incipit offi­ cium crucis parvum. Ad matutinum.</quote></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="209">209 Bl.</measure><dimensions unit="cm"><note>12,5x9,3 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand mit roten und blauen Lettrinen.</p><p>Unbeschrieben: 13ʳ, 95ʳ–96ʳ, 126ᵛ, 127ʳ, 174v-176r, 203ᵛ, 208ᵛ–209ᵛ.</p></handDesc><decoDesc><p>Größere mehrfarbige Zierbuchstaben: 25ᵛ, 30ᵛ, 35ʳ, 54ᵛ, 59ᵛ, 64ᵛ, 70ʳ, 79ʳ, 107ᵛ, 110ᵛ, 113ʳ, 115ʳ, 117ᵛ, 120ᵛ, 123ʳ.</p><p>Initialen mit Miniaturen und Zierleisten: 14ʳ (Maria), 97ʳ (Ecce homo), 128ʳ (Totenkopf), 177ʳ (David), 204ʳ (goldenes Kreuz).</p><p>Miniaturen: (<locus from="13v">13ᵛ</locus>) Mariae Verkündigung, (<locus from="96v">96ᵛ</locus>) Kreuzgruppe mit Maria und Johannes, (<locus from="127v">127ᵛ</locus>) Eine Totenauferweckung, (<locus from="176v">176ᵛ</locus>) David und Goliath.</p></decoDesc><bindingDesc><p>Pappband mit marmoriertem Leder überzogen.</p><p>Gepunzter Goldschnitt.</p></bindingDesc></physDesc>
+<history><provenance>Geschenk (1918) der Frau Sophie Landolt-Mousson, Zürich.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 597, S. 274.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/898883719cc143dab492bb364341d6ed">ZBcollections: Livre d'heures</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC898883719cc143dab492bb364341d6ed">swisscollections: Livre d'heures</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

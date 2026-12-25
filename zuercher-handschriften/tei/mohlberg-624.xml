@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-624">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Fragmente verschiedenen Inhaltes.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-624" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. Z XIV 27</idno><altIdentifier type="catalog"><idno>624</idno></altIdentifier></msIdentifier>
+<head><title>Fragmente verschiedenen Inhaltes.</title><origDate notBefore="0900" notAfter="1599">10.-16. Jahrh.</origDate></head>
+<msContents><summary>Fragmente verschiedenen Inhaltes.</summary><msItem>(<locus from="1r" to="34v">Bl. 1ʳ–34ᵛ</locus>) Kleinere und grössere Fragmente von exegetischen, theologischen, philosophischen und kanonistischen Abhandlungen.<note>Darunter: (<locus from="5">5</locus>) aus einer alt-französischen geistlichen Schrift (13. Jahrh.) und (<locus from="10">10</locus>) Rezepte für Pferdekrankheiten (16. Jahrh.).</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="34">34 Bl.</measure><dimensions unit="cm"><note>Versch. Grösse.</note></dimensions></extent></supportDesc></objectDesc><musicNotation><p>(<locus from="1r" to="1v">1ʳ, 1ᵛ</locus>) mit Neumen.</p></musicNotation></physDesc>
+<history><provenance>Auf einzelnen Blättern ist die Signatur der Bücher, von denen sie abgelöst wurden, erhalten.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 624, S. 286.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/cc45aa4663654830b4eb509646d0f290">ZBcollections: Fragmente verschiedenen Inhalts</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCcc45aa4663654830b4eb509646d0f290">swisscollections: Fragmente verschiedenen Inhalts</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1193-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Stammbuch von Nette Fries.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1193-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6075</idno><altIdentifier type="catalog"><idno>P 6075.</idno></altIdentifier></msIdentifier>
+<head><title>Stammbuch von Nette Fries.</title><origDate notBefore="1820" notAfter="1829">(182.)</origDate></head>
+<msContents><summary>Stammbuch von Nette Fries.</summary><msItem><note>Zahlreiche Gedichte von Antistes J. J. Hess. -</note></msItem><msItem><note>Meiss; vgl. die Angaben von C. K[eller]- E[scher], Antistes Georg Gessner und seiner Schwägerin Louise Lavater vorn im Bande.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. u. Perg. 11/18. (182.). 3 + 81 unbez. Bll. Einträge von 1782-1826, u. a. von Joh. Kasp. Lavater und aus seinem Freundeskreis.</extent></supportDesc></objectDesc><bindingDesc><p>Roter Lederband mit Goldpressung.</p></bindingDesc></physDesc><history><provenance>Aus dem Besitze von Hch Schulthessv.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1193.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/0d3a7c16a4b6479489f5778e0bff012b">Ms P 6075: Stammbuch von Anna Fries (1756-1829)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

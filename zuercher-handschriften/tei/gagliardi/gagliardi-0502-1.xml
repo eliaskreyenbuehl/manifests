@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0502-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband, enthaltend Aktenstücke aus dem Besitz von Bürgermeister Joh. Keller, ca. 1580 bis 1600, resp. 1654.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0502-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms E 167</idno><altIdentifier type="catalog"><idno>E 167.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband, enthaltend Aktenstücke aus dem Besitz von Bürgermeister Joh. Keller, ca. 1580 bis 1600, resp. 1654.</title><origDate notBefore="1500" notAfter="1699">(15..-16..)</origDate></head>
+<msContents><summary>Sammelband, enthaltend Aktenstücke aus dem Besitz von Bürgermeister Joh. Keller, ca. 1580 bis 1600, resp. 1654.</summary><msItem><note>320 später bez. Bll. Abschiede, Instruktionen, Missive etc., grösstenteils betr. K's amtliche Tätigkeit.</note></msItem><msItem><note type="ueberlieferung">Originale und Kopien.</note></msItem><msItem><note>Chronol. geordnet.</note></msItem><msItem><note>Vorn: Abschiede der Jahre 1531-1564 in Orig., Kop. oder Auszug, sowie einige Instruktionen (Originale).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/21,5. (15..-16..).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><history><provenance>Die ganze Abteilung F mit Ausnahme von Ms. F 4 a stammt aus der Stifts-, resp. Kantonsbibliothek, von der sie 1835 auf Betreiben Joh. Kasp. Orellis für. die Stadtbibliothek angekauft wurde.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 502.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/1ce98947374047a7af2392d3c47f6ca2">Ms E 164 - 167: Korrespondenz und Aktenstücke aus dem Nachlass von Johannes Keller (1537-1601)</ref></bibl></listBibl><listBibl><bibl>Es besteht über sie ein ausführlicher zweibändiger Katalog mit eingehenden Inhaltsangaben, zusammengestellt aus den betreffenden Stellen der Stiftsbibliothekskataloge auf der Kantonsbibliothek (in wörtlicher Wiedergabe, mit den ursprünglichen Signaturen). Zu vielfacher Ergänzung der folgenden Angaben wird darauf verwiesen.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/143657062">Keller, Hans</persName><persName type="druck" cert="high">Joh. Keller</persName><note type="rolle">Bestandsbildner; Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

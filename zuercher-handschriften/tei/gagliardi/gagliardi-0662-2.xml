@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0662-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Zürcherischer Richtebrief, erste Rezension.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0662-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 437</idno><altIdentifier type="catalog"><idno>G 437.</idno></altIdentifier></msIdentifier>
+<head><title>Zürcherischer Richtebrief, erste Rezension.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Zürcherischer Richtebrief, erste Rezension.</summary><msItem><note type="ueberlieferung">Weitere Kopien: Ms A1 Bl. 47-58, H 285. Die zweite Rezension liegt in Ms J 66, die dritte in Ms J80 vor.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 18,5/12,5. (17..). 64 unbez. Bll. Kop. nach der im Besitze J. J. Scheuchzers, später Leonhard Nüschelers befindlichen Hs (jetzt Ms C 179), mit Ergänzungen aus der aus Stumpfs Besitz stammenden Hs der Stadtbibl. (Ms A 38 Bl. 45-60).</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 662.</bibl></source></recordHist><note type="bereinigung">Text von gagliardi-0662-3 angefügt (Textzusammenhang, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a64c21fb3c244605abda8d2ea2c75f22">Ms G 437: Zürcherischer Richtebrief, erste Rezension</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

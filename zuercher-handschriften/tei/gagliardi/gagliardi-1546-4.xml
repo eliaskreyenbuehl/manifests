@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1546-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Zirkularschreiben Lavaters an die Mitglieder des Ehegerichts, 15. Dez. 1784.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1546-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 47a</idno><altIdentifier type="catalog"><idno>47a:</idno></altIdentifier></msIdentifier>
+<head><title>Zirkularschreiben Lavaters an die Mitglieder des Ehegerichts, 15. Dez. 1784.</title><origDate notBefore="1784" notAfter="1786">15. Dez. 1784</origDate></head>
+<msContents><summary>Zirkularschreiben Lavaters an die Mitglieder des Ehegerichts, 15. Dez. 1784.</summary><msItem><note>Anschliessend : Reflexionen von Ratsherr Meyer von Knonau, 13. Dez. 1784, und ein Memorial der Eherichter vom 10. März 1785, mit der Antwort des Rates vom 3. Mai 1786. -</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Band.</extent></supportDesc></objectDesc><handDesc><p>Von unbekannter Hand.</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1546.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/0ea978828fd44dd4a0053a2eda5331af">FA Lavater Ms 1 - 606: Dokumente von Johann Caspar Lavater (1741-1801) aus dem Besitz Georg Finsler (1819-1899)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

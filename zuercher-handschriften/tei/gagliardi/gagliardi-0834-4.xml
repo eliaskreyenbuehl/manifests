@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0834-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>J. J. Scheuchzer: Politische Quaestionen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0834-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 224</idno><altIdentifier type="catalog"><idno>J224.</idno></altIdentifier></msIdentifier>
+<head><title>J. J. Scheuchzer: Politische Quaestionen.</title><origDate when="1718">Nach 1718.</origDate></head>
+<msContents><summary><author>J. J. Scheuchzer</author>: <title>Politische Quaestionen</title>.</summary><msItem><note>560 + 22 + 6 urspr. bez. SS. + 4 unbez. Bll. Reg. Vortragszyklus über zürcherische Staats- und Rechtsgeschichte, in der Form von Antworten auf 60 Fragen.</note></msItem><msItem><note type="ueberlieferung">Nachschrift eines Hörers.</note></msItem><msItem><note type="ueberlieferung">Die Bestreitung der Autorschaft Sch.'s durch Joh. Hch Schinz auf einem vorn eingehefteten Zettel ist irrig.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 21/17. Nach 1718.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><history><origin>Nach 1722, da S. 464 Leus Bearbeitung von Jos. Simler ,Von dem Regiment der löbl. Eidgenossenschaft' (1722) zitiert wird.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 834.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d156f20d05a547fcb40fc380fe55840f">Ms J 224: Politische Quaestionen</ref></bibl></listBibl><listBibl>Vgl. <bibl>R. Steiger: Verzeichnis des wissenschaftlichen Nachlasses von J. J. Scheuchzer (1933) S. 43 Nr. 180.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118607308">Scheuchzer, Johann Jacob</persName><persName type="druck" cert="high">J. J. Scheuchzer</persName><note type="rolle">Verfasser (aut)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Schinz</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

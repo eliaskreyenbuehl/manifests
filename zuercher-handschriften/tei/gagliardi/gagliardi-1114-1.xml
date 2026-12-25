@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1114-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>1-67. 2262 Briefe von Verschiedenen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1114-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlaß von Dekan Joh. Kasp. Mörikofer</collection><idno>Ms M 32</idno><altIdentifier type="catalog"><idno>M 32.</idno></altIdentifier></msIdentifier>
+<head><title>1-67. 2262 Briefe von Verschiedenen.</title></head>
+<msContents><summary>1-67. 2262 Briefe von Verschiedenen. -</summary><msItem><note>Wichtigste Korrespondenten: Prof. Ulr. Benker; Alb. Bitzius; Chr. Blumhard ; J. C. Bluntschli; Th. Bornhauser; D. Diethelm; A. L. Follen; Pfr W. Gamper; Sal. Hirzel, Leipzig; D.Hofmeister; Dr. J.K.Kern, Paris; Dr. Melch. Kirchhofer; Pfr J. K.Künzler, Tägerwilen; Jos. v. Lassberg; Dr. H. Meyer-Ochsner; J. A. Pupikofer; Staatsarchivar J. Strickler; Antistes Sulzberger; Lehrer J. J. Sulzberger, Frauenfeld; L. Uhland; Prof. A. S. Vögelin; Prof. Georg v. Wyss; Bernh. Zeerleder; Joh. Melch. Ziegler.</note></msItem><msItem n="68">68-69. 59 Briefe von M' an Verschiedene.</msItem><msItem n="70">J' K' M' : Biographie von J. Peter Mörikofer. -<note>Beiliegend: Resignation von J'K'M', 1869.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1114.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/23647503f5ce44c6a658c7d1113393e6">Ms M 32 - 33: Briefe und andere Dokumente aus dem Nachlass von Johann Caspar Mörikofer (1799-1877)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner rcp aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11708820X">Mörikofer, Johann Caspar</persName><persName type="druck" cert="medium">Mörikofer</persName><note type="rolle">Bestandsbildner; Adressat (rcp); Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

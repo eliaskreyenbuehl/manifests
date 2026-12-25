@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-165">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Peregrinus O. P.: Sermones de sanctis.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-165" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 138</idno><altIdentifier type="former"><idno>471</idno></altIdentifier><altIdentifier type="catalog"><idno>165</idno></altIdentifier></msIdentifier>
+<head><title>Peregrinus O. P.: Sermones de sanctis.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary><author>Peregrinus O. P.</author>: <title>Sermones de sanctis.</title></summary><msItem>(<locus from="1r" to="2v">Bl. 1ʳ–2ᵛ</locus>) <incipit>De sco Andrea sermo: Vestigia illius secutus est pes meus</incipit> ~</msItem><msItem>(<locus from="99v" to="103v">99ᵛ–103ᵛ</locus>) <quote>De sca Katharina sermo: Mulier amicta sole.</quote></msItem> (<bibl>Drucke: Hain IV 12580; Copinger I, 12580-5; II, III, 4670</bibl>).</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="103">103 Bl.²</measure><dimensions unit="cm"><note>17,9x12,1 cm.</note></dimensions></extent><collation><p>Alte Lagenbezeichnung auf dem ersten Blatt oben: (9ʳ) II~(97ʳ) XIII.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer Hand.</p></handDesc><decoDesc><p>Mit roten und blauen Anfangsbuchstaben, roten Titeln.</p></decoDesc><additions><p>Auf dem ersten (vorne) Etikette: <i>Legende Sanctorum</i> (15. Jh.). Auf dem Rücken: <i>Sermones de Sanctis per annum.</i></p></additions><bindingDesc><p>Holzdeckel mit weissem Leder überzogen. Rest einer Schliesse. Rest einer Schliesse.</p></bindingDesc></physDesc>
+<history><provenance>Aus St. Gallen: (1ʳ) <i>Monasterii S. Galli</i> (17./18. Jh.).</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 165, S. 65.</bibl></source></recordHist></adminInfo><listBibl>Vgl. <bibl>Ms Rh 115 S. 133</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/ffad934315bb4946b37d5f8e97480917">ZBcollections: Peregrinus O.P.: Sermones de Sanctis.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCffad934315bb4946b37d5f8e97480917">swisscollections: Peregrinus O.P.: Sermones de Sanctis.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

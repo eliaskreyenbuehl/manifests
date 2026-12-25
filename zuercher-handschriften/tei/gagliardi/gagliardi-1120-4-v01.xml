@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1120-4-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sopranlieder mit Gitarrebegleitung, geschrieben von Jakob Stutz.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1120-4-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms N 643b</idno><altIdentifier type="former"><idno>P6389</idno></altIdentifier><altIdentifier type="catalog"><idno>N 643 b (P6389):</idno></altIdentifier></msIdentifier>
+<head><title>Sopranlieder mit Gitarrebegleitung, geschrieben von Jakob Stutz.</title><origDate notBefore="1800" notAfter="1899">(18..)</origDate></head>
+<msContents><summary>Sopranlieder mit Gitarrebegleitung, geschrieben von Jakob Stutz.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/24. (18..). 38 unbez. Bll. Am Schluß Abschrift von Gedichten, von anderer Hand. -</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><history><provenance>Geschenk von Frau L. Netscher-Bosshard, 1908.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1120.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1120-4 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/b38ac5908fdb4908a3a988a6ec6321eb">Ms N 601 - 643b: Nachlass von Jakob Stutz (1801-1877)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1333-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Wendel Schemp: Zwo Schrifften / aines Predicanten an ein / Witibfrawen. / Dargegen Antwurt / und Bericht.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1333-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 451</idno><altIdentifier type="catalog"><idno>S 451.</idno></altIdentifier></msIdentifier>
+<head><title>Wendel Schemp: Zwo Schrifften / aines Predicanten an ein / Witibfrawen. / Dargegen Antwurt / und Bericht.</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Wendel Schemp: Zwo Schrifften / aines Predicanten an ein / Witibfrawen. / Dargegen Antwurt / und Bericht.</summary><msItem><note><quote>In Perg.-fragment geheftet.</quote></note></msItem><msItem><note><quote>Teilweise gegen Kaspar Schwenckfeld gerichtet.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 16/11. (15..).</quote> <quote>84 später bez. Bll. Besitzer nach Eintrag auf dem Titelblatt: Matthis Keller, Stein a. Rh., 1623.</quote></extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1333.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7b25bdfe4d81401fb7bcf0b353a73756">Ms S 451: Wendel Schemp: Zwo Schrifften / aines Predicanten an ein / Witibfrawen. /
+Dargegen Antwurt / und Bericht</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100332064">Schemp, Wendel</persName><persName type="druck" cert="high">Wendel Schemp</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

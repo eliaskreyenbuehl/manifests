@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0600-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefbuch von Joh. und Sigm. Spöndli, 1732 bis 1764.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0600-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 81</idno><altIdentifier type="catalog"><idno>G 81.</idno></altIdentifier></msIdentifier>
+<head><title>Briefbuch von Joh. und Sigm. Spöndli, 1732 bis 1764.</title><origDate notBefore="1732" notAfter="1764">1732ff. und 1762ff.</origDate></head>
+<msContents><summary>Briefbuch von Joh. und Sigm. Spöndli, 1732 bis 1764.</summary><msItem><note>Bestandteile:</note></msItem><msItem n="1">Brief buch von Joh. Spöndli, Obervogt zu Weinfelden, 1732-1738. <locus from="1" to="82">Bl. 1-82</locus></msItem><msItem n="2">Briefbuch von Sigm. Spöndli, Landvogt im Thurgau, 1762-1764. -</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 35/23, resp. 37/22. 1732ff. und 1762ff. 82 später bez. Bll. + 191 urspr. bez. SS. Konzepte und Kopien.</extent></supportDesc></objectDesc><handDesc><p>Ueberwiegend von der Hand seines Sohnes Joh. Sp' (Hand von Ms G 79).</p></handDesc><additions><p>Vorn Inh.-verz. .S.1—191</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 600.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/0dd0a28e73874dbda85ca2c5be1beb88">Ms G 79 - 81, 95, 382 - 387, Ms J 117, 269, 271: Briefe und Akten aus dem Besitz der Familie Spöndli</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

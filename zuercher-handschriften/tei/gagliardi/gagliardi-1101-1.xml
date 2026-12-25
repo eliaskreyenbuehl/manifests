@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1101-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Leu: Promptuar über zürcherische Ratsverordnungen etc., 1500-1700.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1101-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 847</idno><altIdentifier type="weitere"><idno>Ms L 848</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 849</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 850</idno></altIdentifier><altIdentifier type="catalog"><idno>L 847-850.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Leu: Promptuar über zürcherische Ratsverordnungen etc., 1500-1700.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Joh. Leu</author>: Promptuar über zürcherische Ratsverordnungen etc., 1500-1700.</summary><msItem><note>Alphab. geordnet.</note></msItem><msItem><note>Autogr. Bd I (L 847): A-F. Bd II (L 848): G—0. Bd III (L849): P-T. -</note></msItem><msItem><note>Hinten (<locus from="128">Bl. 128ff.</locus>): Promptuar über die Beziehungen zum Ausland und über Verhandlungen mit auswärtigen Mächten, ca. 1400-1750. Alphab. geordnet.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. ca. 19/12. (17..). 4 Bde; I: 306 Bl.; II: 262 Bll.; III: 481 urspr. bez. SS. ; IV: 267 Bll. Foliierung in I, II, IV nachträglich.</extent></supportDesc></objectDesc><additions><p>Hinten Reg. Bd IV (L 850): V-Z. -</p></additions><bindingDesc><p>Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1101.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/8b5a433287944e80b1d2a43350d9d1b0">Ms L 847-850: Promptuar über zürcherische Ratsverordnungen etc., 1500-1700</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">Joh. Leu</persName><note type="rolle">Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

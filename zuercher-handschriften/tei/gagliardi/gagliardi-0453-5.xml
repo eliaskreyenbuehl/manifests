@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0453-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schreybkalender un Marcktbüchlein uffs Jar MDLXXXV" (Zürich, Froschauer) mit Einträgen aus dem Kanton Bern (Bern, Unterseen, Ringgenberg erwähnt; zum 24. Mai: der ammen Sultzer gestorbenn).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0453-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 271d</idno><altIdentifier type="catalog"><idno>D 271d:</idno></altIdentifier></msIdentifier>
+<head><title>Schreybkalender un Marcktbüchlein uffs Jar MDLXXXV" (Zürich, Froschauer) mit Einträgen aus dem Kanton Bern (Bern, Unterseen, Ringgenberg erwähnt; zum 24. Mai: der ammen Sultzer gestorbenn).</title><origDate notBefore="1585" notAfter="1603">MDLXXXV</origDate></head>
+<msContents><summary>Schreybkalender un Marcktbüchlein uffs Jar MDLXXXV" (Zürich, Froschauer) mit Einträgen aus dem Kanton Bern (Bern, Unterseen, Ringgenberg erwähnt; zum 24. Mai: <quote>der ammen Sultzer gestorbenn).</quote></summary><msItem>D 27le: Kalender sampt der Practick auff das Jar MDCIII", zusammengebunden mit Geistlich A.B.C. für die Schüler Christi" (o.O. u. J.). -<note>Im Kalender an den Rändern vereinzelt zürcherische Ortsnamen.</note><note>Am Schluss des Bändchens zuerst ein Psalm, anschliessend Notizen über Zinsrestanzen.</note></msItem></msContents><history><provenance>Auf der Innenseite des Deckels: <quote>Anna Dorothea Ul- rich A. 1719.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 453.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/bae2713be5e74ab38010bdea48336221">Ms D 271d: Schreibkalender mit handschriftlichen Einträgen aus dem Kanton Bern</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

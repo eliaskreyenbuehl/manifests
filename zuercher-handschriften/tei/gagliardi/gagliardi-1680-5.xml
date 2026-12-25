@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1680-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Brief des Generals Hans Herzog an die Offiziere des Kantons Zürich, 6. Jan, 1870 (lies: 1871).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1680-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z I 345</idno><altIdentifier type="catalog"><idno>Z I 345.</idno></altIdentifier></msIdentifier>
+<head><title>Brief des Generals Hans Herzog an die Offiziere des Kantons Zürich, 6. Jan, 1870 (lies: 1871).</title><origDate when="1871">6. Jan, 1870 (lies: 1871)</origDate></head>
+<msContents><summary>Brief des Generals <author>Hans Herzog</author> an die Offiziere des Kantons Zürich, 6. Jan, 1870 (lies: 1871).</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. fo. 2 beschriebene SS. Aus dem Besitze der Allgemeinen Offiziersgesellschaft.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1680.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/0f28b6f1424e467faf64fb02cb5cbe47">Ms Z I 345: Brief des Generals Hans Herzog an die Offiziere des Kantons Zürich</ref></bibl></listBibl><listBibl>Vgl. <bibl>Hans Schneider: Geschichte des schweizerischen Bundesstaates 1848-1918, 1 (1931) 698 f.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139764240">Herzog, Hans</persName><persName type="druck" cert="high">Hans Herzog</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

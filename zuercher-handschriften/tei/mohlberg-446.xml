@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-446">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Anonyme Sermones de tempore et de sanctis.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-446" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 78</idno><altIdentifier type="catalog"><idno>446</idno></altIdentifier></msIdentifier>
+<head><title>Anonyme Sermones de tempore et de sanctis.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents>
+<summary>Anonyme Sermones de tempore et de sanctis.</summary>
+<msItem n="1">Sermones de tempore: (<locus from="2r">Bl. 2ʳ</locus>) <incipit>In adventu domini: Hora est ... Notandum quod tres sunt hore</incipit> ~ (<locus from="49r">49ʳ</locus>) <explicit>ut ad hanc claritatem pervenire mereamur ... qui vivit ... Explicit de tempore</explicit> <note>(= Dom. XXVIII post Pent.)</note> <note>Voraus:</note> <msItem n="a">(<locus from="1r">1ʳ</locus>) Dreikönigslegende;</msItem> <msItem n="b">(<locus from="1r" to="1v">1ʳ–1ᵛ</locus>) <quote>In die dedi- cationis: Beati qui habitant ... Sunt enim propter tria beati;</quote></msItem> <msItem n="c">(<locus from="1v">1ᵛ</locus>) <quote>Accidit quodam tempore sicut in libro Cesarii legitur, quod quidam magnus princeps. —</quote></msItem></msItem>
+<msItem n="2">(<locus from="49r">49ʳ</locus>) <incipit>Incipiunt sermones de sanc­ tis. Primo de s. Andrea</incipit> ~ (<locus from="89r">89ʳ</locus>) <explicit>ad quas nupcias nos perducat qui vivit et regnat Deus (= in dedicatione).</explicit> <note>Folgt:</note> <msItem n="a">(<locus from="89r" to="92v">89ʳ–92ᵛ</locus>) Sermones: [de beatitudine iustorum], <quote>de eucharistia, de die dominica</quote> <bibl>(vgl. Ms Rh. 90, 83 = Innocentius III)</bibl>, <quote>de septem criminalibus peccatis, in palmis, de missa;</quote></msItem> <msItem n="b">(<locus from="93r" to="93v">93ʳ–93ᵛ</locus>) <note>ein talmudischer Text: Teil eines Registers zu einem Psalterium.</note></msItem></msItem>
+</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="93">93 Bl.²</measure><dimensions unit="cm"><note>23,5x17,0 cm.</note></dimensions></extent><collation><p>Lagenbezeichnung: (12ᵛ) I ~ (92ᵛ) VIII.</p><p>Vorne ein Blatt verloren.</p><p>Bei der Katalogisierung foliiert.</p></collation>
+</supportDesc></objectDesc><handDesc><p>Von einem einzigen Schreiber.</p><p>Die Sermones gehören nach Stil und Art (Bernhard wird zitiert) ins 13.-14. Jahrh.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p><provenance>(<locus from="1r">1ʳ</locus>) Monasterii Rheinaw.</provenance></p><p>Ältere Pagination beginnt mit 2, S. 76 übersprungen.</p><p>(<locus from="93r">93ʳ</locus>) oben: 1438. Ich wel iemer wessen wild / bis mich zempt ein wiplich bild / wan wild und hert ist min gefert.</p></additions><bindingDesc><p>Holzdeckel mit Pergament überzogen und Lederrücken. Zwei Bänder zum Zubinden.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 446, S. 193.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/aa8da372b12c411aa1cca5413b4f97f0">ZBcollections: Anonyme Sermones de tempore et de sanctis</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCaa8da372b12c411aa1cca5413b4f97f0">swisscollections: Anonyme Sermones de tempore et de sanctis</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

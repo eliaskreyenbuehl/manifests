@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-326">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Glossa super Cantica canticorum.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-326" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 163</idno><altIdentifier type="catalog"><idno>326</idno></altIdentifier></msIdentifier>
+<head><title>Glossa super Cantica canticorum.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Glossa super Cantica canticorum.</summary><msItem><note>Voraus:</note><msItem n="a">(<locus from="2r" to="4r">2ʳ–4ʳ</locus>) <quote>Incipiunt Cantica canticorum Salomonis. Pars secunda.</quote> <note>Vulgatatext: IV, 13-VIII, 14;</note></msItem><msItem n="b">(<locus from="6r" to="13v">6ʳ–13ᵛ</locus>) <quote>Incipit ta­ bula operis sequentis.</quote></msItem></msItem><msItem>(<locus from="14r">Bl. 14ʳ</locus>) <incipit>Incipiunt notabilia excerpta de Glossa s. Thomae super Cantica canticorum. Pars secunda: Emissiones ... Hec est ecclesia que superno fonte</incipit> ~ (<locus from="104r">104ʳ</locus>) <explicit>Cui omne iudicium dedit pater ... saeculorum. Amen. Deo gratias.</explicit> <note>Von späterer Hand: <quote>Explicit opusculum secun- dum Ugonem de sancto Victore super cantica canticorum.</quote></note></msItem><msItem><note>Folgt:</note><msItem n="a">(<locus from="104v">104ᵛ</locus>) <quote>De muliere nequam: Mulier mortem invenit;</quote></msItem><msItem n="b">(<locus from="105v">105ᵛ</locus>) <quote>De muliere bona: Mulier vitam genuit;</quote></msItem><msItem n="c">(<locus from="106v" to="107r">106ᵛ–107ʳ</locus>) <quote>Corporis uniuscuiusque naturam et ordinem, prout in libris medicinalibus legi, aggrediar explicare ...</quote></msItem></msItem></msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="109">109 Bl.</measure><dimensions unit="cm"><note>19,2x13,4 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 1ʳ u. 1ᵛ, 4ᵛ–5ᵛ, 105ʳ, 106ʳ, 107ᵛ–109ᵛ.</p><p>Alte Lagenbezeichnung: (21ᵛ) I ~ (109ᵛ) XII.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand geschrieben.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p>Alte Foliierung (14ʳ) I ~ (109ʳ) LXXXXVII.</p></additions><bindingDesc><p>Holzdeckel mit breitem weissem Lederrücken. Von zwei Schliessen eine erhalten. Auf den beiden Deckeln (innen): Sermonesfragmente. Auf dem ersten (aussen): Glosa super cantica canticorum, auf dem zweiten (fast erloschen): Glosa super cantica canticorum. Pars altera. Auf dem Rücken: Glossa super cantica; alte Signatur: 88.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 326, S. 137.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/5be5057bdd4041b0b94eecde9755240c">ZBcollections: Glossa super Cantica canticorum</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC5be5057bdd4041b0b94eecde9755240c">swisscollections: Glossa super Cantica canticorum</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

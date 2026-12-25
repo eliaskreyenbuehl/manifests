@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1377-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Genfer Angelegenheiten.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1377-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 108</idno><altIdentifier type="catalog"><idno>T 108.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Genfer Angelegenheiten.</title><origDate notBefore="1600" notAfter="1799">17. und 18. Jahrhunderts</origDate></head>
+<msContents><summary>Sammelmappe: Genfer Angelegenheiten.</summary><msItem><note>Aktenstücke etc. zur Genfer Geschichte des 17. und 18. Jahrhunderts.</note></msItem><msItem><note>8 Nummern; darunter: Caspar Gossweilers Beschreibung der Gesandtschaft nach Frankreich wegen der Genfer Rechte und Zehnten in der Landschaft Gex, 1687 (Nr. 4; ident. mit Ms J 25 S. 1-89 der alten Paginierung) ; <quote>Mémoire concernant les troubles de Genève et les moyens de les faire cesser, adressé aux Seigneurs Plénipotentiaires de France, de Zurich et de Berne par un ancien membre du Conseil des Deux Cent de la ditte ville</quote> (Nr. 5).</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1377.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/096112f888704ac88b5267392aba7c28">Ms T 108: Dokumente zur Genfer Geschichte des 17. und 18. Jahrhunderts. Sammelmappe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

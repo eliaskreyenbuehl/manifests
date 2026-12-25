@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1446-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Obmann Joh. Hch Füssli: Tables alphabé- tiques des peintres.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1446-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms V 9</idno><altIdentifier type="catalog"><idno>V9.</idno></altIdentifier></msIdentifier>
+<head><title>Obmann Joh. Hch Füssli: Tables alphabé- tiques des peintres.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Obmann Joh. Hch Füssli: <quote>Tables alphabé- tiques des peintres.</quote></summary><msItem><note>Die Tabellen selbst enthalten knappe biographische und bibliographische Angaben.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 41/27. (17..). 68 unbez. + 217 urspr. bez. Bll. Autogr. Vorangestellt: eine alphabetisch geordnete Bibliographie vornehmlich kunstgeschichtlicher Werke und ein Verzeichnis von Künstlerporträts und eine alphabetisch geordnete Zusammenstellung von Lehrern und Schülern.</extent></supportDesc></objectDesc><bindingDesc><p>Halblederband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1446.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6890b14c3e2c4986b97a98866d835985">Ms V 9: Johann Heinrich Füssli: Tables alphabétiques des peintres</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118694162">Füssli, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Füssli</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

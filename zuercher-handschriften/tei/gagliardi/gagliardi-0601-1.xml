@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0601-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Christoph Murer: Ecclesia Edessaena Mes- sopotamica afflicta. Die Trangsalen der Kirchen zů Edessa in Mesopotamien ... In teütsche Reimen in Form einer Comoedi aus dem VII. Buch der dreytheiligen Kirchen Histori zůsamen verfasset ... von Ch' M', Burger zů Zürich, gewesner Amptman zů Winterthur.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0601-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 83</idno><altIdentifier type="catalog"><idno>G 83.</idno></altIdentifier></msIdentifier>
+<head><title>Christoph Murer: Ecclesia Edessaena Mes- sopotamica afflicta. Die Trangsalen der Kirchen zů Edessa in Mesopotamien ... In teütsche Reimen in Form einer Comoedi aus dem VII. Buch der dreytheiligen Kirchen Histori zůsamen verfasset ... von Ch' M', Burger zů Zürich, gewesner Amptman zů Winterthur.</title><origDate notBefore="1650" notAfter="1659">(165.)</origDate></head>
+<msContents><summary><author>Christoph Murer</author>: <title>Ecclesia Edessaena Mes- sopotamica afflicta</title>. <quote>Die Trangsalen der Kirchen zů Edessa in Mesopotamien ... In teütsche Reimen in Form einer Comoedi aus dem VII. Buch der dreytheiligen Kirchen Histori zůsamen verfasset ... von Ch' M', Burger zů Zürich, gewesner Amptman zů Winterthur.</quote></summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 32/20. (165.).</extent></supportDesc></objectDesc><decoDesc><p>Auf dem zweiten Blatt Wappen M's.</p><p>Im Text: eingeklebte Kupferstiche aus Chr' M's ,Emblemata' etc., sowie ein Stich C. Meyers (Nbl. Stadtbibl. Z. 1650), zahlreiche Tusch- und Federzeichnungen (vgl. Ms C 46), sowie Aussparungen.</p><p>Einzelne Stiche kolor. -</p></decoDesc><bindingDesc><p>Orig.-einband: Perg. 5 unbez. Bll. + 342 urspr. bez. SS. Ident. mit Ms C 46, das wohl als Vorlage diente (<bibl>vgl. dort</bibl>).</p></bindingDesc></physDesc><history><provenance>Vorn die Notiz : <quote>Huldrici sum Ziegleri a° 1733.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 601.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d67a320c57c74d86b3c2c6d36523b241">Ms G 83: Christoff Murer: Ecclesia Edessaena Messopotamica afflicta</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11885254X">Murer, Christoph</persName><persName type="druck" cert="high">Christoph Murer</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1726-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gesellschaft Junge Garde".</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1726-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z III 156</idno><altIdentifier type="weitere"><idno>Ms Z III 157</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 158</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 159</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 159a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 160</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 161</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 162</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 163</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 164</idno></altIdentifier><altIdentifier type="catalog"><idno>Z III 156-159, 159a, 160-164.</idno></altIdentifier></msIdentifier>
+<head><title>Gesellschaft Junge Garde".</title><origDate notBefore="1866" notAfter="1931">1866-1931</origDate></head>
+<msContents><summary>Gesellschaft Junge Garde".</summary><msItem><note>Protokolle 1877-1931, Jahresberichte 1868 bis 1929, Chronik 1866-1906 usw. -10 Bände und Mappen.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1726.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/432f072fef4847dc90d70d952146d071">Ms. Z III 156 - 164: Junge Garde, Zürich : Körperschaftsarchiv</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

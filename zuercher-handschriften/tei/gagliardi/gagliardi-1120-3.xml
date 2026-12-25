@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1120-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Allerlei, oder Tagebuch eines Einsamen, 1841-70.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1120-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Jakob Stutz</collection><idno>Ms N 614 | Ms N 615 | Ms N 616 | Ms N 617 | Ms N 618 | Ms N 619 | Ms N 620 | Ms N 621 | Ms N 622 | Ms N 623 | Ms N 624 | Ms N 625 | Ms N 626 | Ms N 627 | Ms N 628 | Ms N 629 | Ms N 630 | Ms N 631 | Ms N 632 | Ms N 633 | Ms N 634 | Ms N 635 | Ms N 636 | Ms N 637 | Ms N 638 | Ms N 639 | Ms N 640 | Ms N 641 | Ms N 642 | Ms N 643</idno><altIdentifier type="catalog"><idno>N 614-643:</idno></altIdentifier></msIdentifier>
+<head><title>Allerlei, oder Tagebuch eines Einsamen, 1841-70.</title><origDate notBefore="1841" notAfter="1870">1841-70</origDate></head>
+<msContents><summary><title>Allerlei, oder Tagebuch eines Einsamen</title>, 1841-70.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 17/10. 1841-70. 30 Bände; 1: 152 SS.; 2:47 SS.; 3:152 SS.; 4:173 SS.; 5: 86 SS.; 6: 122 SS.; 7: 132 SS.; 8: 100 SS.; 9: 180 SS.; 10: 198 SS.; 11: 102 SS.; 12: 112 SS.; 13: 126 SS.; 14: 396 + 52 SS.; 15:580 SS.; 16: 450 SS.; 17: 172 SS.; 18: 462 SS.; 19: 631 SS.; 20: 460 SS.; 21: 444 SS.; 21 (bis): 342 SS.; 22: 328 SS.; 23: 230 SS.; 24: 184 SS.; 25: 234 SS.; 25 (bis): 132 SS. + 50 unbez. Bl1.; 26: 187 SS.; 27: 156 SS.; 28: fehlt; 29: 102 SS. Paginierung überall urspr. Autogr. Teilweise durch Feuchtigkeit stark beschädigt.</extent><collation><p>Der 28. Bd (1869) fehlt.</p></collation></supportDesc></objectDesc><additions><p>Im 17. Bd hinten ein Brief an S' eingeheftet.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1120.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/b38ac5908fdb4908a3a988a6ec6321eb">Ms N 601 - 643b: Nachlass von Jakob Stutz (1801-1877)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0554-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Badereisen der Antistites Hch Bullinger und J. J. Breitinger, 1547-1643.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0554-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms F 176</idno><altIdentifier type="catalog"><idno>F 176.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Badereisen der Antistites Hch Bullinger und J. J. Breitinger, 1547-1643.</title><origDate notBefore="1500" notAfter="1699">(15/16..)</origDate></head>
+<msContents><summary>Sammelband: Badereisen der Antistites Hch Bullinger und J. J. Breitinger, 1547-1643.</summary><msItem n="1"><author>J. J. Breitinger</author>: <title>Badenfarten</title>, <quote>d.</quote> h. Verzeichnisse der Ausgaben und Schenkungen bei Anlass von solchen, 1597-1643. -<note>Dazwischen Aufzeichnungen von anderer Hand, jedoch, wie es scheint, Bl. 1—164 zugehörig.</note></msItem><msItem n="2"><author>Hch Bullinger</author>: Verzeichnis seiner Badereisen nach Urdorf und ins Gyrenbad, der Teilnehmer und der dabei gemachten Schenkungen und Ausgaben, 1547-1567. -<note type="ueberlieferung">Bl. 165-190 Autogr.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/17. (15/16..). 191 später bez. Bll.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 554.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/167cc8f05e3641f18a23149695ea7f6f">Ms F 176: Sammelband zu den Badenfahrten</ref></bibl></listBibl><listBibl>Vgl. <bibl>Dav. Hess: Die Badenfahrt (Zürich 1818) S. 203 ff. Autogr.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118659952">Breitinger, Johann Jakob</persName><persName type="druck" cert="high">J. J. Breitinger</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

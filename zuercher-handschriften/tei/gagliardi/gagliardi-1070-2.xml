@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1070-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Commercium literarium, seu ... Jo. Rudolphi Iselii ...et Danielis Brucneri ... epistolae ad ... Jo. Jacobum Leo- nem</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1070-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Korrespondenz von BM. J. J. Leu zur Vorbereitung seines Lexikons</collection><idno>Ms L 505</idno><altIdentifier type="catalog"><idno>L505.</idno></altIdentifier></msIdentifier>
+<head><title>Commercium literarium, seu ... Jo. Rudolphi Iselii ...et Danielis Brucneri ... epistolae ad ... Jo. Jacobum Leo- nem</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Commercium literarium, seu ... Jo. Rudolphi Iselii ...et Danielis Brucneri ... epistolae ad ... Jo. Jacobum Leo- nem</summary><msItem><note> <quote>..., ca. 1727-65.</quote></note></msItem><msItem><note type="ueberlieferung"><quote>Originale und Kopien.</quote></note></msItem><msItem><note><quote>Z. T. lat. und franz. Im allgemeinen nach den beiden Korrespondenten chronol. geordnet.</quote></note></msItem><msItem><note><quote>Beilagen zwischen die Blätter geheftet.</quote></note></msItem><msItem><note><quote>Einzelne Drucke (<locus from="138" to="295">S. 138, 295</locus>). -</quote></note></msItem><msItem><note><quote>Auf der Rückseite des Titelblatts Exlibris Nr. 1 J. Leu.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 25/19. (17..).</quote> <quote>956 urspr. bez. SS. Meist Auskünfte für das ‚Helvetische Lexicon' enthaltend.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1070.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9e2a467d334a40ab97a7c217795a590f">Ms L 505: Commercium literarium, seu ... Jo. Rudolphi Iselii ... et Danielis Brucneri ... epistolae ad ... Jo. Jacobum Leonem ...,</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100434282">Bruckner, Daniel</persName><persName type="druck" cert="medium">Danielis Brucneri</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117205567">Iselin, Johann Rudolf</persName><persName type="druck" cert="medium">Jo. Rudolphi Iselii</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

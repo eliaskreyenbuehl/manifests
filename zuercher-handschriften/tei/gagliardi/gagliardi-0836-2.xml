@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0836-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Pündtner-Geschichten von A.is 1718 [richtig: 1618]-1722, samt dem Capitulat mitt Meiland.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0836-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 229</idno><altIdentifier type="catalog"><idno>J229.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Pündtner-Geschichten von A.is 1718 [richtig: 1618]-1722, samt dem Capitulat mitt Meiland.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband: <quote>Pündtner-Geschichten von A.is 1718</quote> [richtig: 1618]-1722, <quote>samt dem Capitulat mitt Meiland.</quote></summary><msItem><note type="ueberlieferung">Kopien und Drucke.</note></msItem><msItem><note>Im ganzen chronol. geordnet.</note></msItem><msItem><note>Handschriftliche Bestandteile :</note></msItem><msItem n="2"><quote>Regiments Beschaffenheit gemeiner III Pündten anno 1700.</quote> - Mit Ausnahme des Titels von Zollers Hand. <locus from="1" to="10">Bl. 1-10</locus></msItem><msItem n="14">&amp; 15. Kapitulation zwischen dem Marchese de Leganes für Spanien und Graubünden betr. Veltlin, Bormio und Chiavenna, Mailand, 1639. -</msItem><msItem n="22"><quote>Süberung des Closters St. Niclaus in der Statt Chur von der Abgötterey und Mön-</quote> Bl. 147-149 <quote>chenthum, A.º 1653.</quote></msItem><msItem n="23"><quote>Fundament, Gründt</quote> etc. gegen Zulassung von Ordenspersonen im Gebiet der Bl. 151-153 III Bünde.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 21/16. (17..). 153 später bez. Bll. (ohne die Drucke).</extent></supportDesc></objectDesc><handDesc><p>Beide Titel von Z.'s Hand. Bl. 16-146</p></handDesc><additions><p>Vorn Inh.-verz. von der Hand Hans Wilpert Zollers, sowie sein Exlibris.</p></additions><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 836.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/fff2756fb9424f12a514f1f8d30fc2bd">Ms J 229: Sammelband zur Bündner Geschichte</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zollers</persName><note type="rolle">Beteiligt; Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

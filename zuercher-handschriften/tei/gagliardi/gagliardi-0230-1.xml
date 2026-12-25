@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0230-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Pfründenbuch von Stadt und Landschaft Zürich, enthaltend Verzeichnis der Pfarreien, Pfarrer, Pröpste, Diakone, Lektoren, Lehrer etc., ca. 1609, resp. 1630.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0230-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 129</idno><altIdentifier type="former"><idno>463</idno></altIdentifier><altIdentifier type="catalog"><idno>B 129 (463).</idno></altIdentifier></msIdentifier>
+<head><title>Pfründenbuch von Stadt und Landschaft Zürich, enthaltend Verzeichnis der Pfarreien, Pfarrer, Pröpste, Diakone, Lektoren, Lehrer etc., ca. 1609, resp. 1630.</title><origDate when="1609">1609</origDate></head>
+<msContents><summary><title>Pfründenbuch von Stadt und Landschaft Zürich</title>, enthaltend Verzeichnis der Pfarreien, Pfarrer, Pröpste, Diakone, Lektoren, Lehrer etc., ca. 1609, resp. 1630.</summary><msItem><note>274 z. T. urspr. bez. SS. Enthält ferner Angaben über kirchliche Zugehörigkeiten, von den Gemeinden zu leistende Steuern etc., seit der Reformation bis ca. 1609, mit einzelnen Nachträgen bis ca. 1630.</note></msItem><msItem><note>Als Anhang (<locus from="254">S. 254ff.</locus>): Verzeichnis der Kollaturen.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/15. 1609.</extent></supportDesc></objectDesc><additions><p>Hierauf (<locus from="263">S. 263ff.</locus>): Reg. der Pfarreien und Diakonate.</p></additions><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 230.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b549bfd899e14810886612fc212b761f">Ms B 129: Pfründebuch von Stadt und Landschaft Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

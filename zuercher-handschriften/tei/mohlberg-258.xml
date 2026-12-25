@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-258">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hugo von Strassburg: Compendium theologicae veritatis.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-258" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 90</idno><altIdentifier type="catalog"><idno>258</idno></altIdentifier></msIdentifier>
+<head><title>Hugo von Strassburg: Compendium theologicae veritatis.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary><author>Hugo von Strassburg</author>: <title>Compendium theologicae veritatis</title>.</summary><note>Voraus:</note><msItem n="a">(<locus from="1r">1ʳ</locus>) <quote>Diß bůch heist Compendium philosophye und der bůch sin sibne, und ist diß die tafel des ersten buches: 1. Das got ist;</quote></msItem><msItem n="b">(<locus from="2r" to="2v">2ʳ–2ᵛ</locus>) <quote>Diß ist die Vorred des Compendiums: Die warhait der götlichen subtilikait.</quote></msItem><msItem>(<locus from="2v">Bl. 2ᵛ</locus>) <incipit>Hie fancht an das erst büch: das got ist: Das got ist das würt bewiset</incipit> ~ (<locus from="275v">275ᵛ</locus>) <explicit>der blibet ane alles ende. Amen.</explicit> <note>(= Buch VII vgl. <bibl>Hain, 432-446; Copinger, 435-445</bibl>; Ms C 33a)</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent>276 (+I) Bl.<dimensions unit="cm"><note>30,6x20,6 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 1ᵛ; 276ʳᵛ.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer Hand geschrieben.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p>Vorne Etikette: <quote>Compendium theologicae veritatis. —</quote></p></additions><bindingDesc><p>Holzdeckel mit weissem (beschmutzten) Leder überzogen. Reste von zwei Schliessen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 258, S. 107.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 370"><p>Nr. 258 (Car. C 90). Bruckner, Scriptoria IV S. 79: „Aus dem 15. Jh. stammt eine Abschrift des Compendium theologicae veritatis des ersten Zürcher Priors, Hugo von Strassburg, das vielleicht Eigentum des Predigerklosters war, Car. C 90“.</p></note></adminInfo><listBibl>Vgl. <bibl>Luzian Pfleger, Der Dominikaner Hugo von Strassburg und das Compendium theologicae veritatis, in: Zeitschr. für kath. Theol. 28 (1904) S. 429-440</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/4022">Handschriftencensus: Zürich, Zentralbibl., Ms. Car. C 90</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/32dff97c099840b98f02f80727a92b4f">ZBcollections: Hugo von Strassburg: Compendium theologicae veritatis</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC32dff97c099840b98f02f80727a92b4f">swisscollections: Hugo von Strassburg: Compendium theologicae veritatis</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

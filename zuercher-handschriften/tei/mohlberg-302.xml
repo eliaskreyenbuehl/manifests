@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-302">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Conrad Heingartner: Abhandlung über Kometen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-302" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 140 a</idno><altIdentifier type="catalog"><idno>302</idno></altIdentifier></msIdentifier>
+<head><title>Conrad Heingartner: Abhandlung über Kometen.</title><origDate notBefore="1400" notAfter="1599">15./16. Jahrh.</origDate></head>
+<msContents><summary><author>Conrad Heingartner</author>: Abhandlung über Kometen.</summary>(<locus from="1r">Bl. 1ʳ</locus>) <quote>Thuricensis phisici [Conradi Heingartner] Tractatus de cometis incipit</quote> in zwei Teilen:<msItem n="a">(<locus from="2r">2ʳ</locus>) <incipit>De generibus cometarum: Dico ergo universaliter</incipit> ~ (<locus from="14r">14ʳ</locus>) <explicit>neque apparebit aliquid post ... nec vestigium;</explicit></msItem><msItem n="b">(<locus from="14r">14ʳ</locus>) <incipit>Secunda pars est sermo particularis de cometa apparente anno domini millesimo quadringentesimo septuagesimo secundo: Plurimum cometarum apparitiones</incipit> ~ (<locus from="22r">22ʳ</locus>) <explicit>ab eterno preordinatus arguet vel affirmabit.</explicit></msItem><note>Voraus: α) (<locus from="1r">1ʳ</locus>) <quote>Dixit Aristotiles: Nemo eorum</quote> (<bibl>Hain 15512, 15513</bibl>); β) (<locus from="1r" to="2r">1ʳ–2ʳ</locus>) Kapitelüberschriften für die beiden Teile.</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="22">22 Bl.</measure><dimensions unit="cm"><note>20,5x15,0 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Geschrieben von P. Numagen.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><bindingDesc><p>Früher mit Ms Car. C 140 und einigen Drucken verbunden (<bibl>vgl. Ms Car. C 140</bibl>). Grauer Pappband mit dem Namen [Schlüsinger, Eberh.] im Innern des vordern Deckels.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 302, S. 126.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 375"><p>Nr. 302 (Car. C140a). Dieser anlässlich des Auftretens des Kometen von 1472 erschienene Traktat ist nach Zinner (1925) Nr. 9427 f. dem Zürcher Stadtarzt Eberhard Schleusinger zuzuschreiben. Der Gesamtkatalog der Wiegendrucke 6 (1934) Sp. 809 bringt unter Nr. 7252 einen Frühdruck des Helias Heliae aus Beromünster (1472) und unter Nr. 7253 einen solchen von Hans Arl aus Venedig (1474). Der Druck aus Beromünster in der Universitäts-Bibliothek zu Freiburg i. Br. trägt am Kopfe des Druckes in roter Schrift (offenbar von der Hand des Rubrikators und zweifellos auch in der Zeit der Entstehung des Druckes geschrieben) den Namen Schleusingers. Der Eintrag lautet: „Bratica magistri Eberhardi Slůsinger doctoris medicine et astronomi famosi“. Der Name „Schlůsinger“ in der Züricher Hs stammt von Dr. J. Werner. - Bruckner, Scriptoria IV, Taf. XLVI reproduziert f. 1ʳ (Autograph Numagens).</p></note></adminInfo></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

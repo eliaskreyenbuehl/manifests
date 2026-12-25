@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-547">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Diurnale einer Zisterzienserin.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-547" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 175</idno><altIdentifier type="catalog"><idno>547</idno></altIdentifier></msIdentifier>
+<head><title>Diurnale einer Zisterzienserin.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Diurnale einer Zisterzienserin.</summary><msItem n="1">(<locus from="1" to="62">S. 1-62</locus>) Horae B. Mariae virginis (unvollständig): | <quote>pedibus et nobiles eorum in manicis ferreis</quote> (Ps. 149,8).</msItem><msItem n="2">(<locus from="62" to="78">62-78</locus>) Busspsalmen, nach jedem Psalm eine Passionsoration.<note>Folgt: (<locus from="79" to="85">79-85</locus>) Allerheiligenlitanei (mit S. Uriel, SS. Felix et Adauctus, S. Bernhardinus), dann: (<locus from="85" to="93">85-93</locus>) <quote>In die quando vis communicare: Ut mei indignissime peccatrice secundum magnam misericordiam tuam misereri digneris, te.</quote></note></msItem><msItem n="3">(<locus from="94" to="138">94-138</locus>) Totenofficium.</msItem><msItem n="4">(<locus from="138" to="168">138- 168</locus>) Psalmen und Gebete zur Prim, Terz, Sext etc. mit Erwähnung der Heiligen: Romanus, Urbanus, Paulinus, Veronica, Julianus mart.<note>Darunter: (<locus from="159" to="163">159-163</locus>) Litanei <quote>(Ut spiritualem patrem et matrem nostram cum omnibus sibi commissis in vera religione conservare digneris).</quote></note></msItem><msItem n="5">(<locus from="169" to="186">169-186</locus>) Officium de beata Maria virgine.</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="93">93 Bl.</measure><dimensions unit="cm"><note>19,5x14,3 cm.</note></dimensions></extent><collation><p>Lagenbezeichnung: (<locus from="20">20</locus>) <quote>II ~</quote> (<locus from="168">168</locus>) <quote>IX.</quote></p><p>Die letzte Lage (<locus from="169" to="186">169-186</locus>) teils Pergament, teils Papier: 18,3x14,0 cm, aus einer andern Handschrift.</p></collation></supportDesc></objectDesc><handDesc><p>Bis 168 von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel.</p><p>Rote und blaue Anfangsbuchstaben.</p></decoDesc><additions><p>Auf dem Vorderdeckel (innen): <quote>Veneranda domina et karissima mater, rogo vos ut velitis michi licenciare negligere processiones, benedicite et gracias et ire in coquinam et sumere mixtum per istam ebdomadam.</quote></p></additions><bindingDesc><p>Holzdeckel mit braunem gepresstem Leder überzogen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 547, S. 249.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/886d1131cd514468b5d5e7c52b00c84d">ZBcollections: Diurnale einer Zisterzienserin</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC886d1131cd514468b5d5e7c52b00c84d">swisscollections: Diurnale einer Zisterzienserin</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

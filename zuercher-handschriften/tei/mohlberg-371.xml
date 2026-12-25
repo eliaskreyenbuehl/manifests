@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-371">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Antiphonarium (Sanctorale).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-371" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 4</idno><altIdentifier type="catalog"><idno>371</idno></altIdentifier></msIdentifier>
+<head><title>Antiphonarium (Sanctorale).</title><origDate notBefore="1500" notAfter="1599">16. Jahrh.</origDate></head>
+<msContents><summary>Antiphonarium (Sanctorale).</summary><msItem>(<locus from="1r" to="6r">Bl. 1ʳ–6ʳ</locus>) Fest Decollatio s. Johannis ~ (<locus from="189v" to="206v">189ᵛ–206ᵛ</locus>) <quote>de s. Andrea.</quote><note>Folgt:</note><msItem n="a">(<locus from="207r" to="209v">207ʳ–209ᵛ</locus>) <quote>De s. Mauricio;</quote></msItem><msItem n="b">(<locus from="209v" to="211v">209ᵛ–211ᵛ</locus>) <quote>In transfiguratione Domini</quote> <note>(Nachtrag)</note></msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="211">211 Bl.</measure><dimensions unit="cm"><note>52,0x37,0 cm.</note></dimensions></extent></supportDesc></objectDesc><additions><p>Alte Foliierung (gestört): CCII ~ CCCCVII. Schrift und Ausstattung wie Ms Rh. 2, 3. Initialen mit Bildern und Randverzierung: 1ʳ, 6ᵛ, 104ʳ, 135ʳ. Abgeschnittener Blattrand: 123.</p></additions><bindingDesc><p>Einband wie bei Ms Rh. 2, 3. Von zwei Lederschliessen eine (abgerissen) erhalten. Auf dem zweiten Deckel Bruchstück eines Kalendar-Nekrologes (15. Jahrh.).</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 371, S. 160.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 379"><p>Nr. 369-371 (Rh. 2-4). Bruckner, Scriptoria IV S. 61: „Das letzte bedeutsame Werk vor der Reformation stellt das grosse, im Auftrage Abt Heinrichs VII. von Mandach von dem Prüfeninger Mönch Benedikt Mett prachtvoll ausgeführte dreibändige Antiphonar Rh. 2-4 aus den Jahren 1518-1519 dar. Das Werk ist ausschliesslich von Metts kalligraphischer Hand geschrieben und auch einheitlich von einem tüchtigen Künstler ... ausgeschmückt“. Ebenda: Taf. XLVIII reproduziert f. 37ʳ.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/a55663bb93264eadbf14b94d4c3b8a5b">ZBcollections: Antiphonarium (Sanctorale)</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCa55663bb93264eadbf14b94d4c3b8a5b">swisscollections: Antiphonarium (Sanctorale)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

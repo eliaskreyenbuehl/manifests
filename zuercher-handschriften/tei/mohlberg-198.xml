@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-198">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Neues Testament (Picardie-Dialekt).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-198" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 175</idno><altIdentifier type="former"><idno>771</idno></altIdentifier><altIdentifier type="catalog"><idno>198</idno></altIdentifier></msIdentifier>
+<head><title>Neues Testament (Picardie-Dialekt).</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Neues Testament (Picardie-Dialekt).</summary><msItem>(<locus from="2r" to="56r">Bl. 2ʳ–56ʳ</locus>) <incipit>Lyvre de la generation Jhs xprist filx de David</incipit> ~ (<locus from="289r" to="305r">Bl. 289ʳ–305ʳ</locus>) <explicit>Sensicult le Apoca­ lipse de saint Jehan,</explicit> <note>in der Reihenfolge: Mahieu, Marcq, Luc, Jehan, Roumains, Corinthyens, Gallathyens, Ephezyens, Phillipyens, Collocenses, Laodicyens, Thessalonicenses; Timotheum, Thitum, Philemon, Hebrieux, Fait des apostels, Jaqme, Piere, Jehan, Jude, Apocalipse.</note><note>Folgt:</note></msItem><msItem n="a">(<locus from="305r" to="306v">Bl. 305ʳ–306ᵛ</locus>) <quote>Interpretations: Asye qui est interpretée eslevée;</quote></msItem><msItem n="b">(<locus from="306v">Bl. 306ᵛ</locus>) <quote>Je croi en Dieu.</quote></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="307">307 Bl.</measure><dimensions unit="cm"><note>10,5x7,6 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Kleine feine Schrift von einer Hand.</p></handDesc><decoDesc><p>Rote und blaue Initialen. Rote Interpunktion.</p></decoDesc><additions><p>Randnotizen von Daillé. (IIIʳ) Notiz von Daillé.</p></additions><bindingDesc><p>Holzdeckel mit braunem Leder überzogen. Ohne Schliessen.</p></bindingDesc></physDesc>
+<history><provenance>(Iʳ) Testamentum hoc antiqua Gallica lingua conscriptum cum Cele- berrimi D. Dallaei Animadversionibus Bibliothecae Tigurinorum civicae ex suo sacrum esse vult Joh. Baptista Ottius Diac. Lithopol. ad d. 12. Oct. 1690.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 198, S. 76.</bibl></source></recordHist></adminInfo><p>Beschrieben: <bibl>S. Berger, La bible française au Moyen-âge (Paris 1884) S. 434</bibl>.</p><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/b21820ef269a4358b7deffec7f3562f7">ZBcollections: Neues Testament.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCb21820ef269a4358b7deffec7f3562f7">swisscollections: Neues Testament.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

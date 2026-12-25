@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0150-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Zürcher- und Schweizerchronik bis zum Jahr 1587.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0150-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 4</idno><altIdentifier type="former"><idno>A 11</idno></altIdentifier><altIdentifier type="former"><idno>512</idno></altIdentifier><altIdentifier type="catalog"><idno>B 4 (A 11; 512).</idno></altIdentifier></msIdentifier>
+<head><title>Zürcher- und Schweizerchronik bis zum Jahr 1587.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Zürcher- und Schweizerchronik</title> bis zum Jahr 1587.</summary><msItem><note><quote>Von dem Ursprung und Anfang des grossen eydtgnößischen Pundts in oberen teutschen Landen.</quote></note></msItem><msItem><note>Kompilation des späteren 16. oder des 17. Jahrh. Die einzelnen Bestandteile:</note></msItem><msItem n="1">Ursprünge des Bundes:<msItem n="a">Orte. <locus from="10" to="16r">Bl. 10-16r</locus>.</msItem><msItem n="b">Zugewandte. <locus from="16v" to="20r">Bl. 16v—20r</locus>.</msItem><msItem n="c">Gemeine Herrschaften. <locus from="20v" to="29r">Bl. 20v—29r</locus>.</msItem></msItem><msItem n="2">Zürcher Chronik:<msItem n="a">Gründung. <locus from="29v" to="39r">Bl. 29v—39r</locus>.</msItem><msItem n="b">Landschaft und Vogteien. Bl. 39v bis 59.</msItem></msItem><msItem n="3"><title>Von den Zügen und Schlachten, so die von Zürich gethan, nachdem s y in eidgnössischen Pundt komen</title>, 1351-1587. -<note>Ausführliche, über den Rahmen einer Zürcher Chronik hinausgreifende Erzählung besonders der Mailänder- und der beiden Kappelerkriege, des Müsserkriegs etc. (bis Bl. 175ᵛ, d. h. bis zum Jahr 1587 in chronol. Folge. Hierauf Ereignisse von 1531, 1524, 1537 etc.). <locus from="60" to="199r">Bl.60—199r</locus></note></msItem><msItem n="4">Der Tschudikrieg in Glarus, 1560 bis 1563 <quote>(Glarner Handel von dem grossen</quote> Bl.199v-218 <quote>Gspan und Zwytracht...).</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/21,5. (17..).</extent></supportDesc></objectDesc><decoDesc><p>Im Text zahlreiche unausgefüllte Wappenschilde.</p></decoDesc><additions><p>Orig.-einband: Perg. 218 später bez. Bll. Vorangestellt, von anderer Hand als die darauf folgende Kop.: <quote>Bericht und Register über die so genennte Raperschweiler Chronnik</quote> (so genannt, weil die Vorlage der Hs. aus Rapperswil stammte. Ihre Seitenzahlen am Rande).</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 150.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a9a3337e15b541b587e328fd8958bd30">Ms B 4: Zürcher- und Schweizerchronik bis zum Jahr 1587. Von dem Ursprung und Anfang des grossen eydtgnößischen Pundts in oberen teutschen Landen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

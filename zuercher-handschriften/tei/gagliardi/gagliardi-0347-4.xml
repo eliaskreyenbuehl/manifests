@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0347-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Jak. Hochreutiner]: Relation, was beide Herren Deputierte, als Herren Stadt Haubtmañ Heinrich Escher und Jacob Hochreütiner zu Pariß und Lyon in dem allgemeinen Zoll exemptions Geschäfft verricht haben, 1663.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0347-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 312</idno><altIdentifier type="catalog"><idno>B 312.</idno></altIdentifier></msIdentifier>
+<head><title>[Jak. Hochreutiner]: Relation, was beide Herren Deputierte, als Herren Stadt Haubtmañ Heinrich Escher und Jacob Hochreütiner zu Pariß und Lyon in dem allgemeinen Zoll exemptions Geschäfft verricht haben, 1663.</title><origDate notBefore="1600" notAfter="1799">(16../17..)</origDate></head>
+<msContents><summary>[<author>Jak. Hochreutiner</author>]: <quote>Relation, was beide Herren Deputierte, als Herren Stadt Haubtmañ Heinrich Escher und Jacob Hochreütiner zu Pariß und Lyon in dem allgemeinen Zoll exemptions Geschäfft verricht haben,</quote> 1663.</summary><msItem><note type="ueberlieferung">Hg. von Herrn. Wartmann, unter dem Titel , Jakob Hochreutiners Gesandtschaftsbericht', als Beilage zum 6. und 7. Jahresbericht über die Handelsakademie St. Gallen (1904-1906).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/22. (16../17..). Geh. 93 später bez. SS. Kop. Vor S. 23 zwei kleinere, nicht zugehörige Stücke eingeheftet. -</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 347.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/71c966277f4644b0825a64825f2a58b1">Ms B 312: Relation, was beide Herren Deputierte, als Herren Stadt Haubtman Heinrich Escher und Jacob Hochreutiner zu Pariß und Lyon in dem allgemeinen Zoll exemptions Geschäfft verricht haben, 1663.</ref></bibl></listBibl><listBibl><bibl>Ib. S. 19 ff. über den Verf. und das im Archiv des Kaufmännischen Directoriums zu St Gallen befindliche Orig.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1076065287">Hochreutiner, Jakob</persName><persName type="druck" cert="high">Jacob Hochreütiner</persName><note type="rolle">Verfasser (aut)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118853635">Escher, Heinrich</persName><persName type="druck" cert="high">Heinrich Escher</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-493">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Diurnale ad usum monialium Ord. Praedicatorum.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-493" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 123</idno><altIdentifier type="catalog"><idno>493</idno></altIdentifier></msIdentifier>
+<head><title>Diurnale ad usum monialium Ord. Praedicatorum.</title><origDate notBefore="1300" notAfter="1499">14./15. Jahrh.</origDate></head>
+<msContents><summary>Diurnale ad usum monialium Ord. Praedicatorum.</summary><msItem n="1">Temporale: (<locus from="1r">Bl. 1ʳ</locus>) <incipit>Dominica prima. In adventu domini. Cap. Ecce dies adveniunt</incipit> ~ (<locus from="76v">76ᵛ</locus>) <explicit>Dominica XXV. Oremus: Excita.</explicit> <note>Folgt: (<locus from="76v" to="79v">76ᵛ–79ᵛ</locus>) <quote>In dedicatione ecclesie. Ant. Sancti- ficavit.</quote> —</note></msItem><msItem n="2">Sanctorale: (<locus from="79v">79ᵛ</locus>) <incipit>In vigilia s. Andree ap.: Unus ex duobus</incipit> ~ (<locus from="144v">144ᵛ</locus>) <explicit>Mauricii, Exuperii</explicit> und (<locus from="181r">181ʳ</locus>) <incipit>Cosme et Damiani: Praesta</incipit> ~ (<locus from="198v">198ᵛ</locus>) <explicit>Saturnini martyris. Deus qui nos.</explicit> —</msItem><msItem n="3">Commune sanctorum: (<locus from="198v">198ᵛ</locus>) <incipit>In commune unius apostoli vel plurimorum apostolorum: Estote fortes</incipit> ~ (<locus from="210v">210ᵛ</locus>) Commune virginum. <note>Folgt:</note><msItem n="a">(<locus from="210v" to="212v">210ᵛ–212ᵛ</locus>), (<locus from="145r" to="158v">145ʳ–158ᵛ</locus>) De Beata;</msItem><msItem n="b">(<locus from="158v" to="180v">158ᵛ–180ᵛ</locus>) Horae diurnae: Prim ~ Complet.</msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="212">212 Bl.</measure><dimensions unit="cm"><note>15,6x11,3 cm.</note></dimensions></extent><collation><p>Fehlerhafte Pagination: es fehlt 123/124, 155/156, 163/164, 177/178. Bei der Katalogisierung neu foliiert.</p><p>Die Hs ist falsch gebunden: 145ʳ–180ᵛ gehören ans Ende, nach 212ᵛ.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel. Rote und blaue Anfangsbuchstaben. Gothische Initialen.</p></decoDesc><bindingDesc><p>Schwarzer Pappband mit Lederrücken und -ecken. Zwei Bänder zum Zubinden abgerissen.</p></bindingDesc></physDesc>
+<history><provenance>Nach P. Basilius German (Katalog und Notiz am Ende der Hs) ist die Hs aus dem Dominikanerinnenkloster St. Katharinenthal.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 493, S. 220.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/e1b23afccee84db9bf29aacac9bc7b0d">ZBcollections: Diurnale ad usum monialium Ord. Praedicatorum</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCe1b23afccee84db9bf29aacac9bc7b0d">swisscollections: Diurnale ad usum monialium Ord. Praedicatorum</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

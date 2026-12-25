@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0399-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ludw. Lavater, Antistes: Brieve e semplice trattato de li spiriti foletti e ombre, de' casi ancora e strepiti mai piu uditi e di molte altre cose maravigliose, che precedeno sempre la morte de gli uomini, o che, quando cose d'importanza o mutazione de' regni accadeno, presenti sono, scritto …. da Lodovico Lavatero, ministro della chiesa di Zurigo.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0399-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 12</idno><altIdentifier type="former"><idno>763</idno></altIdentifier><altIdentifier type="catalog"><idno>D 12 (763).</idno></altIdentifier></msIdentifier>
+<head><title>Ludw. Lavater, Antistes: Brieve e semplice trattato de li spiriti foletti e ombre, de' casi ancora e strepiti mai piu uditi e di molte altre cose maravigliose, che precedeno sempre la morte de gli uomini, o che, quando cose d'importanza o mutazione de' regni accadeno, presenti sono, scritto …. da Lodovico Lavatero, ministro della chiesa di Zurigo.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary><author>Ludw. Lavater</author>, Antistes: <quote>Brieve e semplice trattato de li spiriti foletti</quote> e <quote>ombre, de' casi ancora e strepiti mai piu uditi e di molte altre cose maravigliose, che precedeno sempre la morte de gli uomini, o che, quando cose d'importanza o mutazione de' regni accadeno, presenti sono, scritto …. da Lodovico Lavatero, ministro della chiesa di Zurigo.</quote></summary><msItem><note type="ueberlieferung">Uebersetzung von L's Schrift Von Gespänsten, unghüren, fälen und anderen wunderbaren dingen ..." (Zürich, Froschauer, 1569).</note></msItem><msItem><note type="ueberlieferung">Ein ital. Druck ist nicht bekannt. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31/20. (16..). 14 unbez. Bll. + 144 urspr. bez. Bll. Ital.</extent></supportDesc></objectDesc><bindingDesc><p>Perg.-band.</p></bindingDesc></physDesc><history><provenance>Von Christoffel Öri am 27. Juni 1634 der Stadtbibl. geschenkt, s. seinen Eintrag auf dem Titelbl.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 399.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/df7e6f4c56384ec685de1217b4b759d4">Ms D 12: Ludwig Lavater: Brieve e semplice trattato de li spiriti foletti [...]</ref></bibl></listBibl><listBibl><bibl>Ueber die verschiedenen deutschen, lateinischen, französischen und englischen Ausgaben dieses Werkes s. H. Escher: Zu L' L's Buch über Gespensterglauben, in : Der Schweizer Sammler 1929 S. 190f.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100182747">Lavater, Ludwig</persName><persName type="druck" cert="medium">Lavater</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

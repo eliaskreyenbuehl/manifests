@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-598">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Rothari Edictus Langobardorum (Bruchstück).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-598" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. Z XIV 1</idno><altIdentifier type="catalog"><idno>598</idno></altIdentifier></msIdentifier>
+<head><title>Rothari Edictus Langobardorum (Bruchstück).</title><origDate notBefore="0600" notAfter="0799">7./8. Jahrh.</origDate></head>
+<msContents><summary><author>Rothari</author> <title>Edictus Langobardorum</title> (Bruchstück).</summary><msItem><note>Streifen eines Doppelblattes:</note></msItem><msItem n="1">(<locus from="1r">Bl. 1ʳ</locus>) | <incipit>tigerit filius ... et filii legetimi</incipit> | (= c. 171) (<bibl>gedr. Pertz, MGH. Leges IV, 1868, S. 39 40</bibl>) ~ (<locus from="1v">1ᵛ</locus>) | <explicit>luerit, non absconsae (!) ... fuerint liberi (=</explicit> c. 172) (Pertz, S. 40).</msItem><msItem n="2">(<locus from="2r">2ʳ</locus>) <incipit>cui mundius de ea</incipit> (= c. 187) ~ (<locus from="2v">2ᵛ</locus>) <explicit>eam tollat uxore[m]</explicit> | (= c. 189) (Pertz, S. 45).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="2">2 Bl.</measure><dimensions unit="cm"><note>28,4x4,8 cm.</note></dimensions></extent></supportDesc></objectDesc><bindingDesc><p>Hinter Glas in Pappdeckeletui.</p></bindingDesc></physDesc>
+<history><provenance>Dieses Bruchstück wurde abgelöst aus Ms C 68 der Zentralbibliothek (oben Nr. 98).</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 598, S. 274.</bibl></source></recordHist></adminInfo><listBibl><bibl>Es gehört nach Format und Schrift zu den Rotharfragmenten in Ms C 184 (Nr. 207).</bibl></listBibl><listBibl><bibl>Andere Bruchstücke Karlsruhe: Fr. 144, vgl. A. Holder, Die Reichenauer Handschriften II (1914) S. 591-592. Staatsarchiv Zürich: AG 19 Bl. 30,31. Alle zusammen gehören zu der Reichenauer Hs in Katalog vom Jahre 822 (G. Becker, Catalogi bibliothecarum antiqui, 1885, S. 8 Nr. 148. Vgl. P. Lehmann, Mittelalterliche Bibliothekskataloge I, 1918, S. 248,₁: „item lex Langobardorum in cod. I“).</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/a50b51a279e44575b5a012f1131b9611">ZBcollections: Rothari Edictus Langobardorum. Fragment</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCa50b51a279e44575b5a012f1131b9611">swisscollections: Rothari Edictus Langobardorum. Fragment</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

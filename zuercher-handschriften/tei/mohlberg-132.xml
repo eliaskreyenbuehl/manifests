@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-132">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Deutsche Predigtsammlung aus Rheinau.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-132" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 102a</idno><altIdentifier type="former"><idno>W 455</idno></altIdentifier><altIdentifier type="catalog"><idno>132</idno></altIdentifier></msIdentifier>
+<head><title>Deutsche Predigtsammlung aus Rheinau.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Deutsche Predigtsammlung aus Rheinau.</summary>
+<msItem n="1"><note>Predigten:</note>1. <title>De tempore</title> <note>(Hs: <quote>an den hochzitlichen tagen und an den sunentagen</quote>):</note> (<locus from="1" to="5">S. 1-5</locus>) <incipit>... der erst sunnentag in dem Atvent: Disi wort die spricht der wisag</incipit> ~ (<locus from="284" to="287">284-287</locus>) <explicit>an dem drig und zwenzigesten sunentag: Dise wort schribet uns.</explicit> <note>Folgt:</note> (<locus from="287" to="295">287-295</locus>) ... <quote>an der kilchwiche: Wir sint hüt begand.</quote> <bibl>(Gedr. stückweise: S. 80-83, 98-102, 119-120, 135, 137-139, 264-266, 287-288 bei J. Werner, Volkskundliches aus einer Rheinauer Predigtsammlung des 15. Jahrh., in: Schweiz. Archiv für Volkskunde 36, 1926, S. 282-287)</bibl></msItem>
+<msItem n="2"><title>De Sanctis</title> <note>(Hs: <quote>bredigen von den helgen</quote>):</note> (<locus from="297" to="304">297-304</locus>) <incipit>von sant Anderes. Wir sint hüt begand des grossen herren</incipit> ~ (<locus from="482" to="490">482-490</locus>) <explicit>an der helgen iunkfröwen sant Katrientag: Dise wort stant geschriben in der minne büch</explicit> <bibl>(gedr. stückweise: S. 300-304, 308-311, 332-336, 347-353, 363-364 bei J. Werner, S. 287-292)</bibl></msItem>
+<note>Im ganzen 55 + 29 = 84 Predigten.</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="pagesCount" quantity="491">491 S. (+2).</measure><dimensions unit="cm"><note>21,0x14,5 cm.</note></dimensions></extent><collation><p>Irrige Paginierung 175, 181 = 177-180 übersprungen. Unbeschrieben: 296.</p></collation></supportDesc></objectDesc><decoDesc><p>Rote Titelüberschriften.</p></decoDesc><additions><p>Auf dem Vorderdeckel CCXI (= Rheinauer Bibliothekssignatur), auf dem Rücken XCII von der Hand des Rheinauer Bibliothekars Basilius Germann. Auf dem zweiten Deckel (innen): Deutsche Rezepte. Auf dem letzten Deckblatt (<locus from="490">490</locus>): Item die schwöscher von Aldenburg (mit Rötel geschrieben).</p></additions><bindingDesc><p>Starker Holzdeckel mit weissem Leder überzogen. Spur von zwei Schliessen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 132, S. 53.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 360"><p>Nr. 132 (C 102a, alte Nr. W 455). Zeile 5 des Kleindrucks: Statt: <hi rend="italic">die schwöscher ...,</hi> lies ... <hi rend="italic">schwesther ...</hi> — Bruckner, Scriptoria IV S. 59: „Unsicher ist die Rheinauer Provenienz auch bei Codex C 102a, der bekannten deutschen Predigtsammlung aus Rheinau“.</p></note></adminInfo><listBibl>Vgl. <bibl>Ms C 19 und C 55 für die Benennung der Tage</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11347">Handschriftencensus: Zürich, Zentralbibl., Ms. C 102a</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/cc28a176f6d349d48bf1fa11a2a9bcc1">ZBcollections: Deutsche Predigtsammlung aus Rheinau.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCcc28a176f6d349d48bf1fa11a2a9bcc1">swisscollections: Deutsche Predigtsammlung aus Rheinau.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

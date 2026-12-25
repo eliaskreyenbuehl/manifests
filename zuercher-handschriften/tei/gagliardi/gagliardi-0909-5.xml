@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0909-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Acta und Schriften betreffend die durch die Errichtung des Bündtnißes mit Ludwig dem XVI.ten, König in Frankreich, entstandenen burgerlichen Unruhen in Zürich, gesammelt von einem Handwerker, 1777.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0909-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 601</idno><altIdentifier type="weitere"><idno>Ms J 602</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 603</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 604</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 605</idno></altIdentifier><altIdentifier type="catalog"><idno>J 601-605.</idno></altIdentifier></msIdentifier>
+<head><title>Acta und Schriften betreffend die durch die Errichtung des Bündtnißes mit Ludwig dem XVI.ten, König in Frankreich, entstandenen burgerlichen Unruhen in Zürich, gesammelt von einem Handwerker, 1777.</title><origDate when="1777">1777</origDate></head>
+<msContents><summary><title>Acta und Schriften betreffend die durch die Errichtung des Bündtnißes mit Ludwig dem XVI.ten</title>, König in Frankreich, entstandenen burgerlichen Unruhen in Zürich, gesammelt von einem Handwerker, 1777.</summary><msItem><note><quote>Rats- und Beamtenlisten, Aktenstücke,</quote> Historische Erzählung <quote>..., Denkschriften, Zunftvorträge etc. Bd I (J 601): 21 unbez. Bll. + S. 1—412 (urspr. bez., wie in den folgenden Bänden).</quote></note></msItem><msItem><note><quote>Bd II (J 602): S. 413—904. Bd III (J 603): S. 1—419. Bd IV (J 604): S. 421—822. Bd V (J 605): S. 823—1244.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>5 Bände.</quote> <quote>Pp. Ca. 17/11. 1777.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Orig.-einbände: Halbleder.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 909.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/2ff633f6b53a4a89806464d0bae6977b">Ms J 601-605: Geschichte des französischen Bundes von 1777</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

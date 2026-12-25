@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0903-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Tagebuch und Protokolle der Moralischen Gesellschaft, 1764-1862.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0903-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Sammelbände aus dem Besitze der Moralischen Gesellschaft</collection><idno>Ms J 531</idno><altIdentifier type="weitere"><idno>Ms J 532</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 533</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 534</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 535</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 536</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 537</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 538</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 539</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 540</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 541</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 542</idno></altIdentifier><altIdentifier type="catalog"><idno>J 531-542.</idno></altIdentifier></msIdentifier>
+<head><title>Tagebuch und Protokolle der Moralischen Gesellschaft, 1764-1862.</title><origDate notBefore="1764" notAfter="1862">1764-1862</origDate></head>
+<msContents><summary>Tagebuch und Protokolle der Moralischen Gesellschaft, 1764-1862.</summary><msItem><note>Bd I (J 531): 1764-66. -</note></msItem><msItem><note>Register unvollendet.</note></msItem><msItem><note>Bd II (J532): 1766-70. Bd III (J 533): 1770-72. Bd IV (J 534): 1772-75. Bd V (J535): 1775-79. <quote>Bd VI (J 536):</quote> 1779-83. Bd VII (J 537): 1783-92. .</note></msItem><msItem><note>Bd VIII (J 538): 1792-96. Bd IX (J 539): 1797-1809.</note></msItem><msItem><note>Bd X (J 540): 1809-21. Bd XI (J541): 1821-31. Bd XII (J542): 1831-62. Die Register über den Band verteilt.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 4º (Bd I, II, XII) bezw. 8o. 12 Bde; I: 294 urepr. bez. SS. (Rest leer); II: 179 später bez. Bll.; III: 89 später bez. Bll.; IV: 81 später bez. Bll.; V: 172 später bez. Bll.; VI: 162 später bez. Bll.; VII: 199 später bez. Bll.; VIII: 355 urspr. bez. Bll.; IX: 361 urspr. bez. Bll.; X: 271 urspr. bez. SS.; XI: 378 urspr. bez. SS.; XII: 389 urspr. bez. SS. Verschiedene Hände.</extent></supportDesc></objectDesc><additions><p>Je hinten Reg. (nicht in Bd X &amp; XI).</p><p>Die Bände tragen auf dem vorderen Deckel die Bezeichnung <quote>B III,</quote> von Bd 3 ab dazu die Bandnummer.</p></additions><bindingDesc><p>Bd I, II, IX—XII Halblederbände; Bd III-VII Pappbände; Bd VIII Halbpergamentband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 903.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/e70606b58d6042feabca4327a94b6206">Ms J 531-542: Tagebuch und Protokolle der Moralischen Gesellschaft</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1758-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Recht der Grafschaft Kyburg.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1758-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 648</idno><altIdentifier type="catalog"><idno>Z IV 648.</idno></altIdentifier></msIdentifier>
+<head><title>Recht der Grafschaft Kyburg.</title><origDate notBefore="1700" notAfter="1799">(17 . .)</origDate></head>
+<msContents><summary>Recht der Grafschaft Kyburg.</summary><msItem n="1"><title>Von den Graffen und dem Schloss Kyburg</title>. <locus from="1" to="10">S.1-10</locus></msItem><msItem n="2">Darstellung der kyburgischen Verwaltung. -<note type="ueberlieferung">Vgl. Ms B 24 Nr. 8. Die Liste der Landvögte, ursprünglich bis 1694 reichend, ist von Späteren bis 1748 fortgesetzt worden. <locus from="12" to="117">S. 12-117</locus></note></msItem><msItem n="3"><title>Eydt Büechlin</title>. <locus from="119" to="134">S. 119-134</locus></msItem><msItem n="4"><title>Der Graf schafft Kyburg Offnung, Recht</title> S.136-304 <quote>und Alt Harkommen. -</quote></msItem><msItem n="5">Ansprachen von Landvogt Joh. Rud. Ulrich, 1678-82. S.313—348 Am Schlusse des Bandes Sachregister.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20,5/17. (17 . .). 6 unbez. Bll. + 348 urspr. bez. SS. + 24 unbez. Bll. Geschenk von Prof. Ulrich Stutz, 1920.</extent></supportDesc></objectDesc><bindingDesc><p>Lederband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1758.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4c13a40c05194e05b2d785fa433e18f0">Ms Z IV 648: Recht der Grafschaft Kyburg</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118757652">Stutz, Ulrich</persName><persName type="druck" cert="high">Ulrich Stutz</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

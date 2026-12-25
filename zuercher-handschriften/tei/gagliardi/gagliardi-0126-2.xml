@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0126-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband zur Geschichte der Wädenswiler Unruhen und des Bauernkriegs, 1646 und 1653.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0126-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 149</idno><altIdentifier type="former"><idno>531</idno></altIdentifier><altIdentifier type="catalog"><idno>A 149 (531).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband zur Geschichte der Wädenswiler Unruhen und des Bauernkriegs, 1646 und 1653.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Kopienband zur Geschichte der Wädenswiler Unruhen und des Bauernkriegs, 1646 und 1653.</summary><msItem n="1">I. <author>Joh. Jak. Scheuchzer</author>: Darstellung der Wädenswiler- und Knonauer Unruhen, 1646, mit dem Freiamtsbrief vom 9. Mai 1489.<note type="ueberlieferung">Vgl. Ms A 123 Nr. 1. 233 später bez. Bll.</note></msItem><msItem n="2">Anonyme Darstellung des Bauernkrieges, 1653. -<note>Mit zahlreichen Aktenstükken.</note><note type="ueberlieferung">Ident. mit Ms G 390. 134 später bez. Bll.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19,5/15. (16..).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Perg. 233 + 134 später bez. Bll.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 126.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b982c1bcd28e48058b3d94610b5979aa">Ms A 149: Kopienband zur Geschichte der Wädenswiler Unruhen und des Bauernkriegs, 1646 und 1653</ref></bibl></listBibl><listBibl><bibl>(Haller V Nr. 1071). -</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118607308">Scheuchzer, Johann Jacob</persName><persName type="druck" cert="high">I. Joh. Jak. Scheuchzer</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

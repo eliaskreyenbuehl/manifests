@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0022-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Schweizer, Pfarrer zu Rickenbach: Eidgnößische Geschichten, zwölff Bücher, bis 1532 reichend (Haller IV Nr. 426 und V Nr. 393).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0022-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 45</idno><altIdentifier type="weitere"><idno>Ms A 46</idno></altIdentifier><altIdentifier type="former"><idno>31 &amp; 32</idno></altIdentifier><altIdentifier type="catalog"><idno>A 45 &amp; 46 (31 &amp; 32).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Schweizer, Pfarrer zu Rickenbach: Eidgnößische Geschichten, zwölff Bücher, bis 1532 reichend (Haller IV Nr. 426 und V Nr. 393).</title><origDate>Vor 1610.</origDate></head>
+<msContents><summary><author>Joh. Hch Schweizer</author>, Pfarrer zu Rickenbach: <title>Eidgnößische Geschichten, zwölff Bücher</title>, bis 1532 reichend (Haller IV Nr. 426 und V Nr. 393).</summary><msItem><note type="ueberlieferung">Autogr. Für den Druck bestimmt, s. die Notiz des Verf. auf dem Titelbl. des ersten Teils und die Druckerlaubnis von 1610 ib. ; die Chronik ist also vor 1610 verfasst, indes ungedruckt geblieben (s. darüber auch Haller IV Nr. 426).</note></msItem><msItem n="3">Ms A 45 S. 1-244 Dritter Teil: <quote>Von Meiländischen Kriegen</quote> (2 Bücher, bis 1532 reichend). Ms A 46 S. 1 ff.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/21. Vor 1610.</extent><collation><p>Die Reihenfolge der einzelnen Teile ist in Ms A 45 durch falsches Einbinden gestört, so dass der zweite Teil dem ersten vorausgeht ; der dritte Teil in Ms A 46. Eine Kop. von Teil I Kap. 1-16 in Ms A 67 Nr. 16; Kop. von Teil III in Ms S 331. Erster Teil: <quote>Von alten Geschichten und gedechtnußwirdigen Historien der alten Helvetieren ... drey Bücher</quote> (bis Rud. v. Habsburg) mit genealog. und Regentenlisten etc. Ms A 45 S. 249-374 Zweiter Teil: <quote>Von Rhettung alter und eidgnößischer Freyheit</quote> (7 Bücher, bis 1499 reichend).</p></collation></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Perg. 2 Bde; I: 374 später bez. Bll. (vorn und hinten eine Reihe leerer Bll. mit eingebunden), II: 66 später bez. Bll. (ebenfalls mit einer grösseren Zahl leerer Bll. vorn und hinten).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 22.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/22c719aa26b84f0a955dd93d43960297">Ms A 45 &amp; 46: Joh. Hch Schweizer, Pfarrer zu Rickenback: Eidgnößische Geschichten, zwölff Bücher, bis 1532 reichend</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089466730">Schweizer, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Schweizer</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

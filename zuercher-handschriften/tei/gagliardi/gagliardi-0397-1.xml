@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0397-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Medizinische Rezepte.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0397-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 1</idno><altIdentifier type="former"><idno>267</idno></altIdentifier><altIdentifier type="catalog"><idno>D I (267).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Medizinische Rezepte.</title><origDate notBefore="1700" notAfter="1799">(17 ..)</origDate></head>
+<msContents><summary>Sammelband: Medizinische Rezepte.</summary><msItem><note>Rezepte zu Pflastern, Salben, Latwergen, Laxativen und Purgativen; <quote>Verzeichnuß deren Instrumenten, so man im Fall der Noth im Feldt haben muss,</quote> sowie des Inhaltes der Feldapotheke (Bl. 30/31 ; ähnlich Bl. 53vff. : <quote>Was im Feldt Kasten gehörig); Cura contra morbum Gallicum</quote> (deutsch, Bl. 32-38) und <quote>Cura wider dem Schörbuck</quote> etc. etc. Bl. 78v Federzeichnung: Retorte. -</note></msItem><msItem><note type="ueberlieferung">Vgl. Ms D104 und 117.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31/19,5. (17 ..). S. 1 bis 19 + Bl. 30-80 (urspr. bez.).</extent></supportDesc></objectDesc><handDesc><p>Der ursprüngliche Inhalt von einer einzigen Hand (derselben wie in Ms D 117); Nachträge von mindestens zwei weiteren.</p></handDesc><bindingDesc><p>Halbperg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 397.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/90fa945c64a9425084ee84d0b81ff24f">Ms D 1: Medizinische Rezepte. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

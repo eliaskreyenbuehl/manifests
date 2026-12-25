@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1703-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass Wilhelm Baumgartner.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1703-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z II 350</idno><altIdentifier type="weitere"><idno>Ms Z II 351</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 352</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 353</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 354</idno></altIdentifier><altIdentifier type="catalog"><idno>Z II 350-354.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass Wilhelm Baumgartner.</title></head>
+<msContents><summary>Nachlass Wilhelm Baumgartner.</summary><msItem n="1">353: Schriftstücke betreffend Sängervereine und die Universität usw. 354: 1.-3. Materialien betreffend C. Widmers Baumgartner-Biographie und das Baumgartner-Denkmal.</msItem><msItem n="4"><title>Tannhäuser oder Die Keilerei auf der Wartburg</title>. Grosse sittlich-germanische Oper." Druck mit handschriftlichen Notizen Baumgartners.</msItem><msItem n="5"><title>Frühlingsgruss</title>“ von <author>Gottfried Keller</author>, komponiert von Wilhelm Baumgartner.</msItem></msContents><physDesc><objectDesc><supportDesc><extent>5 Mappen; darunter: 350 u. 352 : Briefe von und an Baumgartner.</extent></supportDesc></objectDesc><handDesc><p>Hand Baumgartners.</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1703.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/85a9decfba224ecb8d40486acb376d55">Ms Z II 350-354: Nachlass Wilhelm Baumgartner</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b7692c50389b4ac49c923debcbf68d83">Ms Z II 351: Briefe an Wilhelm Baumgartner</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/131910337">Baumgartner, Wilhelm</persName><persName type="druck" cert="high">Wilhelm Baumgartner</persName><note type="rolle">Bestandsbildner; Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

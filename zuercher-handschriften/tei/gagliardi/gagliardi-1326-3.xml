@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1326-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Predigten Ulrich Zwinglis und Theodor Biblianders über Jeremias.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1326-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 429</idno><altIdentifier type="catalog"><idno>S 429.</idno></altIdentifier></msIdentifier>
+<head><title>Predigten Ulrich Zwinglis und Theodor Biblianders über Jeremias.</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Predigten Ulrich Zwinglis und Theodor Biblianders über Jeremias.</summary><msItem n="1"><title>In Jeremiam Prophe</title>. Ser[mones] Z[winglii]. -<note type="ueberlieferung">Nicht identisch, aber vielfach sich berührend mit der Complanatio in Jeremiam prophetam in Band 6 S. 7 ff. der Zwingli- Ausgabe von M. Schuler und J. Schulthess. <locus from="1" to="65">Bl. 1-65</locus></note></msItem><msItem n="2"><title>JEREMIAS PROPHETA</title> <author>T[heodor] B[ibliander]</author>. . - Bl. 190v: <quote>Finis fe[ri]a 4a</quote> au[gusti] <quote>quasimodogeniti 1532.</quote> <locus from="67" to="203">Bl. 67-203</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/16. (15..). 203 später bez. Bll. Von einem einzigen Schreiber.</extent><condition><p>Mit vielen Wurmlöchern.</p></condition></supportDesc></objectDesc><bindingDesc><p>Orig.-Halblederband mit Holzdeckeln und Metallschliessen.</p></bindingDesc></physDesc><history><provenance>Auf dem Vorsatzblatt hinten : <quote>Ex libris Johannis Mülleri 1667.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1326.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/acf9e530830a4256aa45b85e3b85d966">Ms S 429: Predigten Ulrich Zwinglis und Theodor Biblianders über Jeremias</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116170638">Bibliander, Theodor</persName><persName type="druck" cert="high">Theodor Biblianders</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118637533">Zwingli, Ulrich</persName><persName type="druck" cert="high">Ulrich Zwinglis</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

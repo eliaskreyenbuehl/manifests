@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1596-9">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Entwürfe, Notizen usw. zu verschiedenen Werken:</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1596-9" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Gottfried Keller</collection><idno>Ms GK 23</idno><altIdentifier type="catalog"><idno>23:</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Entwürfe, Notizen usw. zu verschiedenen Werken:</title></head>
+<msContents><summary>Sammelband: Entwürfe, Notizen usw. zu verschiedenen Werken:</summary><msItem n="1"><title>Der grüne Heinrich</title>. -<note type="ueberlieferung">Vgl. Sämtliche Werke 4 (1926), 353f.</note></msItem><msItem n="2"><title>Martin Salander</title>. -<note type="ueberlieferung">Vgl. a.a.O. 12 (1943), S.430.</note></msItem><msItem n="3"><title>Das Fähnlein der sieben Aufrechten</title>. -<note type="ueberlieferung">Vgl. a.a.O. 10 (1945), S. 299.</note></msItem><msItem n="4"><title>Das Sinngedicht</title>. -<note type="ueberlieferung">Vgl. a.a.O. 11 (1934), S. 395.</note></msItem><msItem n="5"><title>Die Leute von Seldwyla</title>. -<note type="ueberlieferung">Vgl. a.a.O. 8 (1926), S. 439.</note></msItem><msItem n="6"><title>Der Apotheker von Chamonix</title>. -Notizen (1 Bl.), ein Bruchstück (1 Bl.), Vorrede (1 Bl. 4º).</msItem><msItem n="7"><title>Verse zum Bundesschwur in Basel</title>".</msItem><msItem n="8"><title>Verschiedene Freiheitskämpfer</title>.<note type="ueberlieferung">Druck.</note><note type="ueberlieferung">Vgl. Sämtliche Werke 20 (1946), 195.</note></msItem><msItem n="9"><title>Der Wahltag</title>. -Druck.<note type="ueberlieferung">Vgl. a.a.O. S. 198.</note></msItem><msItem n="10"><title>Parabel</title>. -<note type="ueberlieferung">Vgl. a.a.O. S. 201.</note></msItem><msItem n="11"><title>Die Romantik der Gegenwart</title>.</msItem></msContents><physDesc><objectDesc><supportDesc><extent>Datiert : Heidelberg, Juni 1849. 4¹/₄ SS. 4°.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1596.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/e036c3d45dce4ec4a033131203dee53c">Ms GK 1 - 2501; Ms Z XII 100: Keller, Gottfried (1819-1890) : Nachlass</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

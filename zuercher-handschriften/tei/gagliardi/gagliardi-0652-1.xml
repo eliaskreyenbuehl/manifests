@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0652-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Auszug aus der Beschreibung einer unter der Leitung von V.D.M. Joh. Schmutz 173I unternommenen Schweizerreise.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0652-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 392</idno><altIdentifier type="catalog"><idno>G 392.</idno></altIdentifier></msIdentifier>
+<head><title>Auszug aus der Beschreibung einer unter der Leitung von V.D.M. Joh. Schmutz 173I unternommenen Schweizerreise.</title><origDate when="1731">173I</origDate></head>
+<msContents><summary>Auszug aus der Beschreibung einer unter der Leitung von V.D.M. Joh. Schmutz 173I unternommenen Schweizerreise.</summary><msItem><note>Die vollständige Beschreibung in Ms L 444 Nr. 4.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/16. Pappband. 254 urspr. bez. SS. + 8 unbez. Bll. Am Schluss <quote>Additamenta, quae adjunxit H. Schinz.</quote></extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 652.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/929833bdf3b34c76b55c78a6c81614b2">Ms G 392: Auszug aus der Beschreibung einer unter der Leitung von V.D.M. Joh. Schmutz 1731 unternommenen Schweizerreise</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/133398307">Schmutz, Johannes</persName><persName type="druck" cert="high">Joh. Schmutz</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

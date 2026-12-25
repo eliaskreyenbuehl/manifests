@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-352">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Wolfram von Eschenbach: Parzival (Bruchstück).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-352" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 182</idno><altIdentifier type="catalog"><idno>352</idno></altIdentifier></msIdentifier>
+<head><title>Wolfram von Eschenbach: Parzival (Bruchstück).</title><origDate notBefore="1200" notAfter="1399">13./14. Jahrh.</origDate></head>
+<msContents><summary><author>Wolfram von Eschenbach</author>: <title>Parzival</title> (Bruchstück).</summary><msItem n="1">(<locus from="1r" to="3">Bl. 1ʳ Sp. 1–2ᵛ Sp. 3</locus>) [Ist zwivel herzen ...] <quote>unverzagte</quote> [mannes muot] <incipit>als ageleistem</incipit> ~ <explicit>ern vûlte im vier soum scrin</explicit> (I 1, 5–I 10, 7 <bibl>gedr. K. Lachmann, Wolfram von Eschenbach, 1926, S. 13-17</bibl>).</msItem><msItem n="2">(<locus from="2r" to="3">2ʳ Sp. 1–2ᵛ Sp. 3</locus>) du[rch die zäher manege ...] <quote>si scamende</quote> [gastlichen ...] ~ <explicit>vil ungewent er des waz</explicit> (I 28, 28-37, 30: <bibl>Lachmann S. 25-29</bibl>).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="2">2 Bl.³</measure><dimensions unit="cm"><note>32,0x21,0 cm.</note></dimensions></extent><condition><p>Am oberen Rande durch Feuchtigkeit geschädigt.</p></condition></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Blaue und rote Anfangsbuchstaben.</p></decoDesc><additions><p>Am untern Rande (1ʳ): Hanns Barthlome Brunner Amptman: Hinter Rüti Amt 1582. (Dieses Amt 1537 errichtet.)</p><p>Etikette: Wolfram v. Eschenbach, Anfang des Parcival. Ende des 13. oder An­ fang des 14. Jahrh. geschrieben und aus dem Kloster Rueti stammend. —</p><p>M. <bibl>Haupt, Lesarten zum Parzival, in: Zeitschrift für deutsches Altertum 7 (1849) S. 169-174</bibl> hat die Hs kollationiert.</p></additions><bindingDesc><p>Die Blätter dienten einer alten Rechnung als Einband und wurden von Staatsarchivar Meyer von Knonau entdeckt (vor 1849).</p><p>In grauem Kartonumschlag.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 352, S. 151.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 379"><p>Nr. 352 (Car. C 182). Vielleicht aus dem Kloster Rüti, wie die z. T. von gleicher Hand geschriebenen Fragmente des Staatsarchivs Zürich C VI 1: VI 6a und b. Vgl. Bruckner, Scriptoria IV S. 64.</p></note></adminInfo><listBibl>Vgl. <bibl>F. Pfeiffer, Quellenmaterial zu altdeutschen Dichtungen II, in: Denkschriften der phil.- hist. Classe der kaiserlichen Akademie der Wissenschaften 17. Bd. (Wien, 1868) S. 4.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/1220">Handschriftencensus: Zürich, Zentralbibl., Ms. Car. C 182</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/d852eec9a78e457685f03b6fde8db95a">ZBcollections: Wolfram von Eschenbach: Parzival Bruchstücke</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCd852eec9a78e457685f03b6fde8db95a">swisscollections: Wolfram von Eschenbach: Parzival Bruchstücke</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

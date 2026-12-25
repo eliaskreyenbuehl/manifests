@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1733-1-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Urkunden betreffend Meilen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1733-1-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 111</idno><altIdentifier type="catalog"><idno>Z IV III.</idno></altIdentifier></msIdentifier>
+<head><title>Urkunden betreffend Meilen.</title><origDate notBefore="1700" notAfter="1799">(17 ..)</origDate></head>
+<msContents><summary>Urkunden betreffend Meilen.</summary><msItem><note><quote>Co- piert den 2. Jan. 1737.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 36,5/23. (17 ..). 92 SS. Beginnt mit dem <quote>Gemeind Brieff wegen An- nemmung neuer Gmeinds Leuthen, so datiert A° 1623 und 1624;</quote> schliesst mit <quote>Copia des Ver- gleich Brief8 wegen der Widmen güteren zu Togg- wyl, der Capell gehörig, vom 10. July 1536.</quote></extent></supportDesc></objectDesc><bindingDesc><p>Geheftet.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1733.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1733-1 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b9157de63855494886cbe6ec5fe86dd0">Ms Z IV 111: Urkunden betreffend Meilen</ref></bibl></listBibl><listBibl>Vgl. <bibl>Ms T 429 Nr. 7 und Ms Z IV 633.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

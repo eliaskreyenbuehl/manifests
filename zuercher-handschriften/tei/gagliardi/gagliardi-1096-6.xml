@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1096-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Leu: Promtuarium</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1096-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 830</idno><altIdentifier type="catalog"><idno>L830.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Leu: Promtuarium</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Joh. Leu: Promtuarium</summary><msItem><note>legum, exemplorum, sctorum Turicensium ...</note></msItem><msItem><note type="ueberlieferung"><quote>Autogr.</quote></note></msItem><msItem><note><quote>Deutsch.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 18/10. (17..).</quote> <quote>396 später bez," Bll. Auszüge aus den Stadtschreiber- und Unterschreibermanualen der Jahre 1719-21 und 1725-1735. -</quote></extent></supportDesc></objectDesc><additions><p><quote>Vorn eingeheftet: Notizen aus den Ratsmanualen von 1585, 1594, 1597, 1609, 1611 und 1615, von älterer Hand &lt;16..&gt;.</quote></p></additions><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1096.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7d20eb345f7649108b843af0f57739a7">Ms L 830: Johannes Leo:  Promtuarium legum, exemplorum, sctorum etc. Turicensium de annis 1719, 1720, 1721, 1725, 1726, 1728, 1730, 1731, 1732, 1733, 1734, 1735</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">Joh. Leu</persName><note type="rolle">Schreiber (scr); Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

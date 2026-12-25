@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-200">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: S. Bernardi Opera (aus zwei Hss).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-200" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 177</idno><altIdentifier type="catalog"><idno>200</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: S. Bernardi Opera (aus zwei Hss).</title><origDate notBefore="1100" notAfter="1199">12. Jahrh.</origDate></head>
+<msContents><summary>Sammelband: S. Bernardi Opera (aus zwei Hss).</summary><msItem n="I"><author>S. Bernardi Abb.</author> <title>Opera</title>:<msItem n="1"><title>De diligendo Deo</title>: (<locus>Bl. Iᵛ</locus>) <incipit>Incipit liber sancti Bernardi Abbatis de diligendo Deo: Viro illustri domino Aimerico ... Orationes a me</incipit> ~ (<locus from="45v">45ᵛ</locus>) <explicit>esse poterit miserationis affectus. Explicit liber de diligendo Deo.</explicit> (<bibl>M. 182, 973-1000</bibl>)</msItem><msItem n="2"><title>De praecepto et dispensatione</title>: (<locus from="45v">45ᵛ</locus>) <incipit>Incipit epistola sancti B. ad abbatem Columbensem. Domno abbati Colum- bensi fr. B ...: Rescriptum meum ad epistolas</incipit> ~ (<locus from="101r">101ʳ</locus>) <explicit>et studui satisfacere voluntati. Explicit.</explicit> (<bibl>M. 859-894</bibl>)</msItem><msItem n="3"><title>De gratia et libero arbitrio</title>: (<locus from="101r">101ʳ</locus>) <incipit>Incipit prologus s. B. in libro de gratia et libero arbitrio: Domino abbati sancti Theodorici frater B. Opusculum de gratia</incipit> ~ (<locus from="148r">148ʳ</locus>) <explicit>hos et magnificavit. Amen. Explicit liber de gratia et libero arbitrio</explicit> (<bibl>M. 1001-1030</bibl>)</msItem></msItem><msItem n="II"><author>S. Bernardi Abb.</author> <title>De consideratione</title> (<locus>Bl. Iʳ</locus>) <incipit>Incipit liber primus sancti Bernardi abbatis Clarevallensis de consideratione: Subit animum dictare</incipit> ~ (<locus from="96r">96ʳ</locus>) <explicit>sed non finis querendi. Explicit liber quintus</explicit> (<bibl>M. 727-808</bibl>)</msItem></msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>148 u. 96 Bl. 490 S.<dimensions unit="cm"><note>15,0x10,7 cm.</note></dimensions></extent><collation><p>Von einer Hand. Französische Schrift. Neu paginiert: 1—490. Alte Foliierung <hi rend="italic">(II ~ CLVIII, I ~ XCVI)</hi> am rechten Rande. Lagenbezeichnungen: (66) IV ~ (290) <hi rend="italic">XVIII, I</hi> (314) ~ <hi rend="italic">VIII</hi> (430), andere fielen durch Beschneiden der Hs fort.</p></collation></supportDesc></objectDesc><additions><p>(Iʳ) <hi rend="italic">li 30 mars 1615 sont venus [à] Lions (?) deux fr[ères] Cordiliers. 1615.</hi></p></additions><bindingDesc><p>Pappband mit Perg.-rücken und -ecken.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 200, S. 77.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/8fd9243ed6fb4270bef6e8a507e7b4fe">ZBcollections: Sammelband: S. Bernardi Opera</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC8fd9243ed6fb4270bef6e8a507e7b4fe">swisscollections: Sammelband: S. Bernardi Opera</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

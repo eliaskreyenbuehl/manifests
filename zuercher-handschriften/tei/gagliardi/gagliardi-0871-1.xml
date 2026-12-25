@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0871-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>H. H. Me[ier], V. D. M.: Diarium von dem, was sich mit dem Anfang der helve- tischen Revolution in der Schweiz überhaupt, als besonders in dem Can- ton Zürich zugetragen, so wohl aus mündlichen Erzählungen, als aus verschiedenen Briefen zusamen geschrieben von H. H. M. V. D. M., 1798.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0871-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 329</idno><altIdentifier type="catalog"><idno>J329.</idno></altIdentifier></msIdentifier>
+<head><title>H. H. Me[ier], V. D. M.: Diarium von dem, was sich mit dem Anfang der helve- tischen Revolution in der Schweiz überhaupt, als besonders in dem Can- ton Zürich zugetragen, so wohl aus mündlichen Erzählungen, als aus verschiedenen Briefen zusamen geschrieben von H. H. M. V. D. M., 1798.</title><origDate notBefore="1798" notAfter="1800">1798-1800</origDate></head>
+<msContents><summary>H. H. Me[ier], V. D. M.: <quote>Diarium von dem, was sich mit dem Anfang der helve- tischen Revolution in der Schweiz überhaupt, als besonders in dem Can- ton Zürich zugetragen, so wohl aus mündlichen Erzählungen, als aus verschiedenen Briefen zusamen geschrieben von H. H. M. V. D. M., 1798.</quote></summary><msItem><note>Mit Fortsetzung bis 1800.</note></msItem><msItem><note>Im ganzen chronol. geordnet.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 20/15. 1798-1800. 417 später bez. Bll. Zahlreiche Druck- und Zeitungsausschnitte, Proklamationen, Gedichte etc. (wie in Ms J 322—328).</extent></supportDesc></objectDesc><handDesc><p>Ueberwiegend von der Hand von Ms J 322-328.</p></handDesc><additions><p>Zahlreiche Briefe eingeheftet.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 871.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/576c1a44326341fd92079c96f78b0400">Ms J 329: Diarium von dem, was sich mit dem Anfang der helvetischen Revolution in der Schweiz überhaupt, als besonders in dem Canton Zürich zugetragen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

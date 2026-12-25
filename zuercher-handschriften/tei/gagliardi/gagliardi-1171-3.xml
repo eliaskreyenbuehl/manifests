@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1171-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelbände betr. das Kupferbergwerk auf der Mürtschenalp, 1854-62.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1171-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 2169</idno><altIdentifier type="weitere"><idno>Ms P 2169a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2169b</idno></altIdentifier><altIdentifier type="catalog"><idno>P 2169 &amp; a, b.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelbände betr. das Kupferbergwerk auf der Mürtschenalp, 1854-62.</title><origDate notBefore="1854" notAfter="1862">1854-62</origDate></head>
+<msContents><summary>Sammelbände betr. das Kupferbergwerk auf der Mürtschenalp, 1854-62.</summary><msItem><note>Korrespondenzen, Aktenstücke und Drucke.</note></msItem><msItem><note>Je vorn Inh.-verz. -</note></msItem><msItem><note>Vermutlich aus dem Besitze von Prof. Arnold Escher von der Linth.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 30/23 bzw. 36/22. 3 Bde. .</extent></supportDesc></objectDesc></physDesc><history><provenance>Geschenk von Dr. Jak. Escher-Bürkli.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1171.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/a8505e5177f5471b9d72e3111724b2bf">Ms P 2169 &amp; a - b: Dokumente betreffend das Kupferbergwerk auf der Mürtschenalp. Sammelbände</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

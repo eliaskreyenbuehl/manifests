@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0618-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Füssli: 2 Vorlesungen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0618-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 227</idno><altIdentifier type="catalog"><idno>G 227.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Füssli: 2 Vorlesungen.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Joh. Hch Füssli</author>: 2 Vorlesungen.</summary><msItem n="1"><title>Grundsätze der Staatskunst</title>. -<note type="ueberlieferung">Fortsetzung zu Ms. G 224 Nr. 2. Autogr. in F-A v. Wyss VII 1. <locus from="1" to="152">Bl. 1-152</locus></note></msItem><msItem n="2"><title>Der Stadt Zürich Ehesatzungen; mit einer historischen Einleitung u. Comentario</title>. - Autographes Fragm. in F-A v. Wyss VII 105 e. <locus from="154" to="340">Bl. 154-340</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/18 bzw. 24/18. (17..). 340 später bez. Bll. Kop., Nr. 1 und 2 von verschiedenen Händen; beide mit autogr. Zusätzen F's.</extent></supportDesc></objectDesc><bindingDesc><p>Moderner Halbleinwandband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 618.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/b2af88b265634d82a243921aa8586d2a">Ms G 1 - 485: Signaturengruppe Ms G: Vermischte Handschriften der Stadtbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

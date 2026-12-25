@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-351">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Glossarium Guil. Britonis.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-351" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 181</idno><altIdentifier type="catalog"><idno>351</idno></altIdentifier></msIdentifier>
+<head><title>Glossarium Guil. Britonis.</title><origDate when="1425">15. Jahrh. (1425)</origDate></head>
+<msContents><summary><title>Glossarium</title> <author>Guil. Britonis</author>.</summary>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>A littera, sicut dicit Ysidorus in primo Ethimologiarum</incipit> ~ (<locus from="127r">127ʳ</locus>) <explicit>exstitit, ita dicit Ysidorus, Ethym. „Sic ego doctorum conpegi scripta sacrorum ... Sorte beatorum quod sim velut unus eorum.“ Explicit Britonis compendium. Anno Domini M°CCCC°XXV°, vigilia Puri- ficationis Marie in Zwerin.</explicit></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="127">127 Bl.</measure><dimensions unit="cm"><note>10,0x7,4 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von verschiedenen Händen.</p></handDesc><bindingDesc><p>Starker Holzdeckel mit rosafarbigem Leder überzogen. Eine Schliesse. Auf beiden Deckeln (innen): Bruchstücke eines lateinischen Psalteriums (12. Jh.). Auf dem vordern (innen): alte Signatur: <hi rend="italic">D 66</hi> (gestrichen).</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 351, S. 151.</bibl></source></recordHist></adminInfo><listBibl>Vgl. <bibl>Du Cange Glossarium, I (1883) Praefatio Nr. XLIX</bibl>; <bibl>G. Goertz, De Glossariorum latinorum origine et fatis, in: Corpus Glossariorum latinorum I (1923) S. 226.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/c773a68678994e08a8b4d7ad8b6932dc">ZBcollections: Glossarium Guil. Britonis</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCc773a68678994e08a8b4d7ad8b6932dc">swisscollections: Glossarium Guil. Britonis</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

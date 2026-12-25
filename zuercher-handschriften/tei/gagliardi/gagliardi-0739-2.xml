@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0739-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Helvetische Gesellschaft in Schinznach u. s.w.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0739-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 273</idno><altIdentifier type="catalog"><idno>H 273.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Helvetische Gesellschaft in Schinznach u. s.w.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband: <quote>Helvetische Gesellschaft in Schinznach</quote> u. s.w.</summary><msItem n="1">109 später bez. Bll. 1. <title>Werner von Staufach</title>. <quote>Ein vaterländisches Schauspiel in dreyen Aufzügen von</quote> Bl. 1-47 <author>Joseph Ignaz Zimermann</author>.</msItem><msItem n="2"><title>Nahmen der Mitglieder der Helvetischen Gesellschaft in Schinznach</title>. <locus from="49" to="54">Bl. 49-54</locus></msItem><msItem n="3"><title>Neün und neünzig Staatsregeln und christliche Sittenlehren den jungen Tugenderben</title> <quote>seiner lieben alten Schinznacher Freünde gewiedmet in dreyen Abschnitten.</quote> Bl. 55-109 <quote>Erstes Bändgen 1783.</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 19/24. (17..).</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 739.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/4729da6ed1a54c0a99055c755d15213a">Ms H 151 - 273; 401 - 445: Handschriften aus dem Nachlass von Johann Heinrich Füssli (1745-1832)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1169-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Dr. Hubert Frhr. v. Stücker: Synchronistisches Handbuch der Geschichte christl. Zeitrechnung, 1-1872.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1169-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 2156</idno><altIdentifier type="weitere"><idno>Ms P 2156a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2156b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2156c</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2156d</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2156e</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2156f</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2156g</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2156h</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2156i</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2156j</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2156k</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2156l</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2156m</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2156n</idno></altIdentifier><altIdentifier type="catalog"><idno>P 2156 &amp; a-n.</idno></altIdentifier></msIdentifier>
+<head><title>Dr. Hubert Frhr. v. Stücker: Synchronistisches Handbuch der Geschichte christl. Zeitrechnung, 1-1872.</title><origDate notBefore="0001" notAfter="1872">1-1872</origDate></head>
+<msContents><summary>Dr. Hubert Frhr. v. Stücker: Synchronistisches Handbuch der Geschichte christl. Zeitrechnung, 1-1872.</summary><msItem><note>In den letzten drei Bänden Betrachtungen über Familie, Gesellschaft, Staat, Religion etc. Im 1. Bd vorn Photographie des Verfassers. -</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>14 Bde.</extent></supportDesc></objectDesc><additions><p>Vorn (Bd I und Anfang von Bd II) Einleitung.</p></additions></physDesc><history><provenance>Geschenk von Dekan Dr. Kd Furrer, 1908.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1169.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/4528ec454d984e00b929d29b7b53573a">Ms P 2156 &amp; a - n: Hubert von Stücker: Synchronistisches Handbuch der Geschichte christlicher Zeitrechnung</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

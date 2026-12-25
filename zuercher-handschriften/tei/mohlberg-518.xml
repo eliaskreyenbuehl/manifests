@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-518">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Deutsches Gebetbuch der Anna von Waldkirch.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-518" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 146</idno><altIdentifier type="catalog"><idno>518</idno></altIdentifier></msIdentifier>
+<head><title>Deutsches Gebetbuch der Anna von Waldkirch.</title><origDate notBefore="1500" notAfter="1699">16./17. Jahrh.</origDate></head>
+<msContents>
+<summary>Deutsches Gebetbuch der Anna von Waldkirch.</summary>
+<msItem>(<locus from="2r">Bl. 2ʳ</locus>) <incipit>Hie nach volgend danckbarliche gebet fyr vil und mancherlei gut taten, gaben und gnaden von got dem herren empfangen: Lob und danck sag ich dir, o herr ...</incipit> ~ (<locus from="94r">94r</locus>)
+<msItem n="1"><title>Ain ander 233 loblich gebet</title> von <quote>sant Annen: Gegrüset seyest du Maria ... und gesegnet sey Anna ...</quote> Darunter:
+<msItem n="a"><locus from="1" to="14r"><choice><unclear source="#abbyy">(1 l v- 14v)</unclear><unclear source="#gemini">(11ᵛ–14ʳ)</unclear></choice></locus> <note>ein Ablassgebet mit</note> <quote>so vil tag ablas als vil unnser her Jhesus Xpus wunden hat gehebt in seinem leyden, nämlich 5475. Disen ablas hat geben Babst Gregorius der dritt ...</quote>;</msItem>
+<msItem n="b">(<locus from="14v">14ᵛ</locus>) <quote>Dis nach geschriben gepett ist zu Rom in sant Johanns Cappellen in ainem stain ge­ hauen ...</quote> <bibl>(vgl. Ms Rh. 134, 70ʳ)</bibl></msItem>
+</msItem>
+</msItem>
+<note>Folgt:</note> (<locus from="96r" to="111r">96ʳ–111ʳ</locus>) späterer Nachtrag: Muttergottesgebete; (<locus from="110r">110ʳ</locus>) Gebet Sixtus IV mit einem Zeichen T, gegen die Pest.
+</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="111">111 Bl.</measure><dimensions unit="cm"><note>12,6x9,0 cm.</note></dimensions></extent><collation>
+<p>Unbeschrieben: 6ʳ, 8ʳ, 12ʳ, 46ʳ, 51ʳ, 56ʳ, 63ʳ, 68ʳ, 73ʳ, 78ʳ, 82ʳ, 89ʳ, 89ᵛ, 90ʳ, 94ᵛ, 95ʳ, 103ʳ, 108ᵛ, 109ᵛ, 110ᵛ.</p>
+</collation>
+</supportDesc></objectDesc><handDesc>
+<p>(2ʳ–94ʳ) von einer einzigen Hand.</p>
+<p>(104ᵛ) Frater Maurus Stromayr subdiaconus als Schreiber des Nachtrages.</p>
+</handDesc>
+<decoDesc>
+<p>Rote Titel.</p>
+<p>Blaue, grüne und rote, roh verzierte Initialen.</p>
+<p>Vollbilder: 1ʳ, 1ᵛ, 6ᵛ, 8ᵛ, 12ᵛ, 46ᵛ, 51ᵛ, 56ᵛ, 63ᵛ, 68ᵛ, 73ᵛ, 78ᵛ, 82ᵛ, 90ᵛ, 95ᵛ, 103ᵛ, 109ʳ.</p>
+<p>(110ʳ) Grosses goldenes T.</p>
+</decoDesc>
+<additions>
+<p>(111ᵛ) Autograph: † Anna von Waldtkirch / geborne Göldin von / Tiefenaw 1613 (— Mutter des Fr. Silvester von Waldkirch zu Rheinau, der 1638 als Diakon im Alter von 28 Jahren starb).</p>
+<p>Sie starb 1663 im Alter von 75 Jahren.</p>
+</additions>
+<bindingDesc>
+<p>Schwarzer Holzdeckel mit Lederrücken.</p>
+<p>Zwei Lederriemchen zum Zubinden.</p>
+</bindingDesc>
+</physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 518, S. 233.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/fd3c963a57dd4c25a7fc7b000dab759e">ZBcollections: Deutsches Gebetbuch der Anna von Waldkirch</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCfd3c963a57dd4c25a7fc7b000dab759e">swisscollections: Deutsches Gebetbuch der Anna von Waldkirch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0197-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[David Zwinger]: Burgerliche Aufruhr, welche sind A° 1587, den 27. September zu Mühlhausen erhebt (sogen. Finningerhandel).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0197-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 69</idno><altIdentifier type="former"><idno>A 86</idno></altIdentifier><altIdentifier type="former"><idno>106</idno></altIdentifier><altIdentifier type="catalog"><idno>B 69 (A 86; 106).</idno></altIdentifier></msIdentifier>
+<head><title>[David Zwinger]: Burgerliche Aufruhr, welche sind A° 1587, den 27. September zu Mühlhausen erhebt (sogen. Finningerhandel).</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>[<author>David Zwinger</author>]: <title>Burgerliche Aufruhr</title>, <quote>welche sind A° 1587, den 27. September zu Mühlhausen erhebt</quote> (sogen. Finningerhandel).</summary><msItem n="1"><title>Malefitzische Klag-Artikul der Burgerschafft zu Mülhausen wider ihr Herren und Oberen</title>, 1587. <locus from="369" to="383">S.369-383</locus></msItem><msItem n="2"><title>Kurzer Vergriff des Rahtschlags</title>, <quote>so D. Michel Textor und D. Walwitz zu Freiburg etlichen Burgern von Mülhausen wider ihr Ober-</quote> S.384-386 <quote>keit zu handlen gegeben hat.</quote></msItem><msItem n="3"><title>Absagbrieff der uffrührischen Bürgern zu Mülhausen</title> <quote>an die Kriegsobersten [der] Eidt-</quote> S. 387/88 <quote>gnosen zu Ilzach im läger.</quote></msItem><msItem n="4"><title>Peinlich Malefitz Gericht und Endurtheil der verrähterischen Soldaten</title>, <quote>so Mülhausen überfallen ...,</quote> 1590. -<note type="ueberlieferung">Weitere Kopien in Ms B 122 Bl. 240ff., H 4 Bl. 1 ff. Alle vier Beilagen in Ms B 148 Nr. 2. <locus from="393" to="418">S. 393-418</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/21. (17..).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Perg. 418 später bez. SS. Kop., ident.mit Ms B 63, indes hier mit den z. T. von Haller V Nr. 617 zitierten Beilagen (<locus from="369">S. 369ff.</locus>):</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 197.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/5309b86b1dac4dca91dce6f001b0cf3b">Ms B 69: Burgerliche Aufruhr, welche sind A 1587, den 27. September zu Mühlhausen erhebt</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089914245">Zwinger, David</persName><persName type="druck" cert="high">David Zwinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

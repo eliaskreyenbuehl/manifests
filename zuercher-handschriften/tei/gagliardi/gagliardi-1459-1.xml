@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1459-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Schriftstücke aus verschiedenen Nachlässen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1459-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms V 321</idno><altIdentifier type="catalog"><idno>V 321.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Schriftstücke aus verschiedenen Nachlässen.</title></head>
+<msContents><summary>Sammelmappe: Schriftstücke aus verschiedenen Nachlässen.</summary><msItem n="1">Aus dem Nachlasse von Theophil Friedrich Ehrmann : Pläne zur Gründung von Zeitschriften etc. ; Brief an ? betr. das Werk seiner Gattin Marianne Ehrmann Die Einsiedlerin aus den Alpen", undat.; etc.</msItem><msItem n="2">Materialien (besonders Fragen mit Antworten) zu Wilhelm Füsslis Werk Zürich und die wichtigsten Städte am Rhein". -</msItem><msItem n="3">versetzt nach Ms V 323a.</msItem><msItem n="4">Entwurf eines Aufsatzes über Peter Adolph Winkopp. -</msItem><msItem n="5">Brief von Gottlieb Fichte an Obmann (Anton) Ott zum Schwert; Nürnberg, 12.Sept. 1788. -<note>Beiliegend: Gedicht F's auf O's Namenstag, 1789.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Umschlag. 1 Umschlag. 7 Bll. fo.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1459.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/fa4bf653f81248d8b81764cab1a61103">Ms V 1 - 823: Signaturengruppe Ms V: Vermischte Handschriften der Stadtbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

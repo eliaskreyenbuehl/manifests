@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0275-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Joh. Kd Füssli]: Bibliographische Notizen, grösstenteils zur Schweizergeschichte.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0275-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 205</idno><altIdentifier type="former"><idno>641</idno></altIdentifier><altIdentifier type="catalog"><idno>B 205 (641).</idno></altIdentifier></msIdentifier>
+<head><title>[Joh. Kd Füssli]: Bibliographische Notizen, grösstenteils zur Schweizergeschichte.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>[<author>Joh. Kd Füssli</author>]: Bibliographische Notizen, grösstenteils zur Schweizergeschichte.</summary><msItem n="1">Bibliographisches Verzeichnis, grösstenteils zur Schweizergeschichte. -<note>500 Titel (Drucke und Mss.), z. T. mit kurzen Inhalts- Bl. 1-40 angaben.</note></msItem><msItem n="2">Auszug aus dem Scheuchzer'schen Handschriftenkatalog der Stadtbibliothek. <locus from="41" to="62">Bl. 41-62</locus></msItem><msItem n="3">Auszug aus dem Katalog des Chorherren Joh. Bapt. Ott betr. die Reformationsgeschichte, 1521-1539. -<note>Chronol. ge- Bl. 65-68 ordnet.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/17. (17..). 68 später bez. Bll. Autogr.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 275.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/dc73b702025740b3b5f83e4d3dc7aaf1">Ms B 205: Bibliographische Notizen, grösstenteils zur Schweizergeschichte</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/104052481">Füssli, Johann Konrad</persName><persName type="druck" cert="high">Kd Füssli</persName><note type="rolle">Verfasser (aut); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

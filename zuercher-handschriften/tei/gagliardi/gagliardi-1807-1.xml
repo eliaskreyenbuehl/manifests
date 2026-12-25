@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1807-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Arzneibuch des Barbiers und Wundarztes Hans Ulrich Bucher.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1807-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VII 306</idno><altIdentifier type="catalog"><idno>Z VII 306.</idno></altIdentifier></msIdentifier>
+<head><title>Arzneibuch des Barbiers und Wundarztes Hans Ulrich Bucher.</title><origDate when="1669">1669ff.</origDate></head>
+<msContents><summary>Arzneibuch des Barbiers und Wundarztes Hans Ulrich Bucher.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 16,5/10. 1669ff. 3 unbez. + 142 z.T. urspr. bez. Bll. Nach Einträgen Bl. 2 und 3 hat der Schreiber das Buch 1669 angefangen und ist 1674 in Luzern als Meister angenommen worden.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband mit Lederrükken.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1807.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6b57efaad23e4f55a95eba36203f59bf">Ms Z VII 306: Arzneibuch des Hans Ulrich Bucher</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

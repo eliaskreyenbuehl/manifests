@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0160-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelbände, enthaltend Briefe und Schriftstücke von Amtspersonen und Privaten betr. den Toggenburgerkrieg, 1712.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0160-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 18</idno><altIdentifier type="weitere"><idno>Ms B 19</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms B 20</idno></altIdentifier><altIdentifier type="former"><idno>558-560</idno></altIdentifier><altIdentifier type="catalog"><idno>B 18-20 (558-560).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelbände, enthaltend Briefe und Schriftstücke von Amtspersonen und Privaten betr. den Toggenburgerkrieg, 1712.</title><origDate when="1712">Ca. 1712.</origDate></head>
+<msContents><summary>Sammelbände, enthaltend Briefe und Schriftstücke von Amtspersonen und Privaten betr. den Toggenburgerkrieg, 1712.</summary><msItem><note type="ueberlieferung">Originale und Kopien., schweiz. und ausländ. Ursprungs.</note></msItem><msItem><note>Einzelnes franz. Zahlreiche Stücke an BM. J. J. Escher gerichtet.</note></msItem><msItem><note>Im Ganzen chronol. geordnet.</note></msItem><msItem><note>Bd I: 11. Sept. 1711 4. Juni 1712.</note></msItem><msItem><note>Bd II: Mai-14. Juli 1712.</note></msItem><msItem><note>Bd III: 16. Juli-30. Sept. 1712.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>3 Bde; I: 247 BIl., II: 115 BII., III: 144 BII. (in allen Bdn später bez.). Pp. Ca. 35/23. Ca. 1712.</extent></supportDesc></objectDesc><additions><p>Alphab. Verzeichnisse der Schreiber je vorn in den einzelnen Bänden.</p></additions><bindingDesc><p>Orig.-einbände: Halbperg.</p></bindingDesc></physDesc><history><provenance>Vorn in Ms B18 die Notiz : <quote>Civibus Turicensibus dono obtulit Henricus Heideggerus ducentumvir Julio 1769.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 160.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/587003e958724a63b89a59bbceb0b0e5">Ms B 18 - 20: Sammelbände, enthaltend Briefe und Schriftstücke von Amtspersonen und Privaten betr. den Toggenburgerkrieg, 1712</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/135935210">Escher, Hans Jakob</persName><persName type="druck" cert="high">J. J. Escher</persName><note type="rolle">Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

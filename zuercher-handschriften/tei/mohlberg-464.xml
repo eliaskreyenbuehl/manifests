@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-464">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Psalterium und Cantica.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-464" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 96</idno><altIdentifier type="catalog"><idno>464</idno></altIdentifier></msIdentifier>
+<head><title>Psalterium und Cantica.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary>Psalterium und Cantica.</summary><msItem n="1"><title>Psalterium</title>: (<locus from="3r">Bl. 3ʳ</locus>) | <incipit>ciamus a nobis iugum ipsorum (=</incipit> Ps. 2, 3) ~ (<locus from="133r">133ʳ</locus>) <explicit>Laudate Do­ minum</explicit> (= Ps. 150). <note>Voraus:</note> <msItem n="a">(<locus from="1v">1ᵛ</locus>) <quote>Ave regina celorum mater regis angelorum o Maria</quote> (<bibl>RH. 2072</bibl>);</msItem> <msItem n="b">(<locus from="2r" to="2v">2ʳ–2ᵛ</locus>) Kalenderfragment (November, Dezember) aus dem Bezirke von Konstanz.</msItem></msItem> — <msItem n="2"><title>Cantica</title>: (<locus from="133v">133ᵛ</locus>) <incipit>Canticum Esaie: Confitebor tibi</incipit> (= Js. 12, 1-6) ~ (<locus from="143r">143ʳ</locus>) <explicit>Canticum Symeonis.</explicit> <note>Folgt:</note> (<locus from="143r" to="145v">143ʳ–145ᵛ</locus>) <quote>Canticum Ambrosii et Augustini: Te Deum; Oratio dominica, Symbolum apostolorum; Fides: Quicumque</quote> (<note>unvollständig</note>).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="145">145 Bl.</measure><dimensions unit="cm"><note>19,6x14,0 cm.</note></dimensions></extent><collation><p>Fehlerhafte Pagination: nach 100 und 119 eine Seite nicht gezählt. Bei der Katalogisierung foliiert.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand, ausgenommen: 1ᵛ.</p></handDesc><decoDesc><p>Blaue und rote Anfangsbuchstaben. Reiche Initialen: 23ʳ, 35ᵛ, 47ᵛ, 59ᵛ, 74ᵛ, 88ᵛ, 103ᵛ, 106ᵛ, 108ᵛ, 112ʳ, 114ᵛ, 117ᵛ, 119ʳ, 120ᵛ, 124ʳ, 128ᵛ; besonders grosse: 47ʳ, 90ᵛ.</p></decoDesc><bindingDesc><p>Schwarzer Pappband mit Lederrücken und -ecken. Vier Bänder zum Zubinden verloren.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 464, S. 205.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/8c76553c334c401fbe6ffab6ab001e3a">ZBcollections: Psalterium und Cantica</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC8c76553c334c401fbe6ffab6ab001e3a">swisscollections: Psalterium und Cantica</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

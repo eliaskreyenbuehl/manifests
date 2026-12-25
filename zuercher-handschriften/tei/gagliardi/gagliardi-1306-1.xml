@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1306-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Orationes.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1306-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 357</idno><altIdentifier type="catalog"><idno>S 357.</idno></altIdentifier></msIdentifier>
+<head><title>Orationes.</title><origDate notBefore="1600" notAfter="1799">(16..-17..)</origDate></head>
+<msContents><summary><title>Orationes</title>.</summary><msItem><note>541 später bez. Bll. Reden, Predigten und Abhandlungen von Antistes J. J. Breitinger, Hch Erni (1612), Joh. Fris (1697), Joh. Kd Füesli (1707), Leonh. Hagenbach (1672), J. J. und Joh. Hch Heidegger (1691/92), Joh. Kasp., Melchior und Joh. Rud. Hoffmeister (1673 und 1668/69), Joh. Kasp. Keller, Beat Kitt, Jak. Leu (1705), Hch Nüscheler (1731), Joh. Rud. Ott (1661), Kasp. Pestalozzi (1672), Kasp. Waser (1617- 1619), Prof. Joh. Wirz (1644), Joh. Ludw. Wirz (172.) und zahlreichen ungenannten Verfassern.</note></msItem><msItem><note type="ueberlieferung">Teilweise Entwürfe.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/17. (16..-17..).</extent></supportDesc></objectDesc><handDesc><p>Verschiedene Schreiber.</p><p>Einzelnes von J. J. Breitingers Hand.</p></handDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1306.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9dd3169c230d454b90a5fba97288a6c7">Ms S 357: Orationes</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

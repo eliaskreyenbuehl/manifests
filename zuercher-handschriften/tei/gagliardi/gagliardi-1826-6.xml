@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1826-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Heinrich Zoller: Cathalogus aller- hand natürlicher Sachen, insonderheit der Under Erdgewächsen und zwahren meistens von denen so genannten Ante Diluvianis . . .</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1826-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VIII 667</idno><altIdentifier type="catalog"><idno>Z VIII 667.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Heinrich Zoller: Cathalogus aller- hand natürlicher Sachen, insonderheit der Under Erdgewächsen und zwahren meistens von denen so genannten Ante Diluvianis . . .</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Hans Heinrich Zoller</author>: <title>Cathalogus aller- hand natürlicher Sachen, insonderheit der Under Erdgewächsen</title> und zwahren meistens von denen so genannten Ante Diluvianis . . .</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 21,5/20. (17..).</quote> <quote>447 urspr. bez. SS. + 40 unbez. Bll. Autogr. Mit Zeichnungen und eingehefteten Kupferstichen.</quote></extent></supportDesc></objectDesc><additions><p><quote>Eingeheftet sind ferner je ein Brief von Joh. Escher (17. März 1732) und von Dr. Joh. Scheuchzer (undat.).</quote></p><p><quote>Hinten in Tasche:</quote> Joh. Henrici Zolleri expraefecti Eglisoviensis Gazophylacium naturae &amp; artis, d. 12. sept. MDCCLXXXV in Societatis Physicae usum consecratum <quote>(8 unbez. SS.).</quote></p></additions><bindingDesc><p><quote>Halbpergamentband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1826.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c734761bfa554f2785144f9a5c4e1efb">Ms Z VIII 667: [Hans Heinrich Zoller]: Cathalogus allerhand natürlicher, insbesonderheit der Under Erdgewächsen und zwahren meistens von denen so genannten Ante Diluvianis</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089648553">Zoller, Hans Heinrich</persName><persName type="druck" cert="high">Hans Heinrich Zoller</persName><note type="rolle">Zusammenstellender (com); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

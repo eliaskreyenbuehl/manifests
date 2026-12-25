@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0447-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband theologischen Inhaltes.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0447-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 235</idno><altIdentifier type="former"><idno>815</idno></altIdentifier><altIdentifier type="catalog"><idno>D 235 (815).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband theologischen Inhaltes.</title><origDate notBefore="1500" notAfter="1699">(15..-16..)</origDate></head>
+<msContents><summary>Sammelband theologischen Inhaltes.</summary><msItem><note>Inhalt: Theologische Abhandlungen, u. a. Rud. Gwalthers über die Lehre Theobald Thaners '(Nr. 5; autogr.), der Zürcher Pfarrer über Jörg Kaufmanns Buch gegen Marx Bäumler (Nr. 6), Pfr. Ulr. Bulots zu Kappel gegen Mich. Zingg (Nr. 7) ; Eingabe der Pfarrer von Winterthur wegen einer Predigt von H. Rollenbutz (Nr. 9) etc. etc. Nr. 2 Dr.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/17. (15..-16..). 235 später bez. Bll. Verschiedene Hände.</extent></supportDesc></objectDesc><additions><p>Auf dem Rükken: <quote>T. XXXIV.</quote></p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><history><provenance>Auf dem Vorsatzbl.: <quote>Ex bibliotheca Dursteleriana.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 447.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9dfaf5407f1d4459bcd06411c993e8c2">Ms D 235: Vermischte theologische Schriften. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1650-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass von Prof. Hch Rud. Schinz.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1650-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. XV 165</idno><altIdentifier type="weitere"><idno>Ms Car. XV 166</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 167</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 168</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 169</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 170</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 171</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 172</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 173</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 174</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 175</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 176</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 177</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 178</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 179</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 180</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 181</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 182</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 183</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. XV 165-183.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass von Prof. Hch Rud. Schinz.</title><origDate when="1796">1796</origDate></head>
+<msContents><summary>Nachlass von <author>Prof. Hch Rud. Schinz</author>.</summary><msItem><note>165-173 &amp; a-e: Briefe von Verschiedenen. -</note></msItem><msItem><note>174-175 : Briefe vom Prinzen Max zu Wied. -</note></msItem><msItem><note>176: Notizen und andere Schriftstücke wissenschaftlichen oder geschäftlichen Inhaltes. -</note></msItem><msItem><note>177 &amp; ad: Vorlesungen, Vorträge, Reiseberichte u. ä. -</note></msItem><msItem><note>178 : Druckmanuskripte. -</note></msItem><msItem><note>179 &amp; a, 180 &amp; a : Vorlesungen und Vorträge. -</note></msItem><msItem><note>181 &amp;a: Nachschriften von Vorlesungen; 1796. -</note></msItem><msItem><note>182-183: Schriftstücke betreffend die Zoologische Sammlung. -</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>9 Schachteln und 5 Mappen. 2 Schachteln. 1 Mappe. 5 Mappen. 1 Mappe. 4 Mappen. 2 Mappen. 2 Mappen.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1650.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/41fb38296051424fa46741f742557b34">Ms Car XV 165 - 183: Schinz, Heinrich Rudolf (1777-1861)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

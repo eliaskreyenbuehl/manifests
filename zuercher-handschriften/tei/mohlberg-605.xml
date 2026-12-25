@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-605">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Aurelius Prudentius: Cathemerinon und Peristephanon (Bruchstücke).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-605" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. Z XIV 8</idno><altIdentifier type="catalog"><idno>605</idno></altIdentifier></msIdentifier>
+<head><title>Aurelius Prudentius: Cathemerinon und Peristephanon (Bruchstücke).</title><origDate notBefore="0800" notAfter="0899">9. Jahrh.</origDate></head>
+<msContents><summary><author>Aurelius Prudentius</author>: <title>Cathemerinon und Peristephanon</title> (Bruchstücke).</summary><msItem n="1"><title>Liber Cathemerinon</title>: (<locus from="1r" to="1v">Bl. 1ʳ–1ᵛ</locus>) Hymnus XI 2-18, 79-96; Hymnus XII 41-60, 121— 139 (M. 59, 888-890, 896-899; 903-904, 908-909; Ausg. J. Bergman, in: Corpus Script. eccl. lat. 61, 1926, S. 63-64, 66-67; 69-70, 73).</msItem><msItem n="2">2.<msItem n="a">(<locus from="2r" to="2v">2ʳ–2ᵛ</locus>) <title>Liber Peristephanon</title>: Hymnus X 985-989, 1025-1029; 1065-1069, 1105-1109 (M. 60, 517-518, 522, 525, 527-528; J. Bergman, S. 406, 407-408; 409, 410-411).</msItem><msItem n="b">(<locus from="3r" to="3v">3ʳ–3ᵛ</locus>) Hymnus X 1061-1064, 1101-1104; 981-984, 1021-1024 (M. 524, 527; 517, 521; J. Bergman, S. 409, 410; 406, 407).</msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>; 17,0x3,0 cm; 15,3x7,2 cm; 3 Streifen.<dimensions unit="cm"><note>20,6x3,1 cm</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Schöne karolingische Minuskel.</p></handDesc><additions><p>Hic und da Glossen.</p></additions><bindingDesc><p>Hinter Glas in Pappschachtel.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 605, S. 276.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="fachkatalog" source="#BStK"><ref target="https://glossen.germ-ling.uni-bamberg.de/manuscripts/13604">BStK Online Nr. 1019j: Zürich, ZB, Z XIV 8</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/7c4a2e3b543e45dab5e1ea460c0eb086">ZBcollections: Aurelius Prudentius: Cathemerinon und Peristephanon. Fragmente</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC7c4a2e3b543e45dab5e1ea460c0eb086">swisscollections: Aurelius Prudentius: Cathemerinon und Peristephanon. Fragmente</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

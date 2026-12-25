@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0788-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Rud. Steiner: Collectanea politica, begryffent allerhand vergangener Sachen, Be- dënken, Fürträg, Erynerungen, deßgleichen Me- morialen, Acta, Handlungen und Extract, uß bsonderbaren eidtgnößischen Abscheiden ...</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0788-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 72</idno><altIdentifier type="catalog"><idno>J72.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Rud. Steiner: Collectanea politica, begryffent allerhand vergangener Sachen, Be- dënken, Fürträg, Erynerungen, deßgleichen Me- morialen, Acta, Handlungen und Extract, uß bsonderbaren eidtgnößischen Abscheiden ...</title><origDate notBefore="1680" notAfter="1689">(168.)</origDate></head>
+<msContents><summary><author>Hans Rud. Steiner</author>: <title>Collectanea politica</title>, <quote>begryffent allerhand vergangener Sachen, Be- dënken, Fürträg, Erynerungen, deßgleichen Me- morialen, Acta, Handlungen und Extract, uß bsonderbaren eidtgnößischen Abscheiden</quote> ...</summary><msItem><note>Hauptinhalt: Predigten J. J. Breitingers, Traktate, Denkschriften und Aktenstücke über innere Streitigkeiten und das Verhältnis zum Ausland; ferner betr. das eidg. Defensional, fremde Werbungen, Wehrwesen; betr. das Ramsener Geschäft, Genf, die Explosion des Geissturms, Exerzieren und Schiessen am Sonntag, die Formula consensus, die Befreiung der ungarischen Prädikanten von den Galeeren, Jak. Rüegg, die Fortifikationen etc. Z. T. lat. Auf Bl. 199 und 350ff. Drucke.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>1412, resp. 1614-1681. Pp. Ca. 31/20. (168.). 5 unbez. + 396 urspr. bez. Bll. Autogr. Chronol. geordnet.</extent></supportDesc></objectDesc><additions><p>Vorn Inh.-verz. Vorangestellt : eine Anzahl Exzerpte aus einem zürcherischen Urteilsbuch von 1412.</p><p>Vor Bl. 164 und 357 Briefe an St' eingeheftet.</p></additions><bindingDesc><p>Orig.-Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 788.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8322df6e0eec4aa0b86bbe3e24c6808b">Ms J 72: Collectanea politica / Sammlung von Hans Rudolf Steiner (1631-1694)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

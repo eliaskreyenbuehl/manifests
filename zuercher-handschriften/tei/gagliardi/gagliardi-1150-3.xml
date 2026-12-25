@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1150-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Kd Fäsi: Geschichte der Eidgenossenschaft 1471-92.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1150-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 217</idno><altIdentifier type="catalog"><idno>P 217.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Kd Fäsi: Geschichte der Eidgenossenschaft 1471-92.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Joh. Kd Fäsi: Geschichte der Eidgenossenschaft 1471-92.</summary><msItem><note><quote>Jahr</quote> (so Bl. 3r), die als Fortsetzung des Tschudischen Werkes dienen und gedruckt werden sollten.</note></msItem><msItem><note type="ueberlieferung">Kop. nach dem Orig.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 35,5/21. (17..). 51 unbez. Bll. Anfang der anscheinend nicht fortgesetzten <quote>Abhandlungen über die Geschichte der Eidgenoßschaft von dem 1471sten bis auf das 1560.</quote></extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1150.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e553f2d523e94a9082269f22b9495779">Ms P 217: Johann Konrad Fäsi: Geschichte der Eidgenossenschaft 1471-1492</ref></bibl></listBibl><listBibl>Vgl. <bibl>die vorn eingeheftete gedruckte Subskriptionseinladung(,Avertissement“) und die Bemerkungen über die Geschichte des Werkes Bl. 3ʳ.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/10435299X">Fäsi, Johann Konrad</persName><persName type="druck" cert="high">Joh. Kd Fäsi</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

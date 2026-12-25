@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1659-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Adam Haugkh: Europäischer Wappen- und Staads-Calender mit geistlich und weldlichen Historien ..., 1744.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1659-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Rh. hist. 34</idno><altIdentifier type="catalog"><idno>Rh. hist. 34.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Adam Haugkh: Europäischer Wappen- und Staads-Calender mit geistlich und weldlichen Historien ..., 1744.</title><origDate when="1744">1744</origDate></head>
+<msContents><summary><author>Joh. Adam Haugkh</author>: <title>Europäischer Wappen- und Staads-Calender mit geistlich und weldlichen Historien</title> <quote>...,</quote> 1744.</summary><msItem><note>Zu jedem Tag des Jahres ein koloriertes Wappen mit geschichtlichen Erläuterungen über den Träger; ferner Angaben über geschichtliche Ereignisse am betreffenden Tage in früheren Zeiten.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/23. 1744. 2 unbez. + 406 später bez. Bll. Dem Abt Cölestin von St. Gallen gewidmet.</extent></supportDesc></objectDesc><additions><p>Im Vorderdeckel Exlibris (Stich); darunter handschriftlich <quote>Mnrii Rhenovensis.</quote></p><p>Hinten Register.</p></additions><bindingDesc><p>Lederband mit Goldpressung.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1659.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/3127e6fd7dde43dd8829b048083d5b4b">Ms Rh / Ms Rh hist: Handschriften aus dem Kloster Rheinau</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

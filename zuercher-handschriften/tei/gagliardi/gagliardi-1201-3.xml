@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1201-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Rud. Ott und Joh. Rud. Hess: Auszüge aus den eidg. Abschieden in Form eines politischen Promptuars, 1683.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1201-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6154</idno><altIdentifier type="weitere"><idno>Ms P 6155</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6156</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6157</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6158</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6159</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6160</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6161</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6162</idno></altIdentifier><altIdentifier type="catalog"><idno>P 6154-62.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Rud. Ott und Joh. Rud. Hess: Auszüge aus den eidg. Abschieden in Form eines politischen Promptuars, 1683.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary><author>Joh. Rud. Ott</author> und <author>Joh. Rud. Hess</author>: <title>Auszüge aus den eidg. Abschieden in Form eines politischen Promptuars</title>, 1683.</summary><msItem><note>Ursprünglich 3 Bände umfassend, später auf 9 Bände erweitert.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 18/11. (16..). I: 381 Bll.; II: 351 Bll.; III: 308 Bl1.; IV: 330 Bll.; V: 386 Bll.; VI: 375 Bll.; VII: 198 Bll.; VIII: 290 Bll.; IX: 329 Bll. Foliierung in I-VI später, in VII-IX urspr. Auf Befehl der Regierung angelegt.</extent></supportDesc></objectDesc><bindingDesc><p>Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1201.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/3b8743072ae64fa19cf7dc5fee3b8af6">Ms P 6154 - 6162: Auszüge aus den eidgenössischen Abschieden in Form eines politischen Promptuars</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089528019">Hess, Hans Rudolf, Ratsherr</persName><persName type="druck" cert="high">Joh. Rud. Hess</persName><note type="rolle">Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0445-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Gebete, Predigten, Auszüge aus erbaulichen. Schriften.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0445-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 231</idno><altIdentifier type="former"><idno>App. 66</idno></altIdentifier><altIdentifier type="catalog"><idno>D 231 (App. 66).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Gebete, Predigten, Auszüge aus erbaulichen. Schriften.</title><origDate when="1486">Ca. 1486 (s. Bl. 196r)</origDate></head>
+<msContents><summary>Sammelband: Gebete, Predigten, Auszüge aus erbaulichen. Schriften.</summary><msItem><note>296 später bez. Bll. Als Prediger werden genannt : Johannes von Kirchschlag, Lesmeister und Prior (109r und 196r: 1486); Johannes Lock, Lesmeister (119v, 127r, 142r, 151v,154v, 193r, 204r, 216r, 262v: 1482-87); Johannes Zolner (121r, 125r, 139r: 1483-84); Frdr. Schober (125v: 1482; vgl. 242v: 1487); Johannes Muleyßen (<locus from="151r">151r</locus>); Hch Ryßem, Dr. der hl. Schrift (162r: 1486); Peter Gundelvinger (219r: 1487); Ludwig Wintzsperger, Lesmeister und Prior zu <quote>Eystett</quote> (Eichstätt) (223v: 1487); Frdr. Stromer, Lesmeister und Prior, Vicar des Provincials (<locus from="290v">290v</locus>).</note></msItem><msItem><note>Einzelne Namen (Kirchschlager, Stromer) sind solche von bekannten Nürnberger Geschlechtern.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 9/6. Ca. 1486 (s. Bl. 196r).</extent></supportDesc></objectDesc><bindingDesc><p>Lederband mit Metallschliessen.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 445.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c4749840bd584d178ac840bc81ffabf2">Ms D 231: Gebete, Predigten und Auszüge aus erbaulichen Schriften. Sammelband</ref></bibl><bibl type="census" source="#Handschriftencensus" cert="high"><ref target="https://handschriftencensus.de/4027">Handschriftencensus: Zürich, Zentralbibl., Ms. D 231</ref></bibl><bibl type="katalog" source="#Mohlberg" cert="high">Mohlberg Nr. 628: D 231</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

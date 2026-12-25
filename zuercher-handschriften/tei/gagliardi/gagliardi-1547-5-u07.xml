@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1547-5-u07">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Mappe, enthaltend:</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1547-5-u07" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 57.1-9</idno><altIdentifier type="catalog"><idno>57.1-9</idno></altIdentifier></msIdentifier>
+<head><title>Mappe, enthaltend:</title></head>
+<msContents><summary>Mappe, enthaltend:</summary><msItem n="1">Brief an einen Freund über das Christentum. -<note type="ueberlieferung">Kop., mit autogr. Korrekturen.</note></msItem><msItem n="2">Über die Worte: Das ist Mein Leib ...; in Form eines Gesprächs. -<note type="ueberlieferung">Kop. 1 Heft.</note></msItem><msItem n="3">Gedanken über das sogenannte Seelenleiden Jesus.<note type="ueberlieferung">Autogr. 3 Bll.</note></msItem><msItem n="4"><title>Einige vorläufige Fragen an die Vernunft über Moral und Religion</title> ..., Mai 1794. -<note type="ueberlieferung">Autogr. 1 Heft.</note></msItem><msItem n="5">Betrachtungen und Gebete, teils von 1792, 1795-97 und 1800, teils undatiert. -<note type="ueberlieferung">Teilweise autograph.</note></msItem><msItem n="6">Aus Johann Clerks Leben der Kirchenväter. 1763. -<note type="ueberlieferung">Autogr. 1 Heft.</note></msItem><msItem n="7">7, Auszug aus Paskals Gedanken. 1777. -<note type="ueberlieferung">Nur die Ueberschrift autograph.</note></msItem><msItem n="8">Auszüge aus Zinzendorfs Reden über die fünf Bücher Moses. 1797.<note type="ueberlieferung">Nur die Ueberschriften autograph.</note></msItem><msItem n="9">Zuschriften Lavaters an die Zensur, 1779 bis 1783. -</msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Heft. 1 Konvolut. 1 Heft. 2 Hefte (A und B). 1 Konvolut.</extent><collation><p>Am Schlusse unvollständig.</p></collation></supportDesc></objectDesc><handDesc><p>Verschiedene Hände.</p></handDesc></physDesc><history><origin>Datiert: Richterswil, 1. Mai 1784.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1548.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1547-5 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/0ea978828fd44dd4a0053a2eda5331af">FA Lavater Ms 1 - 606: Dokumente von Johann Caspar Lavater (1741-1801) aus dem Besitz Georg Finsler (1819-1899)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

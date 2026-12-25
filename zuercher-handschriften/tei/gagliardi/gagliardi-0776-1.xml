@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0776-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Kasp. Steiner: Beschreibung der ent- standenen höchst gefährlichen und schäd- lichen Mißhålligkeiten zwüschen der Oberkeit einer lobl. Statt Basel und ihrer 'Burgerschafft daselbst ... Eigenhåndig zůsam̄en geschriben von Joh. Caspar Steiner, des Rahts lobl. Statt Zürich und Grichts Hr. zů Ütiken, Ringliken u. Nider Urdorff, 1690-1691 (Haller VNr.1418).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0776-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 49</idno><altIdentifier type="catalog"><idno>J49.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Kasp. Steiner: Beschreibung der ent- standenen höchst gefährlichen und schäd- lichen Mißhålligkeiten zwüschen der Oberkeit einer lobl. Statt Basel und ihrer 'Burgerschafft daselbst ... Eigenhåndig zůsam̄en geschriben von Joh. Caspar Steiner, des Rahts lobl. Statt Zürich und Grichts Hr. zů Ütiken, Ringliken u. Nider Urdorff, 1690-1691 (Haller VNr.1418).</title><origDate notBefore="1690" notAfter="1699">(169.)</origDate></head>
+<msContents><summary><author>Joh. Kasp. Steiner</author>: <quote>Beschreibung der ent- standenen höchst gefährlichen und schäd- lichen Mißhålligkeiten zwüschen der Oberkeit einer lobl. Statt Basel und ihrer 'Burgerschafft daselbst ... Eigenhåndig zůsam̄en geschriben von Joh. Caspar Steiner, des Rahts lobl. Statt Zürich und Grichts Hr. zů Ütiken, Ringliken u. Nider Urdorff,</quote> 1690-1691 (Haller VNr.1418).</summary><msItem><note type="ueberlieferung">Wohl autogr.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 32/20. (169.).</extent></supportDesc></objectDesc><additions><p>Hinten Inh.-verz. von anderer Hand.</p><p>Vorn: Schreiben von Antistes P. Werenfels in Basel an Antistes Klingler, 8. Febr. 1691 (Kop., deutsch) u. a. (z. T. von Hans Wilpert Zollers Hand).</p></additions><bindingDesc><p>Orig.-einband: Perg. 810 urspr. bez. SS. + 9 unbez. Bll. Reg. In der Hauptsache aus Aktenstücken bestehend.-</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 776.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ac2c44ccb8c949efb15d77f33eed2978">Ms J 49: Beschreibung der entstandenen höchst gefährlichen und schädlichen Mißhälligkeiten zwüschen der Oberkeit einer lobl. Statt Basel und ihrer Burgerschafft daselbst</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

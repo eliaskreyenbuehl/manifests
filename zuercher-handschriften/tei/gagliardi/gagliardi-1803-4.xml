@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1803-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Paradisus Helvetiae in quo plantarum sponte nascentium genera ... descri- buntur, omnes vero species juxta metho- dum Caspari Bauhini enumerantur a me Joanne Muralto M. et Chr. D. 1675.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1803-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VII 116</idno><altIdentifier type="catalog"><idno>Z V I I 116.</idno></altIdentifier></msIdentifier>
+<head><title>Paradisus Helvetiae in quo plantarum sponte nascentium genera ... descri- buntur, omnes vero species juxta metho- dum Caspari Bauhini enumerantur a me Joanne Muralto M. et Chr. D. 1675.</title><origDate when="1675">1675</origDate></head>
+<msContents><summary>Paradisus Helvetiae in quo plantarum sponte nascentium genera ... descri- buntur, omnes vero species juxta metho- dum Caspari Bauhini enumerantur a me Joanne Muralto M. et Chr. D. 1675.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 20,5/17. 1675.</quote> <quote>112 urspr. bez. Bll. (die leeren Blätter dazwischen sind nicht foliiert) + 4 unbez. Bll. Herkunft: wie der vorangehende Band.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Lederband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1803.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4f47814221d44894ac1b66b1190c4f0c">Ms Z VII 116: Iohann Muralto: Paradisus Helvetiae in quo plantarum sponte nascentium genera [...] describuntur, omnes vero species juxta methodum Caspar Bauhini enumerantur</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11884962X">Bauhin, Caspar</persName><persName type="druck" cert="medium">Caspari Bauhini</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

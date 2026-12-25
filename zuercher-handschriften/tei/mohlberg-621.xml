@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-621">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Jahrzeitbücher-Bruchstücke.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-621" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. Z XIV 24</idno><altIdentifier type="catalog"><idno>621</idno></altIdentifier></msIdentifier>
+<head><title>Jahrzeitbücher-Bruchstücke.</title><origDate notBefore="1300" notAfter="1599">14.-16. Jahrh.</origDate></head>
+<msContents><summary><title>Jahrzeitbücher</title>-Bruchstücke.</summary><msItem>(<locus from="2" to="22">Bl. 2-22</locus>) 21 Blätter aus verschiedenen Jahrzeitbüchern des Archidiakonates Zürich.<note>Darunter Bl. 21, 22 aus Bubikon und Bl. 17, 18, 19 wahrscheinlich aus St. Peter zu Zürich.</note><note>Voraus: (<locus from="1">1</locus>) Titelblatt (Papier) eines <quote>Gottes Gaaben Buch</quote> vom Jahre 1644 aus den Klöstern <quote>Ötenbach</quote> und <quote>Selnauw,</quote> auf der Rückseite Abklatsch eines Jahrzeitbuches.</note><note>Bl. 2 und 10: Kalenderfragmente. Bei 10 am 11. Oktober: <quote>Dedicatio ecclesie Basilensis.</quote></note><note>Unabgelöste Jahrzeitbuch-Fragmente oder ähnliche finden sich in den Einbänden folgender Bücher: I 25, 30, 33, 113, 145; XIV 43; R 143; U 291, 294; TZ 287; Bibl. 264, 281; G II 100, 157 a, 164, 165, 166, 167, 177; G VI 34; G VIII 52, 126, 229, 236; G XV 117; G XVII 21, 22; Gal III 179; Gal IV 124, 137, 138, 139, 140, 141, 151, 262, 281, 282, 284, 411, 416; Gal. VIII bis 59, bis 91, bis 92; Gal J 4, 86, 146; Gal Ch 71. Darunter gehören wahrscheinlich zu demselben Jahrzeitbuch: 1) I 25, 30, 33; XIV 43; R 143; U 294; Bibl. 264, 281; Gal II 157 a, 164, 165, 166, 167, 177; G VI 34; G VIII 52, 126, 236; G XV 117; Gal III 179; Gal IV 124, 137, 138, 139, 141, 151, 411, 416; Gal VIII bis 59, bis 91, bis 92; Gal J 4, 86, 146 2) TZ 287; Gal IV 140, 262, 281, 282, 284; Gal Ch 71; 3) 1 113, 145; 4) G XVII 21, 22; 5) G II 100; 6) G VIII 229; 7) U 291.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="22">22 Bl.</measure><dimensions unit="cm"><note>Versch. Grösse.</note></dimensions></extent></supportDesc></objectDesc><bindingDesc><p>In Pappband gebunden.</p></bindingDesc></physDesc>
+<history><provenance>Die Blätter wurden durch Dr. R. Steiger von Bänden der Zentralbibliothek abgelöst (1934).</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 621, S. 283.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/70b1c49514474c1e8381cf6710a31e53">ZBcollections: Fragmente von Jahrzeitbüchern</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC70b1c49514474c1e8381cf6710a31e53">swisscollections: Fragmente von Jahrzeitbüchern</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

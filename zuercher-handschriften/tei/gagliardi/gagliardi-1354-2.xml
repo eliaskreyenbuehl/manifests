@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1354-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Niklaus Manuel: Komödien, Lieder und andere Schriften.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1354-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 572</idno><altIdentifier type="catalog"><idno>S 572.</idno></altIdentifier></msIdentifier>
+<head><title>Niklaus Manuel: Komödien, Lieder und andere Schriften.</title><origDate when="1819">1819</origDate></head>
+<msContents><summary><author>Niklaus Manuel</author>: Komödien, Lieder und andere Schriften.</summary><msItem><note>Inhalt: Fastnachtspiele von 1522; Bicoccalied; Lied auf die Badener Disputation (fälschlich M' zugeschrieben); Klagred der armen Götzen (Nr. 4 und 7 ; zwei verschiedene Fassungen); Totentanz; Schreiben an den Berner Rat bei Uebersendung eines Fasses Wein, 1526; Krankheit und Testament der Messe; Briefe M's an Zwingli (Baden, 12. Aug. 1529) und an die bern. Regierung (Baden, 8. Aug. 1529).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/17. 1819. 230 z. T. urspr. bez. SS. Kopienband, angelegt von Rud. Gabr. Manuel.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1354.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/0d23d996ec44433c9f7f02fd400e6fa6">Ms S 572: Komödien, Lieder und andere Schriften von Niklaus Manuel (1484-1530). Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118577379">Manuel, Niklaus</persName><persName type="druck" cert="high">Niklaus Manuel</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

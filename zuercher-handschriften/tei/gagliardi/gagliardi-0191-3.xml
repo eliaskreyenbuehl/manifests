@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0191-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Adversaria actorum collegii der Wol- gesinneten, 1693-1700.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0191-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 58</idno><altIdentifier type="former"><idno>548</idno></altIdentifier><altIdentifier type="catalog"><idno>B 58 (548).</idno></altIdentifier></msIdentifier>
+<head><title>Adversaria actorum collegii der Wol- gesinneten, 1693-1700.</title><origDate notBefore="1600" notAfter="1700">(16/17..)</origDate></head>
+<msContents><summary><title>Adversaria actorum collegii</title> der Wol- gesinneten,  1693-1700.</summary><msItem><note><quote>Notiz über die Gründung, Mitgliederverzeichnis, Satzungen, Sitzungsprotokolle; ferner Vorträge historischen, religiösen und politischen Inhalts, sowie über Zeitereignisse, meist im Wortlaut.</quote></note></msItem><msItem><note type="ueberlieferung"><quote>Teilweise sich mit Ms S 384 und 493 berührend. -</quote></note></msItem><msItem><note><quote>Ohne chronol. Ordnung.</quote></note></msItem><msItem><note><quote>Einzelnes lat., franz. oder ital. Von Bl. 478 ab Diskussionen zu den voranstehenden in ihrer Reihenfolge durcheinander geratenen Vorträgen (nur bis zum 17. Dez. 1694).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 32,5/22,5. (16/17..).</quote> <quote>718 später bez. Bll. (Rest des Bandes leer).</quote></extent></supportDesc></objectDesc><handDesc><p><quote>Verschiedene Hände.</quote></p></handDesc><additions><p><quote>Vorn Inh.-verz. (von A. Sal. Voegelin vervollständigt).</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Leder.</quote></p></bindingDesc></physDesc><history><provenance><quote>34. Auf dem Titelbl. der Name des Sammlers</quote> Joh. Conradus Escherus.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 191.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/017b839318754bf9a8f1e71b25c3182b">Ms B 58: Adversaria actorum collegii der Wolgesinneten, 1693-1700</ref></bibl></listBibl><listBibl><bibl><quote>Ueber das ,Collegium' vgl. Nbl. Stadtbibl. Z. 1845 S. 72, Anm.</quote></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

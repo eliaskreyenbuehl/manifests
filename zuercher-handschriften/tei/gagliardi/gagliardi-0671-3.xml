@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0671-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Hch Füssli, Mitgl. des geh. Rats: Refe- rat der zur Untersuchung der Stäfner Unruhen verordneten Comission, dem grossen Rate ... vorgelesen ..., 1. Sept. 1795.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0671-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 479</idno><altIdentifier type="catalog"><idno>G 479.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Hch Füssli, Mitgl. des geh. Rats: Refe- rat der zur Untersuchung der Stäfner Unruhen verordneten Comission, dem grossen Rate ... vorgelesen ..., 1. Sept. 1795.</title><origDate notBefore="1790" notAfter="1799">(179.)</origDate></head>
+<msContents><summary><author>Hans Hch Füssli</author>, <quote>Mitgl. des geh. Rats: Refe-</quote> <title>rat der zur Untersuchung der Stäfner Unruhen verordneten Comission</title>, <quote>dem grossen Rate ... vorgelesen ..., 1. Sept. 1795.</quote></summary><msItem><note type="ueberlieferung">201 später bez. SS. Kop. von einer auch in Ms G 476-478 vorkommenden Hand (Pfr. Sal. Hess am St. Peter ?).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp 18/11. (179.).</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 671.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/2a041307c2164c948ee4be18dc442d0f">Ms G 479: Referat über den Stäfner Handel</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118694162">Füssli, Johann Heinrich</persName><persName type="druck" cert="high">Hans Hch Füssli</persName><note type="rolle">Verfasser (aut)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116768851">Hess, Salomon</persName><persName type="druck" cert="high">Sal. Hess</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1389-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Aus dem Nachlasse von Sal. Vögelin (1837-88).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1389-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 145</idno><altIdentifier type="weitere"><idno>Ms T 146</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 147</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 148</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 149</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 150</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 151</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 152</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 153</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 154</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 155</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 156</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 157</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 158</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 159</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 160</idno></altIdentifier><altIdentifier type="catalog"><idno>T 145-160.</idno></altIdentifier></msIdentifier>
+<head><title>Aus dem Nachlasse von Sal. Vögelin (1837-88).</title></head>
+<msContents><summary>Aus dem Nachlasse von Sal. Vögelin (1837-88).</summary><msItem><note>Vgl. Ms T 78-87. Notizen und Auszüge zur Geschichte und Kirchengeschichte (T145) und zur Kulturgeschichte der Schweiz (T 146), zur allgemeinen Kulturgeschichte des Altertums und des Mittelalters (T 147 &amp; a), zur christlichen Kunst (T 148), zur neueren Kunstgeschichte (T 149); Korrespondenzen etc. betr. Gruppe 38 der schweizerischen Landesausstellung 1883 (T 150); Notizen und Auszüge über das alte Zürich (T 151), über Rüti (T 152), über Zwingli und über Herder (T 153), über Raffael (T 154), über Holbein und seine Zeitgenossen (T 155), über Grabsymbolik (T 156), über zürcherische Geschlechter (T 157) ; Zuschriften von Behörden und Vereinen, 1867-88 (T158); Zeugnisse, Urkunden etc. (T 159) ; Abhandlungen, Dramen, Reden etc. (T 160).</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>17 Mappen. -</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1389.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/72465b8ee8d74638a6cbecc6012e39b5">Ms T 78 &amp; a, 79, 83, 86 - 88, 145 - 160, 311 - 317: Nachlass von Friedrich Salomon Vögelin (1837-1888)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1030-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nikol. Sererhard: Einfalte Delineation aller Gemeinden gemeiner 3en Pündten ..., 1742.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1030-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 452</idno><altIdentifier type="catalog"><idno>L452.</idno></altIdentifier></msIdentifier>
+<head><title>Nikol. Sererhard: Einfalte Delineation aller Gemeinden gemeiner 3en Pündten ..., 1742.</title><origDate when="1742">1742</origDate></head>
+<msContents><summary><author>Nikol. Sererhard</author>: <title>Einfalte Delineation aller Gemeinden gemeiner 3en Pündten</title> ...,  1742.</summary><msItem><note type="ueberlieferung"><quote>Dem Anschein nach autogr. Gedr. in: ,Bündner. Geschichtschreiber und Chronisten' Bd VIII (hg. von C. v. Moor, Chur 1872).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 22/17. 1742.</quote> <quote>3 Teile: 103 urspr. bez. + 12 unbez. + 224 urspr. bez. + 11 unbez. + 200 urspr. bez. + 10+10 unbez. SS. In drei Teilen.</quote></extent></supportDesc></objectDesc><additions><p><quote>Am Schluss der einzelnen Abteilungen später eingefügte Register von der Hand Joh. Leus.</quote></p><p><quote>Hinten eingeklebt: Brief von Flury Brosy an N' S' (undat. Orig.).</quote></p></additions><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1030.</bibl></source></recordHist><note type="berichtigung">Berichtigungen und Ergänzungen, Sp. 1030 (Ms L 452): die Handschrift ist, wie ein Vergleich mit den in Ms L 514 enthaltenen Briefen zeigt, autograph (Mitt. von Dr.h.c. Erwin Poeschel).</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3e99ab71ae7a4ad7b980f0f56980975e">Ms L 452: N[icolinus] S[ererhard]: Einfalte Delineation aller Gmeinden Gemeiner 3en Pündten.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1023414570">Sererhard, Nicolin</persName><persName type="druck" cert="medium">Sererhard</persName><note type="rolle">Zusammenstellender (com); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

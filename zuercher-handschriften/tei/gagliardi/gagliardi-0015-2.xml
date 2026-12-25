@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0015-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband von der Hand Joh. Hallers betr. Graubünden und Zürich.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0015-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 36</idno><altIdentifier type="former"><idno>23</idno></altIdentifier><altIdentifier type="catalog"><idno>A 36 (23).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband von der Hand Joh. Hallers betr. Graubünden und Zürich.</title><origDate notBefore="1620" notAfter="1629">(162.)</origDate></head>
+<msContents><summary>Kopienband von der Hand Joh. Hallers betr. Graubünden und Zürich.</summary><msItem n="1"><author>[Barthol. Anhorn]</author>:,<title>Püntner Aufruhr</title>'. -<note type="ueberlieferung">Unter diesem Titel hg. v. Conrad v. Moor nach Ms A 150. Hier ohne Vorrede und am Schluß mitten im Satze abbrechend. (bis S. 214 Z. 22 des Dr. reichend). <locus from="1" to="101">Bl. 1-101</locus></note></msItem><msItem n="2">Zürch. Ratslisten von 1611-21 (unvollst.). <locus from="106v" to="109r">Bl. 106ᵛ—109ʳ</locus></msItem><msItem n="3">Aufzeichnungen über den militärischen (fortifikatorischen) Schutz des zürch. Gebiets, das Zusammenwirken mit Bern und einen Angriffsplan gegen die kathol. Orte, 1619. <locus from="166" to="170">Bl. 166-170</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 30/20. (162.). 170 später bez. Bll. (Rest des Bandes leer).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband:gepr. Leder mit Metallschliessen und aufgemalten Initialen <quote>HH.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 15.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/568987240e8f42f488440080abb492a5">Ms A 36: Graubünden und Zürich, Kopienbahnd von der Hand Joh. Hallers</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089587236">Haller, Johannes</persName><persName type="druck" cert="high">Joh. Hallers</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

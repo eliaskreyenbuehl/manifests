@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1850-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schriftstücke und Bilder aus dem Nachlass von Frau Marie Denzler (†1943).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1850-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z XIII 20</idno><altIdentifier type="catalog"><idno>Z XIII 20.</idno></altIdentifier></msIdentifier>
+<head><title>Schriftstücke und Bilder aus dem Nachlass von Frau Marie Denzler (†1943).</title></head>
+<msContents><summary>Schriftstücke und Bilder aus dem Nachlass von Frau Marie Denzler (†1943).</summary><msItem><note>Schachtel, enthaltend : Taufzettel von Marie Denzler und ihren Vorfahren; Stammbücher (eines von Anna Maria Finsler, später Frau Pfr Fries, 1826-29; zwei von Margarethe Fries, später Frau Denzler, 1858 und 1859) ; Rezeptbuch von Frau Finsler-Bodmer, 1769; 8 Bilder, wovon 7 Porträts (z.T. Daguerro-. typien). -</note></msItem></msContents><history><provenance>Geschenk von Fräulein Anna Gallmann (Winterthur), 1945.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1850.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/25cbfdd059b54aaeaf59039870d9b3b9">Ms Z XIII 20: Denzler, Finsler und Fries, Familien / Sammlung von Marie Denzler (-1943)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

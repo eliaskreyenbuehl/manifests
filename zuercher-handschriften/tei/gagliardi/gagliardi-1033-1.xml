@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1033-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Leu: Pietatis Tigurinorum erga pauperos ... testimonia, oder (2. Titel): Legata ad pias causas ...</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1033-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 456</idno><altIdentifier type="catalog"><idno>L456.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Leu: Pietatis Tigurinorum erga pauperos ... testimonia, oder (2. Titel): Legata ad pias causas ...</title><origDate notBefore="1780" notAfter="1790">Ca. 1780/90.</origDate></head>
+<msContents><summary><author>Joh. Leu</author>: <title>Pietatis Tigurinorum</title> <quote>erga pauperos</quote> ... <quote>testimonia,</quote> oder (2. Titel): <quote>Legata ad pias causas ...</quote></summary><msItem><note>928 urspr. bez. SS. Zusammenstellung der Legate für das Almosenamt (<locus from="1">S. 1 ff.</locus>), die Brüggerische Stiftung (<locus from="167">S. 167 ff.</locus>), das Fraumünsterkollegium (<locus from="232">S. 232ff.</locus>), die verbannten Glaubensgenossen (<locus from="244">S. 244 ff.</locus>), die Kirche St. Peter (<locus from="261">S. 261 ff.</locus>), die Schulkinderstiftung bei St. Peter (<locus from="293">S. 293 ff.</locus>), das St. Moritzhaus an der Spanweid (<locus from="325">S. 325ff.</locus>), das Spital (<locus from="413">S. 413ff.</locus>), für notleidende Prädikanten und ihre Witwen (<locus from="573">S. 573ff.</locus>), das Waisenhaus (<locus from="637">S. 637 ff.</locus>), Stipendien an Studierende der Theologie (<locus from="799">S. 799 ff.</locus>), für Kirchen und Schulen (<locus from="855">S. 855ff.</locus>), die Müllersche Stiftung für Hausarme (<locus from="887">S. 887 ff.</locus>), die Stadtbibliothek (<locus from="913">S. 913ff.</locus>), ca. 1780.</note></msItem><msItem><note type="ueberlieferung">Autogr. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/19. Ca. 1780/90. Pappband.</extent></supportDesc></objectDesc><additions><p>Mit Nachträgen bis 1785.</p><p>Auf dem Titelbl. Exlibris Nr. 1 J. Leu.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1033.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3a4bc2529f7742d48b6433663ae3bc63">Ms L 456: Pietatis Tigurinorum erga pauperos et egenos aliosve publicos usus testimonia</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

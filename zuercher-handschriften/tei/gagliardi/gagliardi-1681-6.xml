@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1681-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Turicensia.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1681-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z I 357</idno><altIdentifier type="catalog"><idno>Z I 357.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Turicensia.</title></head>
+<msContents><summary>Sammelmappe: Turicensia.</summary><msItem><note>Enthält u. a. :</note></msItem><msItem n="1">Gedichte auf die Ueberschwemmung zu Küsnacht, 8. Juli 1778.</msItem><msItem n="2">Etat des Trülliker Quartiers für die Jahre 1762 und 1786.</msItem><msItem n="3"><author>Pfr J. Rud. v. Birch</author>: <title>Kurze Beschreibung von Merkwürdigkeiten der Gemeinde Knonau</title>.<note>Der Gemeinnützigen Gesellschaft daselbst mitgeteilt, 6. Feb. 1832.</note></msItem><msItem n="4"><author>Hch Bullinger</author>: <title>Geschichte der Familie Bullinger</title> (,,Verzeichnis der Bullingeren"), fortgesetzt bis 1680 durch Pfr Hch Bullinger.</msItem><msItem n="5">Ertrag der Ackerkulturen des Rafzerfeldes, 1835-40.</msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1681.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/93ef09d829724cb5b08f80efb9258a53">Ms Z I 357: Schriftstücke zur Zürcher Geschichte</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

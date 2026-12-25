@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1470-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband zur Zürcherischen Geschichte des 16.—18. Jahrhunderts.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1470-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms V 466</idno><altIdentifier type="catalog"><idno>V466.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband zur Zürcherischen Geschichte des 16.—18. Jahrhunderts.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband zur Zürcherischen Geschichte des 16.—18. Jahrhunderts.</summary><msItem><note>164 urspr. bez. SS. + 8 unbez. Bll. <quote>+</quote> 91 urspr. bez. SS. + 8 unbez. Bll. Inhalt: Beschreibung des Waldmannschen Auflaufes (Nr. 1 ; im Ganzen übereinstimmend mit Ms T 441 Nr. 2, e. E. Gagliardi, Dokumente z. Gesch. des Bürgermeisters Hans W’, II 400) ; Schriftstücke betr. den von Karl V. an Winterthur verliehenen Freiheitsbrief, 1544-49 (Nr. 2) ; <quote>Kyburgische Gravamina A° 1645, aus Herren Landvogt Wolffen eignen Schrifften gezogen</quote> (Nr. 3); <quote>Rebellion der Wädenschwyler und Richtenschwyler Anno 1646</quote> (Nr. 4); Schriftstücke betr. den Widerkehrischen Aufstand", 1734-36 (Nr. 5; voran ein Kupferstichporträt des Freihauptmanns Joh. Hch Widerkehr, 1670-1746). -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 18/10. (17..).</extent></supportDesc></objectDesc><additions><p>Auf dem Titelblatte von Nr. 1 Exlibris Lochmann.</p></additions><bindingDesc><p>Halblederband.</p></bindingDesc></physDesc><history><provenance>Besitzer laut Eintrag auf dem 1. Vorsatzblatte : Vogel zum gelben Hörnli.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1470.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/fcee259b56e7469b89cad45d9eb1ef8f">Ms V 466: Dokumente zur Zürcher Geschichte des 16. bis 18. Jahrhunderts. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

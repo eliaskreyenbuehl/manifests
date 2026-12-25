@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0412-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Miscellaneenband aus dem Besitz Hch Bullingers.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0412-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 92</idno><altIdentifier type="former"><idno>742</idno></altIdentifier><altIdentifier type="catalog"><idno>D 92 (742).</idno></altIdentifier></msIdentifier>
+<head><title>Miscellaneenband aus dem Besitz Hch Bullingers.</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Miscellaneenband aus dem Besitz Hch Bullingers.</summary><msItem n="1">-3. Abschriften und Auszüge B's aus Angelo Poliziano, Pico de Mirandola, Plinius, Aurelius Clemens Prudentius; ferner ein Dialog zwischen Mercurius und Phoebus (nach einem Dr., Köln 1519) und ein lat. Passions- Bl. 1-24 spiel in Versen.</msItem><msItem n="4">-9. Drucke mit Randnotizen von B's Hand. <locus from="25" to="208">Bl. 25—208</locus></msItem><msItem n="10"><title>Juvenalis Satyra Quarta decima</title>. - Von B's Hand, mit ebenfalls von ihm stammenden Rand- und Interlinearnotizen. <locus from="209" to="211">Bl. 209-211</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/15. (15..). 211 später bez." Bll. Vorsatzbl.: Beschr. Perg.-fragm. mit Notizen B's und Wappen (Eidgenossenschaft, Zürich, Bremgarten, Bullinger; kolor. Federzeichnungen). -</extent></supportDesc></objectDesc><bindingDesc><p>Perg.-band.</p></bindingDesc></physDesc><history><provenance>Der Band wurde der Stadtbibl. im Mai 1663 von Joh. Hch Ott geschenkt, s. Bl. <quote>1r.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 412.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ec1aacb515844415875673a1d0498c8d">Ms D 92: Miszellaneenband aus dem Besitz Heinrich Bullingers (1504-1575)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

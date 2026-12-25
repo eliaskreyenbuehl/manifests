@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1358-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Pfr Jak. Karl Fäsi: Auszüge und Kopien aus der Tschudischen Dokumentensammlung im Staatsarchiv.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1358-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 591</idno><altIdentifier type="weitere"><idno>Ms S 592</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 593</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 594</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 595</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 596</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 597</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 598</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 599</idno></altIdentifier><altIdentifier type="catalog"><idno>S 591-599.</idno></altIdentifier></msIdentifier>
+<head><title>Pfr Jak. Karl Fäsi: Auszüge und Kopien aus der Tschudischen Dokumentensammlung im Staatsarchiv.</title><origDate notBefore="1815" notAfter="1819">(181./2.)</origDate></head>
+<msContents><summary><author>Pfr Jak. Karl Fäsi</author>: Auszüge und Kopien aus der Tschudischen Dokumentensammlung im Staatsarchiv.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/16. (181./2.). 9 Pappbände; I: 93 + 41 SS.; II: 104 + 53 + 69+15 SS.; III: 134 + 7 + 104+12 SS.; IV: 112 + 5 + 106+16 SS.; V: 83+11 + 11 + 78 + 15 + 7 SS.; VI: 336 SS. + 4 später bez. Bll.; VII: 181+14 SS.; VIII: 227 SS.+ 20 später bez. Bll.; IX: 309 + 3 Paginierung in allen Bänden ursprünglich.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1358.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/9d0af787d27047a4ad563f4594d19f87">Ms S 591 - 599: Auszüge und Kopien aus der Tschudischen Dokumentensammlung im Staatsarchiv. Abschriften von Hans Jakob Karl Fäsi (1768-1850)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089479808">Fäsi, Hans Jakob Karl</persName><persName type="druck" cert="high">Jak. Karl Fäsi</persName><note type="rolle">Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

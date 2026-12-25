@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1759-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Friedrich von Wyss: Vorlesungen. 4 Bände. 657: Zürcherisches Partikularrecht. - In 2 Teilen, gelesen Sommersemester 1846 bezw. Wintersemester 1846/47. Nachgeschrieben von J. C. Messmer von Aussersihl. Späterer Besitzer: Dr. (J. H.) Jucker, Kantonsprokurator, 1850. 658-660: Zürcherisches Erbrecht (Wintersemester 1845/46), Zürcherischer Konkursprozess (im selben Semester) und Zürcherischer Zivilprozess (Wintersemester 1846/47), nachgeschrieben von J. H. Jucker.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1759-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 657</idno><altIdentifier type="weitere"><idno>Ms Z IV 658</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IV 659</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IV 660</idno></altIdentifier><altIdentifier type="catalog"><idno>Z IV 657-660.</idno></altIdentifier></msIdentifier>
+<head><title>Friedrich von Wyss: Vorlesungen. 4 Bände. 657: Zürcherisches Partikularrecht. - In 2 Teilen, gelesen Sommersemester 1846 bezw. Wintersemester 1846/47. Nachgeschrieben von J. C. Messmer von Aussersihl. Späterer Besitzer: Dr. (J. H.) Jucker, Kantonsprokurator, 1850. 658-660: Zürcherisches Erbrecht (Wintersemester 1845/46), Zürcherischer Konkursprozess (im selben Semester) und Zürcherischer Zivilprozess (Wintersemester 1846/47), nachgeschrieben von J. H. Jucker.</title><origDate notBefore="1845" notAfter="1847">Sommersemester 1846 bezw. Wintersemester 1846/47</origDate></head>
+<msContents><summary>Friedrich von Wyss: Vorlesungen. 4 Bände. 657: Zürcherisches Partikularrecht. - In 2 Teilen, gelesen Sommersemester 1846 bezw. Wintersemester 1846/47. Nachgeschrieben von J. C. Messmer von Aussersihl. Späterer Besitzer: Dr. (J. H.) Jucker, Kantonsprokurator, 1850. 658-660: Zürcherisches Erbrecht (Wintersemester 1845/46), Zürcherischer Konkursprozess (im selben Semester) und Zürcherischer Zivilprozess (Wintersemester 1846/47), nachgeschrieben von J. H. Jucker.</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1759.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/e1df8407bfe246b3827c547dffd8df9c">Ms Z IV 657-660: Fr. v. Wyss: Vorlesungen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117213357">Jucker, Heinrich</persName><persName type="druck" cert="high">H. Jucker</persName><note type="rolle">Schreiber (scr)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117349518">Wyss, Friedrich von</persName><persName type="druck" cert="high">Friedrich von Wyss</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

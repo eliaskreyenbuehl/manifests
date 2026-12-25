@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0768-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bernhard Sprüngli († 1568): Annalen über zürcherische und eidgenössische Begebenheiten der Jahre 1531-1567.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0768-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 35</idno><altIdentifier type="catalog"><idno>J35.</idno></altIdentifier></msIdentifier>
+<head><title>Bernhard Sprüngli († 1568): Annalen über zürcherische und eidgenössische Begebenheiten der Jahre 1531-1567.</title><origDate notBefore="1500" notAfter="1599">(15)</origDate></head>
+<msContents><summary><author>Bernhard Sprüngli</author> († 1568): <title>Annalen über zürcherische und eidgenössische Begebenheiten</title> der Jahre 1531-1567.</summary><msItem><note>124 später bez. Bll. In zunehmender Ausführlichkeit.</note></msItem><msItem><note type="ueberlieferung">Ident. mit Ms J 287. Nach der wohl irrigen Vermutung auf einem der beiden vorn eingehefteten Zettel das Orig. Die Darstellung des Glarner Handels von 1560 (<locus from="80">Bl. 80ff.</locus>) ident. mit Ms J 70 S. 325 ff. Verschiedene Hände ?</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 33/22. (<locus from="15">15</locus>).</extent></supportDesc></objectDesc><additions><p>Vorn eingeheftet: zwei Zettel von der Hand von Joh. Hch Schinz, mit biographischen Notizen über Sprüngli und Kop. seines Epitaphs von Josua Vinsler.</p></additions><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><history><provenance>Frühere Besitzer: Joh. Hch Schinz; Oberst Hirzel im Garten, 29. Nov. 1822 (s. die Notiz von Hottinger auf dem Vorsatzbl.).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 768.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/07f536cb9c8f4cb79a88f94d7de143f1">Ms J 35: Bernhard Sprüngli: Annalen über zürcherische und eidgenössische Begebenheiten der Jahre 1531-1567</ref></bibl></listBibl><listBibl><bibl>(Haller IV Nr. 541).</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/128008040">Sprüngli, Bernhard</persName><persName type="druck" cert="high">Bernhard Sprüngli</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

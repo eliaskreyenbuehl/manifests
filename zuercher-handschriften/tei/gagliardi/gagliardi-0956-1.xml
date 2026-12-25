@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0956-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Jak. Leu: Aufzeichnungen über die Ratsverhandlungen der Jahre 1713-1735, angelegt in seiner Eigenschaft als Ratssubstitut, Unterschreiber und Stadtschreiber.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0956-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 56a</idno><altIdentifier type="weitere"><idno>Ms L 56b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 56c</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 56d</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 56e</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 56f</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 56g</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 56h</idno></altIdentifier><altIdentifier type="catalog"><idno>L 56 a-h.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Jak. Leu: Aufzeichnungen über die Ratsverhandlungen der Jahre 1713-1735, angelegt in seiner Eigenschaft als Ratssubstitut, Unterschreiber und Stadtschreiber.</title><origDate notBefore="1713" notAfter="1735">1713-1735</origDate></head>
+<msContents><summary><author>Joh. Jak. Leu</author>: Aufzeichnungen über die Ratsverhandlungen der Jahre 1713-1735, angelegt in seiner Eigenschaft als Ratssubstitut, Unterschreiber und Stadtschreiber.</summary><msItem><note type="ueberlieferung">Autogr. Von den im Staatsarchiv aufbewahrten Ratsmanualen unabhängig.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>8 Bände. Pp. Ca. 35/11. 1713-1735. Auf den Vorsatzblättern (mit Ausnahme von Bd II, VII &amp; VIII) je Exlibris Nr. 1 von J. Leu. Bd I (L 56a) : 1713-15. 241 später bez. Bll. Bd II (L56b): 1716-19. 425 z. T. später bez. SS. Bd III (L 56 c): 1719-23. 469 z. T. später bez. SS. Bd IV (L 56d): 1724-26. 348 z. T. später bez. SS. Bd V (L56e): 1727-30. 272 z.T. später bez. SS. Bd VI (L56f): 1731-35. 369 z. T. später bez. SS. Bd VII &amp; VIII (L56g &amp; h): Nachtragsbände mit zahlreichen eingehefteten Belegen, Akten etc. (verschiedene Hände). Bd VII: 1724-32. 79 später bez. Bll. Bd VIII: 1732-35. 101 später bez. Bll.</extent></supportDesc></objectDesc><additions><p>Am Schluss der einzelnen Jahrgänge Register.</p></additions><bindingDesc><p>Orig.- einbände: Bd I-III: Halbperg.; Bd IV-VII Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 956.</bibl></source></recordHist><note type="bereinigung">Signatur nach Kopf und Nachbarn berichtigt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d34b36aecea641dcba7ea3391de005cc">Ms L 56a-h: Hans Jacob Leu: Manualia und Protocolla zuo ausgefertigten Rahtsgeschäfften</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/12889010X">Leu, Hans Jacob</persName><persName type="druck" cert="high">Joh. Jak. Leu</persName><note type="rolle">Verfasser (aut); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

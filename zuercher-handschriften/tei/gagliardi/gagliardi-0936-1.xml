@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0936-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Waser: Offnungen, Satzungen und Gerechtsame der Grafschaft Kiburg, gesammelt 1650. - Erster, resp. Anderer Theil deß Urbars oder Offnung der Graf schafft Kyburg ...</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0936-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 11</idno><altIdentifier type="weitere"><idno>Ms L 12</idno></altIdentifier><altIdentifier type="catalog"><idno>L I I &amp; 12.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Waser: Offnungen, Satzungen und Gerechtsame der Grafschaft Kiburg, gesammelt 1650. - Erster, resp. Anderer Theil deß Urbars oder Offnung der Graf schafft Kyburg ...</title><origDate when="1650">1650</origDate></head>
+<msContents><summary><author>Joh. Hch Waser</author>: Offnungen, Satzungen und Gerechtsame der Grafschaft Kiburg, gesammelt 1650. - <title>Erster, resp. Anderer Theil deß Urbars oder Offnung der Graf schafft Kyburg</title> <quote>...</quote></summary><msItem><note type="ueberlieferung">Bd. I : Kop. nach dem sogen. ‚Weissen Buch‘ im Schloß Kiburg, jetzt im Staatsarchiv (F II <quote>a</quote> 255), z. T. im Auszug. -</note></msItem><msItem><note>Hauptinhalt : Grenzbereinigungen, Gerichtsordnungen, Steuer- und Allmendfragen, Waldmann'scher Spruchbrief, Eidesformeln, Offnung von Kiburg, Zölle, Holz- und Weidenutzung, Fischereirechte, Vogtordnungen etc., ca. 1427–-1612.</note></msItem><msItem><note>Bd II: Schiedssprüche über Zollfragen, Steuern, Reisgeld etc.; ferner Ratserkenntnisse und Verordnungen betr. Bussen, Zinsennehmen, Vermögensverwaltung von Witwen und Waisen, Weibergut, Befugnisse und Pflichten der Beamten, Wirtshäuser, Gerichtswesen, Abzug, Fürkauf, Zehnten, Brandsteuer, Jagd, Fischerei, Reislauf, Weinkauf, Sittenaufsicht etc., 1470-1650 (s. das chronol. angeordnete Inh.-verz. vorn). -</note></msItem><msItem><note>S. 459-467: drei gedruckte Ratsmandate von 1646-1650.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31, resp. 32/20. 1650. 2 Bde; I: 614 urspr. bez. SS.; II: 467 urspr. bez. SS. Titelblätter: Perg. mit Exlibris Nr. 1 J.Leu. Je vorn Inhaltsverzeichnisse.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einbände: Leder mit Goldpressung, Wappen W's und Initialen <quote>HHW.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 936.</bibl></source></recordHist><note type="bereinigung">Signatur aus der Reihe berichtigt (claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/e343e4cb747f40f4852ba61818534afd">Ms L 11 &amp; 12: Offnungen, Satzungen und Gerechtsame der Grafschaft Kyburg. Abschriften</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Waser</persName><note type="rolle">Zusammenstellender (com); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1180-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Herren Hans Jacob Breitingers, Pfah- rers Zürich bey dem Großen Münster, Leben und Verrichtungen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1180-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 2237</idno><altIdentifier type="catalog"><idno>P 2237.</idno></altIdentifier></msIdentifier>
+<head><title>Herren Hans Jacob Breitingers, Pfah- rers Zürich bey dem Großen Münster, Leben und Verrichtungen.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Herren Hans Jacob Breitingers, Pfah- rers Zürich bey dem Großen Münster, Leben und Verrichtungen.</summary><msItem><note><quote>Perg.-band.</quote></note></msItem><msItem><note><quote>Auf dem Deckel:</quote> No.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 31/20. (16..).</quote> <quote>618 urspr. bez. SS. Enthält auch Reden, Predigten etc. In der Hauptsache mit Ms A 3 übereinstimmend.</quote> 2098.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1180.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6cb78059e4114b1b94918b1583fac4e8">Ms P 2237: Herren Hans Jacob Breitingers, Pfahrers Zürich bey dem Großen Münster, Leben und Verrichtungen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118659952">Breitinger, Johann Jakob</persName><persName type="druck" cert="high">Hans Jacob Breitingers</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0182-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband, enthaltend Briefe von Kd Wirz, Pfarrer in Birmensdorf, Diakon am St. Peter und Pfarrer an der Predigerkirche, an Pfarrer Joh. Ludw. Ammann in Hedingen, später Dekan in Glarus, 1635-50, sowie weitere Schriftstücke zur kirchlichen und politischen Geschichte des 17. Jahrhunderts.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0182-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 36</idno><altIdentifier type="former"><idno>80</idno></altIdentifier><altIdentifier type="catalog"><idno>B 36 (80).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband, enthaltend Briefe von Kd Wirz, Pfarrer in Birmensdorf, Diakon am St. Peter und Pfarrer an der Predigerkirche, an Pfarrer Joh. Ludw. Ammann in Hedingen, später Dekan in Glarus, 1635-50, sowie weitere Schriftstücke zur kirchlichen und politischen Geschichte des 17. Jahrhunderts.</title><origDate when="1611">(1611)</origDate></head>
+<msContents><summary>Sammelband, enthaltend Briefe von Kd Wirz, Pfarrer in Birmensdorf, Diakon am St. Peter und Pfarrer an der Predigerkirche, an Pfarrer Joh. Ludw. Ammann in Hedingen, später Dekan in Glarus, 1635-50, sowie weitere Schriftstücke zur kirchlichen und politischen Geschichte des 17. Jahrhunderts.</summary><msItem><note>Meist lat. Zwischen den Briefen zahlreiche von W’ geschriebene Synodalakten, sowie Zeitungen und Briefauszüge aus Deutschland, Oesterreich, Frankreich, Italien, der Schweiz, England etc. (vielfach deutsch und z. T. von anderen Händen). -</note></msItem><msItem>Bl. 93 Brief von Joh. Grentzig an J'L'A', 1642.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/22. (1611).</extent></supportDesc></objectDesc><decoDesc><p>Vorn Kupferstichporträt von K' W' von Kd Meyer.</p></decoDesc><bindingDesc><p>Orig.-einband: Perg. 552 später bez. Bil. Originale, im Ganzen chronol. geordnet.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 182.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3fac9c1b207b49898c493d42e6047042">Ms B 36: Sammelband, enthaltend Briefe v.a. von Kd Wirz an Joh. Ludw. Amman mit Beilagen</ref></bibl></listBibl><listBibl>Vgl. <bibl>auch Ms S 296 und 312.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/121735060">Wirz, Hans Konrad</persName><persName type="druck" cert="high">Kd Wirz</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

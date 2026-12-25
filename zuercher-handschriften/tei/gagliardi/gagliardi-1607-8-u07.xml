@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1607-8-u07">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Leben und Lehren des Apostels Petrus (vgl. Egli : S. 106 Anm. 3) ; Vorrede zu einer Joh. Gast gewidmeten Abhandlung über das Konzil von Trient (Egli S. 108 Anm. 3) ; Wort- und Sachregister zum Evangelium Markus (Egli S. 106 Anm. 4) ; über die konstantinische Schenkung; Kommentare zu Markus 1-4, zum Galaterbrief und zu anderen Teilen des Neuen Testamentes (vgl. Egli S. 92 Anm. 3).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1607-8-u07" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Theodor Bibliander</collection><idno>Ms Car I 90</idno><altIdentifier type="catalog"><idno>90</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Leben und Lehren des Apostels Petrus (vgl. Egli : S. 106 Anm. 3) ; Vorrede zu einer Joh. Gast gewidmeten Abhandlung über das Konzil von Trient (Egli S. 108 Anm. 3) ; Wort- und Sachregister zum Evangelium Markus (Egli S. 106 Anm. 4) ; über die konstantinische Schenkung; Kommentare zu Markus 1-4, zum Galaterbrief und zu anderen Teilen des Neuen Testamentes (vgl. Egli S. 92 Anm. 3).</title></head>
+<msContents><summary>Sammelband: Leben und Lehren des Apostels Petrus (<bibl>vgl. Egli : S. 106 Anm. 3</bibl>) ; Vorrede zu einer Joh. Gast gewidmeten Abhandlung über das Konzil von Trient (Egli S. 108 Anm. 3) ; Wort- und Sachregister zum Evangelium Markus (Egli S. 106 Anm. 4) ; über die konstantinische Schenkung; Kommentare zu Markus 1-4, zum Galaterbrief und zu anderen Teilen des Neuen Testamentes (<bibl>vgl. Egli S. 92 Anm. 3</bibl>).</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1608.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1607-8 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/777a9bf04dbc494a9c58495a3a0639e8">Ms Car I 90: Sammelband: Leben und Lehren des Apostel Petrus; Vorrede zu einer Joh. Gast gewidmeten Abhandlung über das Konzil von Trient; Wort- und Sachregister zum Evangelium Markus; über die konstantinische Sch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

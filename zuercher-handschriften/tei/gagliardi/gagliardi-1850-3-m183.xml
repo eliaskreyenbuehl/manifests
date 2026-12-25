@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1850-3-m183">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Festlieder für öffentliche Feiern.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1850-3-m183" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Conrad Ferdinand Meyer</collection><idno>Ms CFM 175</idno><altIdentifier type="catalog"><idno>175</idno></altIdentifier></msIdentifier>
+<head><title>Festlieder für öffentliche Feiern.</title></head>
+<msContents><summary><title>Festlieder für öffentliche Feiern</title>. -</summary><msItem n="1">Zur Heimfeier, 1881. - Vgl. Nr. 14-17.</msItem><msItem n="2">-3. Zur Eröffnung der Schweizerischen Landesausstellung, 1883.</msItem><msItem n="4">Die Locarner. -<note type="ueberlieferung">Gedr. : Illustrierte Schweizerzeitung, 12. April 1884.</note></msItem><msItem n="5">Zur Einweihung des Zwingli-Denkmals, 1885.</msItem><msItem n="6">Zur Sempacher Feier, 1886.</msItem><msItem n="7">-9. Zur Jubelfeier Hegars.</msItem><msItem n="10">-11. Zur Weihe eines neuen Schulhauses in Kilchberg, 1891.</msItem><msItem n="12">Zur Einweihung des neuen Stadttheaters, 1891.</msItem><msItem n="13">Zur Erinnerungsfeier für Oberst Ed. Ziegler auf der Zunft zur Schiffleuten.</msItem><msItem n="14">-17. Zur Heimfeier. - Vgl. Nr. 1.</msItem></msContents><physDesc><handDesc><p>Teilweise von Adolf Frey, teilweise von unbekannter Hand geschrieben; Vereinzeltes eigenhändig.</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1868.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1850-3 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d9eb4c0b365046cc87059c6035ce70fe">Ms CFM 175: Festlieder für öffentliche Feiern</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11889112X">Hegar, Friedrich</persName><persName type="druck" cert="medium">Hegars</persName><note type="rolle">Erwähnt</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116782544">Frey, Adolf</persName><persName type="druck" cert="high">Adolf Frey</persName><note type="rolle">Beteiligt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/137424094">Ziegler, Paul Karl Eduard</persName><persName type="druck" cert="high">Ed. Ziegler</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

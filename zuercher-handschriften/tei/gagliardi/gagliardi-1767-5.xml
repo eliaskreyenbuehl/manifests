@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1767-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schulhefte aus dem Besitze von Johannes Ott,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1767-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 728</idno><altIdentifier type="weitere"><idno>Ms Z IV 729</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IV 730</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IV 731</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IV 732</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IV 733</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IV 734</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IV 735</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IV 736</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IV 737</idno></altIdentifier><altIdentifier type="catalog"><idno>Z IV 728-737.</idno></altIdentifier></msIdentifier>
+<head><title>Schulhefte aus dem Besitze von Johannes Ott,</title><origDate notBefore="1782" notAfter="1784">1782-84</origDate></head>
+<msContents><summary>Schulhefte aus dem Besitze von Johannes Ott,</summary><msItem><note>Inhalt : Naturgeschichte, Geographie, Geschichte. -</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>1782-84. 9 Bände und 1 Heft.</extent></supportDesc></objectDesc></physDesc><history><provenance>Geschenk von a. Staatsanwalt Franz Glättli, 1943.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1767.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/a3317acfd1e44ba19e768850a2300d9a">Ms Z IV 728-737: Schulhefte aus dem Besitz von Johannes Ott</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0855-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband betr. BM Joh. Kd Grebel.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0855-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 279</idno><altIdentifier type="catalog"><idno>J279.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband betr. BM Joh. Kd Grebel.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband betr. BM Joh. Kd Grebel.</summary><msItem n="1"><author>Joh. Kd Grebel</author>: Aufzeichnungen über sein Leben, die von ihm bekleideten Aemter und Gesandtschaften, seine Reisen etc. bis 1672.<note type="ueberlieferung">Autogr. -</note></msItem><msItem n="2"><author>Joh. Lavater</author>, Kanonikus und Prof. philos.: <title>Kurze Lebens-beschreibung Herren Johañ Conrad Grebels</title>, <quote>Burgermeister</quote> Bl. 24-33 <quote>l.St.Z.</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 22/17. (17..). 33 später bez. Bll. Verschiedene Hände. -</extent></supportDesc></objectDesc><decoDesc><p>Vorangestellt: 2 Kupferstiche (Porträt und Wappen Grebels). Bl. 1-9</p></decoDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><history><provenance>Früherer Besitzer: Hans Wilpert Zoller.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 855.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/47795e239b614480b4857c8bf45020a7">Ms J 279-280: Biografisches über Hans Konrad Grebel und dessen Familie</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zoller</persName><note type="rolle">Erwähnt</note></person><person role="erwaehnt aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/143656813">Grebel, Hans Konrad</persName><persName type="druck" cert="high">Joh. Kd Grebel</persName><note type="rolle">Erwähnt; Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/123449006">Lavater, Johann</persName><persName type="druck" cert="high">Joh. Lavater</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

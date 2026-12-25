@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1564-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Mappen, enthaltend: 201.1. Sinnsprüche.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1564-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 201 | Lav. Ms 202 | Lav. Ms 203 | Lav. Ms 204 | Lav. Ms 205 | Lav. Ms 206 | Lav. Ms 207 | Lav. Ms 208 | Lav. Ms 209 | Lav. Ms 210 | Lav. Ms 211 | Lav. Ms 212 | Lav. Ms 213</idno><altIdentifier type="catalog"><idno>201-213:</idno></altIdentifier></msIdentifier>
+<head><title>Mappen, enthaltend: 201.1. Sinnsprüche.</title><origDate when="1791">4.V.1791</origDate></head>
+<msContents><summary>Mappen, enthaltend: 201.1. Sinnsprüche. -</summary><msItem><note type="ueberlieferung">Autogr. 38 Nummern.</note></msItem><msItem n="2">Ebenso.</msItem><msItem n="3">Ebenso.<note>Auf dem vorangehenden Blatte: <quote>Allerley. 4.V.1791.</quote></note><note><quote>Manuscript für Freunde.</quote></note></msItem><msItem n="1">202.1. Abschriften von Versen Lavaters (Widmungen usw.). -</msItem><msItem n="2">Widmungen in Versen.-Teilweise autogr. 30 St.</msItem><msItem n="3">"Sinnsprüche in Versen. -<note type="ueberlieferung">Autogr. 8 St.</note></msItem><msItem n="4">Sprüche zu Bildern usw. -</msItem><msItem n="5">Urteile über Persönlichkeiten.<note type="ueberlieferung">Autogr. Teilweise französisch.</note></msItem><msItem n="6">Verschiedene Gedichte. -<note type="ueberlieferung">Autogr. 10 St.</note></msItem><msItem n="7">Ebenso, in 5 Umschlägen mit Inhaltsverzeichnissen.</msItem><msItem n="8">Ebenso. -</msItem></msContents><physDesc><objectDesc><supportDesc><extent>100 Nummern. 110 Nummern. 80 Nummern. 29 St. Autogr. 14 St. 11 St. Beiliegend: <quote>Vermischte phisiognomische</quote> ( !) <quote>Regeln.</quote> 1 Heft.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1564.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/0bf43bcf34434183a7220ce6370dca68">FA Lavater Ms 201 - 217: Sammlung von Abschriften, meist aus der Handbibliothek für Freunde</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/46f21c6537044f5cb2040c11dacca1f1">FA Lavater Ms 202: Widmungen, Sprüche, Sentenzen, Gedichte, Urteile über berühmte Persönlichkeiten, Teilmanuskript "Vermischte physiognomische Regeln"</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

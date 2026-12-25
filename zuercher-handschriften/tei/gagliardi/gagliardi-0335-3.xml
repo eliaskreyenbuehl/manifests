@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0335-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Georg Ziegler: Fortsetzung zu Hch Bullingers ,Tigurinern und Reformationsgeschichte über die Jahre 1532-1699.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0335-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 291</idno><altIdentifier type="weitere"><idno>Ms B 292</idno></altIdentifier><altIdentifier type="catalog"><idno>B 291 &amp; 292.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Georg Ziegler: Fortsetzung zu Hch Bullingers ,Tigurinern und Reformationsgeschichte über die Jahre 1532-1699.</title><origDate>Vor 1710.</origDate></head>
+<msContents><summary><author>Joh. Georg Ziegler</author>: <title>Fortsetzung zu Hch Bullingers ,Tigurinern und Reformationsgeschichte</title> über die Jahre 1532-1699.</summary><msItem><note>Bd I: 1532—1679. -</note></msItem><msItem><note>Titel fehlt.</note></msItem><msItem><note>Bd II: 1680-1699. -</note></msItem><msItem><note>Titel: <quote>Chronica oder chronologische Continuation und Beschreibung deren Dingen, die sich seith Anno Christi 1680 in der Weldt, sonderlich aber in loblicher Eydtgnoschaft ... zugetragen, sampt der Succession der Herren Burgermeisteren und eines hochweisen Raths loblicher Statt Zürich, in disere Ordnung und Methodum gebracht durch J' Geörg Ziegleren, im Jahr Christi 1710</quote> (<locus from="1" to="687">Bl. 1-687</locus>). -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/22. Vor 1710. 2 Bde; I: 1172 urspr. bez. SS. Bd II: 687 urspr. bez. SS. + 184 später bez. Bll. Ca. 1700 verf. Früherer Besitzer (wie auch der zugehörigen und von der gleichen Hand geschriebenen Bände Ms B 289 &amp; B 290) : Sal. Hess, Pfr am St. Peter, 1827.</extent></supportDesc></objectDesc><additions><p>Daran anschliessend: Register über Ms B 289 bis 292, also auch über die beiden Chroniken Hch Bullingers (<locus from="1" to="184">Bl. 1-184</locus>).</p></additions><bindingDesc><p>Orig.-einband: Leder.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 335.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/4fe26f8740d14a7fae0024faac3baee2">Ms B 291 &amp; 292: Fortsetzung zu Hch Bullingers 'Tigurinern' und Reformationsgeschichte über die Jahre 1532-1699.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116768851">Hess, Salomon</persName><persName type="druck" cert="high">Sal. Hess</persName><note type="rolle">Erwähnt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullingers</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

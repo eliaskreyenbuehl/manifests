@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0560-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Schriftstücke betr. Jakob Redinger,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0560-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms F 196</idno><altIdentifier type="catalog"><idno>F 196.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Schriftstücke betr. Jakob Redinger,</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Sammelband: Schriftstücke betr. Jakob Redinger,</summary><msItem><note>Ferner Bittschriften und Eingaben an die Obrigkeit etc. Meist autogr. Nicht durchgehend chronol. geordnet.</note></msItem><msItem><note>Einzelnes franz. und lat.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>ca. 1669-89. Pp. 21/17. (16..). 256 später bez. Bll. Briefe (nur z. T. Originale, meist an Joh. Hch Römer) und andere Schriftstücke, meist theologischer Natur (Visionen etc.); darunter eine längere Schrift <quote>Himelische Zeitungen</quote> (Bl. 9-97, 129-146, 169-184. Gedr. 1678).</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 560.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/794650c8245547a59660c74ee02a8559">Ms F 196: Sammelband: Schriftstücke betr. Johann Jakob Redinger</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119020475">Redinger, Johann Jakob</persName><persName type="druck" cert="high">Jakob Redinger</persName><note type="rolle">Verfasser (aut)</note></person><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1076099947">Römer, Heinrich</persName><persName type="druck" cert="high">Hch Römer</persName><note type="rolle">Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

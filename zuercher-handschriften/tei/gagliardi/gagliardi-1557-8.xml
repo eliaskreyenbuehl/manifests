@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1557-8">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>4 Lederfutterale mit Goldpressung und Rückentitel Bibliothek, enthaltend alphabetisch geordnete Zettelchen mit autogr. Sprüchen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1557-8" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 106 | Lav. Ms 107 | Lav. Ms 107a | Lav. Ms 107b</idno><altIdentifier type="catalog"><idno>106-107 &amp; a-b:</idno></altIdentifier></msIdentifier>
+<head><title>4 Lederfutterale mit Goldpressung und Rückentitel Bibliothek, enthaltend alphabetisch geordnete Zettelchen mit autogr. Sprüchen.</title><origDate notBefore="1792" notAfter="1804">11. Dez. 1792; 14. Jan. 1794; 13. März 1804; 11. Mai 1794</origDate></head>
+<msContents><summary>4 Lederfutterale mit Goldpressung und Rückentitel <quote>Bibliothek,</quote> enthaltend alphabetisch geordnete Zettelchen mit autogr. Sprüchen.</summary><msItem><note>Gewidmet: Anna Lavater, 11. Dez. 1792 (<locus from="106">106</locus>); Frau Hess-Wegmann, 14. Jan. 1794 (<locus from="107">107</locus>) ; Johann Wichelhausen und Elise Gessner, 13. März 1804 (107a); Anna Barbara Bernet, 11. Mai 1794 (107b).</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1557.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/0ea978828fd44dd4a0053a2eda5331af">FA Lavater Ms 1 - 606: Dokumente von Johann Caspar Lavater (1741-1801) aus dem Besitz Georg Finsler (1819-1899)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

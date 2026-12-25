@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1495-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Reflexions politiques oder politische Anmerckungen über sechzig ...Fragen betreffende . . . die Regierungs - Form loblicher Eidtgnoßschafft, insbesondere aber deß loblichen Standes Zürich . . . 1741.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1495-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 102</idno><altIdentifier type="catalog"><idno>W 102.</idno></altIdentifier></msIdentifier>
+<head><title>Reflexions politiques oder politische Anmerckungen über sechzig ...Fragen betreffende . . . die Regierungs - Form loblicher Eidtgnoßschafft, insbesondere aber deß loblichen Standes Zürich . . . 1741.</title><origDate when="1741">1741</origDate></head>
+<msContents><summary>Reflexions politiques oder politische Anmerckungen über sechzig ...Fragen betreffende . . . die Regierungs - Form loblicher Eidtgnoßschafft, insbesondere aber deß loblichen Standes Zürich . . . 1741.</summary><msItem><note><quote>Perg.-band.</quote></note></msItem><msItem><note>J. C. Escher <quote>Darunter:</quote> geleßen Aprell 1802. <quote>"</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 22/18. 1741.</quote> <quote>388 urspr. bez. SS. + 19 unbez. BIl. Auf dem Vorsatzblatt:</quote> 1784.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1495.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1f81efd2fe8d481bbd25454078d88ca2">Ms W 102: Kommentar zum politischen System der Eidgenossenschaft und des Standes Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

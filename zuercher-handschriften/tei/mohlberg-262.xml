@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-262">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Martinus Polonus: Chronicon.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-262" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 96</idno><altIdentifier type="catalog"><idno>262</idno></altIdentifier></msIdentifier>
+<head><title>Martinus Polonus: Chronicon.</title><origDate when="1465">15. Jahrh. (1465)</origDate></head>
+<msContents><summary><author>Martinus Polonus</author>: <title>Chronicon</title>.</summary>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Sicut ergo dicit Orosius ad beatum Augustinum</incipit> ~ (<locus from="54r">54ʳ</locus>) <explicit>Honorius IV ... s. Marie in Cosmedin diaconus cardinalis fecit. Explicit.</explicit><note>Voraus: (<locus from="1r">1ʳ</locus>) <quote>Quoniam scire tempora</quote> <bibl>(gedr. MGH. Script. 22, 1872, S. 397-482)</bibl>.</note><note>Folgt:</note><msItem n="a">(<locus from="54r" to="55v">54ʳ–55ᵛ</locus>) Fredericus secundus ~ Fredericus IV;</msItem><msItem n="b">(<locus from="56v" to="59r">56ᵛ–59ʳ</locus>) Nicolaus IV ~ Pius II.</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="59">59 Bl.²</measure><dimensions unit="cm"><note>28,0x21,0 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 56ʳ, 59ᵛ, 60ʳ, 60ᵛ.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Anfangsbuchstaben, hie und da verziert, (<locus from="31r">31ʳ</locus>) groteske Zeichnung.</p></decoDesc><additions><p>Die Notizen auf Bl. 51 stören den Text, der von 50ᵛ nach 51ʳ richtig weiter läuft.</p><p>(<locus>IIʳ</locus>) Martinus Polonus; (<locus>IIᵛ</locus>) Wernherus Rat 94; <provenance>(<locus from="1r">1ʳ</locus>) auf dem untern Rand: Wappen, darüber: W. Rath, darunter: 1494. Rotat omne ... <bibl>(Über W. Rath vgl. Anzeiger für Schweizergesch. II, 1874, S. 57.)</bibl></provenance> (<locus from="31r">31ʳ</locus>) <origin>Ad Pauli primi honorem atque (corr. quoque) secundi. Hanc fecit Jacobus Gossarch ultramontanus. Anno millesimo LXV, prima novembris sanctissimi Pauli secundo pontificatus.</origin> —</p></additions><bindingDesc><p>Moderner Pappband. Etikette: Martinus Polonus. —</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 262, S. 108.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 371"><p>Nr. 262 (Car. C 96). Vgl. die Notiz zu Nr. 162. Bruckner, Scriptoria IV, Taf. XLIV reproduziert f. 31ʳ.</p></note></adminInfo><listBibl>Vgl. <bibl>Ms C 35</bibl> und <bibl>Car. C 133</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/673d77f90d04472fbd8fb09e02a83269">ZBcollections: Martinus Polonus: Chronicon</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC673d77f90d04472fbd8fb09e02a83269">swisscollections: Martinus Polonus: Chronicon</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0959-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ebenso, 1618/19 angelegt.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0959-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 61a</idno><altIdentifier type="catalog"><idno>L 61 a.</idno></altIdentifier></msIdentifier>
+<head><title>Ebenso, 1618/19 angelegt.</title><origDate notBefore="1618" notAfter="1619">1618/19</origDate></head>
+<msContents><summary>Ebenso, 1618/19 angelegt.</summary><msItem><note type="ueberlieferung">Inhaltlich ident. mit Ms L 61. Die Illustrationen etwas weniger zahlreich, in blosser Federzeichnung (von denen in Ms L 61 meist verschieden).</note></msItem><msItem><note>Auf dem Vorsatzblatt Inh.-verz. Die einzelnen Bestandteile: Bl. 1-336: ,Von den Tigurinern.' Bl. 338-544: Reformationsgeschichte. -</note></msItem><msItem><note>Im Anhang (<locus from="544">Bl. 544 ff.</locus>): Lieder auf den zweiten Kappeler Krieg, H. Salats ‚Tanngrotz' und Bullingers ,Salz zum Salat'.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 31/20. 1618/19. Orig.-einband: Leder mit Goldpressung auf dem Rücken (Metallschliessen abgefallen). 557 urspr. bez. Bll. (Rest des Bandes leer).</extent><collation><p>Vorn und hinten zahlreiche leere Blätter.</p></collation></supportDesc></objectDesc></physDesc><history><provenance>Der Stadtbibl. geschenkt von Dr. Hirzel- Schinz, 1863 (s. die Innenseite des vorderen Deckels).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 959.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/95d58a80471d4422b956fd6c8c6d371f">Ms L 61a: Heinrich Bullinger: ,Von den Tigurinern' und Reformationsgeschichte. Abschrift von Johann Huldrych Grob (1571-1621)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="medium">Bullingers</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1458-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefe; Briefauszüge; Tagebuch. 1 Mappe.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1458-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms V 320</idno><altIdentifier type="catalog"><idno>V 320.</idno></altIdentifier></msIdentifier>
+<head><title>Briefe; Briefauszüge; Tagebuch. 1 Mappe.</title><origDate notBefore="1696" notAfter="1807"></origDate></head>
+<msContents><summary>Briefe; Briefauszüge; Tagebuch. 1 Mappe.</summary><msItem n="1"><quote>Briefe an H. Johann Friedrich Beck in Bern,</quote> 1745. -<note type="ueberlieferung">Kopien des ungenannten Absenders.</note></msItem><msItem n="2"><quote>Briefe an den nach Zürich entflohenen Mönch Franz Xavier Bonifacius Bronner</quote> ., 1768. -<note type="ueberlieferung">Kopie, beglaubigt von der Staatskanzlei.</note></msItem><msItem n="3"><title>Conradi Gesneri epistolae ex autographe in Bibliotheca publica Scafusiana asservato descriptae</title> &lt;17 ..&gt;. -</msItem><msItem n="4"><quote>Schryben ...an mich Hans Heinrich Grebel abgangen und von mir... abgangen,</quote> 1696-1714. -</msItem><msItem n="5">[<author>Joh. Kaspar Häfeli</author>:] Tagebuchaufzeichnungen, 1775-1807. -<note type="ueberlieferung">Kopie, anscheinend von Antistes J.J. Hess, mit Anmerkungen von diesem.</note></msItem><msItem n="6"><title>Auszüge aus den frühesten Briefen Johannes von Müllers an seinen ältesten Freund in der Schweiz</title>. - Hand Joh. Hch Füsslis.<note type="ueberlieferung">Druckmanuskript zu : J. M's Briefe an seinen ältesten Freund in der Schweiz ..., Zürich 1812.</note><note>Beiliegend: Schluss eines undat. Briefes M's (Orig.); Auszug aus M's Testament (Kop.).</note><note>7-10 versetzt nach Ms V 322.</note></msItem><msItem n="11"><title>Aus dem Briefwechsel zwischen Sulzer und Bodmer</title>. <quote>In den Jahren 74-78.</quote></msItem><msItem n="12">Auszüge aus Briefen von Prof. Meckel an ?, 1772; Brief von Christian Graf zu Stolberg an J. G. Zimmermann, Kopenhagen, 3. Feb. 1776, mit Z's Antwort vom 16. Feb. 1776.<note type="ueberlieferung">Kopien von unbekannter Hand.</note></msItem><msItem n="13">7 Briefe (Kopien) von Jean Jacques Rousseau an Daniel Roguin, 1764-69 und o. J. Gedruckt in der Correspondance générale de J.-J. Rousseau".</msItem><msItem n="14">Briefe (Kopien) von Genfern an J. J. Scheuchzer, 1711-15 und o.D. -</msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Heft (19 beschriebene Seiten). 4 Bll. fᵒ. I Heft. 9 Bll. 55 Bll. 1 Heft (151 urspr. bez. SS.). 18 Bll.</extent></supportDesc></objectDesc><handDesc><p>Hand von Antistes J. J. Hess.</p></handDesc><additions><p>Am Schlusse Sachregister.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1458.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/fa4bf653f81248d8b81764cab1a61103">Ms V 1 - 823: Signaturengruppe Ms V: Vermischte Handschriften der Stadtbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

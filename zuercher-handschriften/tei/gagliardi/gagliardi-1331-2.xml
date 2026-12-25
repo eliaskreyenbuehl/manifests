@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1331-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Carmina Weissiana.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1331-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 441</idno><altIdentifier type="catalog"><idno>S 441.</idno></altIdentifier></msIdentifier>
+<head><title>Carmina Weissiana.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Carmina Weissiana.</summary><msItem><note><quote>290 später bez. Bll. Enthält Gedichte, Anekdoten, Volkslieder, Pasquille, Epigramme, Sprüche, Auszüge verschiedener Art, anscheinend grösstenteils von der Hand des Diakons Joh. Ulr. Brennwald in Kilchberg, vgl. Ms S 464. Darunter: Sprüche im Waaghaus, 1683 (<locus from="74v" to="75r">Bl. 74v—75r</locus>), am Hause Zu den vier Winden" des H. Jakob Eberhard, (<locus from="81r">Bl. 81r</locus>); Wappensprüche Otto Werdmüllers im alten Zürichkrieg (<locus from="84v" to="85r">Bl. 84v—85r</locus>); Verse im Turmknopf der Kirche zu Herrliberg, 1687 (<locus from="85v">Bl. 85ᵛ</locus>); Verse an Joh. Kd Wiser, Pfr Joh. Jak. Usteri in Ellikon, Junker Hans Hch Weiss (<locus from="90">Bl. 90 ff.</locus>);</quote> über den abgfallenen Rittmeister Brändlin von Meilen, <quote>1688 (Bl. 100 ff.; vgl. Bl. 126) ; Hausinschrift zu Bülach, 1680 (Bl. 231');</quote> Vom Glattfelder Wein, <quote>1680 (<locus from="239v">Bl. 239ᵛ</locus>); Joh. Ulr. Brennwald:</quote> Klag einer verdampten Seel über die unauffhörliche Pein und Qual, welche sie bei den höllischen Geisteren ausstahn muß, <quote>1643 (<locus from="249">Bl. 249 ff.</locus>).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 17/10. (16..).</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1331.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a66fca74fd49417a8483a6bb7f265c20">Ms S 441: Carmina Weissiana</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

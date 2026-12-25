@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1361-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Regimentsbuch der Stadt Zürich, bis 1739 bzw. 1743.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1361-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 614</idno><altIdentifier type="weitere"><idno>Ms S 615</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 616</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 617</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 618</idno></altIdentifier><altIdentifier type="catalog"><idno>S 614-618.</idno></altIdentifier></msIdentifier>
+<head><title>Regimentsbuch der Stadt Zürich, bis 1739 bzw. 1743.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Regimentsbuch der Stadt Zürich, bis 1739 bzw. 1743.</summary><msItem><note>Vorn im 1. Band der z. T. aus bemalten Holzschnitten zusammengeklebte Titel: <quote>Geschichte des Regiments der Stadt Zürich.</quote></note></msItem><msItem><note>II (S 615): 1438-1537 (<locus from="466" to="934">S. 466-934</locus>). -</note></msItem><msItem><note>S. 669 ff. Stadtzürcherischer Bericht über die Waldmannschen Unruhen, mit einer Tuschzeichnung des Dübelstein.</note></msItem><msItem><note>III (S 616): 1538-1637 (<locus from="1" to="421">S. 1-421</locus>). -</note></msItem><msItem><note>IV (S 617): 1637-1710 (<locus from="422" to="857">S. 422-857</locus>). -</note></msItem><msItem><note>V (S 618): 1710-39 (<locus from="858" to="1106">S. 858-1106</locus>). -</note></msItem><msItem><note>Mit Nachträgen bis 1743.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/16. (17..).</extent></supportDesc></objectDesc><decoDesc><p>Zahlreiche Beilagen: Drucke, Kupferstiche, Holzschnitte, kolorierte Wappen, Ansichten etc. I (S 614): Bis 1438 (<locus from="1" to="465">S. 1-465</locus>). -</p></decoDesc><bindingDesc><p>5 moderne Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1361.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/fdf953cff1e94ccfa79c2753d1e37f25">Ms S 614 - 618: Regimentsbuch der Stadt Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

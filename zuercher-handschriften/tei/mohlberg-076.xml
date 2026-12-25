@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-076">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>S. Hieronymus: Commentaria.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-076" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 41</idno><altIdentifier type="former"><idno>278</idno></altIdentifier><altIdentifier type="catalog"><idno>76</idno></altIdentifier></msIdentifier>
+<head><title>S. Hieronymus: Commentaria.</title><origDate notBefore="0800" notAfter="0899">9. Jahrh.</origDate></head>
+<msContents>
+<summary><author>S. Hieronymus</author>: Commentaria.</summary>
+<msItem n="1">(<locus from="3v" to="21r">Bl. 3ᵛ–21ʳ</locus>) <title>Visio Abdiae.</title>
+<note>Voraus: (<locus from="2r" to="3v">2ʳ–3ᵛ</locus>) <title>Prologus</title> <bibl>(M. 25, 1149-1170)</bibl>. -</note>
+</msItem>
+<msItem n="2">(<locus from="22v" to="145r">22ᵛ–145ʳ</locus>) <title>in Zachariam libri III.</title>
+<note>Voraus: (<locus from="21v" to="22v">21ᵛ–22ᵛ</locus>) Praefatio <bibl>(M. 1485-1616)</bibl>.</note>
+</msItem>
+<msItem n="3">(<locus from="147r" to="184v">147ʳ–184ᵛ</locus>) <title>in Mala- chiam.</title>
+<note>Voraus: (<locus from="146r" to="147r">146ʳ–147ʳ</locus>) <title>Prologus</title> <bibl>(M. 1617-1654)</bibl>.</note>
+</msItem>
+<msItem n="4">(<locus from="186v" to="254v">186ᵛ–254ᵛ</locus>) <title>in Abacuc libri II.</title>
+<note>Voraus: (<locus from="185r" to="186v">185ʳ–186ᵛ</locus>) <title>Praefatio</title> <bibl>(M. 1333-1402)</bibl>.</note>
+</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="254">254 Bl.</measure><dimensions unit="cm"><note>28,0x20,5 cm.</note></dimensions></extent><collation><p>Alte Lagenbezeichnung: I (5ᵛ)–XXXIII (249ᵛ). Von verschiedenen Schreibern. Unbeschrieben: 145ᵛ.</p></collation></supportDesc></objectDesc><bindingDesc><p>Holzdeckel mit gelbbraunem Leder überzogen. Spuren von Schliessen.</p></bindingDesc></physDesc>
+<history><provenance><p>Aus St. Gallen. (1ʳ) <quote>Iste liber est de sancto Gallo.</quote> Darunter Abteistempel. Ebenso 254ᵛ. Vgl. den Katalog (9 Jh.) bei Lehmann, Mittelalterl. Bibliothekskataloge I (1918) S. 739.</p></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 76, S. 27.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 353"><p>Nr. 76 (C 41, alte Nr. 278). Im Kleindruck: Statt: bei Lehmann, ... I (1918) S. 739, lies: S. 739. — Auf dem am Rückdeckel angeklebten Blatt acht Hexameter (offenbar als Inschriften gedacht), von der Hand (?) Ekkehards IV († nach 1057, Schüler von Notker Labeo). - Beschreibung der Hs: Bruckner, Scriptoria II S. 82: „Der Codex ist von mehreren wohl gleichzeitigen Händen, u. a. von Cozpreht, im ganzen in sorgfältiger regelmässiger alemannischer und karolingischer Minuskel geschrieben“. Fol. 2ʳ–102ᵛ, 244ᵛ–248ʳ gehören im Schriftbild zu St. Gallen 29, 87, 99, 105, 115, 180, 225, 241, 253, 255 und erinnern nur im allgemeinen an Wolfcoz (Scriptoria II 27). Für den Schmuck (ebenda, S. 42). F. 21ᵛ reproduziert, ebenda Taf. XXXVIII. Scriptoria III S. 23 unter den Bänden, die in St. Gallen durch Zusammenarbeit mehrerer (meist weniger) Kalligraphen entstanden.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="fachkatalog" source="#BStK"><ref target="https://glossen.germ-ling.uni-bamberg.de/manuscripts/13458">BStK Online Nr. 1019f: Zürich, ZB, Ms. C 41</ref></bibl><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/23702">Handschriftencensus: Zürich, Zentralbibl., Ms. C 41</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/721fb7c373b946539428795aab6a82b1">ZBcollections: S. Hieronimus: Commentaria.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC721fb7c373b946539428795aab6a82b1">swisscollections: S. Hieronimus: Commentaria.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

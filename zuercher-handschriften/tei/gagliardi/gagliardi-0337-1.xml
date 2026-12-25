@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0337-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Wasterkinger Hexenprozess und Handel des Pedells Wirz, 1701-05.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0337-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 298</idno><altIdentifier type="catalog"><idno>B 298.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Wasterkinger Hexenprozess und Handel des Pedells Wirz, 1701-05.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband: Wasterkinger Hexenprozess und Handel des Pedells Wirz, 1701-05.</summary><msItem n="1">Protokolle und Aktenstücke zum Hexenprozess von Wasterkingen, April bis Nov. 1701. -<note type="ueberlieferung">Ueber die anderen Kopien S. 1-304 vgl. Ms B 167.</note></msItem><msItem n="2"><title>Diarium tragediae diabolicae A°, 1701</title> betr. den Gespensterspuk des Pedells V. D. M. Wirz im Hause von Antistes Klingler, 1701-05. -<note>Mit Aktenstücken und Protokollen.</note><note type="ueberlieferung">Von Ms B 274 Nr. 1 verschieden. <locus from="1" to="138">S. 1-138</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/20. (17..). 304 + 138 urspr. bez. SS.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Halbleder.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 337.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1878e7529fc146f8a4c5a72a86669ae2">Ms B 298: Kopienband: Wasterkinger Hexenprozess und Spuk im Antistitium</ref></bibl></listBibl><listBibl>Vgl. <bibl>G. R. Zimmermann: Die Zürcher Kirche von der Reform. bis zum dritten Reform.-jubiläum (Zürich 1878) S. 253ff.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/12120071X">Klingler, Anton</persName><persName type="druck" cert="medium">Klingler</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

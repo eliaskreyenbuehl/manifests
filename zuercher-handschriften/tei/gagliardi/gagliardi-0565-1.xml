@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0565-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefband,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0565-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms F 208</idno><altIdentifier type="catalog"><idno>F 208.</idno></altIdentifier></msIdentifier>
+<head><title>Briefband,</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Briefband,</summary><msItem><note>enthaltend Briefe von W. Zündel, meist an Statthalter Joh. Uir. Wolff in Zürich, 1602-14.</note></msItem><msItem><note>Lat. Chronol. geordnet.</note></msItem><msItem><note>Meist Tagesereignisse enthaltend.</note></msItem><msItem><note>Ott (1736).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21. (16..). 461 später bez. Bll. Originale.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: beschriebenes Perg.-fragm.</p></bindingDesc></physDesc><history><provenance>Der Stiftsbibl. geschenkt von Archidiakon Joh. Bapt.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 565.</bibl></source></recordHist><note type="berichtigung">Berichtigungen und Ergänzungen, Sp. 565 (Ms F 208): der Band umfasst 562 (nicht 461) Bll.</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b3e719ae8f004b11a2d6fbdac9739ff5">Ms F 208: Briefband: Briefe von W. Zündelin, meist an Statthalter Joh. Ulr. Wolff</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/101117728">Ott, Johann Baptist</persName><persName type="druck" cert="medium">Ott</persName><note type="rolle">Erwähnt</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/135931347">Zündelin, Wolfgang</persName><persName type="druck" cert="medium">W. Zündel</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

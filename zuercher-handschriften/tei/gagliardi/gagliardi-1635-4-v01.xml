@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1635-4-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Bullinger: Reformationsgeschichte, 2. Teil</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1635-4-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. XV 11</idno><altIdentifier type="catalog"><idno>Car. XV I I .</idno></altIdentifier></msIdentifier>
+<head><title>Hch Bullinger: Reformationsgeschichte, 2. Teil</title><origDate when="1754">1754</origDate></head>
+<msContents><summary>Hch Bullinger: Reformationsgeschichte, 2. Teil</summary><msItem><note>Am Schlusse Inhaltsverzeichnis und Sachregister.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>(1529-31). Pp. 35/22. 1754. 3 unbez. Bll. + 658 urspr. bez. SS. + 20 unbez, Bll. Kopie, angelegt von Jak. Melchior Manz, Vikar in Steckborn, Febr.-Mai 1754, auf Grund der 1594 angefertigten Kopie von Pfr Joh. Jak. Wagner in Bäretswil.</extent></supportDesc></objectDesc><bindingDesc><p>Halbperg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1635.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1635-4 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8a2171fccdaa474894251cf1f5b11530">Ms Car XV 11: Heinrich Bullinger: Reformationsgeschichte, 2. Teil (1529-31)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089417306">Manz, Melchior, Pfarrer in Salez</persName><persName type="druck" cert="high">Melchior Manz</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

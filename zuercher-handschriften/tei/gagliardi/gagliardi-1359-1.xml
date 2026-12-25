@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1359-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefe und Aktenstücke aus dem Besitze von Antistes J. J. Hess, 1771-1819.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1359-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 604</idno><altIdentifier type="weitere"><idno>Ms S 605</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 606</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 607</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 608</idno></altIdentifier><altIdentifier type="catalog"><idno>S 604-608.</idno></altIdentifier></msIdentifier>
+<head><title>Briefe und Aktenstücke aus dem Besitze von Antistes J. J. Hess, 1771-1819.</title><origDate notBefore="1771" notAfter="1819">1771-1819</origDate></head>
+<msContents><summary>Briefe und Aktenstücke aus dem Besitze von Antistes J. J. Hess, 1771-1819.</summary><msItem><note>Grösstenteils die zürcherische Kirche und Schule betreffend.</note></msItem><msItem><note>Zahlreiche Briefe an ihn.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>6 Mappen.</extent></supportDesc></objectDesc><handDesc><p>Viele Stücke von H's Hand.</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1359.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/ea203b561a004185a3f0b246668cb4c1">Ms S 602 &amp; a; 603 &amp; a; 604 - 609: Schriften, Briefe und Aktenstücke aus dem Besitz von Johann Jakob Hess (1741-1828)</ref></bibl></listBibl></additional>
+<msPart n="Ms S 604"><msIdentifier><idno>Ms S 604</idno></msIdentifier><head>S 604: 1771-98. -</head><msContents><msItem><note>Enthält u.a. Schriftstücke betr. die Fanatiker“ (Dienstverweigerer) in Bauma, 1776-79. S 604a : Sept. 1798-Mai 1799. -</note></msItem><msItem><note>Grösstenteils die kirchlichen Verhältnisse der Helvetik betreffend.</note></msItem></msContents></msPart><msPart n="Ms S 605"><msIdentifier><idno>Ms S 605</idno></msIdentifier><head>S 605: Mai 1799-Mai 1800. -</head><msContents><msItem><note>Enthält u. a. viele Schriftstücke betr. das Armenwesen.</note></msItem></msContents></msPart><msPart n="Ms S 606"><msIdentifier><idno>Ms S 606</idno></msIdentifier><head>S 606: Juni 1800-Okt. 1801. -</head><msContents><msItem><note>Enthält u. a. viele Briefe, darunter solche von Philipp Albrecht Stapfer.</note></msItem></msContents></msPart><msPart n="Ms S 607"><msIdentifier><idno>Ms S 607</idno></msIdentifier><head>S 607: Okt. 1801-Sept. 1805. - Enthält u. a. Schriftstücke betr. die Pestalozzische Erziehungsmethode; meist Kopien von H's Hand.</head></msPart><msPart n="Ms S 608"><msIdentifier><idno>Ms S 608</idno></msIdentifier><head>S 608: Jan. 1806-Nov. 1819. - Betrifft u. a. Frau von Krüdener.</head></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

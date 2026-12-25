@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0284-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Toggenburgerkrieg, 1712.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0284-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 222</idno><altIdentifier type="former"><idno>A 140</idno></altIdentifier><altIdentifier type="former"><idno>529</idno></altIdentifier><altIdentifier type="catalog"><idno>B 222 (A 140; 529).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Toggenburgerkrieg, 1712.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband: Toggenburgerkrieg, 1712.</summary><msItem n="1">[<author>Andreas Sulzer</author>, Feldprediger, von Winterthur]: <title>Kurtzer Project des Auszugs unseren gnäd.</title> <quote>Hr. und Oberen von Zürich und löblichen Stands Bern wider den Praelaten von St. Gallen oder Toggenburger-Krieg zůgetragen, geschehen den 11. Aprel Anno 1712</quote> (Haller V Nr. 1867). -<note>Mit zahlreichen Aktenstücken.</note><note type="ueberlieferung">Am Schluss (Bl. 90vf.) nicht ganz vollständig; vgl. die Kop. in Ms E 12, Bl. 207v/208r.</note><note type="ueberlieferung">Weitere Kopien: Ms J 7 S. 225 ff., S 363 Nr. 1, S 383, Z I 604. Den Verfasser nennt die Kop. in Ms E 12 Bl. 196 ff. Bl. 1-91</note></msItem><msItem n="2">[<author>Melchior Usteri</author>]: <title>Brevis belli civilis Helvetico-Toggici delineatio</title> (Haller V Nr. 1868). -<note type="ueberlieferung">Ident. mit Ms B 216. <locus from="1" to="18">Bl. 1-18</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/17,5. (17..).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Perg. 91 + 18 später bez. Bll.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 284.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1eec13c1868847008c2a085ffbc993c8">Ms B 222: Kopienband: Toggenburgerkrieg, 1712.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089568029">Sulzer, Andreas</persName><persName type="druck" cert="high">Andreas Sulzer</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089529368">Usteri, Melchior</persName><persName type="druck" cert="high">Melchior Usteri</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

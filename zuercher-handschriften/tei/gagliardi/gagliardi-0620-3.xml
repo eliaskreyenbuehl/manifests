@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0620-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Geschichte der Stadt Stein a. Rh.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0620-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 240</idno><altIdentifier type="catalog"><idno>G 240.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Geschichte der Stadt Stein a. Rh.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband: Geschichte der Stadt Stein a. Rh.</summary><msItem n="1">-2. [<author>Joh. Hch Schinz</author>]: <title>Geschichte der Stadt Stein a. Rh. bis zur Säkularisierung der Abtei</title>. -<note type="ueberlieferung">Ident. mit Ms J 108. Der letzte Abschnitt (<locus from="133">Bl. 133 ff.</locus>) mit einer Fortsetzung (<locus from="138">Bl. 138f.</locus>) von der Hand Joh. Hch Füsslis. <locus from="1" to="139">Bl. 1—139</locus></note></msItem><msItem n="3">[<author>Joh. Hch Füssli</author>?]: <title>Geschichte der Stadt Stein a. Rh. von der Reformation bis zum Ende des 17. Jahrhunderts</title>. -<note>Der Anfang (<locus from="145" to="147">Bl. 145-147</locus>) wiederholt den Schluss von Nr. 2 (Bl. 138vf.). <locus from="145" to="392">Bl. 145—392</locus></note></msItem><msItem n="4">Urkundliche Belege, 1005-1698. <locus from="393" to="684">Bl. 393-684</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/11. (17..). 685 später bez. Bll. Moderner Halbleinwandband.</extent></supportDesc></objectDesc><handDesc><p>Teilweise von F's Hand.</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 620.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/2cd6831cffdb48c5a4141f76856524b1">Ms G 240: Sammelband: Geschichte der Stadt Stein am Rhein</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118694162">Füssli, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Füsslis</persName><note type="rolle">Verfasser (aut); Beteiligt</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="high">Hch Schinz</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

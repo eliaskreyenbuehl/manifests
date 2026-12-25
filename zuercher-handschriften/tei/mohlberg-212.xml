@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-212">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Deutsches Gedicht: Der jüngste tag.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-212" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 216</idno><altIdentifier type="catalog"><idno>212</idno></altIdentifier></msIdentifier>
+<head><title>Deutsches Gedicht: Der jüngste tag.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Deutsches Gedicht: Der jüngste tag.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Ich Sophonas [!] ein wissag</incipit> ~ (<locus from="28v">28ᵛ</locus>) <explicit>[Maria sol] le unser fürsprecherin sin</explicit> (931 Verse) (<bibl>gedr. F. J. Mone, Schauspiele des Mittelalters I, 1846, S. 273-304</bibl>).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="28">28 Bl.</measure><dimensions unit="cm"><note>22,3x15,6 cm.</note></dimensions></extent><condition><p>Das letzte Blatt hat die obere Hälfte verloren.</p></condition></supportDesc></objectDesc><handDesc><p>Von einer Hand wie Ms C 215, 215 a.</p></handDesc><decoDesc><p>Rote Zeilenanfänge.</p></decoDesc><additions><p>(<locus from="27v">27ᵛ</locus>) Spur einer alten Paginierung: 402.</p></additions><bindingDesc><p>Pappband mit Pergamentblatt (Kalendar: Jan., Dez.; 14./15. Jh.) überzogen. Auf dem Rücken: Der jüngste tag.</p></bindingDesc></physDesc>
+<history><origin><p>(<locus from="28v">28ᵛ</locus>) Deo gratias anno 1467 jar. ich hans trechsel han das büch geschriben, bittent got für mich.</p></origin><provenance><p>Aus Rheinau (<bibl>vgl. Mone, S. 265</bibl>). Die Blätter bildeten früher eine Hs mit Ms C 215.</p></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 212, S. 84.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11360">Handschriftencensus: Zürich, Zentralbibl., Ms. C 216</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/78fcbe7d228b466f9816a788e038d3f9">ZBcollections: Deutsches Gedicht: Der jüngste Tag.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC78fcbe7d228b466f9816a788e038d3f9">swisscollections: Deutsches Gedicht: Der jüngste Tag.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

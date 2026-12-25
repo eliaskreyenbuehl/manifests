@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0830-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Rahn: Ceremoniale Helvetico- Tigurinum, das ist: Kurtze Anzeigung, wie etwann Päbst-, Keyser-, König- und fürstliche Persohnen ...in der Eidtgnoschafft empfangen und gehalten; nicht weniger, wie es bei Pundts- Erneüwerungen und anderen dergleichen Solemniteten geübt worden seige.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0830-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 214</idno><altIdentifier type="catalog"><idno>J214.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Rahn: Ceremoniale Helvetico- Tigurinum, das ist: Kurtze Anzeigung, wie etwann Päbst-, Keyser-, König- und fürstliche Persohnen ...in der Eidtgnoschafft empfangen und gehalten; nicht weniger, wie es bei Pundts- Erneüwerungen und anderen dergleichen Solemniteten geübt worden seige.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Joh. Hch Rahn</author>: <title>Ceremoniale Helvetico</title>- Tigurinum, das ist: Kurtze Anzeigung, wie etwann Päbst-, Keyser-, König- und fürstliche Persohnen ...in der Eidtgnoschafft empfangen und gehalten; nicht weniger, wie es bei Pundts- Erneüwerungen und anderen dergleichen Solemniteten geübt worden seige.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 20/16. (17..).</quote> <quote>5 unbez. Bll. Inhaltsübersicht + 490 urspr. bez. SS. (Rest des Bandes leer).</quote></extent></supportDesc></objectDesc><additions><p><quote>Vorn Inhaltsübersicht von Hans Wilpert Zollers Hand (ebenso die Ueberschriften und ein Teil des Textes).</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Halbperg.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 830.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/72d07b081f2e4b428a3da4d3ca443257">Ms J 214: Ceremoniale Helvetico-Tigurinum</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zollers</persName><note type="rolle">Beteiligt</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115599304">Rahn, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Rahn</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1818-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Drei Bände eines landwirtschaftlichen Güterkalenders.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1818-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VIII 309</idno><altIdentifier type="weitere"><idno>Ms Z VIII 310</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VIII 311</idno></altIdentifier><altIdentifier type="catalog"><idno>Z VIII 309-311.</idno></altIdentifier></msIdentifier>
+<head><title>Drei Bände eines landwirtschaftlichen Güterkalenders.</title><origDate notBefore="1771" notAfter="1790"></origDate></head>
+<msContents><summary>Drei Bände eines landwirtschaftlichen Güterkalenders.</summary><msItem>309: <title>Fragment landwirtschaftlicher Beobachtungen</title>. <quote>IV. Theil.</quote> - Rückentitel: <quote>Güther Calender IV. Theil.</quote><note>Inhalt: Notizen über Wiesen- und Ackerbau ; Uebersicht über die Baumwollweber und -spinner im Kanton Zürich, 1787; Verteilung des grossen hinteren Rieds zu Neualtdorf, 1777 ; Berechnungen über den Ertrag von Baum- und Buchnüssen und von Mastschweinen (letztere für 1780-84 und 1787); <quote>Räbwerk Beantwortung der Bauren auf May 1788;</quote> Auskunft von Dr. Weiss in Regensdorf; landwirtschaftliche Verhältnisse der Gemeinde Maur; Versuch einer Statistik der Aecker, Wiesen usw. im Kanton Zürich, 1771-74; <quote>Holändisch Klee Bauw, von Jkr Landv. Méyr</quote> (so) <quote>von Andelfingen,</quote> usw. Am Schlusse ein Register und ein Generalregister zu den ersten 4 Teilen des Güterkalenders.</note></msItem><msItem>310: <quote>Fragment..., VII. Theil.</quote> - Inhalt: Oekonomischer Güterkalender, 1780-86; <quote>Landguts-Einnahmen und -ausgaben,</quote> 1771 - 1777; Einnahmen und Ausgaben im Reuenthal; Auszug aus einem pomologischen Werke von Manger, mit zahlreichen Bleistiftzeichnungen; Zeichnungen von Vogelhütte und -herd im Reuenthal; Tabelle über den Strassenbau Winterthur-Frauenfeld, 1775-77, von Landschreiber Hegner; usw. Am Schlusse Register.</msItem><msItem>311: <title>Oeconomischer Güther Calender</title>. 1790. VIII. Theil.<note>Inhalt: Kräuter und Gewächse im Landgut, März-April 1790; Angaben über Anlegung einer Mistwürffe“, nach Bosshart in Rümikon; Notizen über die Bäume und über den Zustand des Bodens im Reuenthal; Witterungsbeobachtungen ebenda,1787-90; Uebersichten über die Arbeiter (Name, Alter, Leistungsfähigkeit usw.), den Viehstand, die von Menschen und Vieh geleisteten Arbeiten, Inventar; monatliche Einnahmen und Ausgaben, 1790.</note></msItem></msContents><physDesc><additions><p>Am Schlusse Register über die landwirtschaftliche Buchhaltung.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1818.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/58b30a344bf44c0d9bd2e5d88ce2987d">Ms Z I - XIV, LKR: Handschriftensammlung der Zentralbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

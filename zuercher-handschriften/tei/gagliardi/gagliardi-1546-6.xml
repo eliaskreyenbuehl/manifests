@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1546-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Mappe, enthaltend :</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1546-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 48</idno><altIdentifier type="catalog"><idno>48 :</idno></altIdentifier></msIdentifier>
+<head><title>Mappe, enthaltend :</title><origDate notBefore="1776" notAfter="1787">1776, 1780, 1786, 1787</origDate></head>
+<msContents><summary>Mappe, enthaltend :</summary><msItem n="1">Schriftstücke betreffend die Vergiftung des Nachtmahlweines, 1776. -</msItem><msItem n="2">Schriftstücke betreffend Joh. Hch Waser (hingerichtet 1780). -</msItem><msItem n="3"><title>Magnetismus und Christenthum</title>. - Vorrede datiert vom 4. Jan. 1786.</msItem><msItem n="3a">3a. Dasselbe, mit autogr. Korrekturen. -</msItem><msItem n="3b">3b. Dasselbe. -<note type="ueberlieferung">Kop. ohne Vorrede und ohne Daten.</note></msItem><msItem n="4">Brief über Magnetismus in französischer Sprache: 9. Okt. 1787. -</msItem><msItem n="5">Lavater an Zimmermann über Gassner. -<note type="ueberlieferung">Autogr. Entwurf.</note></msItem><msItem n="6">Kopienband, enthaltend vornehmlich Schriften betreffend den Grebelhandel und Joh. Hch Waser (hingerichtet 1780). -</msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Konvolut. 1 Konvolut. 1 Heft. 1 Heft. I Heft. 4 Bll. Undat. 1 Heft.</extent></supportDesc></objectDesc></physDesc><history><provenance>Aus dem Besitze von Joh. Girsberger.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1546.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/0ea978828fd44dd4a0053a2eda5331af">FA Lavater Ms 1 - 606: Dokumente von Johann Caspar Lavater (1741-1801) aus dem Besitz Georg Finsler (1819-1899)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

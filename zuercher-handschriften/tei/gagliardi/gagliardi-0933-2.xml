@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0933-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband betr. das Bündnis mit Frankreich, 1516-1663, angelegt von Joh. Rud. Steiner.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0933-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 6</idno><altIdentifier type="catalog"><idno>L6.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband betr. das Bündnis mit Frankreich, 1516-1663, angelegt von Joh. Rud. Steiner.</title><origDate when="1690">Ca. 1690.</origDate></head>
+<msContents><summary>Sammelband betr. das Bündnis mit Frankreich, 1516-1663, angelegt von Joh. Rud. Steiner.</summary><msItem n="1">verz. 1. <title>Von dem Ursprung und der Ursach der Püntnußen zwüschent der Cron Frankrych und den Eidtgnosßen</title>. - Auf dem Vorsatzblatt autographe Notiz über die Wünschbarkeit bloss 10 Jahre dauernder Bündnisabschlüsse; auf der Rückseite Gedicht auf die auswärtigen Bündniswerbungen, 1690.</msItem><msItem n="2">Bl. 1/2 · 2. <title>Ewiger Friede mit Franz I</title>.; Freiburg, 29. Nov. 1516. -<note>Auszug.</note></msItem><msItem n="3">-5. Bündnis mit Ludwig XIV.; Solothurn, 24. Sept. 1663. (Auszug). -<note>Mit den Beibriefen für die evangelischen Orte, sowie einem weiteren Aktenstück betr. den Bündnisabschluss.</note></msItem><msItem n="6"><title>Reflexiones über die französischen hilfflichen Pünt und Vereinungen</title> <quote>nach uffgerich-</quote> Bl. 15-44 <quote>tem ewigen Friden.</quote></msItem><msItem n="7"><title>Schimpff- und Spot Reden über die eidtgnößische Nation</title> <quote>von den frömbden Nationen, harrührende von ihren hilfflichen Püntnußen.</quote> - Zitate nach Erasmus (,Adagia'), Barthol. Gramont (Präsident zu Toulouse), Guicciardini etc. <locus from="57" to="59">Bl. 57-59</locus></msItem><msItem n="8"><title>Ludovici XIV. Königs in Franckreich, fatalia und fauten</title>, d. h. Aufzählung der von Ludwig XIV. begangenen Fehler. -</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 34/21. Ca. 1690. 64 später bez. Bll. + 1 Bl. Inh.-</extent></supportDesc></objectDesc><handDesc><p>verz. Nr. 1-7 von der Hand St's.</p></handDesc><additions><p>Hinten Inh.-</p><p>Nachträglich eingeklebt. Bl. 62-64</p></additions><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 933.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/656c0b0191da4ab9886a5a516888e74c">Ms L 6: Sammelband betreffend das Bündnis mit Frankreich, 1516-1663 / Sammlung von Hans Rudolf Steiner (1631-1694)</ref></bibl></listBibl><listBibl>Vgl. <bibl>E.A. III 2 S.1406ff. Bl. 3-6</bibl></listBibl><listBibl>Vgl. <bibl>E. A. VI 1 S. 1641 ff. Bl. 7-12</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

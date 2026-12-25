@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1237-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Helvetica; Religiöses.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1237-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6459</idno><altIdentifier type="catalog"><idno>P 6459.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Helvetica; Religiöses.</title><origDate notBefore="1665" notAfter="1809">1788-92; 1792; 1804; 1808-09; ca. 1665-85</origDate></head>
+<msContents><summary>Sammelmappe: Helvetica; Religiöses.</summary><msItem><note>Inhalt: Reden von Obmann und Statthalter Hans Hch Schinz, 1788-92; Rede von Zunftmeister J. Irminger, 1792 ; Nachruf auf J.Joachim Spalding, 1804; Kop. einiger Briefe von Frau v. Oeynhausen an Antistes J. J. Hess, nebst dessen Antworten, 1808-09; Geschichte des VII. Geschworenen Briefes von 1713; <quote>Mein, Hans Rodolff Hessen, Lebenslauff,</quote> ca. 1665-85.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1237.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3e0724d6cd69479f9f2e71f217ed7b9a">Ms P 6459: Sammelmappe: Helvetica</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/137648235">Schinz, Hans Heinrich</persName><persName type="druck" cert="high">Hans Hch Schinz</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089462417">Irminger, Hans Jakob</persName><persName type="druck" cert="high">J. Irminger</persName><note type="rolle">Verfasser (aut)</note></person><person role="rcp aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/108992223X">Oeynhausen, Wilhelmine von</persName><persName type="druck" cert="medium">Oeynhausen</persName><note type="rolle">Adressat (rcp); Verfasser (aut)</note></person><person role="rcp aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119087863">Hess, Johann Jakob</persName><persName type="druck" cert="high">J. J. Hess</persName><note type="rolle">Adressat (rcp); Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089528019">Hess, Hans Rudolf, Ratsherr</persName><persName type="druck" cert="medium">Hess</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

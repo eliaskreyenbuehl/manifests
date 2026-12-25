@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0850-1-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Hans Kasp. Gossweiler]: Substanzliche Beschreibung der Reiß nacher G en ff und Turin wegen der piemontesischen Thallüthen, vom 10. Febr. biß 24. Aprilis ao 1686 von Kaspar v. Muralt aus Zürich und Bernh. v. Muralt aus Bern.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0850-1-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 265</idno><altIdentifier type="catalog"><idno>J 265.'</idno></altIdentifier></msIdentifier>
+<head><title>[Hans Kasp. Gossweiler]: Substanzliche Beschreibung der Reiß nacher G en ff und Turin wegen der piemontesischen Thallüthen, vom 10. Febr. biß 24. Aprilis ao 1686 von Kaspar v. Muralt aus Zürich und Bernh. v. Muralt aus Bern.</title><origDate when="1686">1686</origDate></head>
+<msContents><summary>[<author>Hans Kasp. Gossweiler</author>]: <title>Substanzliche Beschreibung der Reiß nacher G en ff und</title> <quote>Turin wegen der piemontesischen Thallüthen, vom 10. Febr. biß 24. Aprilis ao 1686</quote> von Kaspar v. Muralt aus Zürich und Bernh. v. Muralt aus Bern.</summary><msItem><note>Von S. 133 an Beilagen: Aktenstücke der Jahre 1685-87, in chronol. Ordnung.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>Pp. Ca. 20/17. (16/17..).</extent></supportDesc></objectDesc><handDesc><p>T. urspr. bez. SS. Von einer Hand, die sich schon in Ms J 265 findet.</p></handDesc><bindingDesc><p>Orig.-einband: Perg. 132 + 857 <quote>z.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 851.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-0850-1 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/792a7dbbd5dc4bbda719f8ff218708d3">Ms J 265: Bericht über eine Gesandtschaft wegen der Waldenser</ref></bibl></listBibl><listBibl><bibl>Nach E. C. Klinkert: Die evangel. Kantone und die Waldenser (Diss. Zch 1917), S. 1, wo eine im Besitz von Dr. W. v. Muralt befindliche Handschrift benutzt ist, verfasst vom Gesandtschaftssekretär H. K. Gossweiler.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0193-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Dav. Zwinger: Wahre Beschreibung</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0193-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 63</idno><altIdentifier type="former"><idno>159</idno></altIdentifier><altIdentifier type="catalog"><idno>B 63 (159).</idno></altIdentifier></msIdentifier>
+<head><title>Dav. Zwinger: Wahre Beschreibung</title><origDate notBefore="1600" notAfter="1799">(16/17..)</origDate></head>
+<msContents><summary>Dav. Zwinger: Wahre Beschreibung</summary><msItem><note>und gründtlicher Bericht von dem Ursprung … der wunderbahren Rotterey, burgerlichen Tumult . . . der Statt Mülhausen ...</note></msItem><msItem><note><quote>(sog. Finningerhandel), 1587 (Haller V Nr. 617).</quote></note></msItem><msItem><note><quote>Herausgegeben von J. Lutz in ,Le vieux Mulhouse' Bd IV (1911) S. 1ff.</quote></note></msItem><msItem><note type="ueberlieferung"><quote>Weitere Kopien in Ms B 69 und B 122 (s. ferner die Einleitung bei Lutz).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 31/20. (16/17..).</quote> <quote>409 urspr. bez. SS. Kop., ohne die von Haller angeführten Beilagen.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 193.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e06f4e50428041aea4f7fedd402174bb">Ms B 63: Bericht über den eidg. Kriegszug nach Mulhouse 1587</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089914245">Zwinger, David</persName><persName type="druck" cert="high">Dav. Zwinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1242-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Cronica von den österichischen Sachen und Kriegen, so sich . . . von wegen des Hußes Österrich an einem und den . . . Eydtgnoßen am anderen Teil verlouffen hand, demnach von den lamparthischen Kriegen . . . und von dem Müßer Krieg ..., beschryben . . . 1593.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1242-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6480</idno><altIdentifier type="catalog"><idno>P 6480.</idno></altIdentifier></msIdentifier>
+<head><title>Cronica von den österichischen Sachen und Kriegen, so sich . . . von wegen des Hußes Österrich an einem und den . . . Eydtgnoßen am anderen Teil verlouffen hand, demnach von den lamparthischen Kriegen . . . und von dem Müßer Krieg ..., beschryben . . . 1593.</title><origDate when="1593">1593</origDate></head>
+<msContents><summary><title>Cronica von den österichischen Sachen und Kriegen</title>, so sich . . . von wegen des Hußes Österrich an einem und den . . . Eydtgnoßen am anderen Teil verlouffen hand, demnach von den lamparthischen Kriegen . . . und von dem Müßer Krieg ..., beschryben . . . 1593.</summary><msItem><note><quote>11 unbez. Bll. + 390 urspr. bez. SS. Kompilation, bis zum Jahre 1532 reichend, anscheinend unter Benutzung der Tschudischen Chronik verfasst, vielleicht mit eigener Forschung im einzelnen (<bibl>vgl. z. B. S. 374</bibl>).</quote></note></msItem><msItem><quote>Davor eingeheftet:</quote> <title>Ein Dialogus von denen 1631 zu gar im Schwankh gehenden unnützen Kilbinen</title>, gemacht zu Sulgen von den Herren Landtvögtischen Amtleuten und Räten von Frauwenfeld; <quote>von anderer Hand als der Text der Chronik.</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 22/17. 1593.</quote></extent></supportDesc></objectDesc><additions><p><quote>Vorn Inh.-verz. und Stammbaum des Hauses Habsburg.</quote></p></additions><bindingDesc><p><quote>Lederband mit Pressung und Metallschliessen.</quote></p></bindingDesc></physDesc><history><provenance><quote>Auf dem Vorsatzbl. der Name</quote> Conradus Wirtzius, <quote>des Besitzers und vielleicht auch des Schreibers der Chronik.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1242.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/28aae2818f1945ba92e04d9aa4388850">Ms P 6480: Cronica von den österichischen Sachen und Kriegen [...]</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

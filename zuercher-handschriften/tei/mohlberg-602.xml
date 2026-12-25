@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-602">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Evangelienfragmente.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-602" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. Z XIV 5</idno><altIdentifier type="catalog"><idno>602</idno></altIdentifier></msIdentifier>
+<head><title>Evangelienfragmente.</title><origDate notBefore="0400" notAfter="0499">5. Jahrh.</origDate></head>
+<msContents><summary><title>Evangelienfragmente</title>.</summary><msItem><note>Vier aus dem Einbande der Hs C 43 <choice><unclear source="#abbyy">(=N r.</unclear><unclear source="#gemini">(= Nr.</unclear></choice> 78) stammende Pergamentstückchen.</note></msItem><msItem>Vorderseite: | <incipit>baptismum ... | minantur eis</incipit> (= Marc. 10, 38-42) ~ Rückseite: <explicit>| ter et qu | ... pit clam</explicit> | (= Marc. 10, 43-47). (<bibl>Gedr. A. Dold, Funde und Fragmente, in: Zentralblatt für Bibliothekswesen 50, 1933, 744-716</bibl>).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><dimensions unit="cm"><note>12,3x5,8 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Halbunziale.</p></handDesc></physDesc>
+<history><provenance>Aus den Fälzen von Hs C 43 (= Nr. 78) losgelöst, im Original und in Photographie hinter Glas <choice><unclear source="#abbyy">(23,8 X 17,8</unclear><unclear source="#gemini">(23,8x17,8</unclear></choice> cm) aufbewahrt.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 602, S. 276.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 397"><p>Nr. 602 (Z XIV 5). Statt: Zentralblatt ... 50, 1933, <choice><unclear source="#abbyy">744--716),</unclear><unclear source="#gemini">744–716),</unclear></choice> lies: ... 714-716.</p></note></adminInfo><listBibl><bibl>Diese Fragmente gehören zu den oben (<locus from="28">S. 28</locus>) erwähnten „Spuren eines Blattes in Halbunziale, 5. Jh., zu vier Spalten“ (genauer: zwei Blätter zu je zwei Spalten), auf dem hintern Deckel (innen) der Hs C 43 (gedr. Dold, 713-714, 716-717).</bibl></listBibl><listBibl><bibl>Diese Zürcher Fragmente gehören zu einer Hs, deren Fragmente P. Lehmann. Funde und Forschungen, in: Zentralblatt für Bibliothekswesen 50 (1933) 50-76 besprochen und veröffentlicht hat, in Ergänzung der von C. H. Turner, The oldest ms. of the Vulgate gospels (Oxford 1931) bearbeiteten Fragmente. Alle Bruchstücke zusammen sind Reste eines der ältesten Denkmäler der Halbunziale.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/fbd4dad95ebc482babe3d4bba335c5c8">ZBcollections: Evangelienfragmente</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCfbd4dad95ebc482babe3d4bba335c5c8">swisscollections: Evangelienfragmente</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

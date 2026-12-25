@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0779-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Lebens-Beschreibung zerschiedener umb die Kirchen zu Zürich hoch verdienter Mäñeren, zusamen getragen von Hanß Wil- perth Zoller, anno 1695.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0779-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 58</idno><altIdentifier type="catalog"><idno>J58.</idno></altIdentifier></msIdentifier>
+<head><title>Lebens-Beschreibung zerschiedener umb die Kirchen zu Zürich hoch verdienter Mäñeren, zusamen getragen von Hanß Wil- perth Zoller, anno 1695.</title><origDate when="1695">Ca. 1695.</origDate></head>
+<msContents><summary><title>Lebens-Beschreibung</title> <quote>zerschiedener umb die Kirchen zu Zürich hoch verdienter Mäñeren, zusamen getragen von</quote> <author>Hanß Wil- perth Zoller</author>, <quote>anno 1695.</quote></summary><msItem><note>Behandelt: Zwingli; Osw. Myconius; Leo Jud; Kasp. Megander; J. J. Ammann; Ambr. Blaurer; Theod. Bibliander; Hch Bullinger; Rud. Gwalther; Ludw. Lavater; Joh. Rud. Stumpf; Hch Brennwald; Stammbaum der Familie Stumpf; Burkhard Leemann; Rud. Collinus; Joh. Rhellican; Joh. Fries; Otto Werdmüller; Wolfgang Haller; Joh. Fabr. Montanus; Raphael Egli; Thomas Platter; Joh. Hch Ott; verschiedene Glieder der Familie Simler; Kasp. Waser; verschiedene Glieder der Familien Hospinian (Wirth) und Wyss; Ulr. Zwingli d. J. und andere Glieder der Familie Zwingli; Familien Wagner und Ziegler; Joh. Kasp. Suter; J. J. Irminger; J. J. Ulrich; Joh. Kasp. Waser; Rud. Gwerb und andere Glieder der Familie Gwerb; Seb. Wagner, gen. Hofmeister; Wolfgang Haller; Ulr. Bulot.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/21. Ca. 1695. 12 unbez. + ca. 343 urspr. bez. Bll. (Rest des Bandes meist leer).</extent></supportDesc></objectDesc><handDesc><p>Verschiedene Hände, darunter diejenige Zollers.</p></handDesc><decoDesc><p>Porträte in Kupferstich und Tusch.</p></decoDesc><additions><p>Vorn modernes Inh.-verz. sowie ein summarisches Inh.-verz. von Zollers Hand.</p></additions><bindingDesc><p>Orig.-einband: mit Noten beschriebenes Perg.-fragm.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 779.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9d5fd1523e444b4f8cde4ba11aa5b1a8">Ms J 58: Lebens-Beschreibung zerschiedener umb die Kirchen zu Zürich hoch verdienter Männeren / Sammlung von Hans Wilpert Zoller (1673-1757)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hanß Wilperth Zoller</persName><note type="rolle">Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

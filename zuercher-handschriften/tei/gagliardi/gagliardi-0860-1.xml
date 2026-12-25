@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0860-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Zürcherisches Stadt-, Erb- und Lehen-Recht etc. (Rückentitel von der Hand von Hans Wilpert Zollers).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0860-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 291</idno><altIdentifier type="catalog"><idno>J291.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Zürcherisches Stadt-, Erb- und Lehen-Recht etc. (Rückentitel von der Hand von Hans Wilpert Zollers).</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband: Zürcherisches Stadt-, Erb- und Lehen-Recht etc.  (Rückentitel von der Hand von Hans Wilpert Zollers).</summary><msItem><note><quote>Orig.-einband: Perg. 239 urspr. bez. SS. Eidesformeln, Wahlen in Räte und Burger, Ratsordnung, Gericht, Bürgeraufnahme, • Zünfte, Appellation, Strafbestimmungen, Erb-, Güter- und Eherecht, Testamente, Vögte, Abzug, Zollordnung, Stadtschreiberordnung, Konstaffelbrief von 1490, Lehenrecht etc. Von einer einzigen Hand (einzelne Zusätze von einer weiteren).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 20/15. (17..).</quote></extent></supportDesc></objectDesc><additions><p><quote>Auf dem Vorsatzbl.:</quote> Volgende Vers stand in der Burgerstuben ob der thüren <quote>(von anderer Hand).</quote></p><p><quote>Hinten Inh.-verz. von einer weiteren Hand. -</quote></p></additions></physDesc><history><provenance><quote>Frühere Besitzer: Hans Wilpert Zoller, Joh. Hch Schinz (s. den vor S. 185 eingehefteten Zettel).</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 860.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9e8536d42eb14bfebcda55683a441708">Ms J 291: Statt-, Erb- und Lehenrecht, etc.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zollers</persName><note type="rolle">Erwähnt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="medium">Schinz</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

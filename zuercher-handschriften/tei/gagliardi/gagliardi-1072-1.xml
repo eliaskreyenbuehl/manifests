@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1072-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachrichten von der fürstlichen Stifft und Stadt St. Gallen, von der Land- schafft Toggenburg, auch den Städten Biel und Müllhausen, ca. 1720-70.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1072-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 511</idno><altIdentifier type="catalog"><idno>L 611.</idno></altIdentifier></msIdentifier>
+<head><title>Nachrichten von der fürstlichen Stifft und Stadt St. Gallen, von der Land- schafft Toggenburg, auch den Städten Biel und Müllhausen, ca. 1720-70.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Nachrichten von der fürstlichen Stifft und Stadt St. Gallen</title>, <quote>von der Land- schafft Toggenburg, auch den Städten Biel und Müllhausen,</quote> ca. 1720-70.</summary><msItem><note type="ueberlieferung">Originale und Kopien, ohne chronologische Ordnung.</note></msItem><msItem><note>Mit zahlreichen Beilagen: Beamtenlisten, Verzeichnisse von Pfarreien, Aktenstücke, Genealogisches, meist Auskünfte für das ,Helvetische Lexicon'.</note></msItem><msItem><note>Grössere Bestandteile : S. 95ff.: <quote>Genealogische Beschreibung der ... Famille Giel von Gielsperg ...</quote> - Kop. von Joh. Leu. S. 199ff.: J. J. Scheuchzer: <quote>Beschreibung der Landschafft Toggenburg ...</quote> (<bibl>vgl. Haller I Nr. 955</bibl>).</note></msItem><msItem><note>S. 235 ff. : <quote>Beschreibung der Land-Graffschafft Toggenburg ..., zusamengeschriben von Johannes Leu. A.° 1760.</quote> - Mit Reg., Vogt- und Beamtenlisten etc. S. 385ff.: <quote>Verzeichnuß aller Gerichten im Toggenburg ...</quote> - Auf dem Titelbl.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca.26/19. (17..). 1034 urspr. bez SS. Korrespondenz von Bürgermeister J. J. Leu und Joh. Leu mit Korrespondenten aus St. Gallen, Toggenburg, Biel und Mülhausen.</extent></supportDesc></objectDesc><additions><p>Exlibris Nr. 1 J.Leu.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1072.</bibl></source></recordHist><note type="bereinigung">Signatur berichtigt (claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/38946ff1bf7c4e2ba97993228e0fe3b4">Ms L 511: Nachrichten von der fürstlichen Stifft und Stadt St. Gallen, von der Landschafft Toggenburg, auch den Städten Biel und Müllhausen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-046">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Urbar über den Besitz des Klosters Münsterlingen (Bistum Konstanz) in Schlattingen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-046" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 10g</idno><altIdentifier type="catalog"><idno>46</idno></altIdentifier></msIdentifier>
+<head><title>Urbar über den Besitz des Klosters Münsterlingen (Bistum Konstanz) in Schlattingen.</title><origDate when="1588">16. Jahrh. (1588)</origDate></head>
+<msContents><summary>Urbar über den Besitz des Klosters Münsterlingen (Bistum Konstanz) in Schlattingen.</summary> (<locus from="2r" to="43r">Bl. 2ʳ–43ʳ</locus>) <quote>Zähendbare Stückh unnd Güetter zu Schlattingen: Erstlich zächnet dem Gottes- hůß Münsterlingen.</quote> <note>Voraus: (<locus from="1r">1ʳ</locus>) <quote>Wir Schutheyß unnd rath der Statt Diessenhoven.</quote></note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><dimensions unit="cm"><note>42,4x30,5 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 1ᵛ, 43ᵛ–44ᵛ.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer Hand geschrieben.</p></handDesc><bindingDesc><p>Starker Holzdeckel mit weissem gepresstem Leder überzogen. Zum Binden (s. Innenseite der Deckel) kanonistischer Text verwertet. Zwei Schliessen verloren.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 46, S. 18.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/6618d4914eb4480da0f92d6829eff68a">ZBcollections: Urbar über den Besitz des Klosters Münsterlingen in Schlattingen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC6618d4914eb4480da0f92d6829eff68a">swisscollections: Urbar über den Besitz des Klosters Münsterlingen in Schlattingen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

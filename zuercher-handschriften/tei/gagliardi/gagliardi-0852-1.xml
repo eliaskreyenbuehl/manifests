@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0852-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband betr. die Landgrafschaft Thurgau, bis zum 18. Jahrhundert.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0852-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 269</idno><altIdentifier type="catalog"><idno>J269.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband betr. die Landgrafschaft Thurgau, bis zum 18. Jahrhundert.</title><origDate when="1763">Ca. 1763.</origDate></head>
+<msContents><summary>Sammelband betr. die Landgrafschaft Thurgau, bis zum 18. Jahrhundert.</summary><msItem n="1">Formelbuch: Schuld-, Kauf- und Zinsbriefe, Lehenbriefe, Patente für alle möglichen Beamtungen, Pässe, Testamente, Steuern etc. <quote>Zu einem vorsichtigen Gebrauch</quote> Bl. 1-28 <quote>abcopiert im Julio 1763.</quote></msItem><msItem n="2"><quote>Titular-Buch.</quote> -Anreden im Verkehr mit in- und ausländischen Amtspersonen etc., sowie <quote>Huldigungs-Kösten.</quote></msItem><msItem n="3">[<author>Sigm. Spöndli</author>]: <title>Memoires wegen der Landvogtey Frauenfeld</title>. - Bericht über seinen Regimentsantritt, 1762.<note type="ueberlieferung">Gedr. im ,Zürcher Taschenbuch' 1881, S. 161 ff. Bl. 42-56</note></msItem><msItem n="4">Untersuchung gegen Jak. Weerli, Wirt zu Wäldi, wegen Schmähreden aus Anlaß des Brands des Grossmünsterturms (1763). -<note>Ferner Brief von Pfr Sal. Abegg an Sigm. Spöndli, Schönholzerswilen, 6. und 12. Febr. 1764 (Orig.) und Abrechnungen etc. <locus from="59" to="68">Bl. 59—68</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 23/19. Ca. 1763. 68 später bez. Bll. Verschiedene Hände. -</extent></supportDesc></objectDesc><handDesc><p>Hand von <quote>so</quote> Nr. 1. Bl.29—41</p></handDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><history><provenance>Aus dem Besitz von Landvogt Sigm. Spöndli (autographer Vermerk auf Bl. 1 ?).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 852.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/fad082f455314680b6d5499095ad02d7">Ms J 269: Landvogt im Thurgau Formularien</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="rcp beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089320604">Spöndli, Sigismund, Ratsherr</persName><persName type="druck" cert="medium">Spöndli</persName><note type="rolle">Adressat (rcp); Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

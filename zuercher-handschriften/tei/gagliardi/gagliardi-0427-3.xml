@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0427-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Miszellaneenband aus dem Nachlasse von Joh. Hch Heidegger; Abhandlungen; Entwürfe zu Briefen und Eingaben etc.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0427-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 161</idno><altIdentifier type="former"><idno>164</idno></altIdentifier><altIdentifier type="catalog"><idno>D 161 (164).</idno></altIdentifier></msIdentifier>
+<head><title>Miszellaneenband aus dem Nachlasse von Joh. Hch Heidegger; Abhandlungen; Entwürfe zu Briefen und Eingaben etc.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Miszellaneenband aus dem Nachlasse von Joh. Hch Heidegger; Abhandlungen; Entwürfe zu Briefen und Eingaben etc.</summary><msItem><note>Enthält u. a. eine Biographie Joh. Hch Hottingers (Bl. 13-30; am Schluss unvollst.), eine Abhandlung über die Zweckmässigkeit der Verteidigung des Passes bei Aeugst (Bl. 115 bis 121; von unbekannter Hand) sowie verschiedene Abhandlungen und Auszüge u. ä. Vgl. die Uebersicht der wichtigsten Stücke auf dem Vorbl. und das hinten eingefügte moderne Inh.-verz.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/16. (16..). 353 später bez. Bll. Rückentitel: <quote>XII. Heideggeri Varia.</quote></extent></supportDesc></objectDesc><bindingDesc><p>Perg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 427.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/482876d3ab1c4db4b43427e6d814c268">Ms D 158 - 183: Nachlass von Johann Heinrich Heidegger (1633-1698)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1110-2-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass von Prof. J. J. Hottinger (1783- 1860).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1110-2-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms M 21</idno><altIdentifier type="catalog"><idno>Ms M 21.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass von Prof. J. J. Hottinger (1783- 1860).</title><origDate when="1783">1783</origDate></head>
+<msContents><summary>Nachlass von Prof. J. J. Hottinger (1783- 1860).</summary><msItem n="1">1-354. Briefe an H'. -<note>Darunter Briefe von Prof. A. Heusler, Fr. Hisely, Prof. J. E. Kopp, J. J. Lavater, J. Hch Mayr, G. und L. Meyer v. Knonau, Frau B. Meyer-Ulrich, Kd v. Muralt, Pfr M. Schuler, Prof. Gust. Schwab, Prof. Alex. Schweizer, L. Vulliemin, Joh. Wurster, G. v. Wyss, Joh. Kasp. Zellweger.</note></msItem><msItem n="355">355-359 (teilweise früher Ms V 318, 31- 33).<note>Briefe von H', zumeist an L. Vulliemin.</note></msItem><msItem n="360">360 376 (früher Ms P 2184-86 und T 419, 1 a).<note>Notizen zu Vorlesungen über schweizerische und zürcherische Geschichte, 1833-59. -</note><note type="ueberlieferung">Autogr. 377 (T 419.1).</note></msItem><msItem n="377">Autobiographische Aufzeichnungen von ca. 1826, vom 31. Dez. 1840 und aus dem Januar 1841.</msItem><msItem n="378">378 (T 419. 1 b).<note>Anrede von H. Fries im Namen der Studierenden nach H's Wiedergenesung, März 1841 ; Rede H's beim Fackelzug, 1. Sept. 1847; ferner kurze Notizen verschiedener Art. 379 (T 419. 2).</note></msItem><msItem n="379">Reden und Vorlesungen vor dem Jünglingsverein, im Hardmeyerschen Declamatorium, vor der Vaterländisch-historischen Gesellschaft, 1803-21 ; Bericht über Aufführung eines vaterländischen Schauspieles durch die Knabengesellschaft, 1812; Prolog zum vaterländischen Schauspiel Heldensinn und Heldenstärke, 1816.</msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1110.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1110-2 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/cba6dc2de441496dbd764d9ee773e596">Ms M 21: Nachlass von Johann Jakob Hottinger (1783-1860)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11701351X">Hottinger, Johann Jakob</persName><persName type="druck" cert="high">J. J. Hottinger</persName><note type="rolle">Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

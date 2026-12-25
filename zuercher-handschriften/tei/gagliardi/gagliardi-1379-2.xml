@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1379-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappen: Helvetica (ausser Turicensia).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1379-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 115</idno><altIdentifier type="weitere"><idno>Ms T 115a</idno></altIdentifier><altIdentifier type="catalog"><idno>T 115 &amp; a.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappen: Helvetica (ausser Turicensia).</title></head>
+<msContents><summary>Sammelmappen: Helvetica (ausser Turicensia).</summary><msItem><note>2 Mappen: T 115 = Nr. 1–8; T 115a = Nr. 9-22. Wichtigere Stücke: <quote>Stattrechte der Statt Dießenhofen,</quote> 1178-1260 (Nr. 1; Hand von Joh. Hch Schinz); Offnung von Frauenfeld, 1331, und <quote>Offnung der Gefreiten Enckweillern</quote> (Kop. von 1611) (Nr. 2); Offnung von Wagenhausen, 1491 (Nr. 3) ; <quote>Memoriale ... von dem Wydumb Hoff zu Weinfelden</quote> (Nr. 4); Abrechnungen des Klosters Allerheiligen zu Schaffhausen im Amt Andelfingen, 1769-84 (Nr. 17- 18); Geburten und Todesfälle in Appenzell A.-R., 1771 (Nr. 22a, von Joh. Hch Schinz); Leibeigene und andere Einwohner der Herrschaft Kefikon, 1762 (Nr. 23).</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1379.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/0c76e7d141f540eab0a7e6dd5d48e070">Ms T 115 &amp; a: Helvetica, Sammelmappe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Schinz</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

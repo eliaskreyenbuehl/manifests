@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0430-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Heidegger: Vorlesungen Über die Chronik des Sulpicius Severus. (Band X X X I V des Nachlasses).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0430-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 183</idno><altIdentifier type="former"><idno>186</idno></altIdentifier><altIdentifier type="catalog"><idno>D 183 (186).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Heidegger: Vorlesungen Über die Chronik des Sulpicius Severus. (Band X X X I V des Nachlasses).</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Joh. Hch Heidegger: Vorlesungen Über die Chronik des Sulpicius Severus. (Band X X X I V des Nachlasses).</summary><msItem><note>Perg.-band.</note></msItem><msItem><note>Am Schlusse (<locus from="237">Bl. 237 ff.</locus>) Notizen über Marcus Aurelius.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/16. (16..). 254 später bez. Bll. Autogr. -</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 430.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/482876d3ab1c4db4b43427e6d814c268">Ms D 158 - 183: Nachlass von Johann Heinrich Heidegger (1633-1698)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

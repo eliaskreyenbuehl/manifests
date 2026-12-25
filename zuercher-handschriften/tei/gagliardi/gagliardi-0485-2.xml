@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0485-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband betr. das zürcherische Stadtgericht, zum Teil von der Hand Erhard Dürstelers.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0485-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms E 98</idno><altIdentifier type="catalog"><idno>E 98.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband betr. das zürcherische Stadtgericht, zum Teil von der Hand Erhard Dürstelers.</title><origDate notBefore="1600" notAfter="1699">(16/17..)</origDate></head>
+<msContents><summary>Sammelband betr. das zürcherische Stadtgericht, zum Teil von der Hand Erhard Dürstelers.</summary><msItem n="1">Gerichtsordnung. - &lt;16 . .&gt;. <locus from="1" to="2">Bl. 1/2</locus>.</msItem><msItem n="2">Verzeichnis der Schultheissen, 1247 bis 1754, mit Nachträgen bis 1775; und der Mitglieder, 1376-1747.<note>Mit Nachträgen von gleicher, sowie von späteren Händen, bis 1832. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. ca. 35/21. (16/17..). 54 später bez. Bll.</extent></supportDesc></objectDesc><additions><p>Dazwischen geheftet vier Perg.-bll. Bl.354 &lt;17. .&gt;.</p></additions><bindingDesc><p>Orig.-einband : Halbleder mit Pressung.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 485.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/8a0671b103db4869b43c5789f0e7c533">Ms E 1 - 44, 50 - 52, 90 - 100, 103, 120, 121, 125, 126, 132, 160 - 163: Schriften und Dokumentensammlungen von Erhard Dürsteler (1678-1766)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

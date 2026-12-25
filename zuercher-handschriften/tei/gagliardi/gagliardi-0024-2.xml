@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0024-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefband, enthaltend u. a. die Korrespondenz von Pfarrer und Professor Kasp. Waser, ca. 1598-1666.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0024-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 52</idno><altIdentifier type="former"><idno>B 40</idno></altIdentifier><altIdentifier type="former"><idno>72</idno></altIdentifier><altIdentifier type="catalog"><idno>A 52 (B 40; 72).</idno></altIdentifier></msIdentifier>
+<head><title>Briefband, enthaltend u. a. die Korrespondenz von Pfarrer und Professor Kasp. Waser, ca. 1598-1666.</title><origDate notBefore="1500" notAfter="1699">(15/16..)</origDate></head>
+<msContents><summary>Briefband, enthaltend u. a. die Korrespondenz von Pfarrer und Professor Kasp. Waser, ca. 1598-1666.</summary><msItem><note type="ueberlieferung">Originale und Kopien.</note></msItem><msItem><note>Im allgemeinen chronol. geordnet.</note></msItem><msItem><note>Zahlreiche ausländische Korrespondenten, wie: Herzogin Anna v. Württemberg, Peter Brederode, Joh. Duraeus, die franz. und engl. Protestanten u. a., ferner Briefe von Theod. Beza, sowie des Genfer und des Berner Ministeriums, Raff. Eglis und weiterer Zürcher, Lucas Gernlers, Joh. Hch Hottingers, des zürch. Ministeriums, Kasp. Wasers u. a. -</note></msItem><msItem><note>Hauptadressaten, ausser Waser: das Zürcher. Ministerium, Peter Brederode, J. J. Breitinger, Cromwell, Joh. Hch Hottinger, Karl II. von England, Joh. Rud. Stucki, Casp. Suizerus, J. J. Ulrich, Joh. Hch Waser, Joh. Rud. Wettstein u. a. Lat., franz., deutsch.</note></msItem><msItem><note>Bl. 27/28: hebräisch; Bl.342 bis 358 : lat. Inschriften und Gedichte auf verschiedene Persönlichkeiten (Burkh. Leemann, Kasp. Waser u. a., 1587-1610), z. T. von Joh. Ulr. Grob.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21. (15/16..). 358 urspr. bez. Bll. + 2 Bll. Reg. (Ca. 210 Stücke).</extent></supportDesc></objectDesc><additions><p>Hinten Register von 1779 (s. auch den vorn im Band eingehefteten Zettel von Pfr. Gessner, 1776).</p></additions><bindingDesc><p>Perg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 24.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a1954cddb6da479c90c2d065e971236a">Ms A 52: Briefband, enthaltend u.a. die Korrespondenz von Pfarrer und Professor Kasp. Waser, ca. 1598-1666</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117146080">Waser, Kaspar</persName><persName type="druck" cert="medium">Waser</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

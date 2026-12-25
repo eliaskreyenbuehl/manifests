@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-314">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Erklärungen zu Psalm I—XXI.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-314" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 148 b</idno><altIdentifier type="catalog"><idno>314</idno></altIdentifier></msIdentifier>
+<head><title>Erklärungen zu Psalm I—XXI.</title><origDate notBefore="1000" notAfter="1099">11. Jahrh.</origDate></head>
+<msContents><summary>Erklärungen zu Psalm I—XXI.</summary><msItem>(<locus from="1v">Bl. 1ᵛ</locus>) <incipit>Beatus vir etc. ac si diceret: Quidam vir exurget</incipit> (= Ps. I) ~ (<locus from="13r">13ʳ</locus>) <explicit>hucusque locutus est</explicit> (= Ps. XXI, unvollst.). <note>Voraus: Iste liber aput Hebreos intitulatur liber himnorum, aput Latinos psalterium.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="13">13 Bl.</measure><dimensions unit="cm"><note>21,0x15,8 cm.</note></dimensions></extent><collation><p>Blatt 10 bis auf eine Ecke herausgerissen.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand eng geschrieben.</p></handDesc><decoDesc><p>Ohne Titel und farbige Anfangsbuchstaben.</p></decoDesc><additions><p>(1ʳ) unten: Glosa super psaterium (!) (15. Jh.)- (13ʳ) unten von der Hand Lavaters: Lud. Lavaterus. Decreta Concilii Lateranensis sub Innocentio 3 celebrati hoc libro continentur et lectioni sunt dignissima, fuit n(empe) concilium vere antichristianum. Ms Car. C 148, 148a, 148b bildeten ursprünglich eine Hs und wurden von Prof. Fritzsche auseinandergenommen.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 314, S. 131.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/ef5db05e4c6740c9992f484571c965a5">ZBcollections: Erklärungen zu Psalm I-XXI</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCef5db05e4c6740c9992f484571c965a5">swisscollections: Erklärungen zu Psalm I-XXI</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

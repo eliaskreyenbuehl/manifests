@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-238">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>S. Augustinus: Enarrationes in psalmos CI—CXXII.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-238" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 13</idno><altIdentifier type="catalog"><idno>238</idno></altIdentifier></msIdentifier>
+<head><title>S. Augustinus: Enarrationes in psalmos CI—CXXII.</title><origDate notBefore="1000" notAfter="1199">11./12. Jahrh.</origDate></head>
+<msContents><summary><author>S. Augustinus</author>: Enarrationes in psalmos CI—CXXII.</summary><msItem>(<locus from="2r">Bl. 2ʳ</locus>) <incipit>Ecce unus pauper orat</incipit> ~ (<locus from="136v">136ᵛ</locus>) <explicit>manducate, bibite, convalescite, currite, appre- hendite.</explicit></msItem><note>Voraus: (<locus from="1v">1ᵛ</locus>) <quote>Incipiunt tractatus b. Augustini ep. a psalmo centesimo primo usque ad vicesimum secundum</quote> (<bibl>M. 37, 1293-1629</bibl>).</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="137">137 Bl.</measure><dimensions unit="cm"><note>33,6x25,8 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Dieselbe Hand wie in Ms Car. C 11 und 12.</p></handDesc><decoDesc><p>(1ᵛ) Roter Titel in Zierschrift.</p></decoDesc><additions><p>Auf dem Vorderdeckel: <quote>Aug' a centesimo primo psalmo usque ad XXIIm.</quote></p><p>Auf dem zweiten Deckel klebt Bl. 137 mit: Kommentar zum Johannes-Evangelium: <quote>Si non lavero te, non habebis partem</quote> (13./14. Jh.).</p></additions><bindingDesc><p>Holzdeckel wie Car. C 10, 11 und 12, mit zwei Schliessen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 238, S. 97.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 368"><p>Nr. 236-239 (Car. C 11, 12, 13, 14). Bruckner, Scriptoria IV S. 72: „Sehr wahrscheinlich aus der Fraumünster-Bibliothek ... Hemmerli hat einige Bemerkungen darin angebracht“. Anm. 18c: „Die vorderen und hinteren Spiegelblätter aus der Mitte des 9. Jhs ‚touronisierende‘ Minuskel. An Initialen beachte Car. C 11, f. 1ʳ P (rot, Ranken); schöner Titelaufbau. Car. C 12, f. 1ʳ A, gleicher Titel wie in Car. C 11, vgl. auch in Car. C 13, f. 1ᵛ. Car. C 14, f. 1ᵛ Titel; f. 1ʳ A. Häufig ‚Hände‘ von Hemmerli, vgl. u. a. Car. C 14, f. 1ʳ. Paläographisch gemahnt das Werk an St. Gallen“.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/193c363011f3413688eec1680ce6f3f9">ZBcollections: S. Augustinus: Enarrationes in psalmos CI-CXXII</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC193c363011f3413688eec1680ce6f3f9">swisscollections: S. Augustinus: Enarrationes in psalmos CI-CXXII</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

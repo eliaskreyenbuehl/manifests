@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0382-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Kasp. Hagenbuch: Prolegomena zur Epigraphik.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25, einzelne Stücke claude-opus-5-6), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0382-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 289</idno><altIdentifier type="former"><idno>Gal. XIX 88</idno></altIdentifier><altIdentifier type="catalog"><idno>C 289 (Gal. XIX 88).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Kasp. Hagenbuch: Prolegomena zur Epigraphik.</title><origDate notBefore="1738" notAfter="1753">(1738-53)</origDate></head>
+<msContents><summary><author>Joh. Kasp. Hagenbuch</author>: Prolegomena zur Epigraphik.</summary><msItem><note type="ueberlieferung">Grösstenteils autogr.</note></msItem><msItem>S. 1—9: Verschiedene Notizen, Aussprüche etc.</msItem><msItem>S. 11—24: Auszüge aus Briefen von Gisbertus Cuperus und Gottfr. Wilh. Leibniz an Joh. Jak. Scheuchzer, 1708—11.</msItem><msItem>S. 27—39: <title>Fasciculus epistolarum</title> <quote>... Gisberti Cuperi ad ... Marquardum Wildium nunc ... primum ex msto editae.</quote> - Kop. nach dem Dr. im ,Museum Helveticum' I (Tiguri 1746) S. 49 ff. S.43—51: Bibliographische Notizen zur Epigraphik.</msItem><msItem>S. 55-57 : Notizen über Anfang und Fortgang der epigraphischen Studien Hagenbuchs, 1738-50. S. 61-692: Prolegomena, nach sachlichen Schlagworten alphabetisch angeordnet.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22,5/17,5. (1738-53). I unbez. Bl. + 1 Bl. + 694 von H' selbst im Jahre 1753 paginierte SS. (s. seine Bemerkung Bl. Iᵛ).</extent></supportDesc></objectDesc><bindingDesc><p>Halbperg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 382.</bibl></source></recordHist><note type="bereinigung">zerfallene Absätze durch PP-OCR ersetzt (Druck gelesen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/9219383f893a483c8a8601a86866fefa">Ms C 221-224, 231, 232, 240-264, 266-295, 298-336, 339, 361, 381-384, 391-393, 396-397: Schriften von Johann Caspar Hagenbuch (1700-1763)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

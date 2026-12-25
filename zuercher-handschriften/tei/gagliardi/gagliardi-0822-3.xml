@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0822-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Wilpert Zoller: Constitutionum eccle- siae Tigurinae tom. I [resp. Tom. II].</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0822-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 188</idno><altIdentifier type="weitere"><idno>Ms J 189</idno></altIdentifier><altIdentifier type="catalog"><idno>J 188 &amp; 189.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Wilpert Zoller: Constitutionum eccle- siae Tigurinae tom. I [resp. Tom. II].</title><origDate notBefore="1700" notAfter="1799">(17.)</origDate></head>
+<msContents><summary><author>Hans Wilpert Zoller</author>: <title>Constitutionum eccle- siae Tigurinae</title> tom. I [resp. Tom. II].</summary><msItem><note><quote>Der Bd enthält ausschliesslich Druckschriften.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 20/16. (17.).</quote> <quote>2 Bde; I: 10 Drucke; II: 386 später bez. Bll. Je vorn Exlibris Zoller und Inh.-verzeichnisse von Z's Hand.</quote></extent></supportDesc></objectDesc><handDesc><p><quote>Nr. 1-8 &amp; 13 der handschriftlichen Bestandteile von Z's Hand.</quote></p></handDesc><decoDesc><p><quote>Titelbl. in Bd I Kupferstich (wie in Ms J 177 ff.).</quote></p></decoDesc><bindingDesc><p><quote>Orig.-einbände: Halbperg.</quote></p></bindingDesc></physDesc><history><provenance><quote>Vorn in Bd II der Besitzervermerk J.</quote> H. Schinz.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 822.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/4592f6b6931c42a080174d2ac83ab863">Ms J 188-189: Constitutionum ecclesiae Tigurinae</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zoller</persName><note type="rolle">Schreiber (scr); Zusammenstellender (com)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="high">J. H. Schinz</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

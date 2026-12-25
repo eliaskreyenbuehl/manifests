@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1124-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Turicensia.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1124-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 23</idno><altIdentifier type="catalog"><idno>P 23.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Turicensia.</title><origDate notBefore="1500" notAfter="1899">(15..-18..)</origDate></head>
+<msContents><summary>Sammelmappe: Turicensia.</summary><msItem><note>7 St. Hauptinhalt: Stadtzürcherischer Bericht über die Waldmannschen Unruhen, mit besonderer Einleitung (<bibl>vgl. E. Gagliardi: Dokumente z. Gesch. des Bürgermeisters H. Waldmann II 296</bibl>); H. H. Kluntz: Lobsprüche auf die zürcherischen Bürgermeister (vgl. Ms A 71 Nr. 25) ; Gutachten der Geistlichkeit über die religiösen Ansichten von Joh. Rud. Werdmüller, 1659 (ident. mit Ms A 124b Bl. 472ff. und P 2077 Nr. 7); Beschwerde des Konstaffelherrn Joh. Werdmüller gegen das Ehegericht betr. Jak. Wieland ab dem Gattikerhof, Thalwil, 1774; <quote>Gespräch zwischen zwey Landbürgern und einem Stadtbürger im Canton Zürich,</quote> anfangs 1830er Jahre; Rechnungen über Bälle im Rüden und in der Meise, 1833- , 35; Kop. einer 1599 durch Casper Schwärtter und Ulr. Zwingli angelegten Abschrift eines Ablassbriefes des Joh. v. Cardona von 1481.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. fº. (15..-18..).</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1124.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b60b00d34532488a97eb860d782dd201">Ms P 23: Sammelmappe: Turicensia</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118855344">Waldmann, Hans</persName><persName type="druck" cert="high">H. Waldmann</persName><note type="rolle">Erwähnt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/13910321X">Werdmüller, Hans Rudolf</persName><persName type="druck" cert="high">Joh. Rud. Werdmüller</persName><note type="rolle">Erwähnt</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1025377745">Schwerter, Kaspar</persName><persName type="druck" cert="medium">Casper Schwärtter</persName><note type="rolle">Beteiligt</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/138695415">Zwingli, Ulrich</persName><persName type="druck" cert="high">Ulr. Zwingli</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

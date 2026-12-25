@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1180-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Rahn: Eidgenössische Geschichten, mit Fortsetzung bis 1701.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1180-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 2233</idno><altIdentifier type="weitere"><idno>Ms P 2234</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2235</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2236</idno></altIdentifier><altIdentifier type="catalog"><idno>P 2233-36.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Rahn: Eidgenössische Geschichten, mit Fortsetzung bis 1701.</title><origDate>mit Fortsetzung bis 1701</origDate></head>
+<msContents><summary><author>Joh. Hch Rahn</author>: <title>Eidgenössische Geschichten</title>, mit Fortsetzung bis 1701.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/20. Gepresste Lederbände mit Metallschliessen. -</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1180.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/bb6a3cce42f44f18918189af3f08e863">Ms P 2233 - 2236: Johann Heinrich Rahn: Eidgenössische Geschichten. Abschrift von Hans Balthasar Ammann (1650-1723)</ref></bibl></listBibl></additional>
+<msPart n="Ms P 2233"><msIdentifier><idno>Ms P 2233</idno></msIdentifier><head>P 2233: 340 Bll.; P 2234: 420 Bll.; P 2235: 414 Bll.; P 2236: 222 Bll. (überall später foliiert).</head><msContents><msItem><note type="ueberlieferung">Kop. von Hans Balthasar Ammann.</note></msItem><msItem>P 2233: Bis 1500. -</msItem></msContents><history><provenance>Späterer Besitzer: Joh. Hch Schinz.</provenance><provenance>Der Stadtbibl. geschenkt von Frau A. J. Schinz in Liverpool, 1913.</provenance></history></msPart><msPart n="Ms P 2234"><msIdentifier><idno>Ms P 2234</idno></msIdentifier><head>P 2234: Bis 1676. -</head><msContents><msItem>Bl. 392 ff.: [<author>Joh. Georg Wagner</author>]: <title>Parisische Rey ß Handlung</title><quote>...,</quote> 1663 (Haller V 1219).</msItem></msContents></msPart><msPart n="Ms P 2235"><msIdentifier><idno>Ms P 2235</idno></msIdentifier><head>P 2235: Bis 1691. -</head><msContents><msItem>Bl. 161 ff.: [<author>Joh. Ulr. Nabholz</author>]: <quote>Kurtze ... Beschreibung Togg[enb] urger Kriegs...</quote> (vgl. Ms B 55 Nr. 1).<note>Ferner: Zusammenstellungen betr. eidgenössische und zürcherische Vogteien etc. P 2236: Bis 1701. -</note></msItem></msContents></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115599304">Rahn, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Rahn</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1613-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kd Pellikan: Deutsche Uebersetzung aristote</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1613-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. I 168</idno><altIdentifier type="weitere"><idno>Ms Car. I 169</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. I 168-169.</idno></altIdentifier></msIdentifier>
+<head><title>Kd Pellikan: Deutsche Uebersetzung aristote</title><origDate when="1542">1542.</origDate></head>
+<msContents><summary>Kd Pellikan: Deutsche Uebersetzung aristote-</summary><msItem><note>lischer Schriften.</note></msItem><msItem><note>fragm.</note></msItem><msItem><note type="ueberlieferung">Autogr. Vgl. O. F. Fritzsche, Catal. librorum msscr.</note></msItem><msItem><note>I, in: Index lectionum in Academia Turicensi (Sommersem. 1848), S. 4 Nr. 3-4.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 168:23/17. 1542. 219 später bez. Bll.-169:21/15. 1541- 1542. 285 später bez. Bll. Einband: Beschr. Perg.-fragment.</extent></supportDesc></objectDesc><bindingDesc><p>Einband : Beschr. Perg.-</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1613.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/41d840ae10434d8abf6c709607578c8f">Ms Car I 168: Konrad Pellikan: Deutsche Übersetzung aristotelischer Schriften</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/53c713eb76bc4660add2cc8dfc6d1229">Ms Car I 169: Konrad Pellikan: Deutsche Übersetzung aristotelischer Schriften</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

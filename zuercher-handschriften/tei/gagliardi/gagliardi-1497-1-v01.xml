@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1497-1-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Urkunden zur Walliser Geschichte.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1497-1-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 109</idno><altIdentifier type="catalog"><idno>W 109.'</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Urkunden zur Walliser Geschichte.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband: Urkunden zur Walliser Geschichte.</summary><msItem><note>473 urspr. bez. Bll. Enthält hauptsächlich Bündnisse, Abschiede etc., 1305-1689; dazwischen geschichtliche Notizen (Bl. 1 ff. Abriss über die Jahre 1211- 1560; Bl. 66 ff. Krieg zwischen Savoyen, Bern und Wallis, 1611; Bl. 160ff. <quote>Brevis narratio de foedere Uraniae renovato 1696;</quote> Bl. 381 ff. <quote>Chro- nologia historica Sedunensium episcoporum, bis</quote> 1701 ; Bl. 420ff. Verzeichnis der Landeshauptleute im Wallis, 1291-1689).</note></msItem><msItem><note>Bl. 425 ff. Verzeichnis der von Maria Erpen, Gattin des Petrus Faber, der Anna Maria Mathieu zur Verwahrung übergebenen Bücher (undat.; nach 1718). -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/16. (17..).</extent></supportDesc></objectDesc><bindingDesc><p>Lederband.</p></bindingDesc></physDesc><history><provenance>Frühere Besitzer: Egnatius Eugenius Venez; Jos. Ant. Tscheinen; Moritz Tscheinen; Frdr. Staub (1869).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1497.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1497-1 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3bcb4b9cb9c547efa7f157a5542e6f53">Ms W 109: Urkunden zur Walliser Geschichte. Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

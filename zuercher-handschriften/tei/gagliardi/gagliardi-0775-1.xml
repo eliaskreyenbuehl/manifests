@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0775-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Rud. Hess: Repertorium recessum Helvetiorum in comitiis exaratorum oder Erster [resp. ander] Theil des Haubt Registers gmeiner und bsonderbarer eidtgnösischer Abscheiden, welche bey Handen lobl. Statt Zürich und in dero Archivis zu finden, nach dem Alphabeth ... zůsamen getragen auf gnedigen Befelch einer hochweysen Oberkeit durch Johan Rodolff Hessen ..., 1683.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0775-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 47</idno><altIdentifier type="weitere"><idno>Ms J 48</idno></altIdentifier><altIdentifier type="catalog"><idno>J 47 &amp; 48.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Rud. Hess: Repertorium recessum Helvetiorum in comitiis exaratorum oder Erster [resp. ander] Theil des Haubt Registers gmeiner und bsonderbarer eidtgnösischer Abscheiden, welche bey Handen lobl. Statt Zürich und in dero Archivis zu finden, nach dem Alphabeth ... zůsamen getragen auf gnedigen Befelch einer hochweysen Oberkeit durch Johan Rodolff Hessen ..., 1683.</title><origDate when="1683">1683</origDate></head>
+<msContents><summary><author>Joh. Rud. Hess</author>: <title>Repertorium recessum</title> Helvetiorum in comitiis exaratorum oder Erster [resp. ander] Theil des Haubt Registers gmeiner und bsonderbarer eidtgnösischer Abscheiden, welche bey Handen lobl. Statt Zürich und in dero Archivis zu finden, nach dem Alphabeth ... zůsamen getragen auf gnedigen Befelch einer hochweysen Oberkeit durch Johan Rodolff Hessen ..., 1683.</summary><msItem><note><quote>Nach Materien alphab. geordnet.</quote></note></msItem><msItem><note><quote>Bd I: A—K. Bd II: L—Z.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 32/20. 1683.</quote> <quote>2 Bde; I: 615 später bez. Bll.; II: 618 später bez. Bll. Vom zweiten Landfrieden (1531) bis zur Gegenwart.</quote></extent></supportDesc></objectDesc><handDesc><p><quote>Von einer einzigen Hand.</quote></p></handDesc><additions><p><quote>Vorn in Bd I Widmung an BM. und Räte und darauf bezügliches Ratserkenntnis vom 14. Nov. 1683, sowie Reg. Je hinten Nachträge.</quote></p></additions><bindingDesc><p><quote>Orig.-einbände: gepr. Ldr mit Metallschliessen.</quote></p><p><quote>Titelblätter Perg.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 775.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/5dfcc0e318a94aaf87d3b4bd1de3df67">Ms J 47 - 48: Johann Rudolf Hess: Repertorium recessum Helvetiorum in comitiis exaratorum</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089528019">Hess, Hans Rudolf, Ratsherr</persName><persName type="druck" cert="high">Joh. Rud. Hess</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

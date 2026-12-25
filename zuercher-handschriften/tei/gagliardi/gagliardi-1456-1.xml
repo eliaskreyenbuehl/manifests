@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1456-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass des Bürgermeisters J. J. Hess.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1456-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms V 301</idno><altIdentifier type="weitere"><idno>Ms V 302</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 303</idno></altIdentifier><altIdentifier type="catalog"><idno>V 301-303.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass des Bürgermeisters J. J. Hess.</title></head>
+<msContents><summary>Nachlass des Bürgermeisters J. J. Hess.</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1456.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/907f8c3e15664c2093d43c66dd14acb4">Ms V 301 - 303: Briefe und andere Dokumente aus dem Nachlass von Johann Jakob Hess (1791-1857)</ref></bibl></listBibl></additional>
+<msPart n="1"><msIdentifier><idno>1</idno></msIdentifier><head>V301:</head><msContents><msItem n="1">Briefe von H' an Landammann Baumgartner in St. Gallen, 1831-39. -</msItem><msItem n="2">Briefe von H' an Dekan Frei in Trogen, 1839-52. -</msItem><msItem n="3">-4. Briefe von H' an General C. de Laharpe in Lausanne, 1831-38, und an Dekan Pupikofer in Bischofszell, 1840-57. -</msItem><msItem n="5">-6. Briefe von H' an Regierungsrat Dr. Karl Schnell in Burgdorf, 1832-40, und an Joh. Kaspar Zellweger in Trogen, 1834-44. -</msItem><msItem n="7">-12. Briefe von H' an Joh. Kaspar Zellweger, 1845-54 (Nr. 7) und an Frau H'-Wegmann, 1790-97 (Nr. 8) ; Notizen über Ratssitzungen, 1835 (Nr. 9) ; verschiedene Schriftstücke z. T. amtlicher Art, Briefentwürfe etc. (Nr. 10-12). -</msItem><msItem n="13">1 Mappe, 13.-16. Entlassungs- und Dankurkunden, 1840-53. -</msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Mappe. 1 Mappe. 1 Mappe. 1 Mappe. 4 Stück, z. T. gebunden, z. T. in Etui.</extent></supportDesc></objectDesc></physDesc></msPart><msPart n="2"><msIdentifier><idno>2</idno></msIdentifier><head>V 302:</head><msContents><msItem n="1">Briefe von Dekan Frei, 1827-52. -</msItem><msItem n="2">Briefe von Dekan Pupikofer, 1843-57. -</msItem><msItem n="3">-5. Briefe von C. de Laharpe, 1828-38 (Nr. 3), von Seminardirektor Wehrli in Kreuzlingen, 1843-55 (Nr. 4), und von Joh. Kaspar Zellweger, 1840-53 (Nr. 5). -</msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Mappe. 1 Mappe. 1 Mappe.</extent></supportDesc></objectDesc></physDesc></msPart><msPart n="3"><msIdentifier><idno>3</idno></msIdentifier><head>V 303: 1.-189. Briefe von Verschiedenen.</head><physDesc><objectDesc><supportDesc><extent>8 Mappen.</extent></supportDesc></objectDesc></physDesc></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut bestandsbildner rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116768274">Hess, Johann Jakob</persName><persName type="druck" cert="high">J. J. Hess</persName><note type="rolle">Verfasser (aut); Bestandsbildner; Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

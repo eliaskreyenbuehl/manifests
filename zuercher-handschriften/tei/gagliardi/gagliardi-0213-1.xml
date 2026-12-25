@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0213-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband, enthaltend Schriften zur Geschichte der Stadtbibliothek, ca. 1631-83.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0213-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 89</idno><altIdentifier type="former"><idno>428</idno></altIdentifier><altIdentifier type="catalog"><idno>B 89 (428).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband, enthaltend Schriften zur Geschichte der Stadtbibliothek, ca. 1631-83.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Sammelband, enthaltend Schriften zur Geschichte der Stadtbibliothek, ca. 1631-83.</summary><msItem><note>Nr. 1 &amp; 2 Drucke.</note></msItem><msItem n="3">Aufruf des Bibliothekars zur Unterstützung der Stadtbibliothek. -<note>Nach 1631 verfasst.</note><note>Lat. 4 unbez. Bll.</note></msItem><msItem n="4"><author>J. J.Wagner</author>, Dr. med.: <title>Historia bibliothecae Tigurinorum civicae</title> <quote>a J' J' W'</quote> ... <quote>conscripta ... 1683.</quote> - In drei Teilen.</msItem><msItem n="5"><title>Leges bibliothecae Tigurinorum civicae fundatae VI. februarii 1629</title>. - Lat. und deutsch.</msItem><msItem n="6"><title>Dis sind die Namen der Herren Curatorn von geist- und weltlichem Stand</title>, <quote>welche der Burger bibliothec von Zeit an dero Stiftung biß jetzo vorgestanden,</quote> 1629-83. <locus from="35" to="37">Bl. 35-37</locus></msItem><msItem n="7"><author>Balth. Venator</author>: <title>Donarium in nova Tigurinorum bibliotheca suspendendum</title>, 1629. -<note>Gedicht in deutscher Uebersetzung von Inspektor Wilh. Simler.</note><note type="ueberlieferung">In lat. Form gedr. : Nbl. Stadtbibl. Z. 1661. <locus from="41" to="42">Bl. 41/42</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/15. (16..). 4 unbez. Bll. + 42 später bez. Bll. (Rest leer).</extent></supportDesc></objectDesc><handDesc><p>Nr. 3 von anderer Hand als Nr. 4 - 7 .</p><p>Hand von Nr. 4. Bl. 29-34</p></handDesc><bindingDesc><p>Orig.-einband: gepr. Leder.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 213.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f38024bd3bf2496791a8708dffb5e333">Ms B 89: Sammelband, enthaltend Schriften zur Geschichte der Stadtbibliothek</ref></bibl></listBibl><listBibl>Vgl. <bibl>über Wagner Nbl. Stadtbibl. Z. 1843 S. 33, Anm. 29, und 1845 S. 76. Bl. 1-25</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/104304073">Wagner, Johann Jacob</persName><persName type="druck" cert="medium">Wagner</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117369993">Venator, Balthasar</persName><persName type="druck" cert="medium">Venator</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

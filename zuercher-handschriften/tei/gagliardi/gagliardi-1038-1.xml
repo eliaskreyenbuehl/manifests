@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1038-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Leu: Collectanea Lucernensia.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1038-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 460</idno><altIdentifier type="catalog"><idno>L460.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Leu: Collectanea Lucernensia.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Joh. Leu</author>: <title>Collectanea Lucernensia</title>.</summary><msItem n="1"><title>Wei[t]läuffige Beschreibung des Landts Entlibuch</title> ... -<note>Mit zahlreichen Aktenstücken, Satzungen etc. <locus from="1" to="318">S. 1-318</locus></note></msItem><msItem n="2">Beschreibung des luzernischen Bauernaufstands, 1513. <locus from="321" to="324">S.321—324</locus></msItem><msItem n="3">Urkunde des Hemmanus de Rusegk zu Büren betr. den Altar- und Sakramentsraub zu Ettiswil (Willisau), 11. Juni 1497. -</msItem><msItem n="4">Lat. S. 325-331 4. <title>Species facti, concernens litem Udlingenswilensem</title> a.º <quote>1726.</quote> - Mit weiteren dazu gehörenden Schriftstücken. - Lat. <locus from="335" to="427">S.335—427</locus></msItem><msItem n="5">Ueber die Eingabe des Stifts St. Leodegar an das Konzil von Konstanz, 1415. -<note type="ueberlieferung">Nach Cysat. <locus from="429" to="436">S. 429—436</locus></note></msItem><msItem n="6">Privileg König Rudolfs an Luzern betr. Annahme von Lehen; Wien, 11. Nov. 1276. - Lat. <locus from="437">S. 437</locus></msItem><msItem n="7"><author>Felix Balthasar</author>: Ueber einen Anstand Luzerns mit der Kurie, 1748. - Lat. <locus from="439" to="442">S. 439-442</locus></msItem><msItem n="8">Vorgehen gegen verkappte Protestanten im Kanton Luzern, 1747. <locus from="443" to="456">S. 443-456</locus></msItem><msItem n="9">Schriftstücke betr. den Streit zwischen Luzern und dem Entlebuch: <title>Ausführlicher grundtlicher Bericht der Streitigkeiten zwischent lobl. Stadt Lucern</title> <quote>... und dem Land Endtlibuch ...,</quote> 1653. -<note>Mit Aktenstükken.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 24/19. (17..). 551 z. T. urspr. bez. SS. Auf dem Titelbl.</extent></supportDesc></objectDesc><additions><p>Exlibris Nr. 1 J. Leu.</p><p>Auf dem Titelbl. Exlibris Nr. 1 J. Leu. S. 457-551</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1038.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/48ec35fcafc54b5d87c27bceb0b28b14">Ms L 460: Collectanea Lucernensia</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/123831695">Balthasar, Joseph Anton Felix von</persName><persName type="druck" cert="high">Felix Balthasar</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

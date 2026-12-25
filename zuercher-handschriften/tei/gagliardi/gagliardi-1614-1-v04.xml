@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1614-1-v04">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schriften Joh. Jak. Breitingers.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1614-1-v04" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. I 180</idno><altIdentifier type="weitere"><idno>Ms Car. I 181</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. I 182</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. 1180—182.</idno></altIdentifier></msIdentifier>
+<head><title>Schriften Joh. Jak. Breitingers.</title><origDate when="1614">1614</origDate></head>
+<msContents><summary>Schriften Joh. Jak. Breitingers.</summary><msItem><note type="ueberlieferung">Autograph.</note></msItem><msItem><note>Deutsch.</note></msItem><msItem><note>181: <quote>Memoralia in epistolam Petri priorem caput 1. et 2ᵘᵐ usq. ad vers. nonum.</quote> - Autogr. Deutsch.</note></msItem><msItem><note>182: 41 Predigten über den 1. Petrusbrief. -</note></msItem><msItem><note type="ueberlieferung">Autograph.</note></msItem><msItem><note>Deutsch.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>Pp. 180: 21/16. 1614. 115 urspr. bez. Bll. - 448 urspr. bez. Bll. + 26 unbez. Bll. Reg. 180: Predigten über den zweiten Petrusbrief. -</extent></supportDesc></objectDesc><bindingDesc><p>In losen, einzeln foliiertenBogen.-181:21/16. 1609-10. Einband: Beschriebenes Perg.-fragm.</p><p>182: 21,5/17. 1609-10. Einband: Beschriebenes Perg.-fragm.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1615.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1614-1 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/7433efc4d703422fa591cd12d6dad853">Ms Car I 180-182: Predigten Johann Jakob Breitingers über die Petrusbriefe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118659952">Breitinger, Johann Jakob</persName><persName type="druck" cert="high">Joh. Jak. Breitingers</persName><note type="rolle">Verfasser (aut); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

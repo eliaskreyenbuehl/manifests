@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1457-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefe von und an Ratsherr Joh. Martin Usteri.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1457-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms V 311</idno><altIdentifier type="weitere"><idno>Ms V 312</idno></altIdentifier><altIdentifier type="catalog"><idno>V 311-312.</idno></altIdentifier></msIdentifier>
+<head><title>Briefe von und an Ratsherr Joh. Martin Usteri.</title></head>
+<msContents><summary>Briefe von und an Ratsherr Joh. Martin Usteri.</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1457.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/89c2cfd30e234541b8e83422bc9e4761">Ms V 311 - 312: Briefe von und an Johann Martin Usteri (1763-1827)</ref></bibl></listBibl></additional>
+<msPart n="Ms V 311"><msIdentifier><idno>Ms V 311</idno></msIdentifier><head>V 311. 1: Versetzt nach FA Escher.</head><msContents><msItem><note>2-6: Briefe von U' an Verschiedene. -</note></msItem><msItem><note>1 Konvolut.</note></msItem></msContents></msPart><msPart n="Ms V 312"><msIdentifier><idno>Ms V 312</idno></msIdentifier><head>V312: Briefe Verschiedener an U. -</head><msContents><msItem><note>4 Mappen (Nr. 1-30; 31-74; 75-125; 126- 146).</note></msItem><msItem><note>In der letzten Mappe als Nr. 147: Briefe U's von seiner Reise, 1783/84.</note></msItem></msContents></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11880362X">Usteri, Johann Martin</persName><persName type="druck" cert="high">Joh. Martin Usteri</persName><note type="rolle">Verfasser (aut); Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

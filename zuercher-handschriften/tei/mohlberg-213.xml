@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-213">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Cicero: Cato; de officiis.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-213" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 218</idno><altIdentifier type="catalog"><idno>213</idno></altIdentifier></msIdentifier>
+<head><title>Cicero: Cato; de officiis.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Cicero: Cato; de officiis.</summary><msItem n="1">(<locus from="1r" to="21r">Bl. 1ʳ–21ʳ</locus>) <title>[Cato maior sive de senectute]</title>: [O] <quote>Tite si quid ego adiuro</quote> (Hs: <quote>adiuto</quote>), mit Glossen.</msItem><msItem n="2">(<locus from="21v" to="114r">21ᵛ–114ʳ</locus>) <quote>M. T. C. Arpinatis consulisque romani ac oratorum maximi ad M. T. C. filium suum: [Q] uamquam te Marce,</quote> mit Glossen. <note>Folgt: (<locus from="114">114</locus>) <quote>Excellunt cunctos</quote> ... <bibl>(gedr. A. Riese, Anthologia latina, Nr. 785)</bibl>.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="114">114 Bl. (+ I–VII).</measure><dimensions unit="cm"><note>30,0x21,0 cm.</note></dimensions></extent><collation><p>Voraus: 7 unbeschriebene Blätter.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer Hand.</p></handDesc><bindingDesc><p>Grauer Pappband.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 213, S. 84.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/3207bddc8df64dfd80601775043f5cda">ZBcollections: Cicero: Cato; de officiis.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC3207bddc8df64dfd80601775043f5cda">swisscollections: Cicero: Cato; de officiis.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

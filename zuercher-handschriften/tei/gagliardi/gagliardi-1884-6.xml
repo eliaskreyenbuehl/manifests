@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1884-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schweizer Jahrgänger-Verein 1860 von Zürich und Umgebung.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1884-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z III 204</idno><altIdentifier type="weitere"><idno>Ms Z III 205</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 206</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 207</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 208</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 209</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 210</idno></altIdentifier><altIdentifier type="catalog"><idno>Z 111 204-210.</idno></altIdentifier></msIdentifier>
+<head><title>Schweizer Jahrgänger-Verein 1860 von Zürich und Umgebung.</title><origDate notBefore="1900" notAfter="1943">1900-43</origDate></head>
+<msContents><summary>Schweizer Jahrgänger-Verein 1860 von Zürich und Umgebung.</summary><msItem><note>208: Kassabuch. -</note></msItem><msItem><note>1 Band.</note></msItem><msItem><note>209: Mitgliederverzeichnis. -</note></msItem><msItem><note>1 Band.</note></msItem><msItem><note>210: Erinnerungen an die Pariser Reise, 1931. -</note></msItem><msItem><note>1 Band.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>204-207: Protokolle, 1900-43. -3 Bände + 1 Heft.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1884.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/5198e9b0436f449b8076c93a493c91ce">Ms. Z III 204 - 210: Schweizer Jahrgänger-Verein von Zürich und Umgebung 1860 : Körperschaftsarchiv</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

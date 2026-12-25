@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1526-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Turicensia.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1526-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 485</idno><altIdentifier type="catalog"><idno>W485.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Turicensia.</title><origDate notBefore="1600" notAfter="1799">(16../17..)</origDate></head>
+<msContents><summary>Sammelband: Turicensia.</summary><msItem><note>Ehegerichtsordnung, ca. 1658 (Nr. 3) ; <author>Pfr Hans Hch Fäsi</author> : Verzeichnis der zürcherischen Vogteien, 1612 (Nr. 4; mit Nachträgen Anderer bis 1743): derselbe: Verzeichnis der zürcherischen Pfarreien und Filialen sowie der Schulstellen, 1612 (Nr. 7; Nachträge bis 1797); derselbe: Weinrechnungen, 1433-1606 (Nr. 8; Nachträge bis 1633); etc.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/15. (16../17..). 2 SS. +55 + 80 + 73 Bll. + 30 SS. + 125 Bll. + 227 SS. (Paginierung bzw. Foliierung teilweise urspr.).</extent></supportDesc></objectDesc><bindingDesc><p>Gepr. Lederband mit Metallschliessen.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1526.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/28262f04dce34665bdbe88e2405f0d59">Ms W 485: Turicensia. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

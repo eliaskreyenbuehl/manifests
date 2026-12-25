@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-280">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Excerpte aus Schriften Senecas; Vita Senecas.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-280" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 115</idno><altIdentifier type="catalog"><idno>280</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Excerpte aus Schriften Senecas; Vita Senecas.</title><origDate notBefore="1400" notAfter="1499">14. u. 15. Jahrh.</origDate></head>
+<msContents><summary>Sammelband: Excerpte aus Schriften Senecas; Vita Senecas.</summary><msItem n="I">I.- <note>Excerpte aus Seneca:</note><msItem n="1"><author>Lucii Annei Senece Cordubensis</author> <title>de beneficiis</title>: (<locus from="1r" to="3v">Bl. 1ʳ–3ᵛ</locus>) Liber I ~ (<locus from="9r" to="9v">9ʳ–9ᵛ</locus>) Liber VI (unvollst.)</msItem><msItem n="2">(<locus from="10r">10ʳ</locus>) <title>[de clementia]</title>: <incipit>a fortuna tua non potes</incipit> ~ (<locus from="10v">10ᵛ</locus>) <explicit>pugnantissime sunt apes</explicit> <note>(= I 8-19)</note></msItem></msItem><msItem n="II">(<locus from="11r">11ʳ</locus>) <title>Excerpta de Vita Senece stoici virique clarissimi</title>: <incipit>Vitam Ciceronis urbis Rome con- sularis viri ... fili mi suavissime Polidore</incipit> ~ (<locus from="27v">27ᵛ</locus>) <explicit>Reliquos autem de quibus dicendum restat, libri sequentes habebunt. Deo gratias.</explicit></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="mixed"><support>Perg. (1-10), Pap. (11-27).</support><extent><measure type="leavesCount" quantity="27">27 Bl.</measure></extent><collation><p>Nach Bl. 9 und nach Bl. 10 fehlen mehrere Blätter.</p></collation></supportDesc></objectDesc><handDesc><p>Von zwei Schreibern.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p>Vorne (innen): Mscr. 13. — <bibl>O. F. Fritzsche, Catalogi librorum Msscr. ... I, in: Index lectionum ... (Turici 1848) S. 8.</bibl></p></additions><bindingDesc><p>Starker Holzdeckel mit rosafarbenem Leder überzogen. Spur einer Schliesse aus Kupfer mit den Buchstaben M. A.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 280, S. 119.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/cd40b1229bcd446dba2658db6dc2cccd">ZBcollections: Sammelband: Excerpte aus Schriften Senecas; Vita Senecas</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCcd40b1229bcd446dba2658db6dc2cccd">swisscollections: Sammelband: Excerpte aus Schriften Senecas; Vita Senecas</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

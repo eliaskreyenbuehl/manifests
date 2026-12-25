@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1510-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Jak. Bodmer: Rudolf Brun", Rudolf Schöno" und Die Schweizer über dir, Zürich".</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1510-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 341</idno><altIdentifier type="catalog"><idno>W 341.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Jak. Bodmer: Rudolf Brun", Rudolf Schöno" und Die Schweizer über dir, Zürich".</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Joh. Jak. Bodmer: Rudolf Brun", Rudolf Schöno" und Die Schweizer über dir, Zürich".</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/13. (17..). 13 + 88 + 72 + 60 + 60 urspr. bez. SS. Kop. Vorangestellt: Auszug aus Bullingers Tigurinern,, - Geschenk von Pfr Hch Ulrich an Joh. Schoch, 1790.</extent></supportDesc></objectDesc><bindingDesc><p>Halbperg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1510.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-15008">e-manuscripta: Ms W 341</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/759756/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9ea5ccfad3044f2c9f61cfb7546b3577">Ms W 341: Texte von Johann Jakob Bodmer (1698-1783). Abschriften</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118512315">Bodmer, Johann Jakob</persName><persName type="druck" cert="high">Joh. Jak. Bodmer</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

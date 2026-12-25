@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1625-3-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Jak. Breitinger: Predigten.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1625-3-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. III 208</idno><altIdentifier type="weitere"><idno>Ms Car. III 209</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. III 210</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. III 211</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. 111 208-211.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Jak. Breitinger: Predigten.</title><origDate notBefore="1616" notAfter="1633">1616-33</origDate></head>
+<msContents><summary><author>Joh. Jak. Breitinger</author>: Predigten.</summary><msItem><note type="ueberlieferung">Autograph.</note></msItem><msItem>208 : <quote>Ein kurtze Predig von des Herren Nacht- mahl...:</quote> 2.. Dez. 1616. -</msItem><msItem>1 unbez. + 12 urspr. bez. Bll. 209: Ueber 1. Kor. 11, 29; 12. Mai 1616. -</msItem><msItem>1 unbez. + 18 urspr. bez. Bll. 210: Vorbereitungspredigt für das Abendmahl; Sonntag vor Pfingsten 1633. -</msItem><msItem>14 z. T. ' urspr. bez. Bll. 211: Ebenso; 21. Dez. 1617. -</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/16. 1616-33. 4 Hefte. 15 urspr. bez. Bll.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1625.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1625-3 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3a9cac8dfa2d4567b6d783f17b4f4375">Ms Car III 208: Johann Jakob Breitinger: Ein kurtze Predig von des Herren Nachtmahl</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d598e18b86ab4338815d948182f48a51">Ms Car III 209: Johann Jakob Breitinger: Ein Predig über die Wort des h. Apostels Pauli, in der 1. Epistel an die Corinth. am 11. Cap. v. 29.</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c897b438efef4d808f114b16ef1b9691">Ms Car III 210: Johann Jakob Breitinger: Vorbereitungspredigt für das Abendmahl</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/bbd49af0f1c3472185dd002ef4f97b2e">Ms Car III 211: Johann Jakob Breitinger: Ein Predig zur Vorbereitung zu des Herren Nachtmahl.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118659952">Breitinger, Johann Jakob</persName><persName type="druck" cert="high">Joh. Jak. Breitinger</persName><note type="rolle">Verfasser (aut); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

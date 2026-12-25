@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0186-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Josua Finsler: Poematia [!] Josuei Vinsleri Tigurini, ecclesiae Biennensis ministri, conscripta ab anno dni. 1572 et deinceps, quae ipse nugas suas appellare solitus erat.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0186-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 47</idno><altIdentifier type="weitere"><idno>Ms B 48</idno></altIdentifier><altIdentifier type="former"><idno>113 &amp; 114</idno></altIdentifier><altIdentifier type="catalog"><idno>B 47 &amp; 48 (113 &amp; 114).</idno></altIdentifier></msIdentifier>
+<head><title>Josua Finsler: Poematia [!] Josuei Vinsleri Tigurini, ecclesiae Biennensis ministri, conscripta ab anno dni. 1572 et deinceps, quae ipse nugas suas appellare solitus erat.</title><origDate notBefore="1500" notAfter="1699">(15/16..)</origDate></head>
+<msContents><summary><author>Josua Finsler</author>: <title>Poematia</title> [!] <quote>Josuei Vinsleri Tigurini, ecclesiae Biennensis ministri, conscripta ab anno dni. 1572 et deinceps, quae ipse nugas suas appellare solitus erat.</quote></summary><msItem><note>Orig.-umschläge: Perg. 2 Bde; I: 598 später bez. SS., II: 604 z. T. urspr. bez. SS. Epigramme, Elogien, Epitaphien, Elegien etc., z. T. anknüpfend an historische Persönlichkeiten und Ereignisse der Schweiz und des Auslandes, ferner religiöse Gedichte etc. -</note></msItem><msItem><note>Bd I: 1572-76. Bd II: 1576-89. Vorangestellt (<locus from="1" to="18">S. 1-18</locus>), als Nachtrag : Gedichte von 1589/90.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/21. (15/16..).</extent></supportDesc></objectDesc><additions><p>Mit zahlreichen Korrekturen und Nachträgen, z. T. von anderen Händen.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 186.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/428cd219eb7d4c8397ce677e29e64a6e">Ms B 47 &amp; 48: Poematia [!] Josuei Vinsleri Tigurini, ecclesiae Biennensis ministri, conscripta ab anno dni. 1572 et deinceps, quae ipse nugas suas appellare solitus erat</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/108940798X">Finsler, Josua</persName><persName type="druck" cert="high">Josua Finsler</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

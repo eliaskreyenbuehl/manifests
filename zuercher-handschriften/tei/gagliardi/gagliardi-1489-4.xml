@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1489-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Jak. Rahn: Geistliches Pfrundenbuch.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1489-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 85</idno><altIdentifier type="catalog"><idno>W85.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Jak. Rahn: Geistliches Pfrundenbuch.</title><origDate when="1756">1756</origDate></head>
+<msContents><summary>Hans Jak. Rahn: Geistliches Pfrundenbuch.</summary><msItem><note>Originaltitel: <quote>Verzeichnus aller Pfarreren, Helferen, Schulmeisteren und anderer geistlicher Persohnen, so sint der sel. Reformation die Kirchen und Schulen der Statt und Landschafft Zürich, item in den landfridlichen Landen, versehen haben.</quote></note></msItem><msItem><note>Mit Nachträgen derselben Hand bis 1764.</note></msItem><msItem><note>Nach den Pfarreien geordnet.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 36/23. 1756. 286 urspr. bez. Bll. (Rest leer).</extent></supportDesc></objectDesc><additions><p>Hinten Ortsregister.</p></additions><bindingDesc><p>Halblederband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1489.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8ada28815cfe4380ac2870795f1373f0">Ms W 85: Hans Jakob Rahn: Geistliches Pfrundenbuch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

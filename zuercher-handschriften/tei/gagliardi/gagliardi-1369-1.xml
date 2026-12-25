@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1369-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelbände: Gedichte, Aufsätze, Briefe eto.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1369-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 721</idno><altIdentifier type="weitere"><idno>Ms S 722</idno></altIdentifier><altIdentifier type="catalog"><idno>S 721-722.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelbände: Gedichte, Aufsätze, Briefe eto.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelbände: Gedichte, Aufsätze, Briefe eto.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/12. (17..).</extent></supportDesc></objectDesc><bindingDesc><p>Pappbände; 721: 160 später bez. Bll.; 722; 248 später bez. Bll. Verschiedene Schreiber.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1369.</bibl></source></recordHist><note type="bereinigung">Zeilen nach Zonen der Seite neu zugeteilt (Druck angesehen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/74beee3a69b94670871300a4ff335f47">Ms S 721 - 722: Gedichte, Aufsätze, Briefe und andere Dokumente. Sammelbände</ref></bibl></listBibl></additional>
+<msPart n="721"><msIdentifier><idno>721</idno></msIdentifier><head>S 721: Nach Ausweis der Inhaltsverzeichnisse (Bl. 91 und Bl. 150v-152) fehlt eine Reihe von Stücken.</head><msContents><msItem><note>Nr. 6: Brief von Dr. Joh. Georg Zimmermann in Hannover an Schmid in Brugg, 31. Juli 1769 (Kop.).</note></msItem><msItem><note>Hinten (<locus from="154" to="156">Bl. 154-156</locus>) eingeheftet: Briefwechsel von Ratsherr Gessner mit Pfr Joh. Wilh. Schlegel in Maihingen u. a.</note></msItem></msContents></msPart><msPart n="722"><msIdentifier><idno>722</idno></msIdentifier><head>S 722: Briefe an fingierte Persönlichkeiten über Tagesereignisse, Literarisches etc.; Gedichte und Aufsätze französischer und deutscher Verfasser.</head><msContents><msItem>Bl. 202 ff.: Joh. Casp. <author>Lavater</author>: <title>Der wahre Charakter eines Bauren zu Hirslanden bey Zürich</title>, 1765.</msItem></msContents></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

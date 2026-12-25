@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1326-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Zürcher- und Schweizerchronik, ca. 1540.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1326-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 427</idno><altIdentifier type="catalog"><idno>S 427.</idno></altIdentifier></msIdentifier>
+<head><title>Zürcher- und Schweizerchronik, ca. 1540.</title><origDate when="1609">Ca. 1609.</origDate></head>
+<msContents><summary>Zürcher- und Schweizerchronik, ca. 1540.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/16. Ca. 1609. 100 urspr. bez. Bll. Vgl. Ms S 409 Nr.</extent></supportDesc></objectDesc><additions><p>Auf dem Vorsatzblatt Federproben : <quote>Caspar Engeler</quote> und <quote>Jacob Forrer.</quote></p><p>Auf dem folgenden Blatt Verzeichnis der auf Winterthur bezüglichen Stellen der Chronik.</p></additions><bindingDesc><p>Orig.-einband: beschriebenes Perg.-fragment.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1326.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4a495e0c39434da2af2bbe13d339c8f7">Ms S 427: Zürcher- und Schweizerchronik</ref></bibl></listBibl><listBibl><bibl>1. Von R. Luginbühl beschrieben und auszugsweise gedruckt im Jahrbuch für schweizerische Geschichte 32 S. 139 ff. (bes. S. 145/46).</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

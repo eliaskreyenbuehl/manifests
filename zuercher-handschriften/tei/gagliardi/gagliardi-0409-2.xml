@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0409-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Medizinische Rezepte.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0409-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 78</idno><altIdentifier type="former"><idno>436</idno></altIdentifier><altIdentifier type="catalog"><idno>D 78 (436).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Medizinische Rezepte.</title><origDate notBefore="1600" notAfter="1699">(16 ..)</origDate></head>
+<msContents><summary>Sammelband: Medizinische Rezepte.</summary><msItem><note><title>Ein Arstedie (!) Buech</title>, <quote>darein viell guder Künste stehen, so probieret sein undt guet bevunden.</quote></note></msItem><msItem><note>Einband: Perg. 188 urspr. bez. Bll. Der ursprüngliche Bestand umfasst 601 von späterer Hand nummerierte Rezepte von einer Hand; der spätere Schreiber fügte Nr. 602 bis 631 hinzu und nach teilweiser Neunummerierung der alten Rezepte die Nummern 4-26, 111-116,120,133 und 160-167 einer zweiten Serie; der zweite Schreiber vermerkte auf einem Bl. 5r eingehefteten fremden Rezept: <quote>Anno 1665 den 15. April von Meister Ditrich Borten vor unsern Jacob. ...</quote> - Bl. 174v zu Rezept 624 (<locus from="45">45</locus>) von demselben Schreiber: <quote>von Ernst Wulfhagen 1644 gestuwwen (?).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/15. (16 ..).</extent></supportDesc></objectDesc><additions><p>Mehrere Rezepte mit dem Monogramm <quote>E WH.</quote> - Vorne später eingeheftetes Reg. von der Hand des zweiten Schreibers, in niederdeutscher Sprache, mit Nachtrag.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 409.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/5cb0e8e43bef4ca4bf7ab09819b6988e">Ms D 78: Medizinische Rezepte. Sammelband</ref></bibl></listBibl><listBibl>Vgl. <bibl>Ms D 91.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

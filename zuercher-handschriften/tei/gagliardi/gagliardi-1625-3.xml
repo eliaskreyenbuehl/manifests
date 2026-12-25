@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1625-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kurtze und wahrhafftige Erzellung der</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1625-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. III 207</idno><altIdentifier type="catalog"><idno>Car. III 207.</idno></altIdentifier></msIdentifier>
+<head><title>Kurtze und wahrhafftige Erzellung der</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kurtze und wahrhafftige Erzellung der</summary><msItem><note>leisten Verfolgung der Evangelischen Kirchendieneren in Ungarn..., auß dem Nider in das Hochdeutsche über- <quote>gesetzet.</quote></note></msItem><msItem><note><quote>Am Schlusse: Dank- und Abschiedsrede von Stephan M. Sellyei, 1677.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 20,5/15,5. (17..).</quote> <quote>17 unbez. Bll. + 59 urspr. bez. SS. + 15 unbez. Bll. (Rest leer).</quote></extent></supportDesc></objectDesc><additions><p><quote>Vorn Widmung von Joh. Friedrich Utzinger, Kirchen- und Schuldiener, an BM Joh. Hch Escher.</quote></p></additions><bindingDesc><p><quote>Lederband mit Goldpressung.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1625.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ebdb924871d94f1e8b34305b53f07ed6">Ms Car III 207: Kurtze und Wahrhaftige Erzellung Der letsten Verfolgung der Evangelischen Kirchendieneren in Ungarn</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089366450">Utzinger, Hans Friedrich</persName><persName type="druck" cert="high">Joh. Friedrich Utzinger</persName><note type="rolle">Verfasser (aut)</note></person><person role="ctb" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089396384">Séllyei, István</persName><persName type="druck" cert="medium">Sellyei</persName><note type="rolle">Mitwirkender (ctb)</note></person><person role="dte" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118853635">Escher, Heinrich</persName><persName type="druck" cert="high">Hch Escher</persName><note type="rolle">Widmungsempfänger (dte)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

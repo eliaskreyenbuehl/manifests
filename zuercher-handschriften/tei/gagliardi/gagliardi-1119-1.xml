@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1119-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe (Gedichte, Betrachtungen, Tagebücher).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1119-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Jakob Stutz</collection><idno>Ms N 602</idno><altIdentifier type="catalog"><idno>N 602:</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe (Gedichte, Betrachtungen, Tagebücher).</title><origDate notBefore="1817" notAfter="1862">1818</origDate></head>
+<msContents><summary>Sammelmappe (Gedichte, Betrachtungen, Tagebücher).</summary><msItem><note type="ueberlieferung">Autogr.</note></msItem><msItem n="1">Gedichte aus späterer Zeit, sowie ein Schauspiel zur Feier des Jakobstages 1862. -</msItem><msItem n="2"><title>Gebeth-Büchlein für junge Kinder</title> <quote>...</quote> - Teilweise in Versen.</msItem><msItem n="3"><title>Dißes Büchlein enthaltet ein Gesprech zwischen einer Sellen und Gott</title><quote>...</quote> - 16 <locus from="1818">SS. 1818</locus>.</msItem><msItem n="4">Gedichte meist religiösen Inhaltes, ca. 1817-19. -</msItem><msItem n="5">Predigtversuche, ca. 1819. -</msItem><msItem n="6">Betrachtungen, Reden und Sendschreiben religiöser Natur. -</msItem><msItem n="7">Frühe Betrachtungen und Gedichte. -</msItem><msItem n="8">Druck.</msItem></msContents><physDesc><objectDesc><supportDesc><extent>5 St. 1818. - 12 SS. 4 Hefte. 7 Hefte. 5 Hefte. 8 Hefte.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1119.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/b38ac5908fdb4908a3a988a6ec6321eb">Ms N 601 - 643b: Nachlass von Jakob Stutz (1801-1877)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

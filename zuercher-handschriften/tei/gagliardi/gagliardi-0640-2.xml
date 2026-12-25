@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0640-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Beziehungen von Zürich und Bern zum Ausland.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0640-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 317</idno><altIdentifier type="catalog"><idno>G 317.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Beziehungen von Zürich und Bern zum Ausland.</title><origDate notBefore="1693" notAfter="1706">v. J. 1693</origDate></head>
+<msContents><summary>Sammelband: Beziehungen von Zürich und Bern zum Ausland.</summary><msItem n="1">Werbekapitulation zwischen den Generalstaaten und Zürich v. J. 1693 (Abschrift einer beglaubigten Kop.) und Zürcher. Instruktion an die Offiziere in holländischen Diensten.</msItem><msItem n="2">2 Ansprachen des Bürgermeisters Joh. Hch Escher, des venetianischen Residenten Vendramin Bianchi und des Schultheissen Joh. Rud. Sinner von Bern bei der Beschwörung des Bündnisses der drei Staaten, 12. Jan. 1706, mit einem Auszuge des Bündnisses und der Ratifikation. -<note type="ueberlieferung">Die Ansprache Eschers auch in F-A. Escher v. G. 65 Nr. 3.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/17. Pappband. 28 unbez. Bll.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 640.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/abe1a764be1f4dafa0396e000aea380b">Ms G 317: Sammelband: Beziehungen von Zürich und Bern zum Ausland</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118853635">Escher, Heinrich</persName><persName type="druck" cert="high">Hch Escher</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1075550904">Sinner, Johann Rudolf</persName><persName type="druck" cert="high">Joh. Rud. Sinner</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1029469601">Bianchi, Vendramino</persName><persName type="druck" cert="high">Vendramin Bianchi</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

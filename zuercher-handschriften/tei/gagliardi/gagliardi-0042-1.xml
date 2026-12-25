@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0042-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Rechtsspruch von Hauptm. und Räten der Ritterschaft zum Georgenschild betr. die Klage des Ritters Hch von Rothenstein (Stift Kempten) wegen Ausschlusses von einem Turnier zu Regensburg (1487) durch den Marschall Alexander von Pappenheim, 3. März 1494.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0042-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 68</idno><altIdentifier type="former"><idno>B 49</idno></altIdentifier><altIdentifier type="former"><idno>556</idno></altIdentifier><altIdentifier type="catalog"><idno>A 68 (B 49; 556).</idno></altIdentifier></msIdentifier>
+<head><title>Rechtsspruch von Hauptm. und Räten der Ritterschaft zum Georgenschild betr. die Klage des Ritters Hch von Rothenstein (Stift Kempten) wegen Ausschlusses von einem Turnier zu Regensburg (1487) durch den Marschall Alexander von Pappenheim, 3. März 1494.</title><origDate when="1494">1494</origDate></head>
+<msContents><summary>Rechtsspruch von Hauptm. und Räten der Ritterschaft zum Georgenschild betr. die Klage des Ritters Hch von Rothenstein (Stift Kempten) wegen Ausschlusses von einem Turnier zu Regensburg (1487) durch den Marschall Alexander von Pappenheim, 3. März 1494.</summary><msItem><note>Mit Insertion von Klage, Verteidigung, Herkunfts- und Adelsdokumenten etc. -</note></msItem><msItem><note type="ueberlieferung">Orig.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="perg"><extent>Perg. 35/25. 1494. 84 (unten) urspr. bez. Bll., das letzte leer.</extent><condition><p>Bl. 4 und 43 defekt; Bl. 54r Wappen Rotenstein (gemalt).</p><p>Siegel verloren.</p></condition></supportDesc></objectDesc><additions><p>Vorn 2 Bll. mit Vorbemerkungen von Joh. Hch Schinz, der den Band der Stadtbibl. schenkte.</p></additions><bindingDesc><p>Späterer Pappbd.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 42.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/95f966ba5b8b4d208eb32cb99c9b763a">Ms A 68: Rechtsspruch von Hauptm. und Räten der Ritterschaft zum Georgenschild betr. die Klage des Ritters Hch von Rothenstein (Stift Kempten) wegen Ausschlusses von einem Turnier zu Regensburg (1487) durch de</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/138701784">Pappenheim, Alexander von</persName><persName type="druck" cert="high">Alexander von Pappenheim</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

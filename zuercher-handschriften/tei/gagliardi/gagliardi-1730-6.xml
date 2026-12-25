@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1730-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Vorträge und Sitzungsprotokolle des Collegium; der Wohlgesinnten, 1694-96 und 1698 bis 1709. 11</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1730-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z III 616</idno><altIdentifier type="weitere"><idno>Ms Z III 617</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 618</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 619</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 620</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 621</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 622</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 623</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 624</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 625</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 626</idno></altIdentifier><altIdentifier type="catalog"><idno>Z III 616-626.</idno></altIdentifier></msIdentifier>
+<head><title>Vorträge und Sitzungsprotokolle des Collegium; der Wohlgesinnten, 1694-96 und 1698 bis 1709. 11</title><origDate notBefore="1694" notAfter="1709">1694-96 und 1698 bis 1709</origDate></head>
+<msContents><summary>Vorträge und Sitzungsprotokolle des Collegium; der Wohlgesinnten, 1694-96 und 1698 bis 1709. 11</summary><msItem><note>617: 1695. -</note></msItem><msItem><note>620: 1699.</note></msItem><msItem><note>621: 1700.</note></msItem><msItem><note>622: 1701.</note></msItem><msItem><note>623: 1702.</note></msItem><msItem><note>624: 1703.</note></msItem><msItem><note>625: 1704.</note></msItem><msItem><note>626: 1705-09. -</note></msItem></msContents><physDesc><handDesc><p>Die letzten 5 Seiten nicht von Scheuchzers Hand. '</p></handDesc><additions><p>S. 1: Besitzstempel D. H. 618: 1696. -</p><p>Besitzstempel wie in 617. 619: 1698.</p></additions></physDesc><history><provenance>Bände, 1940 von der Universitätsbibliothek Basel erworben im Tausch gegen eine Basler Inkunabel.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1730.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/ad99c754d3594ebe9df5bf09570f03cd">Ms Z III 616 - 626: Vorträge und Sitzungsprotokolle des Collegiums der Wohlgesinnten</ref></bibl></listBibl><listBibl>Vgl. <bibl>Rud. Steiger: Verzeichnis des wissenschaftlichen Nachlasses von Johann Jakob Scheuchzer, 1933, S. 40. 616: 1694.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118607308">Scheuchzer, Johann Jacob</persName><persName type="druck" cert="high">Johann Jakob Scheuchzer</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

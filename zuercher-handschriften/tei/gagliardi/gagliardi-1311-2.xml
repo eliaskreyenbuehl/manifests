@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1311-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kyburg.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1311-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 373</idno><altIdentifier type="catalog"><idno>S 373.</idno></altIdentifier></msIdentifier>
+<head><title>Kyburg.</title><origDate notBefore="1500" notAfter="1699">(16. ./17.. )</origDate></head>
+<msContents><summary><title>Kyburg</title>.</summary><msItem><note type="ueberlieferung"><quote>Der Inhalt stimmt grossenteils mit dem von Ms S 373 überein.</quote></note></msItem><msItem><note><quote>Die Vogtliste S. 3ff. reichte ursprünglich bis Hans Rud. Ulrich (1676); sie ist von verschiedenen Händen bis Hans Kaspar Heidegger (1693) fortgesetzt worden.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 20/16. (16. ./17.. ).</quote> <quote>159 z. T. urspr. bez. SS. (Rest des Bandes leer).</quote></extent></supportDesc></objectDesc><additions><p><quote>Nachträge späterer Hände auch S. 150,151</quote> (Brauchs Reformation de 1681) <quote>und 158 f.</quote> (Etliche geringe gefähl, so einem Herren zu Kyburg werden) ; <quote>die letzten beiden von David v. Wyss dem Aelteren?</quote></p></additions><bindingDesc><p><quote>Orig.-Perg.-band.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1311.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/34a99dae96354accbbadb1a12699dcb1">Ms S 373: Dokumente betreffend die Grafschaft Kyburg. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

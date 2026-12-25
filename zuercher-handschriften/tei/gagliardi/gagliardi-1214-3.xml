@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1214-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Landschreiber H. Hüni: Reflexiones über ein Formulare bei Errichtung der Schuldverschreibungen ..., 1778.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1214-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6250</idno><altIdentifier type="catalog"><idno>P 6250.</idno></altIdentifier></msIdentifier>
+<head><title>Landschreiber H. Hüni: Reflexiones über ein Formulare bei Errichtung der Schuldverschreibungen ..., 1778.</title><origDate when="1778">1778</origDate></head>
+<msContents><summary>Landschreiber H. Hüni: <quote>Reflexiones über ein Formulare bei Errichtung der Schuldverschreibungen ...,</quote> 1778.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/18. 1778. 6 später bez. Bll. Zur Zirkulation bestimmt; Bl. 6v die Namen der Beamten, denen die Schrift unterbreitet wurde.</extent></supportDesc></objectDesc><bindingDesc><p>Geheftet.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1214.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/0bc039e4300a4c44884083496dc2b7d1">Ms P 6250: Hans Heinrich Hüni: Reflexiones über ein Formulare bei Errichtung der Schuldverschreibungen [...]</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0369-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Lateinischer Kommentar zu Werken des Aristoteles: Physik; Ueber den Himmel; Ueber Entstehen und Vergehen der Tiere.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0369-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 116</idno><altIdentifier type="former"><idno>464</idno></altIdentifier><altIdentifier type="catalog"><idno>C 116 (464).</idno></altIdentifier></msIdentifier>
+<head><title>Lateinischer Kommentar zu Werken des Aristoteles: Physik; Ueber den Himmel; Ueber Entstehen und Vergehen der Tiere.</title><origDate when="1603">1603</origDate></head>
+<msContents><summary>Lateinischer Kommentar zu Werken des Aristoteles: Physik; Ueber den Himmel; Ueber Entstehen und Vergehen der Tiere.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/15,5. 1603. 400 später bez. Bll. (Rest leer).</extent></supportDesc></objectDesc><additions><p>Vorn und hinten je ein Dr. eingebunden.</p></additions><bindingDesc><p>Lederband mit Pressung.</p></bindingDesc></physDesc><history><origin>Wahrscheinlich Nachschrift von Vorlesungen, vielleicht von solchen des Simon Som, Professors der Philosophie zu Dillingen, da vorn im Bande eine von diesem präsidierte Dissertation eingeheftet ist. -</origin><origin>Bl. 153v: <quote>Ioannes Ianus Bremgartensis Philosophiae Baccalaureus Dilingae A° Dni. 1602;</quote> Bl. 358r das Datum 1604 zwischen zwei Abschnitten ; Bl. 400r <quote>Absolutus est horum librorum tractatus ... 18 die mensis Novembris Anno ... 1603 horam circiter decimam.</quote></origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 369.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/269c296aeb14471e93c55a61a1ce0e8c">Ms C 116: Lateinischer Kommentar zu Werken des Aristoteles: Physik; Über den Himmel; Über Entstehen und Vergehen der Tiere</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/120155591">Som, Simon</persName><persName type="druck" cert="high">Simon Som</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

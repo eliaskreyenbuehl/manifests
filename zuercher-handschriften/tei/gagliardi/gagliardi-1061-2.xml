@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1061-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappen: Beziehungen der Eidgenossenschaft zu Frankreich, bis ca. 1731.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1061-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 491</idno><altIdentifier type="weitere"><idno>Ms L 491a</idno></altIdentifier><altIdentifier type="catalog"><idno>L 491 &amp; a.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappen: Beziehungen der Eidgenossenschaft zu Frankreich, bis ca. 1731.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelmappen: Beziehungen der Eidgenossenschaft zu Frankreich, bis ca. 1731.</summary><msItem><note>Wichtigere Stücke: Mappe I:</note></msItem><msItem n="1"><title>Geheime und umbständtliche Nachrichten</title> der Verhandlungen wegen des Wiedereintritts von Zürich in das französische Bündnis, 1731. -<note>Mit zahlreichen Aktenstücken. <locus from="1" to="221">S. 1-221</locus></note></msItem><msItem n="2"><title>Gedancken von seiten Bern über das bevorstehende Bundsgeschäfft mit der Cron Franckreich</title>. - Undat. <locus from="223" to="257">S. 223-257</locus></msItem><msItem n="3">&amp;4. Verhandlungen über die Bündniserneuerung, 1732/33. <locus from="263" to="388">S.263—388</locus></msItem><msItem n="5">Denkschrift betr. die Bundeserneuerung, 1733. <locus from="389" to="454">S.389—454</locus></msItem><msItem n="8">Badener Tagsatzungsabschiede von 1731. S. 465-496 Mappe II:</msItem><msItem n="9">&amp; 10. Tagsatzungsabschiede von Baden und Aarau, 1732. <locus from="497" to="596">S. 497-596</locus></msItem><msItem n="11">&amp; 12. Denkschrift des zürcherischen Ministeriums gegen die Erneuerung des französischen Bündnisses, sowie eine weitere Denkschrift betr. dasselbe. <locus from="597" to="701">S. 597-701</locus></msItem><msItem n="13"><title>Substantz- und grundlicher Bericht, wie die Eydgenoßen von beyden Religionen</title>, <quote>absonderlich aber die Stadt Zürich ... den mit Franckreich habenden Bund angesehen</quote> ... <locus from="705" to="790">S. 705—790</locus></msItem><msItem n="14">-16. Denkschriften und Beschwerden der kaufmännischen Direktorien von Basel, Schaffhausen und St. Gallen wegen der Zollexemptionen in Frankreich, 1732. <locus from="793" to="941">S. 793-941</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 4°. (17..). Mappe I: S. 1-496. Mappe II: S. 497-941 (urspr. bez.).</extent></supportDesc></objectDesc><handDesc><p>Gesammelt und z. T. von der Hand von Joh. Leu. 2 Mappen.</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1061.</bibl></source></recordHist><note type="bereinigung">zerfallene Absätze durch PP-OCR ersetzt (Druck gelesen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/fb58ca29fae84df2a20e4a4f72d4a980">Ms L 491 &amp; a: Sammelmappen: Beziehungen der Eidgenossenschaft zu Frankreich, bis ca. 1731</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

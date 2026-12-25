@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1024-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Ulrich Keller: Tittel- und Cantzlygbûchli ...</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1024-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 440</idno><altIdentifier type="catalog"><idno>L440.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Ulrich Keller: Tittel- und Cantzlygbûchli ...</title><origDate when="1593">1593</origDate></head>
+<msContents><summary><author>Hans Ulrich Keller</author>: <title>Tittel- und Cantzlygbûchli</title> <quote>...</quote></summary><msItem><note>366 urspr. bez. SS. + 11 unbez. Bll. Formelbuch, enthaltend die von der zürcherischen Kanzlei im Verkehr mit Fürsten, Herren, Städten etc. innerhalb und ausserhalb der Eidgenossenschaft gebrauchten Anreden und Titulaturen, 1593. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. ca. 20/16. 1593.</extent></supportDesc></objectDesc><handDesc><p>Einzelne Einträge von der Hand J. J. Simlers?</p></handDesc><additions><p>Zahlreiche Ergänzungen von Bpäteren Händen, u. a. von J. J. Leu (s. das Titelbl.).</p><p>Hinten Reg. -</p><p>Auf der Rückseite des Titelblatts sein Exlibris Nr. 1.</p></additions><bindingDesc><p>Orig.-einband: beschriebenes Perg.-fragm.</p></bindingDesc></physDesc><history><provenance>Früherer Besitzer: J. J. Leu, 1703 (s. das Vorsatzblatt und Titelbl.).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1024.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7e1e6fa84a1644e3a587302d933b96e6">Ms L 440: Hanns Ulrich Keller: Tittel unnd Cantzlygbüechli</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">J. J. Leu</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

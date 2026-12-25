@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-118">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Johannes de Turrecremata: Expositio brevis super Psalterium.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-118" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 87</idno><altIdentifier type="former"><idno>App. 17</idno></altIdentifier><altIdentifier type="catalog"><idno>118</idno></altIdentifier></msIdentifier>
+<head><title>Johannes de Turrecremata: Expositio brevis super Psalterium.</title><origDate when="1463">15. Jahrh. (1463)</origDate></head>
+<msContents><summary><author>Johannes de Turrecremata</author>: <title>Expositio brevis super Psalterium</title>.</summary><note>Voraus: (<locus from="1r" to="2v">1ʳ–2ᵛ</locus>) <quote>Beatissimo patri ... Domino Pio.</quote></note><msItem>(<locus from="2v" to="3v">Bl. 2ᵛ–3ᵛ</locus>) <incipit>Psalmus primus in quo describitur processus in beatitudinem</incipit> ~ (<locus from="222r" to="223r">222ʳ–223ʳ</locus>) <explicit>Psalmus 150 in quo monet ad laudem dei propter beneficium glorificationis.</explicit></msItem>(<bibl>Drucke: Hain 15689-15707</bibl>)</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="223">223 Bl.</measure><dimensions unit="cm"><note>21,5x14,5 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Italienische Schrift.</p></handDesc><decoDesc><p>Rote und blaue Initialen. (1ʳ) Zierbuchstabe B mit Randverzierungen und Wappen. —</p></decoDesc><bindingDesc><p>Holzdeckel mit gepresstem braunen Leder überzogen. Spuren von zwei Schliessen.</p></bindingDesc></physDesc>
+<history><origin>(<locus from="223r">223ʳ</locus>) <quote>finitum est in Urbe die quarta May 1463.</quote> —</origin><provenance><quote>Hunc librum singulari bene- volentia mihi M. Vincentio Durivio donabat veteris Religionis pius assertor, Anthonius Kaut, presbiter ecclesiae Vberlingensis, civitatis imperialis</quote> <note>(zwei Linien gestrichen)</note>, <quote>cuius anima re- quiescat in pace. Amen. Anno a Christi nativitate 1546. Feria sexta ante palmarum. —</quote></provenance><provenance>Auf dem vordern Deckel (innen): <quote>Jncluti Turegi Bibliothecae Civicae librum hunc Msm sacrum vult Bartholomaeus Anhorn Rhaetus, nunc civis et minister Sangallensis die 14. Junii 1648.</quote></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 118, S. 48.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/b7badae095574531bf3e3e478d7bfa88">ZBcollections: Johannes de Turrecremata: Expositio brevis super psalterium.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCb7badae095574531bf3e3e478d7bfa88">swisscollections: Johannes de Turrecremata: Expositio brevis super psalterium.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

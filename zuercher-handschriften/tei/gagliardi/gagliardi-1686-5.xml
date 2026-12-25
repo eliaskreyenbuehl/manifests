@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1686-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Promptuarium der Statt Zürich Satz- und Ordnungen per Hans Jacob Escher, alt Amtmann von Cappel.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1686-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z I 615</idno><altIdentifier type="weitere"><idno>Ms Z I 615a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615c</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615d</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615e</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615f</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615g</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615h</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615i</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615j</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615k</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615l</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615m</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615n</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615o</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615p</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615q</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615r</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615s</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615t</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615u</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615v</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615w</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615x</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615y</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z I 615z</idno></altIdentifier><altIdentifier type="catalog"><idno>Z I 615 &amp; a-z.</idno></altIdentifier></msIdentifier>
+<head><title>Promptuarium der Statt Zürich Satz- und Ordnungen per Hans Jacob Escher, alt Amtmann von Cappel.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Promptuarium der Statt Zürich Satz- und Ordnungen per Hans Jacob Escher, alt Amtmann von Cappel.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 4°.</quote> <quote>(17..).</quote> <quote>Lose Bogen in 26 Mappen.</quote></extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1686.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/24a96912c0964d5c9d7b7e56ec5325cd">Ms Z I 615 &amp; a - z: Promptuarium der Statt Zürich Satz- und Ordnungen per Hans Jacob Escher, alt Amtmann von Cappel</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

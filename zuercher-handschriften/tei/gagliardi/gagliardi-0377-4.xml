@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0377-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Kasp. Hagenbuch : Anmerkungen zum Inschriftenwerk des L. A. Muratori (,Novus Thesaurus ...', Mediolani 1739-42).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0377-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 245</idno><altIdentifier type="weitere"><idno>Ms C 246</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 247</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 248</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 249</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 250</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 251</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 252</idno></altIdentifier><altIdentifier type="former"><idno>Gal. XIX 44-51</idno></altIdentifier><altIdentifier type="catalog"><idno>C 245-252 (Gal. XIX 44-51).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Kasp. Hagenbuch : Anmerkungen zum Inschriftenwerk des L. A. Muratori (,Novus Thesaurus ...', Mediolani 1739-42).</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Joh. Kasp. Hagenbuch</author> : Anmerkungen zum Inschriftenwerk des L. A. Muratori (,Novus Thesaurus ...', Mediolani 1739-42).</summary><msItem><note type="ueberlieferung">Autogr.; mit vereinzelten Zusätzen von Joh. Kasp. Orelli.</note></msItem><msItem><note>Jeder Seite des M'schen Werkes entspricht ein Blatt der H'schen Anmerkungen.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21. (17..). 8 Bde: 245 : 2 unbez. Bll. + Bl. 1/2-171/172 + 1-228 (Bezeichnung nach der Spalten- bzw. Seitenzählung bei Muratori); 246: Bl. 229-544; 247: Bl. 545-887; 248: Bl. 888-1236; 249: Bl. 1237-1514; 250: Bl. 115-1818; 251: Bl. 1819—2102;252:Bl. 2103—2389.</extent></supportDesc></objectDesc><bindingDesc><p>Halbperg.-bände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 377.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/9219383f893a483c8a8601a86866fefa">Ms C 221-224, 231, 232, 240-264, 266-295, 298-336, 339, 361, 381-384, 391-393, 396-397: Schriften von Johann Caspar Hagenbuch (1700-1763)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

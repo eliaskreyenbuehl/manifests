@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0790-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Bürgerliche Reformation und Toggenburgerkrieg, 1712-13.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0790-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 79</idno><altIdentifier type="catalog"><idno>J79.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Bürgerliche Reformation und Toggenburgerkrieg, 1712-13.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband: Bürgerliche Reformation und Toggenburgerkrieg, 1712-13.</summary><msItem n="1">Dokumente zur bürgerlichen Reformation von 1713. -<note>Verfassungsurkunden, Ratsbeschlüsse, Beschwerden etc. Bl. 1--61</note></msItem><msItem n="2">[<author>Andreas Sulzer</author>?]: <title>Kurtzer Project des Außzugs unßern gn. Herrn und Obern von Zürich und des lobl. Stands Bern</title> <quote>wider den Praelaten von St. Gallen oder Toggenburger Krieg</quote> ..., <quote>den 11. Tag Aprell Anno 1712.</quote> - Ident. mit Ms B 222 Nr. 1. <locus from="67" to="101">Bl. 67-101</locus></msItem><msItem n="3">Friedensvertrag von Zürich und Bern mit den V Orten; 9. und 11. Aug. 1712. <locus from="102" to="111">Bl. 102-111</locus></msItem><msItem n="4">Friedensvertrag von Zürich und Bern mit dem Abt von St. Gallen, 24. Mai 1714. <locus from="112" to="122">Bl. 112—122</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 32/20. (17..).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Perg. 122 Bl.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 790.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/79c32eefee3844649b7a99fae9894223">Ms J 79: Dokumente zur bürgerlichen Reformation und zum Toggenburgerkrieg. Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

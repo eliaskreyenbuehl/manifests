@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1702-7">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefe von Zürchern an Pfarrer Dann, ca.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1702-7" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z II 344</idno><altIdentifier type="catalog"><idno>Z II 344.</idno></altIdentifier></msIdentifier>
+<head><title>Briefe von Zürchern an Pfarrer Dann, ca.</title><origDate notBefore="1780" notAfter="1820">ca. 1780-1820</origDate></head>
+<msContents><summary>Briefe von Zürchern an Pfarrer Dann, ca.</summary><msItem><note>158 Briefe + 5 Beilagen. -</note></msItem><msItem><note>In Mappe.</note></msItem><msItem><note>Absender: Georg Gessner (12 Briefe), Joh. Hch Hess (<locus from="14">14</locus>), Joh. Jak. Hess (76; dazu 3 Beilagen), Joh. Schulthess (43; mit 1 Beilage), Joh. Georg Schulthess (3; mit 1 Beilage) und Joh. Tobler (<locus from="10">10</locus>).</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>1780-1820.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1702.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3e994c14ccd7491baf287052431e9a98">Ms Z II 344: Briefe an Christian Adam Dann (1758-1837)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116600101">Geßner, Georg</persName><persName type="druck" cert="high">Georg Gessner</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089448406">Hess, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Hess</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119087863">Hess, Johann Jakob</persName><persName type="druck" cert="high">Joh. Jak. Hess</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100401961">Schulthess, Johannes</persName><persName type="druck" cert="low">Joh. Schulthess</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11718442X">Schulthess, Johann Georg</persName><persName type="druck" cert="low">Joh. Schulthess</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117402524">Tobler, Johannes</persName><persName type="druck" cert="high">Joh. Tobler</persName><note type="rolle">Verfasser (aut)</note></person><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116024720">Dann, Christian Adam</persName><persName type="druck" cert="medium">Dann</persName><note type="rolle">Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

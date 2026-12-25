@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-355">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Pergamentrolle: Buch Esther in hebräischer Quadratschrift.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-355" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 185</idno><altIdentifier type="catalog"><idno>355</idno></altIdentifier></msIdentifier>
+<head><title>Pergamentrolle: Buch Esther in hebräischer Quadratschrift.</title><origDate notBefore="1300" notAfter="1499">14./15. Jahrh.</origDate></head>
+<msContents><summary>Pergamentrolle: Buch Esther in hebräischer Quadratschrift.</summary><msItem>(<locus from="1" to="12">Spalte 1-12</locus>) <title>Buch Esther</title>. <note>Voraus:</note><msItem n="a">(<locus from="1">Sp. 1 oben</locus>) Kleine unleserliche Widmung;</msItem><msItem n="b">(<locus from="1">Sp. 1 unten</locus>) Vorbenediktion.</msItem><note>Folgt: (<locus from="12">Sp. 12, Ende</locus>) Nachbenediktion.</note><note>Ueber und zwischen den Spalten zur Erklärung der Bilder mittelalterlich-jüdisch-deutsche kleine Reimdichtungen.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>Rolle.<dimensions unit="cm"><note>237,0x25,5 cm.</note></dimensions></extent><collation><p>Rolle aus vier Stücken zusammengesetzt.</p></collation><condition><p>Der beschädigte Anfang mit Papier unterlegt.</p></condition></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand: Kleine Quadratschrift. Für Privatgebrauch angefertigt.</p></handDesc><decoDesc><p>Über und zwischen den Spalten Zeichnungen ohne künstlerischen Wert, in grüner, roter und gelber Farbe.</p></decoDesc><bindingDesc><p>In einer Holzkapsel.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 355, S. 152.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 379"><p>Nr. 355 (Car. C 185). Nach begründeter Ansicht von M. Schwab, Les Mss. hébreux de Zurich, in: Rev. des études juives 24 (1892) 158 aus dem 17. Jahrh.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/1f29a5dde35c4435ba33a8006259f2b4">ZBcollections: Pergamentrolle: Buch Esther in hebräischer Quartschrift</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC1f29a5dde35c4435ba33a8006259f2b4">swisscollections: Pergamentrolle: Buch Esther in hebräischer Quartschrift</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

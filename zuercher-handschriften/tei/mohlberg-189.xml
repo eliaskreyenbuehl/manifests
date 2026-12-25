@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-189">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Deutsches (Armseelen)gebetbuch.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-189" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 165</idno><altIdentifier type="former"><idno>444</idno></altIdentifier><altIdentifier type="catalog"><idno>189</idno></altIdentifier></msIdentifier>
+<head><title>Deutsches (Armseelen)gebetbuch.</title><origDate notBefore="1400" notAfter="1599">15./16. Jahrh.</origDate></head>
+<msContents><summary>Deutsches (Armseelen)gebetbuch.</summary>(<locus from="2r" to="3v">Bl. 2ʳ–3ᵛ</locus>) <incipit>Herre der du bist ein erlöser der selen</incipit> ~ (<locus from="41v" to="42r">41ᵛ–42ʳ</locus>) <explicit>Nun bitten ich almechtiger got und herre,</explicit><note>mit deutschen Psalmen-, Quicumque-, Credo-, etc.-Uebersetzungen.</note><note>Voraus: (<locus from="2r">2ʳ</locus>) Einleitung: <quote>Hie vachet an der liberator. Und mag man in dz gebet nemmen.</quote></note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="43">43 Bl.</measure><dimensions unit="cm"><note>14,8x10,3 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer Hand.</p></handDesc><decoDesc><p>Raum für Anfangsbuchstaben.</p></decoDesc><bindingDesc><p>Holzdeckel mit weissem gepressten Leder überzogen. Spur einer Schliesse.</p></bindingDesc></physDesc>
+<history><provenance>—• (<locus>Ir</locus>) <quote>Altvettlisch Kloster, Beginen Bätt- buch ...</quote></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 189, S. 73.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 365"><p>Nr. 189 (C 165, alte Nr. 444). Im Kleindruck: Nach „Bättbuch“ ergänze: „Frustra me Doct. humā: colunt. Lingue ergo Coax Ranis, Gra Corvis, Vanaque vanis. At quod bonum et probatum est, teneto“.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11355">Handschriftencensus: Zürich, Zentralbibl., Ms. C 165</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/9e7c9d0214df45019d7e1b5201964d95">ZBcollections: Deutsches (Armseelen)gebetsbuch.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC9e7c9d0214df45019d7e1b5201964d95">swisscollections: Deutsches (Armseelen)gebetsbuch.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

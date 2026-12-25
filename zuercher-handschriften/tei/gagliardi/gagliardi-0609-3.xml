@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0609-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Füssli: Vorlesungen über die Geschichte der Schweiz im Zeitalter der Burgunderkriege und Hans Waldmanns, bis 1499. (Haller V Nr. 191.)</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0609-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 178</idno><altIdentifier type="catalog"><idno>G 178.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Füssli: Vorlesungen über die Geschichte der Schweiz im Zeitalter der Burgunderkriege und Hans Waldmanns, bis 1499. (Haller V Nr. 191.)</title><origDate notBefore="1700" notAfter="1799">(17 ..)</origDate></head>
+<msContents><summary>Joh. Hch Füssli: Vorlesungen über die Geschichte der Schweiz im Zeitalter der Burgunderkriege und Hans Waldmanns, bis 1499. (Haller V Nr. 191.)</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 23/19. (17 ..). 186 unbez. Bll. Kop. Ident. mit Ms G 70 Nr. 3 etc. -</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Halbleder.</p></bindingDesc></physDesc><history><provenance>Früherer Besitzer: Pfr Sal. Hess, 1830 <quote>(ex auctione Wuestii 1830, 19. Juni, 23 ß.).</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 609.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e489065092e740e4a97b9f12d8429f43">Ms G 178: Füeßlins Vorlesungen. Uber die Jahre i.e. 1477-1493. Kopie</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

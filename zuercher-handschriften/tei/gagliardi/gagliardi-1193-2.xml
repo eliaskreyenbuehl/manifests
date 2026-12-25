@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1193-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kochbuch der Anna Margaretha Gessner, geb. Kitt.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1193-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6071</idno><altIdentifier type="catalog"><idno>P 6071.</idno></altIdentifier></msIdentifier>
+<head><title>Kochbuch der Anna Margaretha Gessner, geb. Kitt.</title><origDate when="1699">1699</origDate></head>
+<msContents><summary>Kochbuch der Anna Margaretha Gessner, geb. Kitt.</summary><msItem><note>fragm.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/16. 1699. 360 urspr. bez. + 6 unbez. Bll. Von der Hand der Besitzerin geschrieben.</extent></supportDesc></objectDesc><additions><p>Hinten Inh.-verz. Früherer Besitzer: Hanhart-Staub.</p></additions><bindingDesc><p>Einband: Beschr. Perg.-</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1193.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-13216">e-manuscripta: Ms P 6071</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/644918/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1f3ae4899aae48da8d92fd0faab7d14c">Ms P 6071: Kochbuch der Anna Margaretha Gessner-Kitt</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089599099">Kitt, Anna Margaretha</persName><persName type="druck" cert="medium">Kitt</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

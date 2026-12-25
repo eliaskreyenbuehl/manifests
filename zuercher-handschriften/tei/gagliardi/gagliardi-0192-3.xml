@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0192-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband zur Schweizergeschichte des 17. Jahrhunderts: Basel, Wettingen etc.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0192-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 61</idno><altIdentifier type="former"><idno>266</idno></altIdentifier><altIdentifier type="catalog"><idno>B 61 (266).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband zur Schweizergeschichte des 17. Jahrhunderts: Basel, Wettingen etc.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Sammelband zur Schweizergeschichte des 17. Jahrhunderts: Basel, Wettingen etc.</summary><msItem n="1"><title>Erneuerte und verbesserte Articul der Statt Baßel Gerichtsordnung</title>, 24. Sept. 1648. -</msItem><msItem n="2">Chronologische Tabellen, nach Buchholzer und Baronius, 1699. -</msItem><msItem n="3">In die Kartensammlung versetzt.</msItem><msItem n="4"><title>Register des Archivs Wettingen</title> <quote>..., abgeschriben im Nov. 1695 aus einem Mscr. 8°, das H. Schwager Peter Ziegler für selbiges Kloster binden müsen.</quote> - Hand von Joh. Bapt. Ott. S. 51-68 <quote>Observationes</quote> desselben auf <locus from="91">S. 91</locus>.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/21. (16..).</extent></supportDesc></objectDesc><handDesc><p>Anscheinend von der Hand von Joh. Bapt. Ott. Nur Jahreszahlen ; übrige Rubriken leer. S. 33-41</p></handDesc><additions><p>Vorangestellt : alphab .Reg. S. 1 -31</p></additions><bindingDesc><p>Orig.-einband: Perg. 91 urspr. bez. SS. Verschiedene Hände.</p></bindingDesc></physDesc><history><provenance>Früherer Besitzer: Sam. Eiglinger, 1670 (s. das Vorsatzbl.).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 192.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/fe6fe1ba9ad8441ca65ae2f3bffdcd13">Ms B 61: Sammelband zur Schweizergeschichte des 17. Jahrhunderts: Basel, Wettingen etc</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/104382406">Eglinger, Samuel</persName><persName type="druck" cert="medium">Sam. Eiglinger</persName><note type="rolle">Erwähnt</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/101117728">Ott, Johann Baptist</persName><persName type="druck" cert="medium">Ott</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

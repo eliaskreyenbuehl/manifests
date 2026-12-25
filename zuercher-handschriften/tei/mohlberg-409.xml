@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-409">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Anonymus: Commentar zum Decretum Gratiani.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-409" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 42</idno><altIdentifier type="catalog"><idno>409</idno></altIdentifier></msIdentifier>
+<head><title>Anonymus: Commentar zum Decretum Gratiani.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary>Anonymus: Commentar zum Decretum Gratiani.</summary>
+<msItem>[<author>Johannes Everisden O.S.B.</author> <title>Concordia decretorum</title>]: (<locus from="3">S. 3</locus>) <incipit>Humanum genus. Tractaturus de iure canonico</incipit> ~ (<locus from="343">343</locus>) <explicit>caput cum cauda iubetur offerri.</explicit>
+<note>Voraus: (<locus from="0" to="1">0-1</locus>) Federproben und Ergänzungen; (<locus from="2" to="3">2-3</locus>) Prologe: <quote>Cum multa super concordia discordancium canonum.</quote></note>
+<note>Folgt:</note>
+<msItem n="a">(<locus from="343" to="344">343-344</locus>) <incipit>Nota in alfabetarii grecorum ordine</incipit> ~ <explicit>seriatim i. e. secundum seriem scribuntur;</explicit></msItem>
+<msItem n="b">(<locus from="344">344</locus>) Neumierte Psalmeninitien;</msItem>
+<msItem n="c"><quote>Cum diabolus audiret vel videret quod Deus pater doleret.</quote></msItem>
+</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="pagesCount" quantity="344">344 S.² (+ 1).</measure><dimensions unit="cm"><note>27,3x18,5 cm.</note></dimensions></extent><collation><p>Alte Lagenbezeichnung (33) II ~ (337) XXI.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Ohne Schmuck. Raum für Anfangsbuchstaben ausgespart.</p></decoDesc><additions><p><provenance>(2) Sum monasterii B. V. Mariae in Rheinaw.</provenance></p></additions><bindingDesc><p>Pappband mit Lederrücken und Lederecken. Vier Bänder zum Schliessen abgerissen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 409, S. 178.</bibl></source></recordHist></adminInfo><listBibl>Vgl. <bibl>Th. Tanner, Bibliotheca Britannico - Hibernica sive de Scriptoribus (Londini 1748) S. 271.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/379ce750ebd04174acf3907431436e4d">ZBcollections: Anonymus: Commentar zum Decretum Gratiani</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC379ce750ebd04174acf3907431436e4d">swisscollections: Anonymus: Commentar zum Decretum Gratiani</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

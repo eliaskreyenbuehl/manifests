@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0995-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Urkunden und Aktenstücke zur Geschichte des Bistums Sitten und des Landes Wallis, bis 1688. - Collectanea Valesiana.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0995-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 403</idno><altIdentifier type="catalog"><idno>L403.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Urkunden und Aktenstücke zur Geschichte des Bistums Sitten und des Landes Wallis, bis 1688. - Collectanea Valesiana.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband: Urkunden und Aktenstücke zur Geschichte des Bistums Sitten und des Landes Wallis, bis 1688. - <title>Collectanea Valesiana</title>.</summary><msItem><note>Vielfach lat. und franz. -</note></msItem><msItem><note>Wichtigere Stücke:</note></msItem><msItem n="1">Urkunde des Domkapitels Sitten (15. Januar 1477), enthaltend die Kop. einer <title>Vita sancti Caroli Magni cum suis concessis ecclesiae</title> S. 1-7 <quote>et episcopo Sedunensi.</quote></msItem><msItem n="2">Ebenso, enthaltend die <title>Vita sancti Theodoli, qui regalia accepit a Carolo Magno</title>. <locus from="9" to="18">S. 9-18</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca.24/18. (17..). 684 urspr. bez. SS. Nicht durchgehend chronol. geordnet, s. das Inh.-verz. vorn.</extent></supportDesc></objectDesc><additions><p>Vorn Exlibris Nr. 1 J. L'.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 995.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/0e13cb2aad6545779f8fac5a0bc823f6">Ms L 403: Collectanea Valesiana</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

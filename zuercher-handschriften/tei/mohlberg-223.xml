@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-223">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sechs Briefe und ein Leich.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-223" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. RP 3</idno><altIdentifier type="catalog"><idno>223</idno></altIdentifier></msIdentifier>
+<head><title>Sechs Briefe und ein Leich.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary>Sechs Briefe und ein Leich.</summary><msItem n="1">(Bl. 1ʳ—2ʳ, Z. 18) <incipit>Ich bin ein brief unde ein bode</incipit> ~ <explicit>und lâ mich gar din diener sin.</explicit></msItem><msItem n="2">(<locus from="2r" to="6">2ʳ, 18—4ʳ, 6</locus>) <incipit>Gnâde minneclîcher lîp</incipit> ~ <explicit>des gedenke ich bis an mînen dôt.</explicit></msItem><msItem n="3">(<locus from="4r" to="4v">4ʳ, 6—4ᵛ</locus>) <incipit>Gnâde, frowe, ûf gnâde lône</incipit> ~ <explicit>Wan ich vergizze nimmer din.</explicit></msItem><msItem n="4">(<locus from="5r" to="5v">5ʳ—5ᵛ</locus>) <incipit>Gnâden ger ich, reinez wip</incipit> ~ <explicit>daz ich bin din aigin diener.</explicit></msItem><msItem n="5">(<locus from="5v" to="6r">5ᵛ—6ʳ</locus>) <incipit>Ich clage unde mac wol clagen</incipit> ~ <explicit>wil jeman râten, des is zit.</explicit></msItem><msItem n="6">(<locus from="6r" to="6v">6ʳ—6ᵛ</locus>) <incipit>Vil herceliebe frowe min</incipit> ~ <explicit>so bin ich sicherlîchen dôt.</explicit></msItem><msItem n="7">(<locus from="7r" to="8r">7ʳ—8ʳ</locus>) <quote>Zühte rîch und <choice><unclear source="#abbyy">minneclich sin</unclear><unclear source="#gemini">minneclîch ~ sîn</unclear></choice> droeste mich oder ich bin dôt</quote> (<bibl>gedr. L. Ettmüller, Sechs Briefe u. ein Leich nebst einigen Bemerkungen über die Frauenliebe im Mittelalter, in: Mitth. der Antiquar. Gesellschaft in Zürich II, 1844, S. 106-114</bibl>).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="8">8 Bl.</measure><dimensions unit="cm"><note>6,9x4,8 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von zwei Händen: (<locus from="1" to="4">1—4</locus>) = A; (<locus from="5" to="8">5—8</locus>) = B. Auf S. 1—5 und 7—8 sind die Verse nicht abgesetzt, wohl aber in 5—6.</p></handDesc><bindingDesc><p>Steckt in einem Leder-Etui: 10,3x6,5 cm, das in einen Pappkarton: 21,0x13,8 cm eingeklebt ist.</p></bindingDesc></physDesc>
+<history><provenance>Gefunden in einem Hause am Rennweg (Zürich) zwischen zwei Balken, kamen die Blättchen durch Major G. H. Fäsi in Zürich an die Antiquarische Gesellschaft.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 223, S. 89.</bibl></source></recordHist></adminInfo><listBibl><bibl>Beschr. bei L. Ettmüller, S. 105. Nr. 2 gedr. W. Wackernagel, Altdeutsches Lesebuch, 1861, Sp. 685—690.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/1364">Handschriftencensus: Zürich, Zentralbibl., Ms. RP 3</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

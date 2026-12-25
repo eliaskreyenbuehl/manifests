@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1640-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schriften Hch Bullingers.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1640-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. XV 51</idno><altIdentifier type="weitere"><idno>Ms Car. XV 52</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 53</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 54</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. XV 51-54.</idno></altIdentifier></msIdentifier>
+<head><title>Schriften Hch Bullingers.</title><origDate notBefore="1599" notAfter="1601">MDCI. - Anschliessend: Annotationes in evangelium D. Marci ... Sum Samuelis Hochholtzeri . . . MDXCIX.</origDate></head>
+<msContents><summary>Schriften <author>Hch Bullingers</author>.</summary><msItem><note>51 : Annotationes in evangelia D. D. Matthaei &amp; Marci ... exceptae per Christianum Hochholzerum ... MDCI. - Anschliessend: Annotationes in evangelium D. Marci ... Sum Samuelis Hochholtzeri . . .</note></msItem><msItem><note>52: Reinschrift der Confessio Helvetica posterior. -</note></msItem><msItem><note>53 : <title>De Christi Domini et catholicae ecclesiae sacramentis liber</title>. - Anschliessend (<locus from="169">S. 169ff.</locus>) ein lateinisches Sendschreiben an Benedikt Scheuermeier (Schurmegistus), 1547.</note></msItem><msItem><note>54: Autographes Druckmanuskript für die König Eduard VI. von England gewidmeten, 1550 bei Froschauer erschienenen Predigten. -</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>MDXCIX. - 432 + 102 SS. (Paginierung der Kantonsbibliothek). 49 urspr. bez. Bll. Lose beiliegend: Vorwort (1 Bl.). 186 SS. (Paginierung der Kantonsbibliothek).</extent></supportDesc></objectDesc><handDesc><p>Von unbekannter Hand ; mit Korrekturen Bullingers. -</p></handDesc><bindingDesc><p>Einband: Beschriebenes Pergamentfragment.</p><p>Perg.-band.</p><p>Lederband mit Pressung.</p><p>Moderner Halbleinenband.</p></bindingDesc></physDesc><history><provenance>Frühere Besitzer des Bandes: Leonhard Nüscheler (1734); Chorherr Felix Nüscheler (1796); Antistitialarchiv.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1640.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/af3b8784cd924d15942a2fb3b85273b7">Ms Car XV 51: Schriften Heinrich Bullingers: Annotationes in evangelia D. D. Matthaei &amp; Marci ... exceptae per Christianum Hochholzerum ... MDCI Anschliessend: Annotationes in evangelium D. Marci ... Sum Samuelis H</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4df53c4c4c2b4af9aca164bdda1d8962">Ms Car XV 52: Reinschrift der Confessio Helvetica posterior</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/8106e11a8cb1448da66b3f20620bf946">Ms Car XV: Ms Car XV</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

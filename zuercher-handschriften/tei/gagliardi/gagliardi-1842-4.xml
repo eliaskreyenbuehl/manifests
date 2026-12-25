@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1842-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Pfr Jak. Irminger: Beschreibung des oberen Teils des Knonauer Amtes, besonders der Gemeinde Mettmenstetten, 1789.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1842-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IX 626</idno><altIdentifier type="catalog"><idno>Z IX 626.</idno></altIdentifier></msIdentifier>
+<head><title>Pfr Jak. Irminger: Beschreibung des oberen Teils des Knonauer Amtes, besonders der Gemeinde Mettmenstetten, 1789.</title><origDate when="1789">1789</origDate></head>
+<msContents><summary>Pfr Jak. Irminger: Beschreibung des oberen Teils des Knonauer Amtes, besonders der Gemeinde Mettmenstetten, 1789.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 8°. 1 unbez. Bl. + 21 urspr. bez. SS. Vorlesung vor der Ascetischen Gesellschaft in Zürich. -</extent></supportDesc></objectDesc><bindingDesc><p>Geheftet.</p></bindingDesc></physDesc><history><provenance>Herkunft: wie 625.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1842.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/5d81791ed2a444bc892d5f16451c18d3">Ms Z IX 626: Jak. Irminger: Beschreibung des oberen Teils des Knonauer Amtes, besonders der Gemeinde Mettmenstetten</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089450796">Irminger, Jakob</persName><persName type="druck" cert="high">Jak. Irminger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

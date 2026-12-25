@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0698-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband, enthaltend Bibliographisches etc., von J. J. Scheuchzer angelegt.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0698-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 140</idno><altIdentifier type="catalog"><idno>H 140.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband, enthaltend Bibliographisches etc., von J. J. Scheuchzer angelegt.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband, enthaltend Bibliographisches etc., von J. J. Scheuchzer angelegt.</summary><msItem n="1"><title>Paucula excerpta ex antiquis manuscriptis Engelbergen</title>. <quote>De b. Frowino, viro suo tempore doctiss.mo</quote><note>Ungeordnete Notizen und Kollektaneen, sowie ein Verzeichnis der Engelberger Hss., meist von J. J. Scheuchzers Hand.</note></msItem><msItem n="2">Handschriften Verzeichnis der Bibliotheca Carolina (Stiftsbibliothek). -<note type="ueberlieferung">Teil- Kop. des Katalogs von J. J. Hottinger, 1710 (Gal. XII 8).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 34/21. (17..). 96 später bez. Bll. Verschiedene Hände.</extent></supportDesc></objectDesc><bindingDesc><p>Orig. Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 698.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f9795b836b5f46dfb890b38e46a8820f">Ms H 140: Sammelband enthhaltend Bibliographisches etc. von J.J. Scheuchzer</ref></bibl></listBibl><listBibl>Vgl. <bibl>R. Steiger a.a.O. S. 22 Nr. 12. Bl. 1-27</bibl></listBibl><listBibl>Vgl. <bibl>J. Werner im ,Zentralblatt für Bibliothekswesen' 37 (1920) S. 84</bibl>; <bibl>R. Stei- Bl. 28-96 ger a.a.O. S. 23 Nr. 16.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118607308">Scheuchzer, Johann Jacob</persName><persName type="druck" cert="high">J. J. Scheuchzer</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

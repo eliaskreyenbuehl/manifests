@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-356">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gesta Pilati und Evangelium Nicodemi (Bruchstücke).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-356" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 186</idno><altIdentifier type="catalog"><idno>356</idno></altIdentifier></msIdentifier>
+<head><title>Gesta Pilati und Evangelium Nicodemi (Bruchstücke).</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary>Gesta Pilati und Evangelium Nicodemi (Bruchstücke).</summary><msItem n="1">(<locus from="1r">Bl. 1ʳ</locus>) ¦ <incipit>perierunt ipsi et qui crediderunt eis</incipit> ~ (<locus from="4v">4ᵛ</locus>) <explicit>deprecaberis dominum ut trans- mitteret tibi an[gelum suum]</explicit> (<bibl>= XV-XIX, gedr. C. de Tischendorf, Evangelia apocrypha, ² 1876, S. 353-393</bibl>).</msItem><msItem n="2">(<locus from="5r">5ʳ</locus>) <incipit>Deus noster in eternum</incipit> ~ (<locus from="5v">5ᵛ</locus>) <explicit>Pontius Pilatus regi Claudio suo salutem</explicit> (<bibl>= C. XXIV-XXIX, Tischendorf, S. 404-413</bibl>). <note>Folgt: Sentenzen aus: Ecclesiastes, Seneca, Damascenus u. a.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="5">5 Bl.²</measure><dimensions unit="cm"><note>18,3x15,0 cm.</note></dimensions></extent><collation><p>Die Blätter wurden losgelöst: 1. aus: III L 81 (Hieronymus Vitae patrum); 2. aus: IV S 109 (Stephanus Riscus).</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><bindingDesc><p>-- Pappband.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 356, S. 152.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/b2dc1064e155433199160fb7fbf7eb57">ZBcollections: Gesta Pilati und Evangelium Nicodemi (Bruchstücke)</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCb2dc1064e155433199160fb7fbf7eb57">swisscollections: Gesta Pilati und Evangelium Nicodemi (Bruchstücke)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

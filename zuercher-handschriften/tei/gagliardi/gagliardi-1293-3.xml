@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1293-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Otto von Passau: Die 24 Alten.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1293-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 317</idno><altIdentifier type="catalog"><idno>S 317.</idno></altIdentifier></msIdentifier>
+<head><title>Otto von Passau: Die 24 Alten.</title><origDate when="1449">1449</origDate></head>
+<msContents><summary>Otto von Passau: Die 24 Alten.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 29/21. 1449. 158 später bez. Bll. Die Hs ist beschrieben im Katalog der mittelalterlichen Handschriften von Cunibert Mohlberg S. 87 Nr. 219 sowie bei Wieland Schmidt : Die vierundzwanzig Alten Ottos von Passau (Palaestra 212), 1938 S. 48f.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-Lederband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1293.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d83fc9ac897a40c798c8c6985799cae7">Ms S 317: Otto von Passau: Die 24 Alten.</ref></bibl><bibl type="census" source="#Handschriftencensus" cert="high"><ref target="https://handschriftencensus.de/4030">Handschriftencensus: Zürich, Zentralbibl., Ms. S 317</ref></bibl><bibl type="fachkatalog" source="#KdiH" cert="high"><ref target="https://kdih.badw.de/datenbank/handschrift/4/0/66">KdiH 4.0.66. Zürich, Zentralbibliothek, Ms. S 317</ref></bibl><bibl type="katalog" source="#Mohlberg" cert="high">Mohlberg Nr. 219: S 317</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118738771">Passau, Otto von</persName><persName type="druck" cert="high">Otto von Passau</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

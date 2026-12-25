@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1750-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Fr. K. v. Savigny: Vorlesungen über die Pandekten und über preussisches Landrecht, Wintersemester 1818/19 bzw. 1819/20.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1750-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 604</idno><altIdentifier type="weitere"><idno>Ms Z IV 604a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IV 605</idno></altIdentifier><altIdentifier type="catalog"><idno>Z IV 604 &amp; a, 605.</idno></altIdentifier></msIdentifier>
+<head><title>Fr. K. v. Savigny: Vorlesungen über die Pandekten und über preussisches Landrecht, Wintersemester 1818/19 bzw. 1819/20.</title><origDate notBefore="1818" notAfter="1819">1818-19</origDate></head>
+<msContents><summary>Fr. K. v. Savigny: Vorlesungen über die Pandekten und über preussisches Landrecht, Wintersemester 1818/19 bzw. 1819/20.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/18. 1818-19. 408 + 159 + 270 SS. Nachschriften von C. Ulrich.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1750.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/79057521f4fc4744bbfb80978f09013d">Ms Z IV 604 &amp; a: F. C. von Savigny: Vorlesungen über die Pandecten</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8ece953bbedb4340ba3a68acf1be4d81">Ms Z IV 605: F. C. von Savigny: Vorlesungen über das preussische Landrecht</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118605909">Savigny, Friedrich Carl von</persName><persName type="druck" cert="high">Fr. K. v. Savigny</persName><note type="rolle">Verfasser (aut)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1049274903">Ulrich, Johann Caspar</persName><persName type="druck" cert="high">C. Ulrich</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-368">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Antiphonarium (Pars hiemalis).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-368" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 1. (Verschollen)</idno><altIdentifier type="catalog"><idno>368</idno></altIdentifier></msIdentifier>
+<head><title>Antiphonarium (Pars hiemalis).</title><origDate></origDate></head>
+<msContents><summary>Antiphonarium (Pars hiemalis)</summary><msItem n="1">(<locus from="1" to="141">Bl. 1-141</locus>) <title>Antiphonen de tempore</title>: von Advent bis dritten Sonntag nach der Oktav von Epiphanie. <note>Voraus (auf drei nachträglich beigefügten Blättern): Antiphonen.</note></msItem><msItem n="2">(<locus from="142" to="245">142-245</locus>) <title>Proprium de sanctis</title>: vom Feste des hl. Nicolaus bis Mariä Verkündigung.</msItem><msItem n="3">(<locus from="246" to="374">246-374</locus>) <title>Antiphonen de tempore</title>: von Septuagesima bis Ostern. <note>Folgte: Liste der acht Psalmtonarten.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc><support /><extent /></supportDesc></objectDesc><bindingDesc><p>Nach P. Basilius German von Lichtensteig († 24. Jan. 1794), <bibl>Katalog der Rheinauer Handschriften (Ms Rh. hist. 112) Bd I S. 3</bibl> war die stark verbrauchte Handschrift neu gebunden worden und trug auf dem Deckel den Vermerk: <quote>Ernüerung under dem Erwürdigen und Geist­lichen Herren Herren Johan Theobaldo Abbten des Gotshus Rhinow. Geschach durch Samson Schwitzer im Jar MDLXVII.</quote></p></bindingDesc></physDesc>
+<history><provenance>G. Haenel, Catalogi librorum manuscriptorum, Lipsiae 1830, S. 740 Nr. 189 zitiert die heute verschollene Handschrift. Sie wurde ersetzt durch eine Papierhs Rh. 164, die der Benediktiner Carolus Riser von 1660-1672 schrieb, vgl. <bibl>Rh. hist. 164</bibl>.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 368, S. 159.</bibl></source></recordHist></adminInfo></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

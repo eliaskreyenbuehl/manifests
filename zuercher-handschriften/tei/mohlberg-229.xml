@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-229">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bartolus de Saxoferrata super digesto novo, pars II.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-229" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 4</idno><altIdentifier type="catalog"><idno>229</idno></altIdentifier></msIdentifier>
+<head><title>Bartolus de Saxoferrata super digesto novo, pars II.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><msItem><summary><author>Bartolus de Saxoferrata</author> <title>super digesto novo, pars II.</title></summary> (<locus from="1r">Bl. 1ʳ</locus>) <incipit>Incipit liber XLV (Hs: LIIII) de verborum obligatione. Dictum est supra de obli gationibus</incipit> ~ (<locus from="338r">338ʳ</locus>) <explicit>Explicit lectura Bartoli eximii legum doctoris super secunda parte Digesti novi per manus Johannis de Buscoduc’ finita nec non completa Anno Domini Millesimo Qua- dringentesimo LIX. Deo gracias</explicit> <note>(= Liber XLV-L)</note> <bibl>(Drucke: R. A. Peddie, S. 89)</bibl></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="341">341 Bl.²</measure><dimensions unit="cm"><note>43,9x28,4 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Schrift und Ausstattung wie Ms Car. C 3. Blattnumerierung (<locus from="2r">2ʳ</locus>) 4 (<locus from="335r">335ʳ</locus>) H 5. Jede Bezeichnung gilt dem Doppelblatt.</p></handDesc><additions><p>(<locus>Iᵛ</locus>) <quote>Liber egregii ...;</quote> (<locus from="338r">338ʳ</locus>) <quote>Est Jo. Hiltprant et Judae Cluntzen ... manu propria.</quote> <bibl>(vgl. Ms Car. C 3 Bl. 224ᵛ)</bibl>. (<locus from="341v">341ᵛ</locus>) <quote>Diß bůch gehört H. Felixen Schwarzenmurer seligen erben. Dar uff hab ich gelichen IIII rinsch gulden in gold, galt ein gulden II lb. VIII ß., junckher Gebharten von Hunwyl uff Frytag nach Verene tusent fünfhundert und I jar. Aber II rinsch gulden prima augusta MD und II jar.</quote></p></additions><bindingDesc><p>Holzdeckel mit braunem Lederrücken. Zwei Schliessen fehlen. Auf dem Deckel (vorne): <quote>2ᵃ pars Bartoli ff. novi.</quote> Auf dem untern Schnitt: <quote>Bartoli secunda pars ff. no.</quote></p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 229, S. 95.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 368"><p>Nr. 229 (Car. C 4). Hier (f. 338ʳ) und bei Car. C 5 (f. 236ᵛ), Car. C 6 (f. 259ᵛ); Car. C 7 (f. 381ʳ) liest Bruckner (Scriptoria IV S. 110, Anm. 275c) <hi rend="italic">Clingen,</hi> statt <hi rend="italic">Cluntzen.</hi></p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/508580d5bb3c4419a99147faba0f50b0">ZBcollections: Bartolus de Saxoferrata super digesto novo, pars II.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC508580d5bb3c4419a99147faba0f50b0">swisscollections: Bartolus de Saxoferrata super digesto novo, pars II.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

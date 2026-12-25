@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1133-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Aus dem Nachlasse von BM Ulr. Zehnder.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1133-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 85</idno><altIdentifier type="weitere"><idno>Ms P 86</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 98</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 99</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 100</idno></altIdentifier><altIdentifier type="catalog"><idno>P 85-86, 98-100.</idno></altIdentifier></msIdentifier>
+<head><title>Aus dem Nachlasse von BM Ulr. Zehnder.</title><origDate when="1857">dat. 15. Sept. 1857</origDate></head>
+<msContents><summary>Aus dem Nachlasse von BM Ulr. Zehnder.</summary><msItem><note>Weitere Handschriften aus Z's Nachlass: Ms P 2096-97, 6088, 6098-6109, 6279-89; Ms Z II 642.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1133.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/86edbeacb78c43a2b87f0ee7297e5b1c">Ms P 85 - 86, 98 - 100, 2096 - 2097, 6088, 6098 - 6109, 6279 - 6285, 6288-6289: Nachlass von Hans Ulrich Zehnder (1798-1877)</ref></bibl></listBibl></additional>
+<msPart n="Ms P 85"><msIdentifier><idno>Ms P 85</idno></msIdentifier><head>P 85: Sammelband: Administratives.</head><msContents><msItem n="1"><title>Bericht der Direction des Inneren</title> ... <quote>über die Verhältnisse der Gemeinde Sternenberg in den 10 letzten Jahren.</quote> - Autogr. Entwurf, dat. 15. Sept. 1857.</msItem><msItem n="2">20 später bez. SS. 2. <title>Die Wandlungen des Fabrikgesetzentwurfes in hygienischer Beleuchtung</title>. - Autogr. Entwurf.</msItem></msContents><physDesc><objectDesc><supportDesc><extent>26 unbez. SS.</extent></supportDesc></objectDesc><bindingDesc><p>Moderner Pappband.</p></bindingDesc></physDesc></msPart><msPart n="Ms P 86"><msIdentifier><idno>Ms P 86</idno></msIdentifier><head>P 86 : <title>Contobuch für 1843</title>.</head><msContents><msItem><note>Aus der ärztlichen Praxis Z’s.</note></msItem><msItem><note>Ms P 87-97, welche vermutlich die anschliessenden Bände enthielten, wurden seinerzeit beseitigt.</note></msItem><msItem>P 98-100: Haushaltungsbücher für 1847, 1849, 1851.</msItem></msContents><physDesc><objectDesc><supportDesc><extent>Pp. 37/24. 1843. 260 urspr. bez. SS. + 22 unbez. Bll. Reg. (Rest leer). Pp. -</extent></supportDesc></objectDesc></physDesc></msPart><msPart n="Ms P 98"><msIdentifier><idno>Ms P 98</idno></msIdentifier><head>P 98: 41/17. 59 unbez. Bll. Rücklederband. -</head></msPart><msPart n="Ms P 99"><msIdentifier><idno>Ms P 99</idno></msIdentifier><head>P 99: 40/25. 14 unbez. Bll. Pappband. -</head></msPart><msPart n="Ms P 100"><msIdentifier><idno>Ms P 100</idno></msIdentifier><head>P 100: 26 unbez. Bll. 36/22,5. Pappband.</head><msContents><msItem><note>P 99 und 100 Vordrucke.</note></msItem></msContents></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

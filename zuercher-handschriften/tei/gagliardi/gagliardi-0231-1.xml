@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0231-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Auszug aus dem Wappenbuch des Aegidius Tschudi.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0231-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 132</idno><altIdentifier type="former"><idno>538b &amp; 589</idno></altIdentifier><altIdentifier type="catalog"><idno>B 132 (538b &amp; 589).</idno></altIdentifier></msIdentifier>
+<head><title>Auszug aus dem Wappenbuch des Aegidius Tschudi.</title><origDate when="1650">1650</origDate></head>
+<msContents><summary>Auszug aus dem <title>Wappenbuch</title> des <author>Aegidius Tschudi</author>.</summary><msItem><note><title>Arma gentilicia oder Wapen der uralten adelichen Geschlëchter</title>, <quote>welche'. mehrentheilß vor Zeiten ihre Burgstell und Stammenheuser in den helvetischen Landen ingehebt und besessen...</quote> (Haller II Nr. 1836 und 1849).</note></msItem><msItem><note type="ueberlieferung">Wohl nach der u. a. noch von J. J. Leu benutzten Kop. in Muri angefertigt von P. Joh. Kasp. Winterlin, Konventualen in Muri, 1633.</note></msItem><msItem><note type="ueberlieferung">Die vorliegende Abschrift dieses Auszugs stammt von Ritter Joh. Melch. Löw, 1650 (s. das Titelbl.).</note></msItem><msItem><note type="ueberlieferung">Eine Kop. des Wappenbuches selbst liegt in Ms A 53 vor. -</note></msItem><msItem><note>Zahlreiche Felder blosse Familiennamen und gelegentliche Notizen aufweisend.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/15,5. 1650. 469 urspr. bez. SS. (Rest des Bandes leer).</extent></supportDesc></objectDesc><decoDesc><p>Die Wappen in Federzeichnung, mit Buchstabenangabe der Farben.</p></decoDesc><bindingDesc><p>Alter Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 231.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3b56ab7707994e80ae0de7837b6441e5">Ms B 132: Auszug aus dem Wappenbuch des Aegidius Tschudi</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/129770256">Winterlin, Johann Kaspar</persName><persName type="druck" cert="medium">Winterlin</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

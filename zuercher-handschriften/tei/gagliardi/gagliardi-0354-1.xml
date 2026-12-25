@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0354-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>G. L. Hartmañs Verzeichniß der Kupfer- stiche von und nach Schweizer Künst- lern. Erster Theil. 1816.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0354-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 326</idno><altIdentifier type="catalog"><idno>B 326.</idno></altIdentifier></msIdentifier>
+<head><title>G. L. Hartmañs Verzeichniß der Kupfer- stiche von und nach Schweizer Künst- lern. Erster Theil. 1816.</title><origDate when="1816">1816.</origDate></head>
+<msContents><summary>G. L. Hartmañs Verzeichniß der Kupfer- stiche von und nach Schweizer Künst- lern. Erster Theil. 1816.</summary><msItem><note><quote>Auf der Aussenseite des Vorderdeckels :</quote> Kupferstiche von und nach schweizerischen Künstlern.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 34/20. 1816.</quote> <quote>349 urspr. bez. SS. Ohne ersichtliche Ordnung.</quote> 1812.</extent></supportDesc></objectDesc><bindingDesc><p><quote>Orig.-einband: Halbleder.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 354.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/83b577f4a2834473851337dc4b6e015d">Ms B 326: Verzeichniß der Kupferstiche von und nach Schweizer Künstlern. Erster Theil. 1816.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/123840104">Hartmann, Georg Leonhard</persName><persName type="druck" cert="medium">G. L. Hartmañs</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

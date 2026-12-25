@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0469-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Register zu Erhard Dürstelers Zürcherischem Geschlechterbuch in Ms E 16-24.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0469-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms E 24a</idno><altIdentifier type="catalog"><idno>E 24a.</idno></altIdentifier></msIdentifier>
+<head><title>Register zu Erhard Dürstelers Zürcherischem Geschlechterbuch in Ms E 16-24.</title><origDate when="1732">1732</origDate></head>
+<msContents><summary>Register zu Erhard Dürstelers Zürcherischem Geschlechterbuch in Ms E 16-24.</summary><msItem><note>Orig.-einband: Perg. 164 später bez. Bll. Verz. der darin enthaltenen Namen, ebenso der Porträts; ferner Häuserverzeichnis von 1756 und 1762, Verzeichnis der Bürgerschaft nach dem Stand von 1730 (nach Zünften geordnet), sowie der Kapitularen des zürcherischen Chorherrenstifts (bis 1523).</note></msItem><msItem><note>Auf Bl. 164ᵛ Verzeichnis der Scholarchen, 1537 bis 1775. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/20,5. 1732.</extent><collation><p>Versetzung: vor Bl. 65.</p></collation></supportDesc></objectDesc><handDesc><p>In der Hauptsache von der Hand D's.</p></handDesc><decoDesc><p>Titelbl. Holzschnitt, wie in Ms E 1 bis 12, mit handschriftlich ausgefülltem Schriftraum.</p></decoDesc></physDesc><history><origin>1732 angefertigt, mit Fortführungen bis ca. 1775.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 469.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-38314">e-manuscripta: Ms E 24a</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/1285286/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3533f712ee43453aa24ab6b33ca092e6">Ms E 24a: Allgemeines Register des Zürichischen Geschlechter Buchs</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/120345617">Dürsteler, Erhard</persName><persName type="druck" cert="high">Erhard Dürstelers</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

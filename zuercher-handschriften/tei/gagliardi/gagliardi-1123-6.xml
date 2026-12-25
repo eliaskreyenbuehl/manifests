@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1123-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Hch Schweitzer: Geschlechter Buch der Stadt Zürich, das ist . .. Verzeich- nuß aller . .. Persohnen, welliche das Regimment .. . verwaltet habend . .., 1760.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1123-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 20</idno><altIdentifier type="catalog"><idno>P 20.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Hch Schweitzer: Geschlechter Buch der Stadt Zürich, das ist . .. Verzeich- nuß aller . .. Persohnen, welliche das Regimment .. . verwaltet habend . .., 1760.</title><origDate when="1760">1760.</origDate></head>
+<msContents><summary><author>Hans Hch Schweitzer</author>: <title>Geschlechter Buch</title> <quote>der Stadt Zürich, das ist . .. Verzeich- nuß aller . .. Persohnen, welliche das Regimment ..</quote> . <quote>verwaltet habend . ..,</quote> 1760.</summary><msItem><note>Alphabetisch nach Familiennamen.</note></msItem><msItem><note>Mit Ausführungen über zürcherische Verfassungs- und politische Geschichte, Urkundenkopien etc., sowie biographischen Nachrichten über einzelne Persönlichkeiten.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 42/29 cm. 1760. 55 unbez. Bll. + 918 urspr. bez. SS. + 43 unbez. Bll. Perg.-band mit Metallschliessen.</extent></supportDesc></objectDesc><decoDesc><p>Zahlreiche Bildnisse und Wappen, meist in Kupferstich.</p></decoDesc><additions><p>Nachträge bis 1810.</p></additions></physDesc><history><provenance>Der Stadtbibliothek 1906 von C. Escher-Schindler geschenkt.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1123.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/47dbdab3f3b04828a1d3b14d958d7808">Ms P 20: Hans Heinrich Schweizer: Geschlechterbuch der Stadt Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

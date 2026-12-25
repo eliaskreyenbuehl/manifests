@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1091-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Leu: Varia collectanea Helvetica, Verschidene Nachrichten ...</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1091-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 805</idno><altIdentifier type="catalog"><idno>L 805.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Leu: Varia collectanea Helvetica, Verschidene Nachrichten ...</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Joh. Leu</author>: <title>Varia collectanea Helvetica</title>, Verschidene Nachrichten ...</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 19/12. (17..).</quote> <quote>601 später bez. Bll. Regestenlisten, Urkundenverzeichnisse, Notizen über schweizerische Oertlichkeiten, Vogteien, Kirchen, Klöster, Gerichtsverhältnisse etc. Alphab. geordnet, mit zahlreichen kleineren Beilagen z. T. anderer Hände (so Bl. 63 von der Hand Joh. Hch Wasers. Auf Bl. 23/24 Dr.-Ausschnitt), darunter (<locus from="288">Bl. 288ff.</locus>):</quote> Verzeichnus aller und jeder Schlößeren, so in gemeinem III Pündten Landen und der Herschaft Haldenstein vor disem sich befunden. <quote>- Auf der Rückseite des Vorsatzblattes Exlibris Nr. 2 J. Leu.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1091.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ed5416958d4e46069bb0fd12c1f19ad0">Ms L 805: Varia Collectanea Helvetica. Verschidene Nachrichten und Merckwürdigkeiten von loblichen Orthen der Eydgenoßschafft</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">Joh. Leu</persName><note type="rolle">Zusammenstellender (com); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

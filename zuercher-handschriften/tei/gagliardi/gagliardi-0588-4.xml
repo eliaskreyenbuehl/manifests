@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0588-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Das zweyte Hohen Landenbergische Lager-Buech ...</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0588-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 33</idno><altIdentifier type="catalog"><idno>G 33.</idno></altIdentifier></msIdentifier>
+<head><title>Das zweyte Hohen Landenbergische Lager-Buech ...</title><origDate when="1722">1722</origDate></head>
+<msContents><summary><quote>Das zweyte Hohen Landenbergische Lager-Buech</quote> ...</summary><msItem><note>Beglaubigte Abschrift des ersten Lagerbuchs.</note></msItem><msItem><note>verz. Ohne chronol.</note></msItem><msItem><note>Ordnung.</note></msItem><msItem><note>Von einer Hand.</note></msItem><msItem><note>Wie Ms G 34 und 35 benützt von E.Diener: Das Haus Landenberg im Mittelalter (vgl. S. 12).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 39/25. 1722. 541 urspr. bez. SS. Urkunden, Abschriften, Auszüge und Notizen betr. die Landenbergischen Kollaturen und deren Gefälle, Urbar von Hohenlandenberg (1590) etc., ca. 1402-1721.</extent></supportDesc></objectDesc><additions><p>Hinten Inh.-</p></additions><bindingDesc><p>Orig.-einband: gepr. Leder.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 588.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/02e0d7a4e57b4537b19d427aaa6f19cc">Ms G 33: Das zweyte Hohen Landenbergische Lager-Buech</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

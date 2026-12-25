@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-647">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Jahrzeitenbuch von Richterswil.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-647" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Staatsarchiv des Kantons Zürich</repository><collection>Staatsarchiv</collection><idno>F II C 63a</idno><altIdentifier type="catalog"><idno>647</idno></altIdentifier></msIdentifier>
+<head><title>Jahrzeitenbuch von Richterswil.</title><origDate notBefore="1496" notAfter="1502">15./16. Jahrh. (1496-1502)</origDate></head>
+<msContents><summary><title>Jahrzeitenbuch von Richterswil</title>.</summary><msItem>(<locus from="2r">Bl. 2ʳ</locus>) <incipit>Kal. Januarius habet dies XXXI. A. Circumcisio Domini: Obiit Heinrich Gold­ stein hatt gesetzt zwey fiertel kernnen einem lůtpreister</incipit> ~ (<locus from="45v">45ᵛ</locus>) zum 30. und 31. Dezember Beglaubigung durch den Jahrzeitenbuchersteller: <explicit>In dem namen unser herren amen. Ze <choice><unclear source="#abbyy">wussen</unclear><unclear source="#gemini">wůssen</unclear></choice> sye mencklichem ... Beschechen im jar und tag wie obstatt. (=</explicit> 1502). (<bibl>Gedr. F. Hegi, Die Jahrzeitenbücher der zürcherischen Landschaft, in: Festgabe Paul Schweizer, 1922, S. 177-178</bibl>).<note>Voraus: (<locus from="1r">1ʳ</locus>) Notiz über die Weihe des Marienaltars vom 3. September 1450: <quote>Item unser frouwen altar ist gewicht</quote> (<bibl>gedr. Hegi, S. 178, Anm. 3</bibl>).</note><note>Folgt:</note><msItem n="a">(<locus from="45v">45ᵛ</locus>) in roter Farbe: <quote>Et finit feliciter per Heinricum Vinsler, plebanum in Ståfen, anno dni M°.CCCC°. L X X X X °V j°, indictione XIIJ. pontificatus sanctissimi Alexandri pape sexti anno eius quinto, die lune, die VIj.</quote> (korrigiert aus <quote>iiij) mensis Novembris. - Heinricus Vinsler de Thurego scripsit;</quote></msItem><msItem n="b">(<locus from="46r" to="46v">46ʳ–46ᵛ</locus>) Satzungen zu den Jahrzeiten;</msItem><msItem n="c">(<locus from="47r">47ʳ</locus>) Übersicht des Sigristen-Zehntens.</msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc><support /><extent><dimensions unit="cm"><note>53,3x36,0 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 1ᵛ.</p><p>Zwischen Bl. 13 und 14 ein Blatt (7.-14. April) herausgerissen.</p><p>Ebenso zwischen Bl. 23 und 24 (4.-11. Juli) und zwischen Bl. 46 und 47; die Lücken sind durch Pfarrer A. Keller aus dem Urbar von Richterswil ergänzt (= Bl. 13a und 23a).</p></collation></supportDesc></objectDesc><decoDesc><p>Rot und Blau für die Kalenden, die Sonntagsbuchstaben und einzelne Feste.</p></decoDesc><additions><p>Alte Signatur (<locus from="1r">1ʳ</locus>) <quote>Jahrzeitbuch der Pfarrei Richterswil.</quote></p><p>Auf dem Vorderdeckel innen: Bemerkungen über das Jahrzeitenbuch von Jean Höhn vom 2. März 1907.</p></additions><bindingDesc><p>Die Hs liegt in einer neuen roten Leinwandmappe.</p></bindingDesc></physDesc>
+<history><provenance><quote>Archiv XLIII Nᵒ 1.</quote> Die Hs kam am 18. April 1932 ans Staatsarchiv. –- Der ursprüngliche Einband fehlt.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 647, S. 336.</bibl></source></recordHist></adminInfo><listBibl><bibl>Beschreibung bei Hegi, S. 176-181. Vgl. das Blatt aus dem alten Jahrzeitenbuch von Richterswil Ms AG 7 (oben Nr. 637). Nr. IV, 2. HANDSCHRIFTEN DES KUNSTGEWERBEMUSEUMS ZÜRICH</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

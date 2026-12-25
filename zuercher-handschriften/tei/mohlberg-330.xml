@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-330">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bibel (Vulgata) mit Prologen und Verzeichnissen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-330" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 167</idno><altIdentifier type="catalog"><idno>330</idno></altIdentifier></msIdentifier>
+<head><title>Bibel (Vulgata) mit Prologen und Verzeichnissen.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents>
+<summary>Bibel (Vulgata) mit Prologen und Verzeichnissen.</summary>
+<msItem n="1">
+<summary>Altes Testament:</summary>
+(<locus from="3r" to="16r">Bl. 3ʳ–16ʳ</locus>) <title>Liber Genesis</title> ~ (<locus from="270r" to="275v">270ʳ–275ᵛ</locus>) <title>II liber Machabaeorum</title>.
+<note>Voraus:</note>
+<msItem n="a">(<locus from="1r" to="2v">1ʳ–2ᵛ</locus>) Epistola: <quote>Frater Ambrosius</quote> (<bibl>M. 22, 540-549</bibl>);</msItem>
+<msItem n="b">(<locus from="2v" to="3r">2ᵛ–3ʳ</locus>) Prologus: <quote>Desi- deratas accepi</quote> (<bibl>M. 28, 177-184</bibl>).</msItem>
+</msItem>
+<msItem n="2">
+<summary>Neues Testament:</summary>
+(<locus from="276r" to="284v">276ʳ–284ᵛ</locus>) <incipit>Incipit Evangelium sec. Matthaeum</incipit> ~ (<locus from="311v" to="315v">311ᵛ–315ᵛ</locus>) <explicit>Incipit Apocalipsis Johannis.</explicit>
+<note>Voraus: (<locus from="276r">276ʳ</locus>) <quote>Item alius prologus in Matheum: Matheus ex Judea</quote> (<bibl>M. 103, 273-274</bibl>).</note>
+<note>Folgt:</note>
+<msItem n="a">(<locus from="316r" to="318v">316ʳ–318ᵛ</locus>) <quote>Incipit opusculum per quod epistole et evan- gelia tocius anni possunt in biblia inveniri</quote> ...</msItem>
+<msItem n="b">(<locus from="319r" to="339v">319ʳ–339ᵛ</locus>) [<author>Remigius Antissiodorensis</author>]: <incipit>Hic sunt interpretationes incipientium per A.: Aaz apprehendens vel apprehensio</incipit> ~ <explicit>Zusim, consiliantes eos vel consiliatores eorum;</explicit></msItem>
+<msItem n="c">(<locus from="340r" to="342v">340ʳ–342ᵛ</locus>) Bibeltexte für Feste und besondere Angelegenheiten.</msItem>
+</msItem>
+</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="342">342 Bl.²</measure><dimensions unit="cm"><note>19,2x13,0 cm.</note></dimensions></extent><collation>
+<p>Erste Lage fehlt.</p>
+<p>Alte Lagenzeichen: (1ʳ u. 12ᵛ) II ~ (331ʳ) XXXII.</p>
+</collation>
+</supportDesc></objectDesc><handDesc>
+<p>Mit Ausnahme von 316-318 von einer einzigen Hand: Kleine feine Schrift.</p>
+</handDesc>
+<decoDesc>
+<p>Titel u. Zahlen rot u. blau.</p>
+<p>Zierliche Initialen: 1ʳ, 3ʳ, 16ʳ, 27ʳ, 35ʳ, 46ʳ, 56ʳ, 63ʳ, 70ᵛ, 72ʳ, 81ᵛ, 89ᵛ, 99ʳ, 108ʳ, 116ʳ, 126ʳ, 129ʳ, 132ᵛ, 137ʳ, 140ʳ, 143ᵛ, 148ʳ, 155ʳ, 157ᵛ, 159ʳ, 161ʳ, 162ᵛ, 165ʳ, 166ᵛ, 169ʳ, 173ʳ, 173ᵛ, 179ᵛ, 181ᵛ, 182ᵛ, 187ᵛ, 199ʳ, 213ʳ, 229ᵛ, 230ᵛ, 232ʳ, 232ᵛ, 246ᵛ, 252ᵛ, 254ᵛ, 255ʳ, 257ʳ, 257ᵛ, 259ʳ, 259ᵛ, 260ᵛ, 261ʳ, 261ᵛ, 264ʳ, 264ᵛ, 270ʳ, 276ʳ, 284ᵛ, 290ᵛ, 299ᵛ, 306ᵛ, 307ʳ, 308ʳ, 309ʳ, 310ʳ, 310ᵛ, 311ʳ, 311ᵛ.</p>
+</decoDesc>
+<additions>
+<p>Vorderdeckel (innen): alte Signaturen: D 56; 674; 620, alle gestrichen.</p>
+</additions>
+<bindingDesc>
+<p>Gepresster Lederband.</p>
+<p>Spur von fünf Schliessen.</p>
+<p>Bemalter Schnitt.</p>
+</bindingDesc>
+</physDesc>
+<history>
+<provenance>Die Hs gehörte wahrscheinlich einem Franziskanerkonvent (vgl. 317v-318r).</provenance>
+</history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 330, S. 138.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 377"><p>Nr. 330 (Car. C 167). Th. Klauser, Das römische Capitulare evangeliorum = Liturgiegesch. Quellen u. Forschungen 28 (1935) LXXXI führt diese Hs in der Gruppe der „Hss mit römischer Liste beider Messperikopen“ auf. — Bruckner, Scriptoria IV S. 75: „Vielleicht stammen die zwei Codices Car. C 167 und Car. C 169f. des 13. und 14. Jhs aus der Bibliothek des Zürcher Barfüsserklosters, von der mir keine Nachrichten bekannt sind“. Br. hält die Hs für „keinesfalls in Zürich“ geschrieben.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/f273b94ac0104fb1adfe27810efb6715">ZBcollections: Bibel (Vulgata) mit Prologen und Verzeichnissen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCf273b94ac0104fb1adfe27810efb6715">swisscollections: Bibel (Vulgata) mit Prologen und Verzeichnissen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

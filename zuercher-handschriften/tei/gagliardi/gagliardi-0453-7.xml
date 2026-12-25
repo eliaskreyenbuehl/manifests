@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0453-7">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Bullinger: Theologische Abhandlungen, 1545.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0453-7" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 275</idno><altIdentifier type="catalog"><idno>D275.</idno></altIdentifier></msIdentifier>
+<head><title>Hch Bullinger: Theologische Abhandlungen, 1545.</title><origDate when="1545">1545</origDate></head>
+<msContents><summary><author>Hch Bullinger</author>: <title>Theologische Abhandlungen</title>, 1545.</summary><msItem n="1"><quote>DE</quote> <title>CORRUPTELA ENOR/MI ET INTOLLERABILI | ECCLESIAE ROMA- NAE SUB PA/PATU RO/MANO</title>. - Am Ende: Ueber den Beginn der Reformation in der Schweiz; ferner ein Auszug aus Luthers Wider Hans Wurst".</msItem><msItem n="2"><quote>DE RECTA REFORMA TI/ONE EC-</quote> Bl. 33-88 <quote>CLESIA/RUM.</quote></msItem><msItem n="3"><title>DÓCTRINAE VERITATIS / DE SCRIPTURA SANCTA / SIVE CANO- NICA</title> <quote>TOMUSI. -</quote><note>6 Traktate.</note></msItem><msItem n="4">Bl. 100-220 • 4. Kleinere Aufsätze, u. a.: <quote>VE TERES PATRES | ANTE CHRISTUM OMNES</quote> / <quote>FUERUNT CHRISTI ANI</quote> (<locus from="224" to="235">Bl. 224-235</locus>); <quote>DE DESCENSU CHRISTI</quote> | <quote>AD INFEROS</quote> (<locus from="235" to="243">Bl. 235—243</locus>); <quote>EX ETHNICIS QUOTQUOT ANTE INCARNATUM CHRISTUM SERVATI SUNT, PER</quote> / <quote>Christum servati sunt</quote> (<locus from="254" to="262">Bl. 254-262</locus>); <quote>DE SIBYLLIS</quote> (Bl. 263 bis 265) etc.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/16. 1545. 268 urspr. bez. Bll. Autogr. Vorangestellt: Inh.-verz. und Reg. von einer Hand des 17. Jahrhunderts. -</extent></supportDesc></objectDesc><additions><p>Auf dem Titelbl. Besitzvermerk Bullingers mit der Jahrzahl 1545. Bl. 1-32</p></additions><bindingDesc><p>Halbperg.-band.</p></bindingDesc></physDesc><history><provenance>Frühere Besitzer: Christoffel Öri; von ihm 1633 an J. J. Breitinger geschenkt (s. Bl. 1r).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 453.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/82e580e577b140f3ae6865d6ef7466be">Ms D 275: Theologische Abhandlungen Heinrich Bullingers (1504-1575)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

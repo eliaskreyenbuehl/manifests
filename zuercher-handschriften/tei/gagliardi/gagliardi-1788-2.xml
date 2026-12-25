@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1788-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachschriften von Vorlesungen von Friedrich August Wolf.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1788-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VI 615</idno><altIdentifier type="weitere"><idno>Ms Z VI 616</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VI 617</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VI 618</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VI 619</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VI 620</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VI 621</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VI 622</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VI 623</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VI 624</idno></altIdentifier><altIdentifier type="catalog"><idno>Z VI 615-624.</idno></altIdentifier></msIdentifier>
+<head><title>Nachschriften von Vorlesungen von Friedrich August Wolf.</title></head>
+<msContents><summary>Nachschriften von Vorlesungen von Friedrich August Wolf.</summary><msItem><note>Geschichte der römischen Literatur; Erläuterungen zu griechischen und römischen Schriftstellern; Geschichte der griechischen Literatur; griechische und römische Altertümer. -</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>11 Bände.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1788.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/ff41850f5dca4303ad2006a49749a7ab">Ms Z VI 615 - 624: Nachschriften von Vorlesungen von Friedrich August Wolf (1759-1824)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117444154">Wolf, Friedrich August</persName><persName type="druck" cert="high">Friedrich August Wolf</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

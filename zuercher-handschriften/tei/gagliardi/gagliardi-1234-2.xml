@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1234-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefe des Alumnatsinspektors Sal. von Birch an seinen Sohn Joh. Hch v. Birch, 1792-1814.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1234-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6433</idno><altIdentifier type="weitere"><idno>Ms P 6434</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6435</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6436</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6437</idno></altIdentifier><altIdentifier type="catalog"><idno>P 6433-37.</idno></altIdentifier></msIdentifier>
+<head><title>Briefe des Alumnatsinspektors Sal. von Birch an seinen Sohn Joh. Hch v. Birch, 1792-1814.</title><origDate notBefore="1800" notAfter="1899">(18..)</origDate></head>
+<msContents><summary>Briefe des Alumnatsinspektors Sal. von Birch an seinen Sohn Joh. Hch v. Birch, 1792-1814.</summary><msItem><note>P 6433: 389 SS. + 2 Bll. 'Reg.; 6434: 377 SS. + 2 Bll. Reg.; 6435: 398 SS. + 2 Bll. Reg.; 6436: 405 SS. + 4 Bll. Reg.; 6337: 261 SS. + 4 Bll. Reg. Kop. von einer einzigen Hand.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/17. (18..). 5 Bde.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1234.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/6e7eaa841df84fad96c4cd545529008b">Ms P 6433 - 6437: Briefe von Salomon von Birch (1739-1815) an Johann Heinrich von Birch (1776-1843). Abschriften</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089442076">Birch, Salomon von</persName><persName type="druck" cert="high">Sal. von Birch</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

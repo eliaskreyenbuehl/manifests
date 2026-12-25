@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0394-13">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>1. Rektoratsreden 1800-02. Gedr.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0394-13" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Jakob Hottinger</collection><idno>Ms C 431</idno><altIdentifier type="catalog"><idno>C431:</idno></altIdentifier></msIdentifier>
+<head><title>1. Rektoratsreden 1800-02. Gedr.</title><origDate notBefore="1800" notAfter="1802">1800-02</origDate></head>
+<msContents><summary>1. Rektoratsreden 1800-02. Gedr.</summary><msItem><note type="ueberlieferung">Zürich 1813. <locus from="1" to="79">Bl. 1-79</locus></note></msItem><msItem n="2"><title>Themata publica me rectore composita</title>. - Meist Examenreden. Deutsch. 1800-04. <locus from="80" to="88">Bl. 80—88</locus></msItem><msItem n="3"><title>Acta visitationum scholasticarum</title>, 1777- 95. <locus from="97" to="120">Bl. 97-120</locus></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 394.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/cba2745f527e47fab8753335dd953b74">Ms C 431 - 447: Philologischer Nachlass von Johann Jakob Hottinger (1750-1819)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

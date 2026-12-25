@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1172-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Lamspringkh: Alchemistisches Lehrgedicht.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1172-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 2177</idno><altIdentifier type="catalog"><idno>P 2177.</idno></altIdentifier></msIdentifier>
+<head><title>Lamspringkh: Alchemistisches Lehrgedicht.</title><origDate when="1556">1556.</origDate></head>
+<msContents><summary><author>Lamspringkh</author>: <title>Alchemistisches Lehrgedicht</title>.</summary><msItem><note>Bl. 2 ^r^ beginnt der Text: <quote>Lamspringkh heiß ich. Auß einem Freyen</quote> / <quote>geschlechte.</quote></note></msItem><msItem><note>Schluss Bl. 17v: <quote>Inn der Mitten inne befanngen</quote> / <quote>Unnd mit einem sanguinis Manndell behangen.</quote> - Bl. 1r: <quote>Ex libris Johannis</quote> (Familienname unleserlich gemacht).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 24/18. 1556.</extent></supportDesc></objectDesc><decoDesc><p>Darunter das Wappen des Verfassers.</p></decoDesc><bindingDesc><p>Moderner Pappband.</p></bindingDesc></physDesc><history><origin>17 später bez. Bll. Bl. 1v lat. Widmung an <quote>Hermannus Marsoui Ecclesiae Doreptensis superintendens,</quote> 1556.</origin><provenance>Aus dem Nachlasse La va ter-Wegmann stammend.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1172.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-6275">e-manuscripta: Ms P 2177</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/127712/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/70019a0c5bcf4be6b3a2cb00e90055bf">Ms P 2177: Alchemistisches Lehrgedicht</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

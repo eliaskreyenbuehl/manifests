@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0597-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Repertorium der Abschiede, insbesondere die Jahresrechnungen betr. die Grafschaft Baden, ca. 1560-1760.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0597-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 65</idno><altIdentifier type="weitere"><idno>Ms G 66</idno></altIdentifier><altIdentifier type="catalog"><idno>G 65 &amp; 66.</idno></altIdentifier></msIdentifier>
+<head><title>Repertorium der Abschiede, insbesondere die Jahresrechnungen betr. die Grafschaft Baden, ca. 1560-1760.</title><origDate notBefore="1560" notAfter="1760">(176 ./7.)</origDate></head>
+<msContents><summary>Repertorium der Abschiede, insbesondere die Jahresrechnungen betr. die Grafschaft Baden, ca. 1560-1760.</summary><msItem><note>Bd I: A-K. Bd II: L-Z.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 39/23. (176 ./7.). 2 Bde. I: 331 später bez. Bll.; II: 338 später bez. Bll. Nach Materien alphab. geordnet.</extent></supportDesc></objectDesc><bindingDesc><p>Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 597.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/72b95c4d26cb4cc0a7872dfab264e514">Ms G 65 &amp; 66: Repertorium der Abschiede der Grafschaft Baden, ca. 1560-1760</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

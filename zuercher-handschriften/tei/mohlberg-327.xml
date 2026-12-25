@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-327">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Aurelii Prudentii Carmina mit Glossen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-327" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 164</idno><altIdentifier type="catalog"><idno>327</idno></altIdentifier></msIdentifier>
+<head><title>Aurelii Prudentii Carmina mit Glossen.</title><origDate notBefore="0900" notAfter="0999">10. Jahrh.</origDate></head>
+<msContents><summary><title>Aurelii Prudentii Carmina</title> mit Glossen.</summary>
+<msItem n="1">(<locus from="3r" to="26v">Bl. 3ʳ–26ᵛ</locus>) <incipit>Incipit liber I ΚΑΘΗΜΕΡΙΝΟΝ ...</incipit> ~ <explicit>Finit liber Ymnorum ...</explicit> (<bibl>M. 59, 775-888</bibl>)
+<note>Voraus:</note>
+<msItem n="a">(<locus from="1v" to="2r">1ᵛ–2ʳ</locus>) <quote>Testimonium de historia virorum illustrium: c. XLVIII (=</quote> <bibl>Gennadius, De viris illustr. c. 13)</bibl>;</msItem>
+<msItem n="b">(<locus from="2r" to="3r">2ʳ–3ʳ</locus>) <quote>Incipit praefatio Aurelii Prudentii: Per quinquennia</quote> (<bibl>M. 767-776</bibl>)</msItem>
+</msItem>
+<msItem n="2">(<locus from="27r" to="103v">27ʳ–103ᵛ</locus>) <incipit>Incipit liber secundus ΠΕΡΙCΤΕΦΑΝΟΝ (!) ...</incipit> ~ <explicit>Quo re- gente vivimus. Finit Peristephanon.</explicit> (<bibl>M. 60, 275-594</bibl>)
+<note>Die Reihenfolge der Hymnen in der Hs: 1, 5, 2, 11, 13, 12, 4, 14, 3, 6, 7, 9, 8, 10; (<locus from="98v">98ᵛ</locus>) <quote>Finit Romanus Aurelii Prudentii Clementis</quote> <bibl>(vgl. M. 60, 530)</bibl>.</note>
+<note>Dann:</note>
+<msItem>(<locus from="99r" to="102v">99ʳ–102ᵛ</locus>) <title>Cathemerinon 11, 12</title>. (<bibl>M. 59, 888-914</bibl>)</msItem>
+</msItem>
+<msItem n="3">(<locus from="103v" to="109v">103ᵛ–109ᵛ</locus>) <note>[Dixochaeum; Hs:]</note> <quote>Incipiunt tituli historiarum Adam et Evae</quote> (<bibl>M. 60, 89-112</bibl>)</msItem>
+<msItem n="4">(<locus from="111v" to="137r">111ᵛ–137ʳ</locus>) <title>Liber Apotheosis</title>.
+<note>Voraus: (<locus from="109v" to="111r">109ᵛ–111ʳ</locus>) Praefatio (<bibl>M. 59, 915-1006</bibl>)</note>
+</msItem>
+<msItem n="5">(<locus from="139r" to="162r">139ʳ–162ʳ</locus>) <title>Hamartigenia</title>.
+<note>Voraus: (<locus from="137v" to="139r">137ᵛ–139ʳ</locus>) Praefatio (<bibl>M. 1007-1078</bibl>)</note>
+<note>Folgt nach kleiner Notiz (<locus from="162v">162ᵛ</locus>):</note>
+<msItem>(<locus from="163r" to="164v">163ʳ–164ᵛ</locus>) <title>Praefatio Psychomachiae</title> (<bibl>M. 60, 11-20</bibl>)</msItem>
+</msItem>
+<msItem n="6">(<locus from="167r" to="212v">167ʳ–212ᵛ</locus>) <quote>Incipit adversus Symmachum ...</quote>
+<note>Voraus: (<locus from="165r" to="167r">165ʳ–167ʳ</locus>) <quote>Prefatio</quote> (<bibl>M. 111-276</bibl>)</note>
+<note>Folgt:</note>
+<msItem n="a">(<locus from="212v">212ᵛ</locus>) <quote>Christus lector fuit quando aperuit librum Esaie ... Exorcista ...;</quote></msItem>
+<msItem n="b">Städtenamen mit deutscher Uebersetzung</msItem>
+<msItem n="c"><quote>de rebus ecclesiae: capsa chafsa.</quote></msItem>
+(<bibl>Für die Glossen: E. Steinmeyer und E. Sievers, Die althochdeutschen Glossen II, 1882, S. 501-521</bibl>)
+</msItem>
+</msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="212">212 Bl.</measure><dimensions unit="cm"><note>20,4x15,9 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Text von einer einzigen Hand. Glossen von zwei Händen.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben. Einige Zierbuchstaben: 1ᵛ, 3ᵛ, 30ʳ, 99ʳ, 100ᵛ, 111ᵛ, 165ʳ.</p></decoDesc><additions><p>(<locus from="1v">1ᵛ</locus>) Alte Signaturen: 52 (gestrichen); D 56.2 (6.2 gestrichen).</p></additions><bindingDesc><p>Halbpergamentband (wie Ms C 8 b).</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 327, S. 137.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 377"><p>Nr. 327 (Car. C 164). Nach Bruckner, Scriptoria IV S. 84: „Eine Erwerbung aus St. Gallen stellt mit Gewissheit Car. C 164 ... aus dem 9.-10. Jh. dar“. Anm. 34: „Der Codex stammt paläographisch und kunstgeschichtlich aus St. Gallen. Epoche von Hartmut-Salomon III. (9.-10. Jh.), vgl. f. 1ᵛff.; die Schrift von f. 165ʳff. ist auch in St. Galler Bänden nachweisbar“.</p></note></adminInfo><note>Beschreibung: <bibl>E. Steinmeyer u. E. Sievers, IV (1898) S. 669 f.</bibl></note><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="fachkatalog" source="#BStK"><ref target="https://glossen.germ-ling.uni-bamberg.de/manuscripts/13287">BStK Online Nr. 1008: Zürich, ZB, Ms. Car. C 164</ref></bibl><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11029">Handschriftencensus: Zürich, Zentralbibl., Ms. Car. C 164</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/3c5b674cda2149a8bb5deae84ed9bea2">ZBcollections: Aurelii Prudentii Carmina</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC3c5b674cda2149a8bb5deae84ed9bea2">swisscollections: Aurelii Prudentii Carmina</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

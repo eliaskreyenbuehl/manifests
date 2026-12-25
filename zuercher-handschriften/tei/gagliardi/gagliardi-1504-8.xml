@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1504-8">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Turicensia.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1504-8" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 167</idno><altIdentifier type="catalog"><idno>W 167.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Turicensia.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband: Turicensia.</summary><msItem><note>Inhalt: Darstellung des Waldmannhandels, nach Bullingers Tigurinern, (Nr. 1 ; 71 urspr. bez. SS.) ; <quote>Zur Lebensbeschreibung Herrn Antistes Breitingers</quote> (über sein Einschreiten gegen Gaukler und Seiltänzer, 1626; Nr. 2; 6 später bez. Bll.); <quote>Herrn Archi Diacon Otten sel. Gratulation an Herren Antistiten Wirz zu seiner hohen Dignitet</quote> (Nr. 3; 1 Bl.); Schriftstücke von und betreffend Pfr Hch Waser beim Kreuz (t 1780; Nr. 5; 13 später bez. Bll.); Betrachtung über die Vergiftung des Nachtmahlweins (Nr. 6; 23 urspr. bez. SS.) ; Brief von Wilh. Schobinger an seinen Sohn Claudius (Altdorf, 1. Okt.1684), mit dessen Antwort (Zürich, 8. Okt. 1684) (Nr. 10; Kopien; 10 später bez. Bll.); Ergebnisse der Volkszählung in Zürich, Jan. 1780 (Nr. 11 ; 3 später bez. Bll.); etc. Ferner mehrere Drucke.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/18. (17..).</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1504.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/010a836eb30e4ff195faffee852f7253">Ms W 167: Turicensia. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

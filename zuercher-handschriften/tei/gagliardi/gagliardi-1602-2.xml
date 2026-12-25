@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1602-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Mappe, enthaltend:</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1602-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Mathematisch-Militärische Gesellschaft (MMG), Zürich</collection><idno>MMG 148</idno><altIdentifier type="catalog"><idno>148:</idno></altIdentifier></msIdentifier>
+<head><title>Mappe, enthaltend:</title><origDate notBefore="1806" notAfter="1830">Dezbr. 1830</origDate></head>
+<msContents><summary>Mappe, enthaltend:</summary><msItem n="1"><quote>Schreiben Dr. Häuslers von Lenzburg an den sel. Heinr. Nüscheler über den Aufstand im Aargau im Dezbr. 1830.</quote> - 4 Bll.</msItem><msItem n="2"><title>Mémoire über die Reitende Artillerie</title>, <quote>von Dragoner Capit.</quote> <author>Ott</author>. - 4 Bll. 3., 3a., 4.—5. Arbeiten von Wilh. Meyer-Ott über Diebitsch, den russisch-türkischen Krieg 1806-09, den französischen Feldzug im Königreich Neapel 1806, die französische Expedition nach Aegypten. -<note>Beiliegend : Zeitungsnummern mit kriegsgeschichtlichen Aufsätzen.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1602.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/c0e056cbe1bd4455950a8cb0ac310823">MMG 1 - 152: Mathematisch-Militärische Gesellschaft (MMG), Zürich : Gesellschaftsarchiv</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

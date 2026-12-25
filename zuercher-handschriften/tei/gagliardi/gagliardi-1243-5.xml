@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1243-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass Georg v. Wyss.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1243-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms R 41-127b</idno><altIdentifier type="catalog"><idno>R 41-127 b.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass Georg v. Wyss.</title></head>
+<msContents><summary>Nachlass <author>Georg v. Wyss</author>.</summary><msItem>Inhalt: R 41-51 : Notizen zur Geschichte des Altertums und Mittelalters bis 1298, meist chronologisch geordnet. -</msItem><msItem>R 52-59 : Notizen zur Geschichte der Jahre 1298-1400. -</msItem><msItem>R 60-68: Notizen zur Geschichte der Jahre 1401-1500, mit zunehmender Berücksichtigung der Schweizergeschichte. -</msItem><msItem>R 69-77 : Notizen, besonders zur Schweizergeschichte, der Jahre 1500-1610. -</msItem><msItem>R 78-90: Auszüge zur Geschichte von Zürich 1531-1778; Auszüge aus den Protokollen des Geheimen Rates, 1773-98; Die Zürcher Truppen im Aufbruche gegen die Franzosen ... 1798 (aus Oberst Römers Beschreibung des Zuzuges nach Bern ..." ausgezogen) ; Notizen zur Schweizergeschichte, 1798; Brief des Chirurgen H. Günthart an J. J. Günthart in Bern, Adliswil, 3. Sept. 1799 (Kop.); Notizen zur allgemeinen und schweizerischen Geschichte 1789 (bzw. 1754)-1803; Mitgliederverzeichnisse der helvetischen Behörden 1798 bis 1803; Behördenlisten 1830-43; chronologische Uebersicht der Gesetze betr. Hochschule und Kirche, 1831-82, und Kopien von Dokumenten betr. die Hochschule, 1833-39 (u. a. betr. Dav. Frdr. Strauss, Schönlein und Oken), Auszüge aus den Protokollen des Erziehungsrates, 1831-35, Annalen der Hochschule, 1833–40; Kirchliche Liegenschaften im Eigenthum des Staates Zürich, 1880. -<note>Daneben als Mappe Ms B 82 a gesondert aufgestellt: Briefe von Joh. v. Müller, sowie Briefe von Friederike Brun, Joh. Hch Füssli und Karl Viktor v. Bonstetten an Joh. v. Müller; Auszüge betr. Karl Viktor v. Bonstetten.</note></msItem><msItem>R 91-94: Materialien zur Genealogie zürcherischer, anderer schweizerischer, ausländischer Geschlechter sowie zur Genealogie von Fürstenhäusern. -</msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Mappe. 1 Mappe. 1 Mappe. 1 Mappe. 1 Mappe. 6 Mappen (Ms R 92 umfasst 3 Mappen).</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1243.</bibl></source></recordHist><note type="bereinigung">Zeilen nach Zonen der Seite neu zugeteilt (Druck angesehen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/02b23a2fd2a14df785c3581c50359182">Ms R 41 - 127s: Wissenschaftlicher Nachlass von Georg von Wyss (1816-1893)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117349569">Wyss, Georg von</persName><persName type="druck" cert="high">Georg v. Wyss</persName><note type="rolle">Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

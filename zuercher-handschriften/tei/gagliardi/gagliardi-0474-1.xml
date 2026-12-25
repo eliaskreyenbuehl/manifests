@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0474-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Altes und neues Regiment buch lob- licher Statt Zürich, biß auf jezige Zeiten fortgesetzt durch Erhard Dürsteller, Pfarrer zu Horgen (vgl. Haller VI Nr. 1668).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0474-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms E 40</idno><altIdentifier type="catalog"><idno>E 40.</idno></altIdentifier></msIdentifier>
+<head><title>Altes und neues Regiment buch lob- licher Statt Zürich, biß auf jezige Zeiten fortgesetzt durch Erhard Dürsteller, Pfarrer zu Horgen (vgl. Haller VI Nr. 1668).</title><origDate notBefore="1590" notAfter="1610">(16/17. .)</origDate></head>
+<msContents><summary>Altes und neues Regiment buch lob- licher Statt Zürich, biß auf jezige Zeiten fortgesetzt durch Erhard Dürsteller, Pfarrer zu Horgen (<bibl>vgl. Haller VI Nr. 1668</bibl>).</summary><msItem><note><quote>Orig.-einband: Perg. 597 später bez. Bll. Ratslisten von 1111-1774 und Verzeichnis der Vertreter der einzelnen Zünfte im Rat der Zweihundert (seit 1489).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 30,5/19. (16/17. .).</quote></extent></supportDesc></objectDesc><handDesc><p><quote>Für die Jahre 1111-1334 meist von der Hand Dürstelers (zahlreiche Seiten unausgefüllt) ; von 1336 bis 1633 von einer Hand des 17. Jahrh's (ergänzt von D'); von 1633-1766 Fortsetzungen von der Hand D's; von 1766-1774 von weiteren Händen.</quote></p></handDesc><decoDesc><p><quote>Titelbl. wie in Ms E 1-12.</quote></p></decoDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 474.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/8a0671b103db4869b43c5789f0e7c533">Ms E 1 - 44, 50 - 52, 90 - 100, 103, 120, 121, 125, 126, 132, 160 - 163: Schriften und Dokumentensammlungen von Erhard Dürsteler (1678-1766)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

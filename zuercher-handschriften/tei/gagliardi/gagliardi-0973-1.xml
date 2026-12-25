@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0973-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Leu: Collectanea Helveto-Turicen- sia ecclesiastica.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0973-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 104</idno><altIdentifier type="catalog"><idno>L 104.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Leu: Collectanea Helveto-Turicen- sia ecclesiastica.</title><origDate notBefore="1500" notAfter="1799">(15..-17..)</origDate></head>
+<msContents><summary>Joh. <author>Leu</author>: <title>Collectanea Helveto-Turicen- sia ecclesiastica</title>.</summary><msItem><note>Hauptinhalt: alphabetisch geordnete Nachrichten über zürcherische Gotteshäuser (autogr.); Klöster Töss, Heiligenberg, Beerenberg; Gerold Edlibachs autogr. Aufzeichnungen über die zürcherische Kirchenreform, 1520- 27 (<bibl>gedr. in J. M. Usteris Ausgabe von E's Chronik</bibl>); Hch Bullinger: Dei concilii (ital. Uebers. der Schrift De conciliis) &lt;15..&gt;; Tausch brief betr. die sechs Bruderschaften an der Kirche zu St. Peter, 1564 &lt;15..&gt;; zwei Briefe (Orig.; lat.) von Pfr Joh. Ulr. Grob zu Stein a. Rh. an seinen Bruder Joh. Georg in Basel, 19. Dez. 1614 und 3. Juni 1615; Gutachten betr. Pfr Joh. Hch Schweizers Schriften Ueber die Offenbarung Johannis" und Lapis Lydius", 1677; Beschwerde von Dietikon gegen Fahr wegen des Wuhrs in der Limmat, 1692; Disputation mit dem Pietisten Rud. Brysacher auf der Chorherrenstube, 2. Febr. 1692; Briefe (Orig.) betr. den Pfarreinsatz zu Stammheim, 1692; Aktenstücke betr. die Pietisten Hch Locher, Georg Ziegler Laubi, Ochsner etc., 1698; Uebersicht über die Zahl der Schüler in allen Schulen der Stadt, ca. 1720; Briefe (Orig.) an Antistes Joh. Ludw. Nüscheler, 1724-26; Sonntagsheiligung; Liebessteuern.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 38/22. (15..-17..). 3 unbez. Bll. + 1190 urspr. bez. SS. + 3 unbez. Bll.</extent></supportDesc></objectDesc><additions><p>Vorne und hinten Inh.-verzeichnisse.</p><p>Auf dem Titelbl. (von J' L's Hand, wie das Inh.- verz. hinten) Exlibris Nr. 1 J' L's.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 973.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f9377da28fc04ade9de3482a493ea0dc">Ms L 104: Collectanea Helveto-Turicensia ecclesiastica</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com aut scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">Joh. Leu</persName><note type="rolle">Zusammenstellender (com); Verfasser (aut); Schreiber (scr)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118681656">Edlibach, Gerold</persName><persName type="druck" cert="high">Gerold Edlibachs</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1614-1-v03">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Theologischer Kopienband.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1614-1-v03" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. I 178</idno><altIdentifier type="catalog"><idno>Car. 1 178.</idno></altIdentifier></msIdentifier>
+<head><title>Theologischer Kopienband.</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Theologischer Kopienband.</summary><msItem><note>207 unbez. Bll. Erläuterungen des Chrysostomus, des Erasmus von Rotterdam und Joachim Vadians zu verschiedenen christlichen Glaubensbekenntnissen; Predigten des hl. Chrysostomus ; Auszüge aus Augustin ; <quote>Sermones nonnullipopulares de oratione dominica ...ex ore B. collecti</quote> ; <quote>Exhor- tatio pro catechumenis</quote> (Text teilweise deutsch), usw. Die Schrift Vadians ist den Pfarrern Hermann Miles und Benedikt Burgauer gewidmet.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/16. (15..).</extent><condition><p>An mehreren Stellen Blätter herausgeschnitten, teilweise anscheinend mit Textverlust.</p></condition></supportDesc></objectDesc><bindingDesc><p>Einband: Beschriebenes Perg.-fragment.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1615.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1614-1 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/efc3b4cc9be44458a55ff1bea2fbe547">Ms Car I 178: Theologischer Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

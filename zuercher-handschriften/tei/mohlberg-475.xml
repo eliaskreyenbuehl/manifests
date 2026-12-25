@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-475">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Psalterium mit Kalendarbruchstück.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-475" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 105</idno><altIdentifier type="catalog"><idno>475</idno></altIdentifier></msIdentifier>
+<head><title>Psalterium mit Kalendarbruchstück.</title><origDate notBefore="1100" notAfter="1199">12. Jahrh. (Ende)</origDate></head>
+<msContents><summary>Psalterium mit Kalendarbruchstück.</summary><msItem n="1">Psalterium: (<locus from="10r">Bl. 10ʳ</locus>) <incipit>Beatus vir</incipit> <note>(= Ps. 1)</note> ~ (<locus from="113v">113ᵛ</locus>) <explicit>Laudate dominum in sanctis eius</explicit> <note>(= Ps. 150)</note>. Darunter: <msItem n="a">(<locus from="89r" to="89v">89ʳ–89ᵛ</locus>) Ordo für die Feriallaudes: <quote>Laudes feriales ad omnes noc- turnos.</quote></msItem> <msItem n="b">(<locus from="89v">89ᵛ</locus>) Ein officium parvum passionis: <quote>Has horas canonicas edidit sanctissimus papa <choice><unclear source="#abbyy">Johannes X X IIn3.</unclear><unclear source="#gemini">Iohannes XXIIᵘˢ.</unclear></choice></quote></msItem> <note>Voraus:</note> <msItem n="a">(<locus from="1v" to="2v">1ᵛ–2ᵛ</locus>) Gebete für die verlassensten Verstorbenen (14./15. Jh., <bibl>vgl. Rh. 11, Bl. 185ʳ</bibl>);</msItem> <msItem n="b">(<locus from="3r" to="7v">3ʳ–7ᵛ</locus>) Kalendar aus dem nordwestlichen Deutschland: März bis Dezember.</msItem></msItem><msItem n="2">Cantica: (<locus from="113v">113ᵛ</locus>) <quote>Confitebor tibi domine quoniam iratus es mihi (=</quote> <note>Is. 12, 1-3: Canticum der Laudes am Montag, unvollständig).</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="113">113 Bl.</measure><dimensions unit="cm"><note>18,5x14,0 cm.</note></dimensions></extent><collation><p>Blatt 89, 97, später ergänzt.</p></collation><condition><p>Die Hs viel gebraucht, abgenutzt.</p></condition></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Anfangsbuchstaben. Initialen nach altem Muster in grober Ausführung: 10ʳ, 26ᵛ, 36ᵛ, 45ᵛ, 46ʳ, 55ʳ, 67ʳ, 77ᵛ, 79ʳ, 90ʳ. Vier ganzseitige Bilder: (8ʳ–9ᵛ) Verkündigung, Geburt Christi, Christus am Kreuz, Christus majestas. Kalender in einfacher farbiger Umrahmung.</p></decoDesc><additions><p>(10ʳ–28ᵛ) später glossiert. Bei der Katalogisierung neu foliiert. — (4ʳ) Pentecostes 1369. —</p></additions><bindingDesc><p>Schwarzer Pappband mit Lederrücken und -ecken. Vier Bänder zum Zubinden abgerissen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 475, S. 212.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/a5ef88251d9f49bda6aedf63f66f49bb">ZBcollections: Psalterium mit Kalendarbruchstück</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCa5ef88251d9f49bda6aedf63f66f49bb">swisscollections: Psalterium mit Kalendarbruchstück</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

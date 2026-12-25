@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-272">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>S. Gregorii papae Moralium in Job pars sexta.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-272" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 108</idno><altIdentifier type="catalog"><idno>272</idno></altIdentifier></msIdentifier>
+<head><title>S. Gregorii papae Moralium in Job pars sexta.</title><origDate notBefore="1000" notAfter="1199">11./12. Jahrh.</origDate></head>
+<msContents><msItem n="1"><summary><author>S. Gregorii papae</author> <title>Moralium in Job</title> pars sexta.</summary> (<locus from="1v">Bl. 1ᵛ</locus>) <incipit>Incipit pars sexta moralium sancti Gregorii, quae est et ultima. Liber XXVIII</incipit> ~ (<locus from="239r">239ʳ</locus>) <explicit>Explicit liber XXXV Moralium beati Gregorii papae. Salom ///// id est Pax legenti</explicit> (<bibl>M. 76, 445-782</bibl>) <note>Mit Randglossen.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="239">239 Bl.</measure><dimensions unit="cm"><note>26,8x18,0 cm.</note></dimensions></extent><collation><p>Alte Lagenbezeichnung: (8ᵛ) I ~ (232ᵛ) XXVIIII.</p></collation><condition><p>Kunstvolle Ausbesserungen der Hs: 39, 85, 90, 126, 131, 144, 161, 218.</p></condition></supportDesc></objectDesc><handDesc><p>Von einem einzigen Schreiber. Die Schrift ähnelt der in Ms Car. C 105.</p></handDesc><decoDesc><p>Zierbuchstaben: 1ᵛ, 25ʳ, 58ʳ, 92ᵛ, 137ʳ, 162ᵛ, 196ʳ, 218ʳ.</p></decoDesc><additions><p>Vorne Etikette: <title>Sexta pars Moralium beati Gregorii super Job.</title></p><p>Auf dem Rücken alte Signaturen: oben: <idno>21</idno> (schwarz), unten: <idno>17</idno> (rot), <listBibl>vgl. <bibl>Ms C 103</bibl></listBibl></p></additions><bindingDesc><p>Holzdeckel mit weissem gepressten Leder überzogen.</p><p>Von zwei Schliessen eine gut erhalten.</p><p>Auf beiden Deckeln (innen) Spuren eines früher aufgeklebten zweispaltigen Textes.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 272, S. 115.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 371"><p>Nr. 272 (Car. C 108). Bruckner, Scriptoria IV S. 72, Anm. 18d: „Der Schrift nach wäre Entstehung in Zürich möglich, doch sind die Initialen schwäbisch, in der Art der Hirsauer, Zwiefaltener, Engelberger Hss, vgl. auch bei Rheinau ... Der Codex ist von einer sehr sorgfältigen, schönen Hand geschrieben und macht einen vorzüglichen Eindruck ...“ Ebenda: Taf. XXIV reproduziert f. 1ᵛ.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/4b454380fd42412198f5a0848d8095db">ZBcollections: S. Gregorii papae Moralium in Job pars sexta</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC4b454380fd42412198f5a0848d8095db">swisscollections: S. Gregorii papae Moralium in Job pars sexta</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

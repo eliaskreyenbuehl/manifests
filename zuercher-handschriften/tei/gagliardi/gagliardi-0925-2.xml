@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0925-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Bullinger: Urkundenauszüge und Regesten zur zürcherischen Geschichte, 1541. Der Statt Zürych allt har/kumen, fryheiten, ge-/ rächtigheiten von kün/gen und Kaysernn/, Ouch wie sye alle und / iede ir herschafftenn / und Landtschafft an sich | loblich und erlich ge/bracht hand / 1541. / Ich bin Heinrych bullin/gers, Zürych.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0925-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms K 38</idno><altIdentifier type="catalog"><idno>K 38.</idno></altIdentifier></msIdentifier>
+<head><title>Hch Bullinger: Urkundenauszüge und Regesten zur zürcherischen Geschichte, 1541. Der Statt Zürych allt har/kumen, fryheiten, ge-/ rächtigheiten von kün/gen und Kaysernn/, Ouch wie sye alle und / iede ir herschafftenn / und Landtschafft an sich | loblich und erlich ge/bracht hand / 1541. / Ich bin Heinrych bullin/gers, Zürych.</title><origDate when="1541">1541</origDate></head>
+<msContents><summary><author>Hch Bullinger</author>: Urkundenauszüge und Regesten zur zürcherischen Geschichte, 1541. <title>Der Statt Zürych allt har/kumen</title>, <quote>fryheiten, ge-/ rächtigheiten von kün/gen und Kaysernn/, Ouch wie sye alle und</quote> / <quote>iede ir herschafftenn</quote> / <quote>und Landtschafft an sich | loblich und erlich ge/bracht hand</quote> / <quote>1541. / Ich bin Heinrych bullin/gers, Zürych.</quote></summary><msItem><note>Dazwischen vereinzelte Urkundenkopien (Bl. 14v— 15 von fremder Hand), sowie sonstige geschichtliche Notizen.</note></msItem><msItem><note type="ueberlieferung">Von Joh. Stumpf 1542 in Ms A 38 Nr. 3 kopiert, vgl. Gust. Müller: ,Die Quellen zur Beschreibung des Zürich- und Aargaus in Joh. Stumpfs Schweizerchronik' (1916) S. 181/82. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/16. 1541. 38 später bez. Bll. Autogr. Ohne chronol. Ordnung.</extent></supportDesc></objectDesc><additions><p>Auf der Rückseite des Vorsatzblattes Vermerk von Joh. Hch Schinz.</p></additions><bindingDesc><p>Moderner Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 925.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/88167a2218834509a0968fe783ae520e">Ms K 38: Heinrich Bullinger: Urkundenauszüge und Regesten zur zürcherischen Geschichte</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

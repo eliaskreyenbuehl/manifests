@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0662-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Hans Kasp. Hirzel, 1722-79]: Aufzeichnungen über die Verhandlungen des Grossen Rates und der Constaffel, 16. Aug. 1766 bis 25. Juli 1767. Tag-Buch de Ano 1766 ad Anum 1767.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0662-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 439</idno><altIdentifier type="catalog"><idno>G 439.</idno></altIdentifier></msIdentifier>
+<head><title>[Hans Kasp. Hirzel, 1722-79]: Aufzeichnungen über die Verhandlungen des Grossen Rates und der Constaffel, 16. Aug. 1766 bis 25. Juli 1767. Tag-Buch de Ano 1766 ad Anum 1767.</title><origDate notBefore="1766" notAfter="1767">1766/67</origDate></head>
+<msContents><summary>[<author>Hans Kasp. Hirzel</author>, 1722-79]: Aufzeichnungen über die Verhandlungen des Grossen Rates und der Constaffel, 16. Aug. 1766 bis 25. Juli 1767. <title>Tag-Buch de Ano 1766 ad Anum 1767</title>.</summary><msItem><note type="ueberlieferung">201 + 17 urspr. bez. SS. + 4 Bll. Reg. Mit den einschlägigen Teilen der Aufzeichnungen aus Zunftmeister Hans Kasp. Scheuchzers Besitz grossenteils wörtlich übereinstimmend, vgl. Ms G 188 S. 524 ff.</note></msItem><msItem><note>Dazwischen : Rechnung der adeligen Gesellschaft 1765-66 (<locus from="109">S. 109 ff.</locus>), Constaffelrechnung 1766 (<locus from="140">S. 140</locus>).</note></msItem><msItem><note>Angefügt: Rede von <quote>Herr Schwager Zunftm.</quote> [Johannes] <quote>Scheuchzer</quote> am Meister- Sonntag 1766 und Rede von Jkr Stetrichter Meyer bei Erwählung zum Stubenmeister, 1756.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/11. 1766/67. Pappband.</extent></supportDesc></objectDesc><additions><p>Am Schluss alphab. Sachregister.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 662.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e4fc33bab6284830a36d40fafdaac573">Ms G 439: Aufzeichnungen über die Verhandlungen des Grossen Rates und der Constaffel</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119020890">Hirzel, Hans Caspar</persName><persName type="druck" cert="medium">Hirzel</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

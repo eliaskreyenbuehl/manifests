@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0590-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelbände: Lauiser Acta, 1789-91.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0590-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 39</idno><altIdentifier type="weitere"><idno>Ms G 40</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 41</idno></altIdentifier><altIdentifier type="catalog"><idno>G 39-41.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelbände: Lauiser Acta, 1789-91.</title><origDate notBefore="1789" notAfter="1791">1789-91.</origDate></head>
+<msContents><summary>Sammelbände: <title>Lauiser Acta</title>,  1789-91.</summary><msItem><note><quote>Teilweise ital. Im ganzen chronol. geordnet.</quote></note></msItem><msItem><note><quote>Einzelne Drucke. -</quote></note></msItem><msItem><note><quote>Bd I: 1789. -</quote></note></msItem><msItem><note><quote>Bd II: 1790.</quote></note></msItem><msItem><note><quote>Bd III: 1791.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 36/24. 1789-91. Pappbände.</quote> <quote>3 Bde; I: 340 z. T. urspr. bez. + 10 später bez. Bll.; II: 326 urspr. bez. + 14 unbez. Nummern; III: 465 urspr. bez. SS. Inhalt wie in Ms G 38. Mit Inh.-verz. für jedes Jahr.</quote></extent><collation><p><quote>Vor S. 459 u. 462 Versetzungen.</quote></p></collation></supportDesc></objectDesc><handDesc><p><quote>Verschiedene Hände.</quote></p></handDesc><additions><p><quote>Vereinzelte Briefe eingeheftet, ferner zwischen Bl. 309 und 310 die Instruktion.</quote></p></additions></physDesc><history><provenance><quote>Früherer Besitzer: L. Ziegler, Gesandter über das Gebirg.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 590.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/975114ef37aa48b493eba9b5eac6c0ea">Ms G 39-41: Lauiser Acta, 1789-1791. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

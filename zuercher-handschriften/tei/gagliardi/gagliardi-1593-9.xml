@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1593-9">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nach Inhalt (naturwissenschaftliche, entomologische, botanische, landwirtschaftliche Briefe) oder nach Ursprungsland (Schweiz, Schweden, England) zusammengestellte Briefe, sowie solche von: Choffat, Ribeiro, Delgado (232) ; Ch. Brongniart, Oustalet, Daubrée (233) ; Johnstrup, Steenstrup, de Loriol (235).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1593-9" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Oswald Heer</collection><idno>Nachl. O. Heer 210 | Nachl. O. Heer 211 | Nachl. O. Heer 212 | Nachl. O. Heer 213 | Nachl. O. Heer 214 | Nachl. O. Heer 215 | Nachl. O. Heer 216 | Nachl. O. Heer 217 | Nachl. O. Heer 218 | Nachl. O. Heer 219 | Nachl. O. Heer 220 | Nachl. O. Heer 221 | Nachl. O. Heer 222 | Nachl. O. Heer 223 | Nachl. O. Heer 224 | Nachl. O. Heer 225 | Nachl. O. Heer 226 | Nachl. O. Heer 227 | Nachl. O. Heer 228 | Nachl. O. Heer 229 | Nachl. O. Heer 230 | Nachl. O. Heer 231 | Nachl. O. Heer 232 | Nachl. O. Heer 233 | Nachl. O. Heer 234 | Nachl. O. Heer 235</idno><altIdentifier type="catalog"><idno>210-235:</idno></altIdentifier></msIdentifier>
+<head><title>Nach Inhalt (naturwissenschaftliche, entomologische, botanische, landwirtschaftliche Briefe) oder nach Ursprungsland (Schweiz, Schweden, England) zusammengestellte Briefe, sowie solche von: Choffat, Ribeiro, Delgado (232) ; Ch. Brongniart, Oustalet, Daubrée (233) ; Johnstrup, Steenstrup, de Loriol (235).</title></head>
+<msContents><summary>Nach Inhalt (naturwissenschaftliche, entomologische, botanische, landwirtschaftliche Briefe) oder nach Ursprungsland (Schweiz, Schweden, England) zusammengestellte Briefe, sowie solche von: Choffat, Ribeiro, Delgado (<locus from="232">232</locus>) ; Ch. Brongniart, Oustalet, Daubrée (<locus from="233">233</locus>) ; Johnstrup, Steenstrup, de Loriol (<locus from="235">235</locus>).</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1593.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/52baf4b6cab549f49bd89536ce663202">Nachl. O. Heer 1 - 244: Heer, Oswald (1809-1883) : Nachlass</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

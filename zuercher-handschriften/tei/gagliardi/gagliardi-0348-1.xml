@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0348-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Schriftstücke betr. Zollangelegenheiten mit Frankreich, 1715 und 1739.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0348-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 313</idno><altIdentifier type="catalog"><idno>B 313.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Schriftstücke betr. Zollangelegenheiten mit Frankreich, 1715 und 1739.</title><origDate notBefore="1700" notAfter="1799">(17 ..)</origDate></head>
+<msContents><summary>Sammelband: Schriftstücke betr. Zollangelegenheiten mit Frankreich, 1715 und 1739.</summary><msItem n="1"><title>Memoriale</title>, <quote>an ihre Excell., dem französ. Herren Ambassadoren wegen verschidener Zohls-beschwärden eingegeben auff der Jahr Rechnung A.° 1715.</quote> - Mit 29 Beilagen <locus from="1" to="111">Bl. 1-111</locus></msItem><msItem n="2"><title>Projet de mémoire sur les exemptions et privileges de la nation Suisse en France</title>, 1739. -<note>Mit deutscher Ueberset- Bl. 112-138 zung.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21,5. (17 ..). 138 später bez. Bll. Denkschriften und Aktenstücke, teilweise franz. (Kopien).</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 348.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/207d957d96904ec0b496528c91bb9cea">Ms B 313: Sammelband: Schriftstücke betr. Zollangelegenheiten mit Frankreich, 1715 und 1739.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

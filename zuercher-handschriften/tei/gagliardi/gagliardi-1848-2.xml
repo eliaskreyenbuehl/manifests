@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1848-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ulrich Zwingli: Votum an der Disputation zu Bern (Bruchstück).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1848-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z XI 312</idno><altIdentifier type="catalog"><idno>Z XI 312.</idno></altIdentifier></msIdentifier>
+<head><title>Ulrich Zwingli: Votum an der Disputation zu Bern (Bruchstück).</title><origDate when="1528">1528</origDate></head>
+<msContents><summary><author>Ulrich Zwingli</author>: <title>Votum an der Disputation zu Bern</title> (Bruchstück).</summary><msItem><note type="ueberlieferung">Autogr. 19 Zeilen, beginnt <quote>Ich beger wenig zu erklärung,</quote> schliesst <quote>Sag ich lieber herr pfarrer zu ... underrichtung und . . .</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/21. 1528. 1 Bl. In Mappe.</extent></supportDesc></objectDesc></physDesc><history><provenance>Gehörte einmal als Nr. 15 zu derselben Autographensammlung wie das Original zu Ms Z V 697 (Nr. 17) und wie Ms Z XI 308 (Nr. 26); vgl. aueh Ms Z V 324 und 350. -</provenance><provenance>Eigentum des Robert J. F. Schwarzenbach-Fonds der Universität. Deponiert 1951.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1848.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/08340b1e2be0489ba530f5917c668a41">Ms Z XI 312: Ulrich Zwingli: Votum an der Disputation zu Bern. Fragment</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

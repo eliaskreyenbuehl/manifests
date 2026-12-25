@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1783-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass von Rudolf Baur (†1877).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1783-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VI 306</idno><altIdentifier type="catalog"><idno>Z VI 306.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass von Rudolf Baur (†1877).</title><origDate when="1878">1878</origDate></head>
+<msContents><summary>Nachlass von <author>Rudolf Baur</author> (†1877).</summary><msItem>306.1: <title>Samme[1]buch des Volksdichters Rudolf Baur von Sellenbüren</title>. - Klebeband, enthaltend Porträts, Ansichten, Karikaturen usw. 306.2: <quote>Rudolf Baur von Sellenbüren. Ein Lebensbild von</quote> <author>G. Egli</author>. <quote>1878.</quote><note type="ueberlieferung">[Druck].</note><note><quote>Mit beigefügten Originalen.</quote> - 1 Band.</note></msItem><msItem>306.3-5: Mäppchen, überschrieben <quote>Dichtungen von Rudolf Baur, alt Bote,</quote> v. <quote>Sellenbüren.</quote><note>Inhalt:</note></msItem><msItem n="3"><title>Einiche Scenen der belagerung von Zwittau</title><quote>...</quote> (vgl. Ms S 608 b und Ms T 447 a Nr. 21); anschliessend Gedichte. -</msItem><msItem n="4"><title>Die kriegende, bald aber wiederum befriedigte Eydgenoβschafft</title> . . ., 1754. -</msItem><msItem n="5"><title>Vermischte Aufsätze</title>. - Enthält Gedichte.</msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Heft. 1 Heft.</extent></supportDesc></objectDesc><additions><p>Im Vorderdeckel : <quote>Das Büchlein gehört mir Hans Rudolf Baur zu Sellenbüren. 1821. No. 27.</quote> 1 Band.</p></additions></physDesc><history><provenance>Früherer Besitzer: K. Meyer.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1783.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f722cf537aca47d7ab5d1eda0f20fdfc">Ms Z VI 306: Baur, Rudolf (1805-1877) : Nachlass</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1221329138">Baur, Rudolf</persName><persName type="druck" cert="high">Rudolf Baur</persName><note type="rolle">Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1301-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Theologischer Sammelband.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1301-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 345</idno><altIdentifier type="catalog"><idno>S 345.</idno></altIdentifier></msIdentifier>
+<head><title>Theologischer Sammelband.</title><origDate notBefore="1500" notAfter="1699">(15.. /16..)</origDate></head>
+<msContents><summary>Theologischer Sammelband.</summary><msItem><note>Hauptinhalt: Aktenstücke betr. die evangelische Kirche im Thurgau, 1545-1632 (Nr. 1); Pfr Kd Mantz : <quote>Bilgerschafft, das ist Widerkunfft des h. Ertzvatters Jacobs ...,</quote> 1653 (Nr. 2); Pfr Jak. Vollenweider : <quote>Bericht über zehen Fraagen beträffend die rein Lehr deß Evangelii,</quote> 1639 (Kop. von Pfr Joh. Rüedlinger; Nr. 3); Schriftstücke betr. den Streit zwischen Diakon Brennwald und Pfr Wyss in Kilchberg, 1669 (Nr. 4) ; <quote>Treuwratt, ein hüpsch und nützlich Gesprech dreyer Personnen, nammlich Treuwratt, Friderich unnd Martin, mit wz mittlen alle Einigkeitt inn einer Eidtgnoschafft einzerichten</quote> (Titel von anderer Hand als der Text; Nr. 5); Schriften von Joh. Wolf (Kommentare zu den Büchern Ruth und Jonas; Predigten; teilweise autogr. ; Nr. 6).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/17. (15.. /16..). 540 später bez. Bll. Kopien verschiedener Hände.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1301.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c0ceb67db6ee4a27a85cc987821ea177">Ms S 345: Theologische Schriften und kirchengeschichtliche Dokumente. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

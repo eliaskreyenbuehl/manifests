@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-071">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sermones.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-071" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 36</idno><altIdentifier type="former"><idno>App. 8</idno></altIdentifier><altIdentifier type="catalog"><idno>71</idno></altIdentifier></msIdentifier>
+<head><title>Sermones.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Sermones.</summary><msItem>(<locus from="2r" to="4r">Bl. 2ʳ–4ʳ</locus>) <incipit>In die sancto pasce Sermo 50 mus: Hec est dies ... Sciendum quod praesens festivi- tas</incipit> ~</msItem><msItem>(<locus from="180r" to="180v">180ʳ–180ᵛ</locus>) <quote>Dominica 23 de dignitate anime sermo 132: Cuius est ymago ... In verbis praemissis</quote> <note>(unvollständig, bricht ab:)</note> <quote>ieiunando vigilando, fatigando.</quote></msItem><msItem>(<locus>Vorblatt Iʳ</locus>): <quote>Nota quam laudabilis est missam audire.</quote></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent>180 Bl².<dimensions unit="cm"><note>28,8x20,7 cm.</note></dimensions></extent><collation><p>Nach Bl. 180 sind 11 Blätter herausgerissen. Rote Anfangsbuchstaben und Titel.</p></collation></supportDesc></objectDesc><additions><p>Bl. 73ʳ wird das Jahr 1419 als Zeit des Sermo 85 angegeben.</p></additions><bindingDesc><p>Holzdeckel mit braunem Leder überzogen. Spuren von zwei Schliessen. Auf dem zweiten Deckel: Formel gegen Blutfluss. 25 4</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 71, S. 25.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/03bc4329805c42be86166fdf91f09aa1">ZBcollections: Sermones</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC03bc4329805c42be86166fdf91f09aa1">swisscollections: Sermones</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0401-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Rud. Stumpf : In Euangelium secun- dum D. Joannem Sermones populares ... ex homiliis D. Rod. Gualtheri excerptae.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0401-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 17</idno><altIdentifier type="former"><idno>241</idno></altIdentifier><altIdentifier type="catalog"><idno>D 17 (241).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Rud. Stumpf : In Euangelium secun- dum D. Joannem Sermones populares ... ex homiliis D. Rod. Gualtheri excerptae.</title><origDate notBefore="1580" notAfter="1589">158 ./9.</origDate></head>
+<msContents><summary><author>Joh. Rud. Stumpf</author> : <title>In Euangelium secun- dum D. Joannem Sermones populares</title> ... ex homiliis D. Rod. Gualtheri excerptae.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 33/22. (158 ./9.).</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Einband: beschr. Perg.-fragm. von derselben Hs wie der Einband von Ms D 16 und 18. Autogr. Einzelne Predigten datiert aus den Jahren 1584-90, vgl. Bl. 1r, 228r, 230r, 454r und 459r.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 401.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/11bcfaef34224302b65512b84ad5bce8">Ms D 17: In Euangelium secundum D. Joannem Sermones populares [...]. Predigten von Johann Rudolf Stumpf (1530-1592)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119842947">Stumpf, Johann Rudolf</persName><persName type="druck" cert="high">Joh. Rud. Stumpf</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

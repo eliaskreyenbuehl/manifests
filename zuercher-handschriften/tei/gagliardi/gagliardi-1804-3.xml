@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1804-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gschauw-Büechli loblicher Statt Zürich • . ., zusamen geschrieben praeside Her- ren Johannes Muralt..., Statt Artzet, von Johan Jacob Holtzhalb, Gschauw- schreiber, März 1691.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1804-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VII 121</idno><altIdentifier type="catalog"><idno>ZVII 121.</idno></altIdentifier></msIdentifier>
+<head><title>Gschauw-Büechli loblicher Statt Zürich • . ., zusamen geschrieben praeside Her- ren Johannes Muralt..., Statt Artzet, von Johan Jacob Holtzhalb, Gschauw- schreiber, März 1691.</title><origDate when="1691">1691</origDate></head>
+<msContents><summary><quote>Gschauw-Büechli loblicher Statt Zürich • . ., zusamen geschrieben praeside Her- ren Johannes Muralt..., Statt Artzet, von Johan Jacob Holtzhalb, Gschauw- schreiber,</quote> März 1691.</summary><msItem><note>Am Schlusse des Bandes Inhaltsverzeichnis.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/17. 1691. 3 unbez. Bll. + 241 urspr. bez. SS. + 20 unbez. Bll. Nach S. 241 3 Seiten mit Nachträgen eingeheftet.</extent></supportDesc></objectDesc><bindingDesc><p>Lederband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1804.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4b8c01676e964ae1b61c684458ba5489">Ms Z VII 121: Gschauw-Büechli loblicher Statt Zürich darein enthalten die Oberkeitlich gegebnen Satz- und Ordnungen, Gewalt und Freiheiten [...] zusamen geschrieben praeside Herren Johannes Muralt</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118585819">Muralt, Johann von</persName><persName type="druck" cert="high">Johannes Muralt</persName><note type="rolle">Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

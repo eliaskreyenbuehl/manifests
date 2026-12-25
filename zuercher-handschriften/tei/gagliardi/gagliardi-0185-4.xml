@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0185-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Confrontation,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0185-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 46</idno><altIdentifier type="former"><idno>A 76a</idno></altIdentifier><altIdentifier type="former"><idno>52a</idno></altIdentifier><altIdentifier type="catalog"><idno>B 46 (A 76a; 52a).</idno></altIdentifier></msIdentifier>
+<head><title>Confrontation,</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Confrontation,</summary><msItem><note>der auf hiesiger Burger-bibliothec sich befindenden Copey von Justingers und Tschachtlans Chronicken mit den bernerischen und Winterthurer Exemplarien.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 35/22. (17..).</quote> <quote>Orig.-einband: Perg. 47 später bez. SS.</quote></extent></supportDesc></objectDesc><additions><p><quote>Vorn Ergänzungen von der Hand von A. Sal. Voegelin eingeheftet.</quote></p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 185.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/0d21d0f373af4913bfe48bc4cd86cc99">Ms B 46: Confrontation, der auf hiesiger Burger-bibliothec sich befindenden Copey von Justingers und Tschachtlans Chronicken mit den bernerischen und Winterthurer Exemplarien</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

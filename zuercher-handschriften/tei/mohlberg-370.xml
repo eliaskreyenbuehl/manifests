@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-370">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Antiphonarium (Sanctorale).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-370" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 3</idno><altIdentifier type="catalog"><idno>370</idno></altIdentifier></msIdentifier>
+<head><title>Antiphonarium (Sanctorale).</title><origDate when="1519">16. Jahrh. (1519)</origDate></head>
+<msContents><summary>Antiphonarium (Sanctorale)</summary>(<locus from="1r" to="16r">Bl. 1ʳ–16ʳ</locus>)<incipit>Sequitur pars altera huius Antiphonarii de sanctis. Primo de sancto Johanne baptista</incipit> ~ (<locus from="176v" to="198v">176ᵛ–198ᵛ</locus>) <explicit>In assumpcione beate virginis.</explicit><note>Meist officia propria, verschieden von heute.</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="198">198 Bl. (+ 1).</measure><dimensions unit="cm"><note>52,2x37,0 cm.</note></dimensions></extent><condition><p>Abgeschnittener Blattrand: 138.</p></condition></supportDesc></objectDesc><handDesc><p>Schrift und Ausstattung wie Ms Rh. 2.</p></handDesc><decoDesc><p>Initialen mit Bildern: 1ʳ, 176ᵛ. Randverzierungen: 1ʳ, 165ᵛ, 176ᵛ.</p></decoDesc><additions><p>Alte Foliierung: <emph>I ~ CXCIX.</emph></p></additions><bindingDesc><p>Einband wie bei Ms Rh. 2. Zwei Lederschliessen. Auf dem zweiten Deckel (innen) Bruchstück eines Kalendar-Nekrologes (15. Jahrh.).</p></bindingDesc></physDesc>
+<history><provenance>Wappen der Abtei Rheinau und des Abtes Heinrich von Mandach: 70ʳ.</provenance><origin>Auf einem Vorblatt (I): Sub anno do- minice incarnationis millesimo quingentesimo nono decimo ampliator divini cultus vir egregius ac dominus nobilis Heinricus de Mandach Abbas huius cenobii, morum honestate preclarus, pro Dei sanctorumque eius laude perseverabili de sumptibus propriis volumen hoc canticorum per fratrem Benedictum Mett, Ordinis S. Benedicti monasterii Brufening professus, Ratisponensis dyocesis, exarari subordinavit etc. Praxiteles celebrem multum laudans ob artem ~ Continuas omnis celicolisque pares. —</origin></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 370, S. 159.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 379"><p>Nr. 369-371 (Rh. 2-4). Bruckner, Scriptoria IV S. 61: „Das letzte bedeutsame Werk vor der Reformation stellt das grosse, im Auftrage Abt Heinrichs VII. von Mandach von dem Prüfeninger Mönch Benedikt Mett prachtvoll ausgeführte dreibändige Antiphonar Rh. 2-4 aus den Jahren 1518-1519 dar. Das Werk ist ausschliesslich von Metts kalligraphischer Hand geschrieben und auch einheitlich von einem tüchtigen Künstler ... ausgeschmückt“. Ebenda: Taf. XLVIII reproduziert f. 37ʳ.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/37f3ae9b1bdd4351904c3f1e7b1c24e5">ZBcollections: Antiphonarium (Sanctorale)</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC37f3ae9b1bdd4351904c3f1e7b1c24e5">swisscollections: Antiphonarium (Sanctorale)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

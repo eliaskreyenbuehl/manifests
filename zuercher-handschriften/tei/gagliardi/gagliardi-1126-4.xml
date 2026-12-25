@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1126-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Vorbereitungen für den Konfirmandenunterricht, 1838.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1126-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 31</idno><altIdentifier type="catalog"><idno>P 31.</idno></altIdentifier></msIdentifier>
+<head><title>Vorbereitungen für den Konfirmandenunterricht, 1838.</title><origDate when="1838">1838</origDate></head>
+<msContents><summary>Vorbereitungen für den Konfirmandenunterricht, 1838.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 35/22. 1838. 48 später bez. Bll. Geheftet.</extent></supportDesc></objectDesc><additions><p>Titel auf dem Deckel: <quote>Versammlungsbuch.</quote></p></additions></physDesc><history><origin>Datiert: Genf, 17. Jan.-19. März 1838; dazu, lose beiliegend und von anderer Hand geschrieben, ein Blatt vom 20. März.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1126.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/993fe8422b6a4f9fa2e2acd4d87e607a">Ms P 31: Vorbereitungen für den Konfirmandenunterricht</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

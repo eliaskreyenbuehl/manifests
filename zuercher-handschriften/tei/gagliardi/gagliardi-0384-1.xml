@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0384-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Hch Heidegger?]: Alte Geschichte bis 413 v.Chr.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0384-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 297</idno><altIdentifier type="former"><idno>Gal. XIX 96</idno></altIdentifier><altIdentifier type="catalog"><idno>C 297 (Gal. XIX 96).</idno></altIdentifier></msIdentifier>
+<head><title>[Hch Heidegger?]: Alte Geschichte bis 413 v.Chr.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>[Hch Heidegger?]: Alte Geschichte bis 413 v.Chr.</summary><msItem><note><quote>Colleg. publ.;</quote> von derselben Hand wie der ganze Band.</note></msItem><msItem><note>Darüber: <quote>Casp.</quote></note></msItem><msItem><note><quote>Hagenbuchii 1731.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/16,5. (17..). 102 z. T. urspr. bez. Bll. Lat. Auf dem Vorblatt <quote>Hic liber pertinet ad me Henricum Heideggerum MDCCXXXI studios.</quote></extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 384.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9ebf8906760a4e978fe8ce93cba50b37">Ms C 297: Alte Geschichte bis 413 v.Chr.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089564589">Heidegger, Johann Heinrich</persName><persName type="druck" cert="high">Hch Heidegger?</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

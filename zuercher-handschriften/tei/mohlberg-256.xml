@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-256">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Psalterium mit Glossen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-256" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 88</idno><altIdentifier type="catalog"><idno>256</idno></altIdentifier></msIdentifier>
+<head><title>Psalterium mit Glossen.</title><origDate notBefore="1100" notAfter="1299">12./13. Jahrh.</origDate></head>
+<msContents><summary>Psalterium mit Glossen.</summary><msItem n="1">(<locus from="1v" to="227r">Bl. 1ᵛ–227ʳ</locus>) <quote>Beatus vir qui non abiit.</quote> <note>Randglosse:</note> <quote>Primus psalmus bipertitus. —</quote></msItem><msItem n="2">(<locus from="227v" to="242v">227ᵛ–242ᵛ</locus>) Cantica zu den Laudes. —</msItem><msItem n="3">(<locus from="242v" to="249v">242ᵛ–249ᵛ</locus>) <quote>Te Deum, Benedictus, Magnificat, Nunc dimittis, Quicumque, Pater, Credo.</quote></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="249">249 Bl.</measure><dimensions unit="cm"><note>27,5x18,0 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p><p>(1ᵛ) Zierbuchstabe.</p></decoDesc><additions><p>Von 241ʳ an Raum ausgespart für Glossen.</p><p>Darunter von derselben Hand (des Felix Hemerli): Thuregi templo trux lex que vera notatur / Canonicus que puer, qui vix sera vita fruatur. Felix Cantor Thur. 1451.</p><p>Hemerli macht im Psalterium da und dort Einträge.</p><p>Dazu (Iʳ) Bemerkung von J. Werner.</p></additions><bindingDesc><p>Moderner Einband (von 1908).</p><p>Auf dem Innern des Deckels klebt der alte Titel: Psalterium bonum glossatum.</p></bindingDesc></physDesc>
+<history><provenance>(1ʳ) Hic liber pertinet ad ecclesiam sanctorum Felicis et Regule prepositure Thuricensis. Constanciensis diocesis. Da richt dich nach. xilef (= Felix).</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 256, S. 106.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 370"><p>Nr. 256 (Car. C 88). Bruckner, Scriptoria IV, Taf. XXXII reproduziert f. 1ᵛ und Taf. XLI einen Eintrag Hemmerlis von 1451 (f. 1ʳ).</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/69089b74d580432e8fd3cbace4ca5c5e">ZBcollections: Psalterium mit Glossen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC69089b74d580432e8fd3cbace4ca5c5e">swisscollections: Psalterium mit Glossen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

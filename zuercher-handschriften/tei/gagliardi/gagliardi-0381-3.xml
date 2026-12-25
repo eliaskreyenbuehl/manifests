@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0381-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Io. Casp. Hagenbuchii Indices et obser- vationes in Maffeii Museum Veronense (Verona 1749).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0381-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 282</idno><altIdentifier type="former"><idno>Gal. XIX 81</idno></altIdentifier><altIdentifier type="catalog"><idno>C 282 (Gal. XIX 81).</idno></altIdentifier></msIdentifier>
+<head><title>Io. Casp. Hagenbuchii Indices et obser- vationes in Maffeii Museum Veronense (Verona 1749).</title><origDate notBefore="1740" notAfter="1749">(174 ./5.)</origDate></head>
+<msContents><summary><quote>Io. Casp.</quote> <author>Hagenbuchii</author> <title>Indices et obser- vationes in Maffeii Museum Veronense</title> (Verona 1749).</summary><msItem><note>Für jede Seite des Maffeischen Werkes eine Seite des vorliegenden Bandes bestimmt.</note></msItem><msItem>Dazu als Anhang (<locus from="513">S. 513</locus>): <title>Hagenbuchius a Maffeio citatus</title> und <quote>Hagenbuchium inter et Maffeium controversa</quote> sowie einige ähnliche Abschnitte.</msItem><msItem>S. 521 : <quote>Investiganda.</quote><note>Das von H' im Erscheinungsjahr erworbene Exemplar des Werkes mit seinen Randbemerkungen jetzt unter der Signatur XIV 40 aufgestellt.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21,5/18. (174 ./5.). 2 unbez. Bll. + 14 + 12 + 522 urspr. bez. SS. Titel von Joh. Kasp. Orellis Hand.</extent></supportDesc></objectDesc><bindingDesc><p>Halbperg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 381.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/9219383f893a483c8a8601a86866fefa">Ms C 221-224, 231, 232, 240-264, 266-295, 298-336, 339, 361, 381-384, 391-393, 396-397: Schriften von Johann Caspar Hagenbuch (1700-1763)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

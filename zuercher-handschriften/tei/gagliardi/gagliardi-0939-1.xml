@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0939-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Waser: Acta und Actitata betreffend das Closter St. Geörgen zů Stein am Rhyn ..., ca. 1662.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0939-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 17</idno><altIdentifier type="catalog"><idno>L17.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Waser: Acta und Actitata betreffend das Closter St. Geörgen zů Stein am Rhyn ..., ca. 1662.</title><origDate when="1662">Ca. 1662.</origDate></head>
+<msContents><summary><author>Joh. Hch Waser</author>: <title>Acta und Actitata betreffend das Closter St. Geörgen zů Stein am Rhyn</title> ..., ca. 1662.</summary><msItem><note>5 unbez. Bll. + 303 urspr. bez. SS. Urkunden und Aktenstücke, sowie Regesten und Auszüge zur Geschichte des St. Georgenklosters zu Stein a. Rh., z. T. mit verbindendem Text, 966-1662.</note></msItem><msItem><note>Ohne chronol. Ordnung.</note></msItem><msItem><note>Teilweise lat.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 29/20. Ca. 1662.</extent></supportDesc></objectDesc><additions><p>Vorn chronol. angeordnetes Inh.-verz. Titelbl.</p><p>Perg., auf der Rückseite Exlibris Nr. 1 von J. Leu. S. 281 ff. Nachtrag von dessen Hand.</p></additions><bindingDesc><p>Orig.-einband: Leder mit Goldpressung, Wappen W’s und Initialen <quote>HHW.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 939.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d15a8e403cf6487b95878d697bba7bd4">Ms L 17: Acta und Actitata betreffend das Closter St. Geörgen zo Stein am Rhyn, von Ao 966 an, bis uff 1662 / Sammlung von Johann Heinrich Waser (1600-1669)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Waser</persName><note type="rolle">Schreiber (scr); Zusammenstellender (com)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">J. Leu</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

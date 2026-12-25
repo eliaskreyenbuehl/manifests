@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1368-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Leonhard Meister: Historische Aufsätze und Skizzen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1368-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 718</idno><altIdentifier type="weitere"><idno>Ms S 719</idno></altIdentifier><altIdentifier type="catalog"><idno>S 718-719.</idno></altIdentifier></msIdentifier>
+<head><title>Leonhard Meister: Historische Aufsätze und Skizzen.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Leonhard Meister</author>: Historische Aufsätze und Skizzen.</summary><msItem><note>Inhalt: Entwurf einer Schweizergeschichte, bis 1718 (Band I Nr. 1); zürcherisches Finanzwesen im 18. Jahrhundert (Nr. 2) ; <quote>Der Concours des Handelshauses Holm und Franke</quote> (politische Satire; Nr. 9); in Band II: Zeitgeschichtliches (Genfer und Freiburger Unruhen, 1781-85; Stellung der Schweiz zur französischen Revolution und zum ersten Koalitionskrieg etc.), Ansprachen, Gedichte etc.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 18/11. (17..). 2 Pappbände; I: 245 später bez. Bll.; II: 256 später bez. Bll. Grösstenteils autograph.</extent></supportDesc></objectDesc><additions><p>In beiden Bänden Inhaltsverzeichnisse.</p></additions></physDesc><history><provenance>Früherer Besitzer: Zunftmeister J. Bürkli.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1368.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/b1dc5724cbf94388921385f32380c9c2">Ms S 718 - 719: Historische Aufsätze und Skizzen von Leonhard Meister (1741-1811)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100227627">Meister, Leonhard</persName><persName type="druck" cert="high">Leonhard Meister</persName><note type="rolle">Verfasser (aut); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

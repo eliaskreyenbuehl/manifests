@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1550-5-u01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>31 Futterale, enthaltend Predigten Lavaters, 1. Jan. 1776 bis 3. Mai 1798.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1550-5-u01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 67c | Lav. Ms 67d | Lav. Ms 67e | Lav. Ms 67f | Lav. Ms 67g | Lav. Ms 67h | Lav. Ms 67i | Lav. Ms 67j | Lav. Ms 67k | Lav. Ms 67l | Lav. Ms 67m | Lav. Ms 67n | Lav. Ms 67o | Lav. Ms 67p | Lav. Ms 67q | Lav. Ms 67r | Lav. Ms 67s | Lav. Ms 67t | Lav. Ms 67u | Lav. Ms 67v | Lav. Ms 67w | Lav. Ms 67x | Lav. Ms 67z | Lav. Ms 67aa | Lav. Ms 67ab | Lav. Ms 67ac | Lav. Ms 67ad | Lav. Ms 67ae | Lav. Ms 67af | Lav. Ms 67ag | Lav. Ms 67ah | Lav. Ms 67ai</idno><altIdentifier type="catalog"><idno>67c-x, z-ai</idno></altIdentifier></msIdentifier>
+<head><title>31 Futterale, enthaltend Predigten Lavaters, 1. Jan. 1776 bis 3. Mai 1798.</title><origDate notBefore="1776" notAfter="1798">1776, 1798</origDate></head>
+<msContents><summary>31 Futterale, enthaltend Predigten Lavaters, 1. Jan. 1776 bis 3. Mai 1798.</summary><msItem><note>Die Futterale tragen römische Nummern (XVII-XXXVII,XXXIX—XLI,XLIV— XLIX, LXIII), die Predigten selbst, soweit autograph, arabische (209 [?], 210-215, 218-220, 221-242, 242a-c, 243-270, 273-284, 284a, 285-334, 334a, 335-348, 350-351, 353, 355, 357-380, 382-418, 420-429, 433-434, 437-438, 440-459, 469-471, 473-477, 479-481, 483, 487- 488,490—500,520—573,575—593,741 747).</note></msItem><msItem><note>Die Abschriften tragen keine Nummern.</note></msItem><msItem><note type="ueberlieferung">Vgl.. Lav. Ms 65 und 70ff.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1550.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1550-5 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/0ea978828fd44dd4a0053a2eda5331af">FA Lavater Ms 1 - 606: Dokumente von Johann Caspar Lavater (1741-1801) aus dem Besitz Georg Finsler (1819-1899)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

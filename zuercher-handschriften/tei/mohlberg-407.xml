@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-407">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>S. Gregorius M.: Dialogorum libri IV.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-407" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 40</idno><altIdentifier type="catalog"><idno>407</idno></altIdentifier></msIdentifier>
+<head><title>S. Gregorius M.: Dialogorum libri IV.</title><origDate notBefore="0900" notAfter="0999">10. Jahrh.</origDate></head>
+<msContents><summary><author>S. Gregorius M.</author>: <title>Dialogorum libri IV.</title></summary><msItem>(<locus from="1">S. 1</locus>) <incipit>Incipit liber dialogorum: Quadam die (dum über der Zeile) nimis</incipit> ~ (<locus from="300">300</locus>) <explicit>Deo hostia ipsi fuerimus. Explicit liber dialogorum.</explicit> (<bibl>M. 77, 149–450</bibl>). <note>Mit (<locus from="2">S. 2</locus>) einer deutschen Interlinearglosse (<bibl>E. Steinmeyer und E. Sievers, Die althochdeutschen Glossen, V, 1922, S. 27, Nr. DCLXXIb</bibl>).</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="pagesCount" quantity="300">300 S. .</measure><dimensions unit="cm"><note>27,0x17,8 cm.</note></dimensions></extent><collation><p>Blätter fehlen: vor S. 1, nach S. 12, 298.</p></collation></supportDesc></objectDesc><handDesc><p>Von einem einzigen Schreiber.</p></handDesc><decoDesc><p>Die Namen der Sprecher rot.</p></decoDesc><bindingDesc><p>Pappband mit Lederrücken und Lederecken.</p><p>Vier Bänder zum Schliessen verloren.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 407, S. 177.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 384"><p>Nr. 407 (Rh. 40). Nach Bruckner, Scriptoria IV S. 41: „vom Ende des 9. Jhs. oder aus dem frühen 10. Jh. ... in sehr schöner Minuskel, westlicher Herkunft“.</p></note></adminInfo><listBibl>Vgl. <bibl>E. Steinmeyer, S. 84</bibl>.</listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="fachkatalog" source="#BStK"><ref target="https://glossen.germ-ling.uni-bamberg.de/manuscripts/13291">BStK Online Nr. 1012: Zürich, ZB, Ms. Rh. 40</ref></bibl><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11033">Handschriftencensus: Zürich, Zentralbibl., Ms. Rh. 40</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/a0cf1ecbb5d84bbeb38796de2595a045">ZBcollections: S. Gregorius M.: Dialogirum libri IV</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCa0cf1ecbb5d84bbeb38796de2595a045">swisscollections: S. Gregorius M.: Dialogirum libri IV</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

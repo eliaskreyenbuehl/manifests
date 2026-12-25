@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0881-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Jacob Leu: Der Statt und Landt- schafft Zürich Consistorii matrimo- nialis oder Ehegrichts Satz- u. Ord- nungen ..., eingerichtet ... im Xbris 1719.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0881-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 377</idno><altIdentifier type="catalog"><idno>J377.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Jacob Leu: Der Statt und Landt- schafft Zürich Consistorii matrimo- nialis oder Ehegrichts Satz- u. Ord- nungen ..., eingerichtet ... im Xbris 1719.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Hans Jacob Leu: Der Statt und Landt- schafft Zürich Consistorii matrimo- nialis oder Ehegrichts Satz- u. Ord- nungen ..., eingerichtet ... im Xbris 1719.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 17/11. (17..).</quote> <quote>228 urspr. bez. SS. + 7 unbez. BIl. Reg. Autogr. 1 Hinten Reg. Beigeheftet: Notizen Hans Wilpert Zollers über den Grad der Schwägerschaft.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Orig.-einband: Halbperg.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 881.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/36f67a70a31249089d91900acd4304e7">Ms J 377: Ehe-Gricht Sazungen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zollers</persName><note type="rolle">Beteiligt</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663508">Leu, Hans Jakob</persName><persName type="druck" cert="high">Hans Jacob Leu</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

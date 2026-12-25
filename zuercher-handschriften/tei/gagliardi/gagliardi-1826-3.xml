@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1826-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Georg Städeler: Vorlesungen über unorganische und organische Chemie.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1826-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VIII 662</idno><altIdentifier type="weitere"><idno>Ms Z VIII 663</idno></altIdentifier><altIdentifier type="catalog"><idno>Z VIII 662-663.</idno></altIdentifier></msIdentifier>
+<head><title>Georg Städeler: Vorlesungen über unorganische und organische Chemie.</title><origDate notBefore="1863" notAfter="1864">1863-64.</origDate></head>
+<msContents><summary>Georg Städeler: Vorlesungen über unorganische und organische Chemie.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22,5/17,5. 1863-64. 2 Pappbände. 343 + 471 SS. Nachgeschrieben von stud. med. Wilhelm von Muralt, Wintersemester 1863/64 bzw. Sommersemester 1864.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1826.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/b0c4536a6fca43fdba2a75b6a495758f">Ms Z VIII 662 - 663: Vorlesungen über anorganische und organische Chemie von Georg Staedeler. Nachschriften von Wilhelm von Muralt</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117201421">Staedeler, Georg Andreas Karl</persName><persName type="druck" cert="medium">Georg Städeler</persName><note type="rolle">Verfasser (aut)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117186546">Muralt, Wilhelm von</persName><persName type="druck" cert="high">Wilhelm von Muralt</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

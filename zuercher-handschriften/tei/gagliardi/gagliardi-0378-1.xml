@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0378-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Kasp. Hagenbuch: Anmerkungen zum Inschriftenwerke des I. Gruterus (,Inscriptiones antiquae totius orbis Romani ...', Amstelodami 1707).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0378-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 253</idno><altIdentifier type="weitere"><idno>Ms C 254</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 255</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 256</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 257</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 258</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 259</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 260</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 261</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 262</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 263</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 264</idno></altIdentifier><altIdentifier type="former"><idno>Gal. XIX 52-63</idno></altIdentifier><altIdentifier type="catalog"><idno>C 253—264. (Gal. XIX 52-63).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Kasp. Hagenbuch: Anmerkungen zum Inschriftenwerke des I. Gruterus (,Inscriptiones antiquae totius orbis Romani ...', Amstelodami 1707).</title><origDate when="1738">(1738)</origDate></head>
+<msContents><summary><author>Joh. Kasp. Hagenbuch</author>: Anmerkungen zum Inschriftenwerke des I. Gruterus (,Inscriptiones antiquae totius orbis Romani ...', Amstelodami 1707).</summary><msItem><note><title>Liber observationum in Gruterum</title> <quote>... d. 26. April 1738.</quote></note></msItem><msItem><note>Das von H' im Jahre 1735 erworbene Exemplar des Werkes jetzt unter XX 27-30 aufgestellt.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/21. (1738). 12 Bde; 253: 262 Bll.; 254: 188 Bll.; 255: 212 Bll.; 256: 260 Bll.; 257: 276 Bll.; 258: 212 Bll.; 259: 219 Bll.; 260: 191 Bll.; 261: 188 Bll.; 262: 195 Bll.; 263: 186 Bll.; 264: 195 Bll. Autogr. Grösstenteils aus Zetteln bestehend, welche Wörter oder Stellen der Inschriften enthalten und in der Reihenfolge, wie sie im G'schen Werke sich folgen, auf die f°-Blätter aufgeklebt sind.</extent></supportDesc></objectDesc><bindingDesc><p>Halbperg.-bände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 378.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/9219383f893a483c8a8601a86866fefa">Ms C 221-224, 231, 232, 240-264, 266-295, 298-336, 339, 361, 381-384, 391-393, 396-397: Schriften von Johann Caspar Hagenbuch (1700-1763)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

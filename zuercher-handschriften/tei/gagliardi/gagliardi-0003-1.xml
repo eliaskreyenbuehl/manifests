@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0003-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband, enthaltend Biographie, Aktenstücke, Reden, Predigten, Fürträge, Denkschriften etc. von oder betr. Antistes J. J. Breitinger (1575-1645).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0003-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 3</idno><altIdentifier type="former"><idno>B14</idno></altIdentifier><altIdentifier type="former"><idno>567</idno></altIdentifier><altIdentifier type="catalog"><idno>A 3 (B14; 567).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband, enthaltend Biographie, Aktenstücke, Reden, Predigten, Fürträge, Denkschriften etc. von oder betr. Antistes J. J. Breitinger (1575-1645).</title><origDate notBefore="1600" notAfter="1699">(16/17..)</origDate></head>
+<msContents><summary>Kopienband, enthaltend Biographie, Aktenstücke, Reden, Predigten, <quote>Fürträge,</quote> Denkschriften etc. von oder betr. Antistes J. J. Breitinger (1575-1645).</summary><msItem><note type="ueberlieferung">Einzelnes lat. Weitere Materialien dieser Art, z. T. in anderer Zusammenstellung, in den Mss A 85, B 226 Nr. 1, B 229 Nr. 2b, B 250 Nr. 1, B 275, B 276, E 133, F 148, P 2237, P 2238, P 6060, P 6165, P 6230; die Synodalreden auch in Ms D 26, F 198. Eine Kop. von Ms A 3, mit der Foliierung des Originals, in der Univ.- bibl. Basel (E I 1f).</note></msItem><msItem><note type="ueberlieferung">Vgl. auch Ms F 91 Nr. 1 u. 4, F 110-112, F 209-211, F 218, L 52, L 104 Nr. 7 b, S 314, S 403 Nr. 1 u.</note></msItem><msItem><note type="ueberlieferung">2. Die vorliegende Hs. scheint die vollständigste ; in allen übrigen fehlen die hier auf S. 1-48 vorangestellten Biographien Br's von Joh. Bapt. Ott und seiner Ehefrau Regula Thomann von J. J. Wolf (gedr.: Miscellanea Tigurina 1.Teil 5. Ausg., S. 1 ff. und 6. Ausg., S. 1 ff. Vgl. auch Haller II Nr. 518).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/22. (16/17..).</extent></supportDesc></objectDesc><additions><p>Vorn Inh.-übers.</p><p>Ueber den Inh. des Bandes im einzelnen s. das vorn eingeheftete Inh.-verz.</p></additions><bindingDesc><p>Orig.-einband: Perg. 1467 urspr. bez. SS.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 3.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/46e3dba2ad8e496db2c493c078ce834e">Ms A 3: Biographie, Aktenstücke, Reden, Predigten, Fürträge, Denkschriften etc. / Kopienband betr. Antistes J. J. Breitinger (1575-1645)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118659952">Breitinger, Johann Jakob</persName><persName type="druck" cert="high">J. J. Breitinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

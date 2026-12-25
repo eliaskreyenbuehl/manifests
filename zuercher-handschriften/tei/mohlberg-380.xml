@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-380">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gregorius M.: Moralia.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-380" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 13</idno><altIdentifier type="catalog"><idno>380</idno></altIdentifier></msIdentifier>
+<head><title>Gregorius M.: Moralia.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary><author>Gregorius M.</author>: <title>Moralia.</title></summary><msItem>(<locus from="10">S. 10</locus>) <incipit>Vir erat in terra Hus (=</incipit> <note>Pars I, lib. I)</note> ~ (<locus from="325">325</locus>) <explicit>opitulante Deo latius disserantur. Explicit tercia pars moralium. Liber sextus decimus.</explicit> <bibl>(M. 75, 515-1165)</bibl> <note>Voraus:</note><msItem n="a">(<locus from="1" to="4">1-4</locus>) <incipit>In Christi nomine incipit prologus beati Gregorii papę in librum Job. Reverendissimo et sanc- tissimo fratri Leandro ... Dudum te</incipit> ~ <explicit>utraque fulciatur. Explicit Prologus.</explicit> <bibl>(M. 509-516)</bibl></msItem><msItem n="b">(<locus from="4" to="10">4-10</locus>) <incipit>Incipiunt Moralia beati Gregorii pape in librum Job. Inter multos</incipit> ~ <explicit>fructu saciare.</explicit> <bibl>(M. 515-528)</bibl></msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="163">163 Bl.² (326 S.)</measure><dimensions unit="cm"><note>35,5x26,0 cm.</note></dimensions></extent><collation><p>Alte Lagenbezeichnung: (16) I ~ (320) XX. Fehlerhafte Paginierung: nach S. 92 ist ein Blatt nicht und nach S. 16 ein anderes doppelt gezählt.</p></collation></supportDesc></objectDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben. (1) Grosse Initiale ‚R‘ mit dem Bilde Christi und eines Abtes (vielleicht Heinrich II. von Wartenbach, † ca. 1224).</p></decoDesc><additions><p>(1) Iste liber redditur ecclesie Rinaugensi. Am obern Rand alte Standnummer CX. Auf dem letzten Deckblatt: Hic codex ... censetur scriptus saeculo XIII, probabiliter jussu abbatis Henrici a Wartenberg, vel eius successoris Burchardi II abbatum nostri monasterii Rhe- nov. nam <choice><unclear source="#abbyy">jol. I</unclear><unclear source="#gemini">fol. 1</unclear></choice> exhibetur imago Salvatoris rudi penicillo picta, et infra eum abbatis cujusdam cum libro et pedo pastorali, qui aut Henricus praefatus, aut Burchardus pro aetate huius codicis facile effictus fuisse creditur.</p></additions><bindingDesc><p>Einband: schwarzer Holzdeckel mit Lederrücken. Vier Lederriemen zum Schliessen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 380, S. 165.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 381"><p>Nr. 380 (Rh. 13). Wie Rh. 14, so bringt Bruckner, Scriptoria IV S. 53, auch diese Hs mit Abt Heinrich II von Wartenbach in Verbindung.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/fffb7ef4c8764d57bd65579065b090c7">ZBcollections: Gregorius M.: Moralia</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCfffb7ef4c8764d57bd65579065b090c7">swisscollections: Gregorius M.: Moralia</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

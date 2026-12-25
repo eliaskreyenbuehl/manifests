@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1758-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Recht von Kyburg, Grüningen, Zürich.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1758-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 649</idno><altIdentifier type="catalog"><idno>Z IV 649.</idno></altIdentifier></msIdentifier>
+<head><title>Recht von Kyburg, Grüningen, Zürich.</title><origDate notBefore="1500" notAfter="1799">(16. ./17..)</origDate></head>
+<msContents><summary>Recht von Kyburg, Grüningen, Zürich.</summary><msItem n="1"><title>Der Graffschafft Kyburg Rechte</title>. - Sammlung vom Ende des 17. Jahrhunderts. 147 SS.</msItem><msItem n="2"><title>Der Herrschafft u. A[mt] Grüeningen Rechte</title>. <quote>Ernöweret.</quote> . . <quote>1668</quote> . . . <quote>und copiert von Johann Heinrich Wyss ... Rat-Procuratoren ...</quote> 1682. 8 2 + 6 SS.</msItem><msItem n="3"><title>Recht und Satzung einer loblichen Statt Zürich</title>. - Mit den Eiden usw. Am Schlusse (<locus from="193">S. 193f.</locus>) <quote>Erkandtnuß .. . betreffend die Ver-</quote> 154 SS. <quote>wysungen und Schuldbrieff,</quote> 1671.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20,5/17,5. (16. ./17..). 147 + 82 + 6 + 194 SS. Herkunft: wie 648.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1758.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/271883f67de64539bfb346804c2f10f7">Ms Z IV 649: Recht von Kyburg, Grüningen, Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

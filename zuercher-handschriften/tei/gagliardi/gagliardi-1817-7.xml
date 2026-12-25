@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1817-7">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>David Breitinger: Vorlesungen und Abhandlungen über Physik, ca. 1787-1806. 5 Bände. Grösstenteils autograph. Darunter (Z VIII 306) : Kommentar zu Erxlebens Naturlehre.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1817-7" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VIII 304</idno><altIdentifier type="weitere"><idno>Ms Z VIII 305</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VIII 306</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VIII 307</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VIII 307a</idno></altIdentifier><altIdentifier type="catalog"><idno>Z VIII 304-307 &amp; a.</idno></altIdentifier></msIdentifier>
+<head><title>David Breitinger: Vorlesungen und Abhandlungen über Physik, ca. 1787-1806. 5 Bände. Grösstenteils autograph. Darunter (Z VIII 306) : Kommentar zu Erxlebens Naturlehre.</title><origDate notBefore="1787" notAfter="1806">ca. 1787-1806</origDate></head>
+<msContents><summary>David Breitinger: Vorlesungen und Abhandlungen über Physik, ca. 1787-1806. 5 Bände. Grösstenteils autograph. Darunter (Z VIII 306) : Kommentar zu Erxlebens Naturlehre.</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1817.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/facdfa6b6a5b4061a31db3351c98c022">Ms Z VIII 304 - 307a: Vorlesungen und Abhandlungen über Naturwissenschaften und Physik von David Breitinger (1737-1817)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117630667">Breitinger, David</persName><persName type="druck" cert="high">David Breitinger</persName><note type="rolle">Verfasser (aut); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

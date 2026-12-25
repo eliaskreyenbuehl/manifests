@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0191-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Bullinger: Von den Tigurinern und der Statt Zürich Sachen VIII Büecher ...; erster Teil, bis 1400 reichond.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0191-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 56</idno><altIdentifier type="former"><idno>536</idno></altIdentifier><altIdentifier type="catalog"><idno>B 56 (536).</idno></altIdentifier></msIdentifier>
+<head><title>Hch Bullinger: Von den Tigurinern und der Statt Zürich Sachen VIII Büecher ...; erster Teil, bis 1400 reichond.</title><origDate notBefore="1689" notAfter="1690">1689/90</origDate></head>
+<msContents><summary><author>Hch Bullinger</author>: <title>Von den Tigurinern und der Statt Zürich Sachen</title> VIII Büecher  ...; erster Teil, bis 1400 reichond.</summary><msItem><note type="ueberlieferung"><quote>7 unbez. Bll. + 543 urspr. bez. SS. + 39 unbez. Bll. Reg. Ueber die weiteren Kopien vgl. Ms A18 bis 20. Die vorliegende Abschrift von Adr. Ziegler d. j . , s. die Titelblätter und am Ende. -</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 32/19. 1689/90. Orig.-einband: Leder.</quote></extent></supportDesc></objectDesc><decoDesc><p><quote>Mit zahlreichen farbigen Porträts, Wappen, Illustrationen etc. in Zeichnung und kolorierten Kupferstichen.</quote></p><p><quote>Vorn eingeklebt: Kupferstich von J. Saenredam nach L. v. Leyden (,Judith"; Bartsch Bd III Nr. 108); hinten: zwei Kupferstichporträts.</quote></p></decoDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 191.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/344f58deb2734febb14890f6f16de140">Ms B 56: Von den Tigurinern und der Statt Zürich Sachen VIII Bücher...; erster Teil bis 1400 reichend</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089498756">Ziegler, Adrian</persName><persName type="druck" cert="high">Adr. Ziegler</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

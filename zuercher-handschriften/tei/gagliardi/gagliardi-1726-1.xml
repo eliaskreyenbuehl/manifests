@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1726-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Archiv des Lesevereins Neumünster, 1851 bis</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1726-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z III 120</idno><altIdentifier type="weitere"><idno>Ms Z III 121</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 122</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 123</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 124</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 125</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 126</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 127</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 128</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 129</idno></altIdentifier><altIdentifier type="catalog"><idno>Z III 120-129.</idno></altIdentifier></msIdentifier>
+<head><title>Archiv des Lesevereins Neumünster, 1851 bis</title><origDate notBefore="1851" notAfter="1926">1851 bis 1926</origDate></head>
+<msContents><summary>Archiv des Lesevereins Neumünster, 1851 bis</summary><msItem><note>Statuten, Protokolle, Verwaltungsberichte, Vereinsblatt. -</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>1926. 10 Bände.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1726.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/e0e61e1a00b340a98e54a2c7239a5a34">Ms. Z III 120 - 129: Leseverein Neumünster, Zürich : Körperschaftsarchiv</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

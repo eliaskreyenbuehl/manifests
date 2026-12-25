@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0838-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelbände, enthaltend Acta publica, die französische Pündtnus betreffend.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0838-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 237</idno><altIdentifier type="weitere"><idno>Ms J 238</idno></altIdentifier><altIdentifier type="catalog"><idno>J 237 &amp; 238.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelbände, enthaltend Acta publica, die französische Pündtnus betreffend.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelbände, enthaltend <quote>Acta publica, die französische Pündtnus betreffend.</quote></summary><msItem><note><quote>Hanß Wilperth Zoller.</quote> - Schriftstücke betr. die Beziehungen der Eidgenossen zu Frankreich, ca. 1444-1713.</note></msItem><msItem><note>Aktenstücke, Denkschriften und Darstellungen, besonders aus dem 17. Jahrh. Ohne chronologische Ordnung.</note></msItem><msItem><note>Mit zahlreichen Beilagen (Drucke).</note></msItem><msItem><note>Bd II : <quote>Pündtnus mitt der Cron Frankreich betreffend.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>2 Bände. Pp. Ca. 20/17. (17..). Bd I: 6 unbez. Bll. Inh.- verz. + 416 urspr. bez. SS.; Bd II: 4 unbez. Bll. Inh.-verz. <quote>+</quote> 430 urspr. bez. SS. (Rest der Bände leer).</extent></supportDesc></objectDesc><handDesc><p>Verschiedene Hände. Einzelnes von der Hand Hans Wilpert Zollers.</p></handDesc><decoDesc><p>Titelblätter Kupferstiche (wie in Ms J 177ff.).</p><p>In Bd I : S. 351 kolorierte Handzeichnung (Abbildungen der Juwelen aus dem französischen Kronschatz).</p></decoDesc><additions><p>Vorn Inhaltsverzeichnisse.</p><p>Je vorn sein Exlibris.</p></additions><bindingDesc><p>Orig.-einbände: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 838.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/64b4e91fb3d24eb5b027aea17213f457">Ms J 237-238: Acta publica, die französische Pündtnus betreffend</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hanß Wilperth Zoller</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

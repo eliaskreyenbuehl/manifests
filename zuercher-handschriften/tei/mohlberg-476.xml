@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-476">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Jacobus de Voragine: Legenda aurea oder Historia Lombardica.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-476" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 106</idno><altIdentifier type="catalog"><idno>476</idno></altIdentifier></msIdentifier>
+<head><title>Jacobus de Voragine: Legenda aurea oder Historia Lombardica.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary><author>Jacobus de Voragine</author>: <title>Legenda aurea oder Historia Lombardica.</title></summary>(<locus from="5v">Bl. 5ᵛ</locus>) <incipit>Adventus domini per quatuor septimanas</incipit> ~ (<locus from="263v">263ᵛ</locus>) <explicit>habitare dignetur per gloriam. Quod ipse prestare ...</explicit><note>Voraus:</note><msItem n="a">(<locus from="1r" to="5v">1ʳ–5ᵛ</locus>) <note>Legenden der Heiligen: Oswald, Afra, Pelagius, Verena (unvollständig) als Supplement;</note></msItem><msItem n="b">(<locus from="3r" to="4v">3ʳ–4ᵛ</locus>) <note>Capitula:</note> <incipit>De adventu domini</incipit> ~ <explicit>de sancto Antidio</explicit>;</msItem><msItem n="c">(<locus from="5r" to="5v">5ʳ–5ᵛ</locus>) <note>Prolog:</note> <quote>Universum tempus praesentis vite.</quote></msItem><note>Folgt:</note><msItem n="a">(<locus from="263v">263ᵛ</locus>) <quote>De sancta Appollonia, Antiphona, Versiculus, Oratio</quote> <note>mit einer Anweisung gegen Zahnschmerz;</note></msItem><msItem n="b">(<locus from="265r" to="288v">265ʳ–288ᵛ</locus>) <note>Supplement mit den Legenden: Jodocus, Odilia, Eucharius, Genofeva, Brigida, Fridolinus, Gedrudis, Gangolfus, Servacius, Translacio Servacii, Wilhelmus, Bonefacius, Bonefacius episcopus Anglie, Onufrius, Udalricus, X mill. mart., Gewarus (Goar), Anatholia, Victorinus et Severinus, Turpinus episcopus (Legende Karls des Grossen), Legio Thebeorum, Hilarius, Theobaldus, Ymerius, Antidius;</note></msItem><msItem n="c">(<locus from="289r">289ʳ</locus>) <note>Kirchliche Prozessurkunde, Rheinau betreffend (15. Jh.?).</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="289">289 Bl.²</measure><dimensions unit="cm"><note>18,0x13,0 cm.</note></dimensions></extent><collation><p>(264ʳ–264ᵛ) unbeschrieben. Lagenbezeichnungen: (12ᵛ) 1 ~ (288ᵛ) 25. Bei der Katalogisierung foliiert.</p></collation></supportDesc></objectDesc><handDesc><p>Kleine Schrift von mehreren Schreibern.</p></handDesc><decoDesc><p>Bis 91ʳ rubriziert.</p></decoDesc><bindingDesc><p>Schwarzer Pappband mit Lederrücken und -ecken.</p><p>Vier Bänder zum Zubinden verloren.</p></bindingDesc></physDesc>
+<history><provenance>(1ʳ) Monasterij Rheinaw.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 476, S. 212.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/433c6d677d9747f4a11f8f023f360c68">ZBcollections: Jacobus de Voragine: Legenda aurea oder Historia Lombardica</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC433c6d677d9747f4a11f8f023f360c68">swisscollections: Jacobus de Voragine: Legenda aurea oder Historia Lombardica</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

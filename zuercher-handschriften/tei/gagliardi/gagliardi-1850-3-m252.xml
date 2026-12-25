@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1850-3-m252">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Meyers Arbeitszimmer ; Bilder C. F. Meyers, seiner Verwandten, seiner Wohnstätten usw.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1850-3-m252" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Conrad Ferdinand Meyer</collection><idno>Ms CFM 370 | Ms CFM 371</idno><altIdentifier type="catalog"><idno>370-371</idno></altIdentifier></msIdentifier>
+<head><title>Meyers Arbeitszimmer ; Bilder C. F. Meyers, seiner Verwandten, seiner Wohnstätten usw.</title></head>
+<msContents><summary>Meyers Arbeitszimmer ; Bilder C. F. Meyers, seiner Verwandten, seiner Wohnstätten usw.</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1880.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1850-3 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b752211307014dd3b706aeb1971235a1">Ms CFM 370: Bilder</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/2a504c564d3f4231a7cb924e8a291aad">Ms CFM 371: Bilder</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="dpc" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118581775">Meyer, Conrad Ferdinand</persName><persName type="druck" cert="low">C. F. Meyers</persName><note type="rolle">Abgebildet (dpc)</note></person><person role="dpc" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118581759">Meyer, Betsy</persName><persName type="druck" cert="medium">Meyers</persName><note type="rolle">Abgebildet (dpc)</note></person><person role="dpc" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/108942891X">Meyer, Camilla</persName><persName type="druck" cert="low">C. F. Meyers</persName><note type="rolle">Abgebildet (dpc)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0313-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Haller: Fortsetzung zu Hch Bullingers ,Tigurinern und Reformationsgeschichte über die Jahre 1532-1619.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0313-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 266</idno><altIdentifier type="weitere"><idno>Ms B 267</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms B 268</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms B 269</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms B 270</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms B 271</idno></altIdentifier><altIdentifier type="catalog"><idno>B 266-271.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Haller: Fortsetzung zu Hch Bullingers ,Tigurinern und Reformationsgeschichte über die Jahre 1532-1619.</title><origDate notBefore="1656" notAfter="1690">Ca. 1656-1690.</origDate></head>
+<msContents><summary><author>Joh. Haller</author>: <title>Fortsetzung zu Hch Bullingers ,Tigurinern und Reformationsgeschichte</title> über die Jahre 1532-1619.</summary><msItem><note>Bd I (B266): 1532-62. Bd II (B267): 1563-81. Bd III (B268): 1582-87. Bd IV (B269): 1587-97. Das 5. und 9. Kap. des 51. Buchs von späterer Hand am Schluss des Bandes nachgetragen (<locus from="655">S. 655ff.</locus>).</note></msItem><msItem><note>Bd V (B 270): 1597-1610.</note></msItem><msItem><note>Bd VI (B271): 1610-19.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. ca. 32/21. Ca. 1656-1690.</extent></supportDesc></objectDesc><handDesc><p>Hammann von Cleeburg (Zweibrücken), 1656.</p><p>Bd II-VI von Joh. Kasp. Nüscheler, ca. 1680-1690.</p></handDesc><bindingDesc><p>Orig.-einbände: gepr. Leder und Perg. 6 Bde: I: 347 urspr. bez. Bll. + 8 unbez. Bll. Reg.; II: 703 urspr. bez. SS.; III: 599 urspr. bez. SS.; IV: 671 z. T. urspr. bez. SS.; V; 682 urspr. bez. SS.; VI: 730 urspr. bez. SS. Orig. in Ms A 25, resp. 26-33. Bd I Kop. von Joh. Bernh.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 313.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/8a53de314baf41ccbfc06161cde4095d">Ms B 266-271: Fortsetzung zu Hch Bullingers "Tigurinern" und Reformationsgeschichte über die Jahre 1532 bis 1619.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089541643">Nüscheler, Hans Kaspar</persName><persName type="druck" cert="medium">Nüscheler</persName><note type="rolle">Schreiber (scr)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089587236">Haller, Johannes</persName><persName type="druck" cert="high">Joh. Haller</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

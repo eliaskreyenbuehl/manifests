@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1430-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gregor Mangolt: Vom Ursprung und Har- kommen deß alten und edlen Ge- schlechts deren von Wellenberg...,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1430-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 551</idno><altIdentifier type="catalog"><idno>T 551.</idno></altIdentifier></msIdentifier>
+<head><title>Gregor Mangolt: Vom Ursprung und Har- kommen deß alten und edlen Ge- schlechts deren von Wellenberg...,</title><origDate when="1600">1600</origDate></head>
+<msContents><summary>Gregor Mangolt: Vom Ursprung und Har- kommen deß alten und edlen Ge- schlechts deren von Wellenberg...,</summary><msItem><note type="ueberlieferung"><quote>Kopie (das Original im Staatsarchiv), mit Zusätzen bis 1752.</quote></note></msItem><msItem><note><quote>Randnotizen von J. H. Schinz.</quote></note></msItem><msItem><note type="ueberlieferung"><quote>Teilweise gedr.: Archives héraldiques 1908, S. 8ff.</quote></note></msItem><msItem><note><quote>Vgl, die Beschreibung von G. Thomann, in: Archives héraldiques 1941 S. 15.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent> <quote>1572.</quote> <quote>Pp. 29/20. 1600.</quote> <quote>118 später bez. SS. Dem Schwager des Verfassers, Hans Peter von Wellenberg, gewidmet. -</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1430.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/11ad43c9c8a348ac989719c80be0d037">Ms T 551: Genealogie der von Wellenberg</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119752085">Mangolt, Gregor</persName><persName type="druck" cert="high">Gregor Mangolt</persName><note type="rolle">Verfasser (aut)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="high">J. H. Schinz</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

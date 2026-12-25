@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-462">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Brevier der Diözese Mainz.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-462" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 94</idno><altIdentifier type="catalog"><idno>462</idno></altIdentifier></msIdentifier>
+<head><title>Brevier der Diözese Mainz.</title><origDate when="1468">15. Jahrh. (1468)</origDate></head>
+<msContents><summary>Brevier der Diözese Mainz.</summary><msItem>(<locus from="10r">Bl. 10ʳ</locus>) <incipit>In vigilia vigilie nativitatis Domini ad vesp. Capitulum: Propter Syon</incipit> ~ (<locus from="371r">371ʳ</locus>) <explicit>Oratio: Domine J. Chr. qui discipulorum tuorum</explicit> <note>(= In vigilia Penthecosten)</note>.</msItem><note>Voraus:</note><msItem n="a">(<locus from="1r" to="6v">1ʳ–6ᵛ</locus>) Kalendar der Diözese Mainz;</msItem><msItem n="b">(<locus from="7r" to="9r">7ʳ–9ʳ</locus>) Komputtafeln, Merkregeln.</msItem><msItem>(<locus from="272v">272ᵛ</locus>) ... <quote>secundum chorum Constantiensem.</quote></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="371">371 Bl.²</measure><dimensions unit="cm"><note>20,4x14,0 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 9ᵛ, 371ᵛ. Falsche Pagination: 29,29; 143, 146; 294 (dreimal). Bei der Katalogisierung foliiert.</p></collation><condition><p>Vier Bänder zum Zubinden verloren.</p></condition></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel. Rote und blaue Anfangsbuchstaben.</p></decoDesc><bindingDesc><p>Schwarzer Pappband mit Lederrücken und -ecken.</p></bindingDesc></physDesc>
+<history><origin>(<locus from="371r">371ʳ</locus>) <quote>Et sic finis 1468.</quote></origin><provenance>(<locus from="1r">1ʳ</locus>) <quote>Monasterii Rhenovien- sis donus Joan. Hermanni a Freyburg 1653.</quote> <note>(= gest. 12. März 1676, Bruder des Abtes Bernhard I)</note></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 462, S. 203.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 389"><p>Nr. 462 (Rh. 94). Zu (272ᵛ): ... <hi rend="italic">secundum chorum Constantiensem:</hi> „Dom Basile German en a conclu que ce bréviaire a été manifestement transcrit pour le clergé du diocèse de Constance: mais non, cela prouve seulement que le rédacteur a connu l’usage de ce diocèse relativement à ce point de détail, et a cru pouvoir le recommander comme un exemple à suivre. German est le premier à signaler d’importantes divergences entre ce livre et ceux qui étaient en usage à la même époque dans l’Eglise de Constance“ (Morin HK). — Im Kleindruck: Statt: <hi rend="italic">Monasterii</hi> <hi rend="italic">Rhenoviensis donus Joan. Hermanni a Freyburg 1653,</hi> lies: <hi rend="italic">Monasterii Rhenoviensis dono ...</hi></p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/23b8cf410cfc4ab1965b803bb703e763">ZBcollections: Brevier der Diözese Mainz</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC23b8cf410cfc4ab1965b803bb703e763">swisscollections: Brevier der Diözese Mainz</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

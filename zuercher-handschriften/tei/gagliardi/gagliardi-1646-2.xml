@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1646-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Vorlesungen von J. J. Hottinger.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1646-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. XV 108</idno><altIdentifier type="weitere"><idno>Ms Car. XV 109</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 109a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 109aa</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 109b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 109c</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. XV 108-109 &amp; a, aa, b, c.</idno></altIdentifier></msIdentifier>
+<head><title>Vorlesungen von J. J. Hottinger.</title></head>
+<msContents><summary>Vorlesungen von J. J. Hottinger.</summary><msItem><note>108-109 &amp; a: <quote>Commentarius perpetuus ad Ernesti Institutionem interpretis Novi Testamenti.</quote> - Auf dem Titelblatte von 108: <quote>Jac.</quote></note></msItem><msItem><note>109 aa : <quote>Isagoge ad scriptorum Romanorum lectionem ad auditorum usus concinnata.</quote> - Schrift Joh. Kd Orellis.</note></msItem><msItem><note>109 b-c : <quote>Lectiones historico-criticae in usum Joh. Conradi Aurelii stud. philol.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc><extent><quote>Mureri stud. s. theol.</quote> 3 Bände.</extent></supportDesc></objectDesc><bindingDesc><p>Halblederband.</p><p>2 Halblederbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1646.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/8106e11a8cb1448da66b3f20620bf946">Ms Car XV: Ms Car XV</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

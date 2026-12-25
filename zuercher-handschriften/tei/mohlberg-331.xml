@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-331">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gualteri de Castillione Alexandreis.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-331" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 168</idno><altIdentifier type="catalog"><idno>331</idno></altIdentifier></msIdentifier>
+<head><title>Gualteri de Castillione Alexandreis.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary><author>Gualteri de Castillione</author> <title>Alexandreis</title>.</summary><msItem>(<locus from="1v">Bl. 1ᵛ</locus>) <incipit>Gesta ducis Macedum</incipit> ~ (<locus from="75v">75ᵛ</locus>) <explicit>Gloria Guillermi nullum moritura per evum. Finito libro sit laus et gloria Christo</explicit> <note>(= lib. I-X)</note>. <note>Voraus: (<locus from="1v">1ᵛ</locus>) Argumentum: <quote>Primus Aristotiles</quote> (M. 209, 463-572).</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="75">75 Bl.</measure><dimensions unit="cm"><note>20,0x10,0 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Blaue und rote Anfangsbuchstaben.</p><p>Kein Titel.</p></decoDesc><additions><p>Lateinische und romanische Glossen.</p><p>(<locus from="1r">1ʳ</locus>) Galterus. Darunter: alte Signatur: D 55 (gestrichen); Magistri Galtheri poetae Alexandreidos liber. Lugduni excudebat Robertus Granjon typis gallicis. Anno 1558.</p></additions><bindingDesc><p>Halblederband mit Rückentitel: Gualterus de Pastellione (!) de gestis Alexandri.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 331, S. 138.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 377"><p>Nr. 331 (Car. C 168). Statt: „14. Jahrh.“, lies: 13. Jh. - Zu Gauthier de Châtillon vgl. M. Manitius, Geschichte der lateinischen Literatur des Mittelalters 3 (1931) S. 920-927; F. J. E. Raby, A history of secular Latin poetry 2 (1934) S. 190-204; A. Wilmart, Poèmes de Gautier de Châtillon dans un manuscrit de Charleville, in: Revue <choice><unclear source="#abbyy">bened.</unclear><unclear source="#gemini">béné d.</unclear></choice> 49 (1937) S. 121— 169, 322-365. Siehe Nr. 129, 466, 612 dieses Kataloges.</p></note></adminInfo><listBibl>Vgl. <bibl>H. Christensen, Das Alexanderlied Walters von Chatillon (1905) S. 77.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/a85553038fc04ebc917339ffc2b2ba49">ZBcollections: Gualteri de Catillione Alexandreis</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCa85553038fc04ebc917339ffc2b2ba49">swisscollections: Gualteri de Catillione Alexandreis</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

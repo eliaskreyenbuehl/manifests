@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1716-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Georg Gessner: Mein Tagebuch,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1716-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z II 615</idno><altIdentifier type="weitere"><idno>Ms Z II 615a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615a¹</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615c</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615d</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615e</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615f</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615g</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615h</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615i</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615j</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615k</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615l</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615m</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615n</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615o</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615p</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615q</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615r</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 615s</idno></altIdentifier><altIdentifier type="catalog"><idno>Z 11 615 &amp; a, a¹, b—s.</idno></altIdentifier></msIdentifier>
+<head><title>Georg Gessner: Mein Tagebuch,</title><origDate notBefore="1785" notAfter="1800">1785-87 und 1790-1800</origDate></head>
+<msContents><summary>Georg Gessner: Mein Tagebuch,</summary><msItem><note>1785-87 und 1790-1800.</note></msItem><msItem><note>Lose Bogen in Futteralen bzw. Mappen.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1716.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/8ba68eeeff0c490695036e6e8c1bef57">Ms Z II 313; Ms Z II 615 &amp; a-s; Ms Z V 686 &amp; a-as; Ms Z VI 636 &amp; a-e: Gessner, Hans Georg (1765-1843) : Sammelbestand</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

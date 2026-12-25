@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0770-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Nikodemiten von Arth, Rapperswilerkrieg, Glarus, Wigoltingerhandel.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0770-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 40</idno><altIdentifier type="catalog"><idno>J40.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Nikodemiten von Arth, Rapperswilerkrieg, Glarus, Wigoltingerhandel.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Kopienband: Nikodemiten von Arth, Rapperswilerkrieg, Glarus, Wigoltingerhandel.</summary><msItem n="1"><title>Beschreibung des Außzugs der Evang. von Ardt im Land Schweiz</title> <quote>am Zuger See und deß daruff erfolgten Rapperschweiler Kriegs A° 1655</quote> (Haller V Nr. 1146). -<note>Mit zahlreichen Aktenstücken.</note><note type="ueberlieferung">Ident. mit Ms B 39 (bis Bl. 194) und Ms B 231-233. -</note><note>Hierauf folgt (<locus from="412">Bl. 412 ff.</locus>) ein dort fehlendes Gutachten der Basler Universität über mit dem Rapperswilerkrieg zusammenhängende Fragen, 10. April 1656. Vor Bl. 91 Dr. <locus from="1" to="424">Bl. 1—424</locus></note></msItem><msItem n="2"><author>Abr. Wild</author>, Dekan zu Glarus: <title>Ehren Rettung deß Landts Glarus</title>, <quote>daß ist auß- füehrlicher und grundtlicher Beweisthumb, daß die ausgesprengte Zůsag, mitt deren sich daß ganze Land mitt Eiden zu Aufrichtung der Meß im Jahr deß Herren 1532, den 8.ten Junii soll verbunden haben, falsch und erdichtet seye ...,</quote> 1686 (Haller V Nr. 1356). -<note type="ueberlieferung">Ident. mit Ms J 43 Bl. 37 ff., J 70 Bl. 533ff.</note><note>Vorangestellt (<locus from="426" to="443">Bl. 426-443</locus>) : Aktenstücke über die Glaubensänderung in Glarus, 1528-32. Im Anhang: Aktenstücke über dasselbe, ca. 1531- 1685.</note></msItem><msItem n="3">Hinten (Bl. 476/77) Inh.-verz. Bl. 426, resp. 444-475, resp. 493 3. <title>Eigentlicher kurzer Bericht von dem unglükhafften Wigoltingschen Verlauff</title>, 1664.<note type="ueberlieferung">Ident. mit Ms E 101 Nr. 3 und L 401 Nr. 16, aber ohne das dort folgende ,Bedenken'. <locus from="496" to="499">Bl. 496—499</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 32/21. (16..).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Perg. 499 später bez. Bll. Von einer einzigen Hand. -</p></bindingDesc></physDesc><history><provenance>Früherer Besitzer: Joh. Hch Schinz (s. das Inh.-verz. von seiner Hand vorn).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 770.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/296c0e3818db48f7967c09d713caad0b">Ms J 40: Dokumente betreffend die Nikodemiten von Arth, den Rapperswilerkrieg, Glarus und den Wigoltingerhandel. Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

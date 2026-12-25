@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0609-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelbände: Materialien zur Geschichte der reformierten Gemeinden zu Grönenbach und Herbishofen im Allgäu, 1479-1774. Gesam- melt von Wilh. Schinz, Pfarrer zu Herbishofen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0609-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 180</idno><altIdentifier type="weitere"><idno>Ms G 181</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 182</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 183</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 184</idno></altIdentifier><altIdentifier type="catalog"><idno>G 180-184.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelbände: Materialien zur Geschichte der reformierten Gemeinden zu Grönenbach und Herbishofen im Allgäu, 1479-1774. Gesam- melt von Wilh. Schinz, Pfarrer zu Herbishofen.</title><origDate notBefore="1770" notAfter="1779">(177.)</origDate></head>
+<msContents><summary>Sammelbände: Materialien zur Geschichte der reformierten Gemeinden zu Grönenbach und Herbishofen im Allgäu, 1479-1774. Gesam- melt von Wilh. Schinz, Pfarrer zu Herbishofen. -</summary><msItem><note><title>Acta ecclesiarum Algoviae reformatorum</title> (Rückentitel).</note></msItem><msItem><note>Bd I (G180): 1479-1656.</note></msItem><msItem><note>Bd II (G181): 1657-84. Bd III (G182): 1685-1700.</note></msItem><msItem><note>Bd IV (G183): 1701-62. Bd V (G184): 1765-74.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 23/18. (177.). 5 Bde. I: 296 später bez. Bll.; II: 308 später bez. Bll.; III: 345 später bez. Bll.; IV: 263 später bez. Bll.; V: 226 später bez. + 7 unbez. Bll. Autogr. Chronol. geordnet. -</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einbände: Halbleder.</p></bindingDesc></physDesc><history><provenance>Laut Notiz des Antistes J. J. Hess (vorn in Bd I) von den Söhnen von Sch', Hch und Wilh., dem Kirchenarchiv geschenkt (21. April 1806).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 609.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/f14ec44f98a74952bf2ebdf5507248da">Ms G 180-184: Acta ecclesiarum Algoviae reformatorum. Sammelbände</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1151453412">Schinz, Wilhelm</persName><persName type="druck" cert="medium">Schinz</persName><note type="rolle">Zusammenstellender (com); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

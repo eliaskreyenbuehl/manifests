@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-402">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>S. Gregorius: Regula pastoralis mit deutschen Glossen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-402" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 35</idno><altIdentifier type="catalog"><idno>402</idno></altIdentifier></msIdentifier>
+<head><title>S. Gregorius: Regula pastoralis mit deutschen Glossen.</title><origDate notBefore="0900" notAfter="0999">10. Jahrh.</origDate></head>
+<msContents><summary><author>S. Gregorius</author>: <title>Regula pastoralis</title> mit deutschen Glossen.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Nulla ars doceri praesumitur</incipit> <note>(= I Pars, c. I)</note> ~ (<locus from="87v">87ᵛ</locus>) <explicit>imprimat, ut potius agendo, quam</explicit> <note>(= III Pars, c. XL unvollständig: M. 77, 14–124 D)</note>. <note>Voraus: (<locus from="1r">1ʳ</locus>) | <quote>do propagetur.</quote> (= Praefatio: M. 13).</note> <note>Am Rande: (<locus from="75v" to="76r">75ᵛ–76ʳ</locus>) ein Fiebersegen; (<locus from="77r">77ʳ</locus>) Antiphon mit Neumen.</note> Zwischen den Zeilen deutsche Glossen <bibl>(gedr. E. Steinmeyer u. E. Sievers, Die althochdeutschen Glossen II, Berlin 1882, S. 237-240 = DCL)</bibl>.</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="87">87 Bl.</measure><dimensions unit="cm"><note>27,5x20,0 cm.</note></dimensions></extent><collation><p>Zu Anfang der Hs und am Schlusse fehlen Blätter. Pagination fehlerhaft.</p></collation></supportDesc></objectDesc><handDesc><p>Mehrere Schreiber. Für die Glossen fünf Schreiber: A = 1ʳ–7ᵛ; B = 8ʳ–9ʳ; C = 9ᵛ–29ʳ, 67ᵛff.; D = 36ʳ, 36ᵛ, 39ʳ, ausserdem: 29ᵛ–58ᵛ; E = sporadisch.</p></handDesc><decoDesc><p>Vereinzelt rote Anfangsbuchstaben.</p></decoDesc><bindingDesc><p>Pappband. Vier Lederriemen zum Schliessen verloren.</p></bindingDesc></physDesc>
+<history><provenance>(<locus from="1r">1ʳ</locus>) <quote>Monasterii Rheinaw.</quote></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 402, S. 175.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 384"><p>Nr. 402 (Rh. 35). Diese Hs stammt nach Bruckner, Scriptoria IV S. 41 „aus der Wende des 9.-10. Jhs.“ Anm. 50a: „Gelegentliches cc-a. Einzelne gleichsam insular geschriebene Interlinearnoten, z. B. f. 39ʳ. Eigenartige Ornamentalinitialen, vgl. f. 61ʳ“. Vgl. ebenda: Taf. III reproduziert f. 89ʳ.</p></note></adminInfo><listBibl>Vgl. <bibl>E. Steinmeyer und E. Sievers, IV, 1898, S. 670.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="fachkatalog" source="#BStK"><ref target="https://glossen.germ-ling.uni-bamberg.de/manuscripts/13289">BStK Online Nr. 1010: Zürich, ZB, Ms. Rh. 35</ref></bibl><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11031">Handschriftencensus: Zürich, Zentralbibl., Ms. Rh. 35</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/df68419e4d5d4c0a91f4210d8c69beb8">ZBcollections: S. Gregorius: Regula pastoralis mit deutschen Glossen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCdf68419e4d5d4c0a91f4210d8c69beb8">swisscollections: S. Gregorius: Regula pastoralis mit deutschen Glossen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

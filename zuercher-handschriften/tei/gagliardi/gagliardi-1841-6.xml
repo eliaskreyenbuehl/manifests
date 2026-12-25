@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1841-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Reisebeschreibungen von Leonhard Brennwald.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1841-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IX 617</idno><altIdentifier type="weitere"><idno>Ms Z IX 618</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IX 619</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IX 620</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z IX 621</idno></altIdentifier><altIdentifier type="catalog"><idno>Z IX 617-621.</idno></altIdentifier></msIdentifier>
+<head><title>Reisebeschreibungen von Leonhard Brennwald.</title><origDate notBefore="1777" notAfter="1789">1777, 1778, 1783, 1786, 1787, 1789</origDate></head>
+<msContents><summary>Reisebeschreibungen von <author>Leonhard Brennwald</author>.</summary><msItem n="617">617: <title>Reise durch das Schwaben- und Würtembergerland</title>, <quote>1777.</quote> - Hinten Reiseroute.</msItem><msItem n="618">618: <title>Gotthards-Reise</title>, <quote>1778.</quote> - Zweiter Titel : <quote>Beschreibung eines Schweizer-Reisgens im Julius 1778.</quote></msItem><msItem n="619">619:<msItem n="1"><quote>Reißgen nach Zurzach u. Schaffhausen. 1783.</quote></msItem><msItem n="2"><quote>Reischen nach Seengen und Aarau, von Herrn Schw. Meyer beschrieben. 1787.</quote></msItem><msItem n="3"><quote>Die fehlgeschlagene Reise, in Briefen an meinen Arzt.</quote> - Zweiter Titel : <quote>Briefe an meinen Arzt im Junius 1789.</quote><note>Die Briefe sind aus Kloten, Baden, Mellingen, Lenzburg, Aarau und Baden datiert.</note></msItem></msItem><msItem n="620">620: <quote>Geschichte meiner Reise durch einen Theil von Schwaben, Ellsaß u. der Schweiz, vom 6. Jun. bis 3. Jul. 1786. -</quote><note>Am Schlusse Verzeichnis der Ausgaben.</note></msItem><msItem n="621">621 : <title>Reise um den Bodensee</title> <quote>im May 1783.</quote></msItem></msContents><physDesc><objectDesc><supportDesc><extent>5 Bände.</extent></supportDesc></objectDesc></physDesc><history><provenance>Geschenk von G. Simmler in Männedorf, 1925.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1841.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/eef139c05e4b4eb088b1fe00c8d64a03">Ms Z IX 617 - 621: Reisebeschreibungen von Leonhard Brennwald (1750-1818)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/108958086X">Brennwald, Leonhard</persName><persName type="druck" cert="high">Leonhard Brennwald</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

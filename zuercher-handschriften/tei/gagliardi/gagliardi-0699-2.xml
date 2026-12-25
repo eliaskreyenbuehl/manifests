@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0699-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>J.J.Scheuchzer: Diplom[ata] Thuric[ensia].</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0699-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 145</idno><altIdentifier type="weitere"><idno>Ms H 146</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 147</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 148</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 149</idno></altIdentifier><altIdentifier type="catalog"><idno>H 145-149.</idno></altIdentifier></msIdentifier>
+<head><title>J.J.Scheuchzer: Diplom[ata] Thuric[ensia].</title><origDate notBefore="1730" notAfter="1733">Ca. 1730-33.</origDate></head>
+<msContents><summary><author>J.J.Scheuchzer</author>: <title>Diplom[ata] Thuric[ensia]</title>.</summary><msItem><note>Kopien zürcherischer Urkunden mit ausführlichem lateinischem Kommentar.</note></msItem><msItem><note>Chronol. geordnet (die Urkundenkopien in roter Tinte).</note></msItem><msItem><note>Für die Herausgabe des zürcherischen Urkundenbuches benutzt.</note></msItem><msItem><note type="ueberlieferung">Die Urkunden auch in der Scheuchzerschen Urkundensammlung (Ms. K 12ff.) in Kop. erhalten.</note></msItem><msItem><note>Vorn in Bd I (H 145) : <title>Introductio ad rem diplomaticam Helvetiae</title> (<locus from="1" to="29">Bl. 1-29</locus>).</note></msItem><msItem><note>32. Bd I (H 145): Bis 880 (13 Urkunden). - Bl. 1-112 (urspr. bez.).</note></msItem><msItem><note>Bd II (H 146): Bis 952 (Urkunden 14-30). -</note></msItem><msItem><note>Bl. 114-217 (urspr. bez.), Bd III (H 147): Bis 1149 (Urkunden 31- 56). - Bl. 218-339 (urspr. bez.).</note></msItem><msItem><note>Bd IV (H148): Bis 1221 (Urkunden 57- 82). - Bl. 341-438 (urspr. bez.).</note></msItem><msItem><note>Bd V (H149): Bis 1242 (Urkunden 83- 118). - Bl. 440-523 (urspr. bez.).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>5 Bände. Pp. 31/25. Ca. 1730-33. Pappbände.</extent></supportDesc></objectDesc><decoDesc><p>Autogr. Mit Faksimiletafeln der einzelnen Alphabete, Siegelbildern und Stammbäumen.</p></decoDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 699.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/e0846633d25446b6bc1d6deddb1d2a52">Ms H 83 - 150, 285 - 352, 366 - 367: Handschriften und Briefe aus dem Nachlass von Johann Jakob Scheuchzer (1672-1733)</ref></bibl></listBibl><listBibl>Vgl. <bibl>R. Steiger a.a.O. S. 25 Nr.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

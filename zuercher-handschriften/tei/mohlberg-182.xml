@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-182">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schwabenspiegel.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-182" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 156</idno><altIdentifier type="former"><idno>807</idno></altIdentifier><altIdentifier type="catalog"><idno>182</idno></altIdentifier></msIdentifier>
+<head><title>Schwabenspiegel.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Schwabenspiegel.</summary><msItem n="1">(<locus from="1r" to="210v">Bl. 1ʳ–210ᵛ</locus>) <title>Das Landrecht</title> (in 380 Artikeln) beginnt: <quote>Herre gott himellscher vatter durch dine milte guti. —</quote></msItem><msItem n="2">(<locus from="210v" to="277v">210ᵛ–277ᵛ</locus>) <quote>Hie hebet sich an das edel vnd das recht lehen buch</quote> (in 139 Artikeln). <note>Folgt: (<locus from="278r" to="286r">278ʳ–286ʳ</locus>)² Verzeichnis der Artikel.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="286">286 Bl.</measure><dimensions unit="cm"><note>20,9x14,8 cm.</note></dimensions></extent><collation><p>Lagenbezeichnung: (<locus from="1r">1ʳ</locus>) = I ~ (<locus from="277r">277ʳ</locus>) = XXIV. Lage XIV (vor der Foliierung) falsch eingebunden: XI, XIV, XII, XIII, XV, so dass Bl. 134ᵛ schliesst: Hie hat das landrecht bůch ein end. Hie hebet sich an dz bůch dz da heiset das lehen recht. —</p></collation></supportDesc></objectDesc><handDesc><p>Von einer Hand.</p></handDesc><decoDesc><p>Rote Titel, rote und blaue Anfangsbuchstaben.</p><p>Vereinzelt: (<locus from="1r" to="210v">1ʳ, 135ʳ, 210ᵛ</locus>) plump gezeichnete Initialen.</p></decoDesc><additions><p>Seitwärts (erste Briefadresse): Venerabili viro domino Jo. <choice><unclear source="#abbyy">Buchegger,</unclear><unclear source="#gemini">Bůchegger,</unclear></choice> Capellano in Aröw suo dilecto <bibl>(vgl. Chr. Oelhafen, Chronik der Stadt Aarau, 1840, S. 217)</bibl>.</p></additions><bindingDesc><p>Holzdeckel mit weissem dunkelgefärbten Leder überzogen. Spur einer Schliesse.</p></bindingDesc></physDesc>
+<history><provenance><p>(<locus from="1r">1ʳ</locus>) Ex Bibl. Dürsteleriana <bibl>(Erhard Dürsteler † 1766 vgl. Georg v. Wyss in: Allgem. deutsche Biographie V, 1877, S. 491—492)</bibl>. Darüber: Hans Ulerich Meyer. —</p><p>Auf dem Vorderdeckel (innen): Hans Lux Escher.</p></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 182, S. 70.</bibl></source></recordHist></adminInfo><p>Über die Verwendung der Hs: <bibl>L. v. Rockinger, Berichte über die Untersuchung von Handschriften des sogenannten Schwabenspiegels, in: Sitzungsberichte der phil.-hist. Kl. der K. Akademie der Wissensch. 122 (Wien 1890) S. 78 unter Nr. 464.</bibl></p><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/3871">Handschriftencensus: Zürich, Zentralbibl., Ms. C 156</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/2894749f2fbc4a939b799577b693b272">ZBcollections: Schwabenspiegel.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC2894749f2fbc4a939b799577b693b272">swisscollections: Schwabenspiegel.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

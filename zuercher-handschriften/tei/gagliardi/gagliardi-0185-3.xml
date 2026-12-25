@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0185-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Benedicht Tschachtlan und Hch Titlinger: Berner Chronik</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0185-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 45</idno><altIdentifier type="former"><idno>A 76</idno></altIdentifier><altIdentifier type="former"><idno>52</idno></altIdentifier><altIdentifier type="catalog"><idno>B 45 (A 76; 52).</idno></altIdentifier></msIdentifier>
+<head><title>Benedicht Tschachtlan und Hch Titlinger: Berner Chronik</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Benedicht Tschachtlan und Hch Titlinger: Berner Chronik</summary><msItem><note>bis zum Jahr 1470/71 (Haller IV Nr. 614).</note></msItem><msItem><note>Ebenso ist sie für die Ausgabe G. Studers (QSG Bd I S. 199ff.) benutzt (s. ib. S. 195).</note></msItem><msItem><note>Auf dem Vorsatzblatt Zitat über die Chronik aus Joh. Hch Hottingers ,Methodus legendi histor.</note></msItem><msItem><note>Helveticas'.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31/19. (16..).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Perg. 768 urspr. bez. SS. Die vorliegende Kop. von Haller, der das in Ms A 120 erhaltene Original nicht kannte, beschrieben.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 185.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e7e1ebd22f794b89b0aeb27932fe554a">Ms B 45: Berner Chronik bis zum Jahr 1470/71</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118846191">Tschachtlan, Bendicht</persName><persName type="druck" cert="medium">Tschachtlan</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0088-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband zur Geschichte der Waldmannschen Unruhen, 1489.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0088-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 107</idno><altIdentifier type="former"><idno>B 99</idno></altIdentifier><altIdentifier type="former"><idno>550</idno></altIdentifier><altIdentifier type="catalog"><idno>A 107 (B 99; 550).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband zur Geschichte der Waldmannschen Unruhen, 1489.</title><origDate notBefore="1541" notAfter="1542">Ca. 1541/42.</origDate></head>
+<msContents><summary>Kopienband zur Geschichte der Waldmannschen Unruhen, 1489.</summary><msItem n="1">Stadtzürcherischer Bericht. -<note type="ueberlieferung">Gedr. bei Gagliardi: Waldmann Bd II S. 403ff.</note><note type="ueberlieferung">Die vorliegende, von 1541 stammende, von Bullinger mehrfach berichtigte und ergänzte Kop. für die Herausgabe benutzt; vgl. auch Ms S 283 Nr.</note><note type="ueberlieferung">4. Von ihr ist Ms A 139 Nr. 1 abgeleitet (a.a.O. S. 393/94).</note></msItem><msItem>Sehr nahe steht ihr die 1539 angefertigte Kop. in Ms Z I 324. Im Anhang (<locus from="28" to="33">Bl. 28-33</locus>) : zürch. Sittenmandat vom 18. Nov. 1488 (<bibl>gedr. a.a.O. Bd I S. 310ff.</bibl>); Kop. von derselben Hand, Ueberschrift und Datierung von Bullinger. <locus from="1" to="33">Bl. 1-33</locus></msItem><msItem n="2">Kop. der Darstellung des Waldmannschen Auflaufs in Brennwald-Stumpfs Schweizerchronik (Ms A 1 Bl. 496r—502v). -</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/16. Ca. 1541/42. In Perg.-Umschlag (Fragm., mit got. Minuskeln beschrieben) geheftet.</extent></supportDesc></objectDesc><handDesc><p>Von anderer Hand als Nr. 1 (1542), mit Er- Bl. 34-57 gänzungen Bullingers.</p></handDesc></physDesc><history><provenance>57 später bez. Bll. Frühere Besitzer: Hch Bullinger. Joh. Ludw. Schneeberger.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 88.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/68561662ea0c48b4abdcf59a60107b2b">Ms A 107: Kopienband zur Geschichte der Waldmannschen Unruhen, 1489</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118855344">Waldmann, Hans</persName><persName type="druck" cert="medium">Waldmann</persName><note type="rolle">Erwähnt</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Beteiligt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1030484473">Schneeberger, Johann Ludwig</persName><persName type="druck" cert="medium">Schneeberger</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

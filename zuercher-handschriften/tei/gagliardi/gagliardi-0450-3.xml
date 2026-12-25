@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0450-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachschriften von Predigten Hch Bullingers und Rud. Gwalthers.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0450-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 247</idno><altIdentifier type="former"><idno>827</idno></altIdentifier><altIdentifier type="catalog"><idno>D 247 (827).</idno></altIdentifier></msIdentifier>
+<head><title>Nachschriften von Predigten Hch Bullingers und Rud. Gwalthers.</title><origDate notBefore="1542" notAfter="1560">1542-60.</origDate></head>
+<msContents><summary>Nachschriften von Predigten Hch Bullingers und Rud. Gwalthers.</summary><msItem><note>Nr. 1 und 2 : Predigten B's über den Römerbrief (1548/49) und den Hebräerbrief (1560); Nr. 3-12 Predigten G's über den Epheserbrief (1542), Philipperbrief (1543/44), Hebräerbrief (1542/43), Galaterbrief (1543), die Briefe an Timotheus (1544/45), den Kolosserbrief (1544), die Briefe an Titus (1545) und Philemon (1545) und den Judasbrief (1551).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/15. 1542-60. Lederband mit Pressung. 420 später bez. Bll. Von verschiedenen Händen.</extent></supportDesc></objectDesc></physDesc><history><provenance>Bl. 90r: <quote>Pro d. Henrycho Haario.</quote> - Von Pfr J. H. Gossweiler in Hinwil der Stadtbibl. geschenkt.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 450.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/83dd28065dbc4cccb21cbebe879e0091">Ms D 247: Predigten Heinrich Bullingers (1504-1575) und Rudolf Gwalthers (1519-1586). Nachschriften</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11854392X">Gwalther, Rudolf</persName><persName type="druck" cert="high">Rud. Gwalthers</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullingers</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

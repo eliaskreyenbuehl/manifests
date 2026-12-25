@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0376-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Kasp. Hagenbuch: Verzeichnisse der aus den Inschriften werken Anderer in seinen eigenen verwerteten Stellen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0376-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 240</idno><altIdentifier type="former"><idno>Gal. XIX 39</idno></altIdentifier><altIdentifier type="catalog"><idno>C 240 (Gal. XIX 39).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Kasp. Hagenbuch: Verzeichnisse der aus den Inschriften werken Anderer in seinen eigenen verwerteten Stellen.</title><origDate notBefore="1749" notAfter="1762">1749 u. 1760-62.</origDate></head>
+<msContents><summary><author>Joh. Kasp. Hagenbuch</author>: Verzeichnisse der aus den Inschriften werken Anderer in seinen eigenen verwerteten Stellen.</summary><msItem n="1"><title>Index epigraphicus ad Apianum, Donium, Fabrettum</title>, <quote>Gorium, Gruterum, Gudium, Ineditas, Mazochium, Muratorium, Oxonienses, Reinesium, Smetium, Sponium.</quote> - Hergestellt <quote>Aquis Helveticis mensibus Quintili et Sextili MDCCXXXXVIIII.</quote><note>Alphabetisch nach den Bearbeitern, innerhalb der einzelnen Werke nach den Seiten. 49 urspr. bez. Bll.</note></msItem><msItem n="2"><title>Index auctorum, veterum et recentiorum</title>, <quote>ut et N. T. locorum junctorum, nec non rerum, conficiendo artis epigraphicae systemati inserviturus, ex ... Diatriba de quibusd. insc. metricis thesauri</quote> Mur[atoriani], ... <quote>Epistolis epigraphicis et</quote> τεσσαρακ. <quote>Turicensi,</quote> ... <quote>ad em. card. Quirinum de diptycho Brixiano.</quote> - Alphabetisch nach Sachen.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21. 1749 u. 1760-62. Pappband. 49 + 118 urspr. bez. Bll.</extent></supportDesc></objectDesc></physDesc><history><origin>Zusammengestellt 1748, ergänzt 1760-62, s. das Titelbl. dieses Teiles. 118 urspr. bez. Bll.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 376.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/9219383f893a483c8a8601a86866fefa">Ms C 221-224, 231, 232, 240-264, 266-295, 298-336, 339, 361, 381-384, 391-393, 396-397: Schriften von Johann Caspar Hagenbuch (1700-1763)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

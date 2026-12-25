@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0793-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Laurentius Bosshart: Schweizer- und Zürcher- chronik, 1185-1532.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0793-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 86</idno><altIdentifier type="catalog"><idno>J86.</idno></altIdentifier></msIdentifier>
+<head><title>Laurentius Bosshart: Schweizer- und Zürcher- chronik, 1185-1532.</title><origDate notBefore="1529" notAfter="1532">1529-1532</origDate></head>
+<msContents><summary><author>Laurentius Bosshart</author>: Schweizer- und Zürcher- chronik, 1185-1532.</summary><msItem><note type="ueberlieferung">8 unbez. Bll. Inh.-verz. + 284 urspr. bez. SS. + 5 unbez. Bll. Reg. Autographes Orig. Kop. in Ms L 49. Hg. von Kasp. Hauser in den Quellen zur schweizer. Reformationsgeschichte Bd III. Anmerkungen und Ergänzungen des Winterthurer Stadtschreibers Gebhard Hegner (so die Notiz über Bossharts Tod am Ende) und einzelner späterer.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31/21. 1529-1532.</extent></supportDesc></objectDesc><additions><p>Autographes Inh.- verz. vorn, späteres (Sach-)register am Ende.</p><p>Hinten zwei Drucke eingeheftet.</p><p>Auf der Innenseite des vordern Deckels: Wappen der Familie Zoller (Traube) mit Initiale <quote>H.J.Z.,</quote> als Exlibris; ferner die autographen Einleitungsverse B's zur Chronik (in der Ausgabe Hausers nach dem Titel gedr.).</p><p>Auf der Innenseite des hintern Deckels: Notizen über die Sonnen- und Mondfinsternisse von 1515- 1534 (autogr.; 8. die Einleitung Hausers S. XIX). -</p></additions><bindingDesc><p>Halbperg.-band.</p></bindingDesc></physDesc><history><provenance>Frühere Besitzer: Gebh. Hegner ( ?), die Familien Schellenberg zum Reh in Winterthur und H. J. Zoller in Zürich.</provenance><provenance>Seit 1843 im Besitze der Stadtbibl.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 793.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/093315be2a2746c788b0a5551fc5f326">Ms J 86: Laurenz Bosshart: Schweizer- und Zürcherchronik</ref></bibl></listBibl><listBibl><bibl>(Haller IV Nr. 598).</bibl></listBibl><listBibl><bibl>Die Hs ist beschrieben in der Einleitung Hausers S. XVff.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089175760">Bosshart, Laurenz</persName><persName type="druck" cert="high">Laurentius Bosshart</persName><note type="rolle">Verfasser (aut); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

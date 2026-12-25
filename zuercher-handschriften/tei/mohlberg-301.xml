@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-301">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Anonymi tractatus de missa.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-301" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 140</idno><altIdentifier type="catalog"><idno>301</idno></altIdentifier></msIdentifier>
+<head><title>Anonymi tractatus de missa.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Anonymi tractatus de missa.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Item quod introitus misse bis cantatur</incipit> ~ (<locus from="32r">32ʳ</locus>) <explicit>qui hijs omnibus respondere videtur sicut iste.</explicit></msItem><msItem><note>Darunter:</note> (<locus from="11v">11ᵛ ff.</locus>) <quote>Corpus domini nostri J. Chr. multis causis elevatur</quote> <bibl>(vgl. Ms C 110, Bl. 105-106)</bibl></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="32">32 Bl.</measure><dimensions unit="cm"><note>20,5 X 15,0 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von P. Numagen geschrieben. Ohne Initialen und Titel.</p></handDesc><bindingDesc><p>Grauer Pappband.</p></bindingDesc></physDesc>
+<history><provenance>Früher mit Ms Car. C 140a und einigen Drucken zusammen, die heute unter Ink. K 344 (= 1-6, 8) und Ink. K 314 (= 7) stehen. Von Prof. Fritzsche auseinandergenommen.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 301, S. 126.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/fca04f50897e4447a0406ade4a823c81">ZBcollections: Anonymi tractatus de missa</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCfca04f50897e4447a0406ade4a823c81">swisscollections: Anonymi tractatus de missa</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

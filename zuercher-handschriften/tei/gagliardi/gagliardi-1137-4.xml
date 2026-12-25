@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1137-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Waldmannsche Unruhen; Bürgerliche Reformation von 1713.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1137-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 125</idno><altIdentifier type="catalog"><idno>P 125.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Waldmannsche Unruhen; Bürgerliche Reformation von 1713.</title><origDate notBefore="1700" notAfter="1799">(17.. )</origDate></head>
+<msContents><summary>Sammelband: Waldmannsche Unruhen; Bürgerliche Reformation von 1713.</summary><msItem n="1">-2. Darstellung der Waldmannschen Unruhen, nach Bullingers Tigurinern.<note>Anschliessend der Höngger Bericht (unvollst.: Eingang verloren). <locus from="1" to="73">Bl. 1-73</locus></note></msItem><msItem n="3">-4. Gedanken und Aktenstücke betr. die Wahlen, 1649. <locus from="74" to="89">Bl. 74—89</locus></msItem><msItem n="5">-36. [<author>Joh. Jak. Scheuchzer</author>]: <title>Historisch-politische Beschreibung des A. 1713 unternohmenen Reformation-Geschäffts</title>. - Vgl. Ms B 174. <locus from="90" to="276">Bl. 90—276</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 36/23. (17.. ). 280 später bez. Bll. Halblederband.</extent></supportDesc></objectDesc><handDesc><p>Rückentitel: <quote>Waldmanns Auflauff.</quote> - Verschiedene Hände.</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1137.</bibl></source></recordHist><note type="bereinigung">Text von gagliardi-1137-5 angefügt (Druck geprüft, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/72c962bd2c434e22ae74b5972afb486b">Ms P 125: Dokumente betreffend die Waldmannschen Unruhen und die bürgerliche Reformation von 1713. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

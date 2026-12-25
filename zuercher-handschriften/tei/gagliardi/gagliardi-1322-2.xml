@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1322-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Georg Basthardt: Chronologia : kurtze</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1322-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 414</idno><altIdentifier type="catalog"><idno>S 414.</idno></altIdentifier></msIdentifier>
+<head><title>Georg Basthardt: Chronologia : kurtze</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Georg Basthardt: Chronologia : kurtze</summary><msItem><note>einfaltige Erinnerung etlicher denkwürdigern Geschichten inn und usser- halb des Heiligen Römischen Reichs ..., <quote>bis 1656 (Haller III Nr. 1324b = IV Nr. 868).</quote></note></msItem><msItem><note><quote>Ein Exemplar von derselben Hand, dem Abt von St. Gallen gewidmet, befindet sich in der Stiftsbibliothek St. Gallen (Nr. 1252); ein weiteres in der Stadtbibliothek Winterthur (4" Nr. 39).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 20/16. (16..).</quote> <quote>83 später bez. Bll. Pfr Melchior Wyss in Kloten gewidmet.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband mit modernem Leinwandrücken.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1322.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3b1019570293497e83dde2a8adc9867d">Ms S 414: Georg Basthard: Chronologia</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1036492583">Basthard, Georg</persName><persName type="druck" cert="medium">Georg Basthardt</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

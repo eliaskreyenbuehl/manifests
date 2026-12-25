@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1785-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gedichte aus dem 16.-19. Jahrhundert.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1785-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VI 365</idno><altIdentifier type="catalog"><idno>Z VI 365.</idno></altIdentifier></msIdentifier>
+<head><title>Gedichte aus dem 16.-19. Jahrhundert.</title><origDate notBefore="1500" notAfter="1899">aus dem 16.-19. Jahrhundert</origDate></head>
+<msContents><summary>Gedichte aus dem 16.-19. Jahrhundert.</summary><msItem><note>Darunter: <quote>Das Eidgnosisch ABC</quote> (beginnt: <quote>Anders Blewli von Uri gsäg gern;</quote> Nr. 1); <quote>Ihr schönen harten Abbenzeller zußrohden</quote> (Nr. 2); <quote>Die bernerische Luft Kugel</quote> (Nr. 3; vgl. Nr. 4); <quote>Was habt ihr wol verdient, Ihr Lumpen von Bremgarten</quote> (Nr. 5) ; <quote>Züricherische Hertzhafftigkeit</quote> (beginnt <quote>Ohnlängst der Thieren Haubt;</quote> Nr. 6); Diacon (J. J.) Hess: Auf den Tod des Knaben J. Pestalutz, f 22. Juli 1791 (Nr. 7); Abschiedslied an Landvogt Wolf in Sax (Nr. 8) ; <quote>Reiß gen Einsiedeln. Besungen von C.Scripsit D.Kitt</quote> (Nr. 9); <quote>An die Gebrüder Moralt aus München, bey Aufführung der Schöpfung von Haydn im Nov. 1801</quote> (Nr. 11); (Dav. Vogel) : Der Ueberfall (auf Landvogt Kaspar Meyer v. Knonau in Eglisau bezüglich; 2 Fassungen; Nr. 12-13); (Hans Konrad Nabholz): Das aufgedeckte Vogelnest (Nr. 14; Antwort auf Nr. 12-13); <quote>Condolenz Carmen</quote> an a. Statthalter Joh. Kaspar Pfenninger (Nr. 15) ; <quote>O armes Vaterland</quote> (bei Abwesenheit von Landammann Zurlauben in Zug an seinem Hause und anderwärts angeschlagen; Nr. 16); <quote>O Eidtgenoschafft, was machst</quote> (Gespräch zwischen einem Calvinisten und einem Katholiken; Nr. 18).</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1785.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/080d77801f32474b9858b526e8278297">Ms Z VI 365: Gedichtsammlung</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/133325725">Vogel, David</persName><persName type="druck" cert="medium">Vogel</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119087863">Hess, Johann Jakob</persName><persName type="druck" cert="medium">Hess</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

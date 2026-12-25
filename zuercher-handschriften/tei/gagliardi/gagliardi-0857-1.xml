@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0857-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Geschichte vom Zustand der Religion und der Wißenschaften in Zürich von Anfang der Reformation bis auf jez, 1519-ca. 1740.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0857-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 284</idno><altIdentifier type="catalog"><idno>J284.</idno></altIdentifier></msIdentifier>
+<head><title>Geschichte vom Zustand der Religion und der Wißenschaften in Zürich von Anfang der Reformation bis auf jez, 1519-ca. 1740.</title><origDate when="1776">Ca. 1776 (vgl. Bl. 52)</origDate></head>
+<msContents><summary><title>Geschichte vom Zustand der Religion und der Wißenschaften in Zürich</title> von Anfang der Reformation bis auf jez,  1519-ca. 1740.</summary><msItem><note><quote>Von Bl. 40 an:</quote> Nachlese <quote>(zu den Jahren 1694, 1696 und 1641/42), Anekdoten und eine Abhandlung</quote> Über dz Vergnügen des Pöbels, einen Verbrecher gestraft zu sehen.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 24/19. Ca. 1776 (vgl. Bl. 52).</quote> <quote>56 später bez. Bll. Verf. ungenannt.</quote></extent></supportDesc></objectDesc><handDesc><p><quote>Von einer einzigen Hand.</quote></p></handDesc><decoDesc><p><quote>Vor den einzelnen Abschnitten kleine Kupferstichporträts Zwinglis und der zürcherischen Antistites eingeklebt.</quote></p></decoDesc><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 857.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6dc3c83e9a704bce8c06a18900bb69a9">Ms J 284: Geschichte vom Zustand der Religion und der Wißenschaften in Zürich von Anfang der Reformation bis auf jez, 1519-ca. 1740.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

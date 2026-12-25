@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1314-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband zur Schweizergeschichte.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1314-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 390</idno><altIdentifier type="catalog"><idno>S 390.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband zur Schweizergeschichte.</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Kopienband zur Schweizergeschichte.</summary><msItem n="1">Ueber die Schlacht bei Sempach; mit einem Verzeichnis der österreichischen Gefallenen.</msItem><msItem n="2">Verzeichnis der anlässlich der Waldmannschen Unruhen abgesetzten Räte und Zunftmeister und der neuen Räte. -<note>Am Schlusse: <quote>V̊ E. Z.</quote> (= Ulrich Escher, Zürich). <locus from="5" to="8">Bl. 5-8</locus></note></msItem><msItem n="3">Bruchstücke aus der Chronik der Stadt Zürich. -<note type="ueberlieferung">Gehört zur Chronik D, vgl. die Ausführungen von Hans Georg Wirz zu Ms A 172 (Spalte 148 dieses Kataloges).</note><note>Die Textfolge entspricht den Kapiteln 46-52, 54-59, 63- 68, 70, 72-77, 71, 29-31, 34-35, 39—40, 130, 142, 145, 136, 140-141, 143, 145, 148 und 152; dann folgt Kap. 153 der Zürcher und Glarner Fortsetzung" Dierauers (<locus from="226">S. 226 ff.</locus>) und eine Notiz über den Untergang Zugs.</note></msItem><msItem n="4">Kopie aus Hans Füsslis Darstellung des alten Zürichkrieges (entsprechend Ms A 62 Bl. 100v—116v); anschliessend ein Abschnitt über die Zürcher Mordnacht und zwei über den Kappelerkrieg.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21,5/16,5. (15..). 2 unbez. Bll.+24+30 modern foliierte Bll. Auf dem ersten Vorblatt: Gerold Escher der zyt Stattschryber zu Zürich. 30 Bll. (28-30 leer)</extent><collation><p>Vor Bl. 1 ein Blatt herausgeschnitten. Bl. 1—4</p><p>Zwischen Bl. 21 und 22 ein Blatt herausgeschnitten.</p></collation></supportDesc></objectDesc><handDesc><p>Bl. 22 von anderer Hand als 1-21. Bl. 9-22</p><p>Bl. 1r: <quote>Sum Huldrici Aescheri Tigurini 1543</quote> (von derselben Hand wie Nr. 1-3).</p></handDesc><bindingDesc><p>In Perg. geheftet.</p></bindingDesc></physDesc><history><provenance>1581.</provenance><provenance>Darunter: <quote>Hannß Conrad Escher 1660.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1314.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c220875673364fe793922e4b67599dca">Ms S 390: Dokumente zur Schweizer Geschichte. Kopienband</ref></bibl><bibl type="census" source="#Handschriftencensus" cert="high"><ref target="https://handschriftencensus.de/26645">Handschriftencensus: Zürich, Zentralbibl., Ms. S 390</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

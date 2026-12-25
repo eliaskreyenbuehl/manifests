@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0452-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelbände: Predigten Hch Bullingers und Rud. Gwalthers, geschrieben von Kd Pellikan, 1544-52.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0452-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 266</idno><altIdentifier type="weitere"><idno>Ms D 267</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms D 268</idno></altIdentifier><altIdentifier type="catalog"><idno>D 266-268.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelbände: Predigten Hch Bullingers und Rud. Gwalthers, geschrieben von Kd Pellikan, 1544-52.</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Sammelbände: Predigten Hch Bullingers und Rud. Gwalthers, geschrieben von Kd Pellikan, 1544-52.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/16. (15..).</extent></supportDesc></objectDesc><bindingDesc><p>Einbände: gepr. Leder mit Metallschliessen.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 452.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/7acc2f999ee74bb68d5345375bcb30f3">Ms D 266 - 268: Predigten Heinrich Bullingers (1504-1575) und Rudolf Gwalthers (1519-1586). Abschriften von Conrad Pellicanus (1478-1556)</ref></bibl></listBibl></additional>
+<msPart n="Ms D 266"><msIdentifier><idno>Ms D 266</idno></msIdentifier><head>D 266: 416 später bez. Bll.; D 267: 283 später bez. Bll.; D 268: 258 später bez. Bll. Von Pfr Sal. Hess am St. Peter 1828 der Stadtbibl. geschenkt.</head><msContents><msItem><note>D266: Predigten B's über das Evangelium Lukas und die Apostelgeschichte, 1544-48. D 267 : Predigten B's und G's über Daniel, Zacharias und die Psalmen, 1546-ca. 1552.</note></msItem></msContents><physDesc><handDesc><p>In der Hauptsache von P's Hand.</p></handDesc></physDesc></msPart><msPart n="Ms D 268"><msIdentifier><idno>Ms D 268</idno></msIdentifier><head>D 268 : Predigten B's über das Evangelium Matthäus und den Römerbrief, ca. 1548 bis 1552.</head></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullingers</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11854392X">Gwalther, Rudolf</persName><persName type="druck" cert="high">Rud. Gwalthers</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

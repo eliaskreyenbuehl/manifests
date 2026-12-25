@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-264">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hartwaig (Hartung, Heinrich) von Erfurt: Collationen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-264" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 98</idno><altIdentifier type="catalog"><idno>264</idno></altIdentifier></msIdentifier>
+<head><title>Hartwaig (Hartung, Heinrich) von Erfurt: Collationen.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary><author>Hartwaig (Hartung, Heinrich) von Erfurt</author>: <title>Collationen</title>.</summary> (<locus from="1r">Bl. 1ʳ</locus>) <incipit>In nomine sce Trinitatis. Man begat hüt den ersten sunnentag in dem advent</incipit> ~ (<locus from="169v">169ᵛ</locus>) <explicit>des helf üns sancta trinitas</explicit> <note>(= 24. Sonntag nach Trinitas).</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="170">170 Bl.²</measure><dimensions unit="cm"><note>30,4x20,4 cm.</note></dimensions></extent><collation><p><choice><unclear source="#abbyy">(Ir- I v)</unclear><unclear source="#gemini">(Iʳ–IV)</unclear></choice> feines Pergamentblatt mit acht Spalten einer scholastischen Abhandlung (13. Jahrh.).</p></collation></supportDesc></objectDesc><handDesc><p>Von einem einzigen Schreiber. Rote Titel und Anfangsbuchstaben. Rote <choice><unclear source="#abbyy">Foliicrung. Unbe</unclear><unclear source="#gemini">Foliierung. Unbe-</unclear></choice> schrieben 170ʳ, 170ᵛ.</p></handDesc><bindingDesc><p>Holzdeckel mit weissem Leder überzogen; Spur von zwei Schliessen. Oben Vorrichtung zum Anketten der Hs.</p></bindingDesc></physDesc>
+<history><origin>Der Verfasser nennt sich (<locus from="98v">98ᵛ</locus>) <quote>alz ich han dri namen, wan man haise mich Brüder von Erfurt und Hartwaig.</quote> (<locus from="169v">169ᵛ</locus>) <quote>Diz büch hat geschriben her Johans Jung ain priester do zemal ze Allen hailgen in dem Gerenberg sesshaft und diz büch ist und gehört ze Allen hailgen (gehört ...</quote> gestrichen; beigefügt und gestrichen: <quote>Hans Gerlikens von Winterthur).</quote></origin></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 264, S. 109.</bibl></source></recordHist></adminInfo><p>Über Hartung von Erfurt und verschiedene Hss seiner Predigten: <bibl>Jos. Haupt, in: Sitzgsb. der Kais. Akad. der Wissensch. phil. hist. Kl. 94 (Wien 1879) S. 235-334</bibl>. Stücke aus der Hs und ihre Beschreibung bei: <bibl>J. Werner, Aus Zürcher Handschriften (1919) S. 8-41</bibl>.</p><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/8535">Handschriftencensus: Zürich, Zentralbibl., Ms. Car. C 98</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/dffebd549ba54eb8b937baca62dc06aa">ZBcollections: Hartwaig (Hartung, Heinrich) von Erfurt: Collationen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCdffebd549ba54eb8b937baca62dc06aa">swisscollections: Hartwaig (Hartung, Heinrich) von Erfurt: Collationen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

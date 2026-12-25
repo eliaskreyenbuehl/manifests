@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0784-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Wilpert Zoller: Bischoffl. Constantzi- sche, so danne Arbon, Bischoffzell und Horn betreffende Acta und Actitata. Zusamen getragen ... anno 1713 und hernach.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0784-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 65</idno><altIdentifier type="catalog"><idno>J 65.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Wilpert Zoller: Bischoffl. Constantzi- sche, so danne Arbon, Bischoffzell und Horn betreffende Acta und Actitata. Zusamen getragen ... anno 1713 und hernach.</title><origDate when="1713">1713 ff.</origDate></head>
+<msContents><summary>Hans Wilpert Zoller: Bischoffl. Constantzi- sche, so danne Arbon, Bischoffzell und Horn betreffende Acta und Actitata. Zusamen getragen ... anno 1713 und hernach.</summary><msItem><note><quote>Im allgemeinen chronol. geordnet.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 35/22. 1713 ff. Orig.-einband: Halbperg.</quote> <quote>142 später bez. Bll. Autogr. Notizen, mit Aktenstücken, Briefen etc. in Beilage (z. T. von anderen Händen, bis 1717 reichend).</quote></extent></supportDesc></objectDesc></physDesc><history><provenance><quote>Früherer Besitzer: Joh. Hch Schinz (s. Rückenetikette).</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 784.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ef020550a6fd45a089d618c0f6145415">Ms J 65: Bischoffl. Constantzische, so danne Arbon, Bischoffzell und Horn betreffende Acta und Actitata</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zoller</persName><note type="rolle">Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

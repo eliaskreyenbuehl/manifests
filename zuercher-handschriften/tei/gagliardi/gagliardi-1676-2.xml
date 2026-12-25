@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1676-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bibliotheca Helvetiorum chronologica oder Verzeichnuß ... allerhand grosser und kleiner Tractaten . . . zu dem Zu- stand der Eidtgnoßschafft...,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1676-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z I 316</idno><altIdentifier type="catalog"><idno>Z I 316.</idno></altIdentifier></msIdentifier>
+<head><title>Bibliotheca Helvetiorum chronologica oder Verzeichnuß ... allerhand grosser und kleiner Tractaten . . . zu dem Zu- stand der Eidtgnoßschafft...,</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Bibliotheca Helvetiorum chronologica oder Verzeichnuß ... allerhand grosser und kleiner Tractaten . . . zu dem Zu- stand der Eidtgnoßschafft...,</summary><msItem><note> <quote>1705 ff.</quote></note></msItem><msItem><note><quote>Aus dem Nachlasse von Dr. H. Angst.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 33/22. (17..).</quote> <quote>540 SS. Bis 1744. -</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pergamentband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1676.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/58af0ef13ec14b34bbbedf7b4a47c75c">Ms Z I 316: Bibliotheca Helvetiorum chronologica oder Verzeichnuß [...] allerhand grosser und kleiner Tractaten [...] zu dem Zustand der Eidtgnoßschafft</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

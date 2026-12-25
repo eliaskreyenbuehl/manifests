@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0835-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Acta, die entzwüschent dem durchl. Ertzhauß Österreich am einten und lobl. Eidgnoschafft aufgerichtete Erb- verein betreffend, ca. 1474-1726.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0835-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 225</idno><altIdentifier type="catalog"><idno>J225.</idno></altIdentifier></msIdentifier>
+<head><title>Acta, die entzwüschent dem durchl. Ertzhauß Österreich am einten und lobl. Eidgnoschafft aufgerichtete Erb- verein betreffend, ca. 1474-1726.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Acta, die entzwüschent dem durchl. Ertzhauß Österreich am einten und lobl. Eidgnoschafft aufgerichtete Erb- verein betreffend, ca. 1474-1726.</summary><msItem><note><quote>Kopien, Auszüge, Regesten und Darstellung über die Beziehungen zwischen den Eidgenossen und dem Haus Oesterreich, sowie Drucke (nach S. 170).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 22/18. (17..).</quote> <quote>4 unbez. Bll. Reg. + 276 urspr. bez. SS. (Rest des Bandes leer).</quote></extent></supportDesc></objectDesc><handDesc><p><quote>Verschiedene Hände, z. T. diejenige Zollers.</quote></p></handDesc><decoDesc><p><quote>Titelbl. Kupferstich (wie in Ms J 177 ff.).</quote></p></decoDesc><additions><p><quote>Vorn Inh.-verz. von seiner Hand, sowie sein Exlibris.</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Halbperg.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 835.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e3152ca932fd4195a7d90c2451083ce4">Ms J 225: Sammelband betreffend die Erbeinung mit Habsburg ab 1474</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="medium">Zollers</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-420">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>P. Papini Stati Thebais.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-420" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 53</idno><altIdentifier type="catalog"><idno>420</idno></altIdentifier></msIdentifier>
+<head><title>P. Papini Stati Thebais.</title><origDate notBefore="1000" notAfter="1199">11./12. Jahrh.</origDate></head>
+<msContents><summary>P. Papini Stati Thebais.</summary> (<locus from="1">S. 1</locus>) <note>Erloschener Titel.</note> <incipit>Fraternas acies alternaque regna</incipit> (Lib. I, v. 1) ~ (<locus from="95">95</locus>) <explicit>occidet, et meriti post me referentur honores</explicit> (Lib. XII, v. 819). <quote>Explicit duodecimus liber Pampinii Sursuli Statii Thebaidos. Eterna merces scribenti, iocunditas legenti et gaudium habenti.</quote> (<bibl>gedr. P. Papini Stati operum Vol. II fasc. 2 ed. A. Klotz, Biblioteca Teubneriana, 1908, S. 1-475</bibl>). <note>Mit Glossen und Argumenta antiqua</note> (<bibl>gedr. A. Klotz, S. 476-482</bibl>). <note>Folgt:</note> <msItem n="a">(<locus from="96">96</locus>) <quote>Queritur quo tempore fuerit iste Statius ... Tria primitus inquiruntur ... Polissemus</quote> ...</msItem>; <msItem n="b">(<locus from="97">97</locus>) Schematische Zeichnungen von Erde, Wasser, Luft, Feuer.</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="pagesCount" quantity="98">98 S.²</measure><dimensions unit="cm"><note>25,8x17,0 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Verblichene rote Titel und Anfangsbuchstaben.</p></decoDesc><bindingDesc><p>Pappband mit Lederrücken und Lederecken. Vier Stoffbänder zum Schliessen abgerissen.</p></bindingDesc></physDesc>
+<history><provenance>(96) Sum Monasterii Rheinaw.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 420, S. 182.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 385"><p>Nr. 420 (Rh. 53). Vgl. die Bemerkung zu Nr. 404. – Bruckner, Scriptoria IV S. 44, hält die Herkunft dieser Hs für „ganz unbestimmt“.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/782f5ae2aa024797a5d4b12581628a5b">ZBcollections: P. Papini Stati Thebais</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC782f5ae2aa024797a5d4b12581628a5b">swisscollections: P. Papini Stati Thebais</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

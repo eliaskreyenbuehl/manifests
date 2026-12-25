@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-389">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Psalterium und Hymnar.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-389" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 22</idno><altIdentifier type="catalog"><idno>389</idno></altIdentifier></msIdentifier>
+<head><title>Psalterium und Hymnar.</title><origDate when="1459">15. Jahrh. (1459)</origDate></head>
+<msContents><summary>Psalterium und Hymnar.</summary><msItem n="1"><title>Psalterium</title> (<locus from="1r" to="71r">Bl. 1ʳ–71ʳ</locus>) mit <title>Cantica</title> (<locus from="71r" to="75v">71ʳ–75ᵛ</locus>); <title>Quicumque</title> (<locus from="75v" to="76v">75ᵛ–76ᵛ</locus>); <title>Te Deum</title> (<locus from="76v" to="77v">76ᵛ–77ᵛ</locus>); <title>Marianische Antiphonen</title> (<locus from="78r" to="79r">78ʳ–79ʳ</locus>); <title>Allerheiligen-Litanei</title> (<locus from="79r" to="81v">79ʳ–81ᵛ</locus>).</msItem><msItem n="2"><title>Hymnarium</title> (<locus from="81v" to="115r">81ᵛ–115ʳ</locus>); <title>Cantica</title> (<locus from="115v" to="120v">115ᵛ–120ᵛ</locus>); <title>Totenofficium</title> (<locus from="120v" to="127v">120ᵛ–127ᵛ</locus>), <note>wie bei Rh. 21</note>; (<locus from="127v" to="128r">127ᵛ– 128ʳ</locus>) und auf vorne und am Ende beigefügten Papierblättern Nachträge.</msItem></msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="127">127 Bl.</measure><dimensions unit="cm"><note>30,4x24,5 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Ausstattung und Schrift wie Rh. 21.</p></handDesc><additions><p>(<locus from="127v">127ᵛ</locus>) <quote>Finita sunt hec duo psalteria ... benefactoribus nostris.</quote> Wie Rh. 21, beigefügt: <quote>Anno 1610 recompacta.</quote></p></additions><bindingDesc><p>Einband und Schliessen wie Rh. 21.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 389, S. 170.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 382"><p>Nr. 389 (Rh. 22). Bildet nach Bruckner, Scriptoria IV S. 60 mit Rh. 21 eine Einheit. Vgl. die Notiz zu Nr. 388. Ebenda: Tafel XLIII reproduziert f. 127ᵛ.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/a466a95a2618441e9de2572ae8c44f28">ZBcollections: Psalterium und Hymnar</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCa466a95a2618441e9de2572ae8c44f28">swisscollections: Psalterium und Hymnar</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

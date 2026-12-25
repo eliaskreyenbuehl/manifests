@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1450-3-v09">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Rechnungen 1648-51, 1662/ 63-65/66, 1670/71, 1678/79-81/82, 1686/87, 1696/97, 1719/20-29/30, 1730-36, 1738, 1740-42, 1744-53, 1755-65, 1767-80, 1782-91, 1793-1802.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1450-3-v09" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms V 101</idno><altIdentifier type="weitere"><idno>Ms V 102</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 103</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 104</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 105</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 106</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 107</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms V 108</idno></altIdentifier><altIdentifier type="catalog"><idno>V 101-108:</idno></altIdentifier></msIdentifier>
+<head><title>Rechnungen 1648-51, 1662/ 63-65/66, 1670/71, 1678/79-81/82, 1686/87, 1696/97, 1719/20-29/30, 1730-36, 1738, 1740-42, 1744-53, 1755-65, 1767-80, 1782-91, 1793-1802.</title><origDate notBefore="1648" notAfter="1802">1648-51, 1662, 1670, 1678, 1686, 1696, 1719, 1730-36, 1738, 1740-42, 1744-53, 1755-65, 1767-80, 1782-91, 1793-1802</origDate></head>
+<msContents><summary>Rechnungen 1648-51, 1662/ 63-65/66, 1670/71, 1678/79-81/82, 1686/87, 1696/97, 1719/20-29/30, 1730-36, 1738, 1740-42, 1744-53, 1755-65, 1767-80, 1782-91, 1793-1802. -</summary></msContents><physDesc><objectDesc><supportDesc><extent>8 Mappen.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1450.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1450-3 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/75d64f8aa19a4688aaa9b24bd8c4e506">Ms V 75 - 112: Archiv der Zunft zum Widder</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

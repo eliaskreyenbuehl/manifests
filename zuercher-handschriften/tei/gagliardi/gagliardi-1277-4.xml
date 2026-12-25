@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1277-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Schriftstücke aus dem Nachlasse von BM Joh. Fries, ca. 1700-59.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1277-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 273</idno><altIdentifier type="catalog"><idno>S 273.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Schriftstücke aus dem Nachlasse von BM Joh. Fries, ca. 1700-59.</title><origDate notBefore="1700" notAfter="1759">ca. 1700-59</origDate></head>
+<msContents><summary>Sammelband: Schriftstücke aus dem Nachlasse von BM Joh. Fries, ca. 1700-59.</summary><msItem><note>106 Stücke.</note></msItem><msItem><note>Inhalt: Aktenstücke, Schemata für Reden, autobiographische Aufzeichnungen etc. Verschiedene Hände; Einzelnes von J. J. Simler und Wilpert Zoller.</note></msItem><msItem><note>Teilweise Originale.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 37/22. Orig.-Halbperg.-einband.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1277.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/682cd7286555427e97457abac2178ce9">Ms S 273: Schriftstücke aus dem Nachlass von Johannes Fries (1680-1759). Sammelband</ref></bibl></listBibl><listBibl>Vgl. <bibl>auch Ms S 439.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/103654995X">Fries, Johannes</persName><persName type="druck" cert="high">Joh. Fries</persName><note type="rolle">Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

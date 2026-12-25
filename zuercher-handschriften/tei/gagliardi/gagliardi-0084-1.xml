@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0084-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Bullinger: Reformationsgeschichte, 1519 bis 1533.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0084-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 94</idno><altIdentifier type="weitere"><idno>Ms A 95</idno></altIdentifier><altIdentifier type="former"><idno>544 &amp; 545</idno></altIdentifier><altIdentifier type="catalog"><idno>A 94 &amp; 95 (544 &amp; 545).</idno></altIdentifier></msIdentifier>
+<head><title>Hch Bullinger: Reformationsgeschichte, 1519 bis 1533.</title><origDate notBefore="1592" notAfter="1593">1592/93</origDate></head>
+<msContents><summary><author>Hch Bullinger</author>: <title>Reformationsgeschichte</title>, 1519 bis 1533.</summary><msItem><note type="ueberlieferung">Orig. in Ms A 16 &amp; 17. Die vorliegende Kop. von 1592/93 möglicherweise Fortsetzung zu Ms A 92 &amp; 93, doch von anderer Hand.</note></msItem><msItem><note>Bd I: bis 1529.</note></msItem><msItem><note>Bd II : bis 1533.</note></msItem><msItem>Im Anhang (Bl. 313vff.): <author>Hans Salats</author> <title>Tanngrotz</title>, ,Lied vom Krieg' und <quote>Lied vom Zwinglin,</quote> sowie B's ,Salz zum Salat' (s. darüber Ms A 125 Nr. 9). Ferner Bl. 334/35:</msItem><msItem>44. Psalm; Bl. 335-338: gekürzte Kop. eines 1532 erschienenen Drucks <title>Merkliche unnd waarhaffte geschichten von den Schwytzern</title> …, d. h. Erzählung des zweiten Kappelerkriegs ; Bl. 338v—334: <quote>Anzeigung unnd underricht deß nechst im 31. jars vergangnen Kriegs in der Eydgnoschafft …</quote> Nach dem gleichzeitigen Dr.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 30/20,5. 1592/93. Orig.-einbände: Perg. 2 Bde; I: 243 urspr. bez. Bll. (Rest leer), II: 344 urspr. bez. Bll. (Rest leer).</extent></supportDesc></objectDesc><decoDesc><p>Auf der Rückseite des Titelbl. kolor. Miniaturansicht von Zürich. -</p></decoDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 84.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/c3883917f798438e923be269291de6e7">Ms A 94 &amp; 95: Hch Bullinger: Reformationsgeschichte, 1519 bis 1533</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118750844">Salat, Johannes</persName><persName type="druck" cert="high">Hans Salats</persName><note type="rolle">Beteiligt</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

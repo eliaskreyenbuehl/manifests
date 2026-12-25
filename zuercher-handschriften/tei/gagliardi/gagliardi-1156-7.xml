@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1156-7">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Variaband historischen und theologischen Inhaltes.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1156-7" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 2077</idno><altIdentifier type="catalog"><idno>P 2077.</idno></altIdentifier></msIdentifier>
+<head><title>Variaband historischen und theologischen Inhaltes.</title><origDate notBefore="1500" notAfter="1799">(15. .-17..)</origDate></head>
+<msContents><summary>Variaband historischen und theologischen Inhaltes.</summary><msItem><note>Hauptinhalt: Eingaben des Ministeriums (betreff. die religiösen Anschauungen von General Joh. Rud. Werdmüller, 1659, und betr. das Verbot fremder Solddienste, 1689); Verbrennung der Bibel in Zug, 1556 (vgl. Ms F 12 Bl. 5 und 10-12); Beziehungen zu den Grafen von Sulz, 1488-1655; Verhöre im Prozess des Seb. Peregr. Zwyer v. Evibach, 1656; Ratsverfügung betr. den Nachrichter Hans Jak. Vollmer und die Constaffel, 1709; Jak. Frischlin : <quote>Sento Novella, daß ist ein schön kurtzweyllig new liedt</quote> ... <quote>vonn dem entwichten ... Esaja Huldenreich, gewesenenen Leineweber-Vogt zu Urach,</quote> 1605 (Gedicht in 381 Strophen).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/22. (15. .-17..). 326 später bez. Bll. Von verschiedenen Händen.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband mit moderner Rückleinwand.</p></bindingDesc></physDesc><history><provenance>Vorn Inh.-verz. Früherer Besitzer: Prof. Hch Escher († 1859).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1156.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/163c27692dc44d73bd3e0d86244b5bb6">Ms P 2077: Variaband historischen und theologischen Inhalts</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

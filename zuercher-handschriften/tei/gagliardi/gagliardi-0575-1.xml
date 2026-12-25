@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0575-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Teilkopie nach Valerius Anshelm: Berner Chronik über die Jahre 1191-1474.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0575-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 13</idno><altIdentifier type="catalog"><idno>G 13.</idno></altIdentifier></msIdentifier>
+<head><title>Teilkopie nach Valerius Anshelm: Berner Chronik über die Jahre 1191-1474.</title><origDate notBefore="1770" notAfter="1779">(177.)</origDate></head>
+<msContents><summary>Teilkopie nach <author>Valerius Anshelm</author>: <title>Berner Chronik</title> über die Jahre 1191-1474.</summary><msItem><note type="ueberlieferung">67 später bez. Bll. Vom Text namentlich der neuen Ausgabe (Bd I S.51—81, 1-14, 31-35, 15-31, 35-47, resp. 51) z. T. stärker abweichend.</note></msItem><msItem><note type="ueberlieferung">Ferner einzelne Partien in abweichender Reihenfolge kopiert.</note></msItem><msItem><note type="ueberlieferung">Das Eingangskapitel auch von der alten Ausgabe I S. 67-84 verschieden.</note></msItem><msItem><note type="ueberlieferung">Im ganzen entspricht der Text der alten Ausgabe I S. 67, resp. 84-118,1-21, 41-47, 20-41, 47-67. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 37/22. (177.).</extent><collation><p>Bl. 29 ff. irrig nach Bl. 1-27 eingebunden.</p></collation></supportDesc></objectDesc><bindingDesc><p>Geheftet.</p></bindingDesc></physDesc><history><provenance>Frühere Besitzer: Joh. Hch Füssli, für den die Kop. angefertigt wurde. Vaterländ.-histor. Gesellschaft (AI12).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 575.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/07d40551ef8a4e4b8395bd62436551e8">Ms G 13: Valerius Anshelm: Berner Chronik. Teilabschrift der Jahre 1191-1474</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

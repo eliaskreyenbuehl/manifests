@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-360">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Petrarca; Mardochaeus.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-360" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. VI 60</idno><altIdentifier type="catalog"><idno>360</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Petrarca; Mardochaeus.</title><origDate when="1487">15. Jahrh. (1487)</origDate></head>
+<msContents><summary>Kopienband: Petrarca; Mardochaeus.</summary><msItem n="1">(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Franciscus Petrarcha Johanni de Certaldo salutem: Librum tuum quem nostro materno eloquio ... Est autem ad Italie latus</incipit> ~ (<locus from="5v">5ᵛ</locus>) <explicit>hec muliercula passa est</explicit> <bibl>(= Griseldis Legende, gedr. Fr. Petrarchae ... Opera, Basileae 1581, S. 540-546).</bibl></msItem><msItem n="2">(<locus from="5v">5ᵛ</locus>) <title>Bekehrungsbrief des Mardochaeus an Alexander</title>: <incipit>Postquam Allexander Philippi Macedonie universas regiones</incipit> ~ (<locus from="7v">7ᵛ</locus>) <explicit>et infra preciosissimos thesauros recondit. Finis 1487.</explicit></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="8">8 Bl.</measure><dimensions unit="cm"><note>30,4x20,5 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 8ʳ, 8ᵛ.</p></collation></supportDesc></objectDesc><handDesc><p>Von der Hand des Petrus Numagen.</p></handDesc><decoDesc><p>Rote Anfangsbuchstaben.</p></decoDesc><additions><p>Die Hs stand ursprünglich am Schluss von Aeneae Sylvii epistolae familiares, Nuremb. 1481.</p></additions><additions><p>Zu Nr. 2: Ms Car. C 26; Berlin, Cod. elect. 1028; <bibl>F. Jacobs und F. A. Ukert, Beiträge zur älteren Litteratur I (Leipzig 1835) S. 435</bibl>.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 360, S. 153.</bibl></source></recordHist><note type="corrigenda" subtype="Sammelhinweis" n="S. 345"><p>Bei Nr. 11, 12, 13, 19, 21, 23, 24, 45, 61, 66, 70, 73, 84, 86, 88, 91, 93, 94, 95, 98, 113, 124, 125, 136, 137, 138, 142, 148, 151, 155, 157, 159, 160, 163, 168, 173, 214, 221, 241, 243, 247, 248, 249, 251, 252, 253, 255, 257, 259, 286, 321, 325, 337, 360 ist das Wort „Kopienband“ durch „Sammelband“ zu ersetzen.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/56c2775cded3463ba9ea932666ebdfe5">ZBcollections: Kopienband: Petrarca; Mardochaeus</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC56c2775cded3463ba9ea932666ebdfe5">swisscollections: Kopienband: Petrarca; Mardochaeus</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

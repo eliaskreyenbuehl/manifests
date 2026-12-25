@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-485">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sermones de tempore et de sanctis.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-485" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 115</idno><altIdentifier type="catalog"><idno>485</idno></altIdentifier></msIdentifier>
+<head><title>Sermones de tempore et de sanctis.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary>Sermones de tempore et de sanctis.</summary>
+[<author>Peregrini O. P.</author>] sermones:
+<msItem n="1"><title>De tempore</title>: (<locus from="1r">Bl. 1ʳ</locus>) <incipit>Dominica III in adventu: Tu es qui venturus es ... Notandum quod venit secundum preteritum</incipit> ~ (<locus from="63v">63ᵛ</locus>) <explicit>ad gloriam regni, quod nobis prestare dignetur. (= In dedicatione).</explicit>
+<note>Voraus: Rest eines Sermo.</note>
+<note>Folgt:</note>
+<msItem n="a">(<locus from="63v">63ᵛ</locus>) <note>Spätere Notiz:</note> <quote>Hiis sequentibus prohibetur sacramentum Eucharistie;</quote></msItem>
+<msItem n="b">(<locus from="64v">64ᵛ</locus>) <title>Gloria in excelsis</title> <note>(de Beata)</note></msItem>
+</msItem>
+<msItem n="2"><title>De sanctis</title>: (<locus from="65r">65ʳ</locus>) <incipit>De s. Andrea: Vestigia illius secutus est pes meus</incipit> ~ (<locus from="122v">122ᵛ</locus>) <explicit>iam illuc beneficium cessavit.</explicit></msItem>
+</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="122">122 Bl.²</measure><dimensions unit="cm"><note>17,3x12,5 cm.</note></dimensions></extent><collation><p>(64ʳ) unbeschrieben. Fehlerhafte Pagination: nach 66 folgt 71; nach 130 ein Blatt nicht gezählt.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><bindingDesc><p>Schwarzer Pappband mit Lederrücken und -ecken. Vier Bänder zum Zubinden verloren.</p></bindingDesc></physDesc>
+<history><provenance>(1ʳ) Monasterij Rheinaw.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 485, S. 215.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 392"><p>Nr. 485 (Rh. 115). Bruckner, Scriptoria IV S. 54, Anm. 140: „Rh. 115 in leicht kursiver Gebrauchsschrift, mit Rh. 107 nahe verwandt in der Schrift“.</p></note></adminInfo><listBibl>Vgl. zum Text Mss: <bibl>C 138 (No. 165)</bibl>; <bibl>Car. C. 165 (No. 328)</bibl>; <bibl>Rh. 107 (No. 477)</bibl>; <bibl>Rh. 48 (No. 488)</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/f51849d56d0f44209e2f6e3487cde9df">ZBcollections: Sermones de tempore et de sanctis</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCf51849d56d0f44209e2f6e3487cde9df">swisscollections: Sermones de tempore et de sanctis</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

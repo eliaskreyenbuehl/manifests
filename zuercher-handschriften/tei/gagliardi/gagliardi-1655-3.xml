@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1655-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Aegidius Tschudi: Schweizerchronik.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1655-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Rh. hist 14a</idno><altIdentifier type="weitere"><idno>Ms Rh. hist 14b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist 14c</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist 14d</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist 14e</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist 14f</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist 14g</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist 14h</idno></altIdentifier><altIdentifier type="catalog"><idno>Rh. hist. 14a-h.</idno></altIdentifier></msIdentifier>
+<head><title>Aegidius Tschudi: Schweizerchronik.</title></head>
+<msContents><summary><author>Aegidius Tschudi</author>: <title>Schweizerchronik</title>.</summary><msItem><note>14 a: 1371-1434. -</note></msItem><msItem><note>14b: 1474-1500. -</note></msItem><msItem><note type="ueberlieferung">Abgeschrieben 1794.</note></msItem><msItem><note>Bl.191 ff.; Beilagen.</note></msItem><msItem><note>18 unbez. Bll.+47+233 urspr. bez. Bll. 14 c: <quote>Fortsetzung der Schweitzer Chronik Aegidii Tschudii. Zweiter Theil,</quote> 1501-24. -</note></msItem><msItem><note>Bl. 160 ff.: Beilagen.</note></msItem><msItem><note>14 d: 3. Teil, 1525-31. -</note></msItem><msItem><note>3 unbez. + 317 urspr. bez. Bll. 14 e : 4. Teil, 1532-49. -</note></msItem><msItem><note>3 unbez. + 337 urspr. bez. Bll. 14 f: <quote>Letzte Fortsetzung der Schweitzer Chronik Aegidii Tschudii,</quote> 1550-64. - 5. Teil.</note></msItem><msItem><note>Mit Zusätzen zu den Jahren 1475-1562 <quote>aus den Schrifften Aegidii Tschudii gesamlet.</quote></note></msItem><msItem><note>3 unbez. Bll. + 213 + 434 urspr. bez. SS. 14g: Weitere Zusätze; zu den Jahren 1500 bis 1564. - 6. Teil: S. 425 (so) -</note></msItem><msItem><note>950. 14 h: Inhaltsverzeichnis für die Jahre 1472 bis 1559. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/21. 7 Lederbände + 1 Heft. 1 unbez. Bl.+1189 grösstenteils urspr. bez. SS. Am Anfang und am Schluss stark wurmstichig. 2 unbez. Bll.+269 urspr. bez. Bll. bzw. SS. (von 237 an Paginierung ' statt Foliierung). 1 Heft (60 unbez. Bll.).</extent></supportDesc></objectDesc><additions><p>Im Vorderdeckel Exlibris des Abtes Gerold.</p><p>Mit Vorrede und Registern.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1655.</bibl></source></recordHist><note type="bereinigung">Signatur nach Kopf und Nachbarn berichtigt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/3127e6fd7dde43dd8829b048083d5b4b">Ms Rh / Ms Rh hist: Handschriften aus dem Kloster Rheinau</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

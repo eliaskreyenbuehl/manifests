@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1703-7">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass von Konrad Meyer (von Winkel).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1703-7" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z II 356</idno><altIdentifier type="weitere"><idno>Ms Z II 357</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 358</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 359</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 360</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 361</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 362</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 363</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 364</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 365</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 366</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 367</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 368</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 369</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 370</idno></altIdentifier><altIdentifier type="catalog"><idno>Z II 356-370.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass von Konrad Meyer (von Winkel).</title></head>
+<msContents><summary>Nachlass von Konrad Meyer (von Winkel).</summary><msItem><note>Zürich 1909.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1703.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel, Nachlass)</note></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-181743">e-manuscripta: Ms Z II 364, Spyri</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/5186290/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/f15283b203314ac8a54b717c55d431ac">Ms Z II 356 - 370: Meyer, Konrad (1824-1903) : Nachlass</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a87631ea021a467ab57c12e789ccfcd6">Ms Z II 364: Briefe an Konrad Meyer</ref></bibl></listBibl><listBibl>Vgl. <bibl>Dora Rudolf: Konrad Meyer und sein Freundeskreis, Diss.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1044608471">Meyer, Konrad</persName><persName type="druck" cert="high">Konrad Meyer</persName><note type="rolle">Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

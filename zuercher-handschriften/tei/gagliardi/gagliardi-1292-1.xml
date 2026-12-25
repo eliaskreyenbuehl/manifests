@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1292-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Briefe an Joh. Stumpf, ca. 1521- 1560.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1292-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 313</idno><altIdentifier type="catalog"><idno>S 313.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Briefe an Joh. Stumpf, ca. 1521- 1560.</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Kopienband: Briefe an Joh. Stumpf, ca. 1521- 1560.</summary><msItem><note type="ueberlieferung">Von St' selbst kopiert.</note></msItem><msItem>Voran (nicht foliiert): <title>STUMPHIANAE FAMILIAE GE- NEALOGIA BREVITER DESCRIPTA</title>, ebenfalls von St's Hand, mit einem von späterer Hand bis 1682 fortgeführten Stammbaum der Familien St' und Brennwald.</msItem><msItem>Hierauf: Brief <author>J. Vadian</author>s an Hch Bullinger betr. St'; St. Gallen, 8. Juli 1545 (Kop. von Joh. Rud. St').<note>Die Briefe sind in 4 Bücher eingeteilt (1521-29; 1531-40; 1541-50; 1551- 1560) und mit autobiographischen und anderen Notizen St's am Rande versehen.</note></msItem><msItem>Bl. 30 Originalbrief <author>Bullinger</author>s an St'; Zürich, 13. Dez. 1549.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/21. (15..). 6 unbez. + 129 urspr. bez. Bll. (Rest, wie eine grössere Zahl von Blättern vor Bl. 1, leer).</extent></supportDesc></objectDesc><additions><p>Vorn Verzeichnis der Absender.</p></additions><bindingDesc><p>Orig.-band: gepr. Leder.</p></bindingDesc></physDesc><history><provenance>Frühere Besitzer: Joh. Rud. St'; Jak. Orelli, 1681 (s. die Notizen auf der Innenseite des hinteren Deckels), von V.D.M. Hch Lavater im Nov. 1765 in die Simlersche Sammlung geschenkt.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1292.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7141feaf74744693901f14bc1b583fac">Ms S 313: Briefe an Johannes Stumpf (1500-ca. 1577). Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118757555">Stumpf, Johannes</persName><persName type="druck" cert="high">Joh. Stumpf</persName><note type="rolle">Schreiber (scr); Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

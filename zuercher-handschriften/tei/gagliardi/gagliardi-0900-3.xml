@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0900-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>J. D. Wilh. Hartmann: Beyträge zur Wap- penkunde schweizerischer Geschlechter.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0900-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 435</idno><altIdentifier type="weitere"><idno>Ms J 436</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 437</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 438</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 439</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 440</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 441</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 442</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 443</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 444</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 445</idno></altIdentifier><altIdentifier type="catalog"><idno>J 435-445.</idno></altIdentifier></msIdentifier>
+<head><title>J. D. Wilh. Hartmann: Beyträge zur Wap- penkunde schweizerischer Geschlechter.</title><origDate notBefore="1800" notAfter="1899">(18..)</origDate></head>
+<msContents><summary><author>J. D. Wilh. Hartmann</author>: <title>Beyträge zur Wap- penkunde schweizerischer Geschlechter</title>.</summary><msItem><note>Dazu 1 Konvolut Nachträge ( J 445).</note></msItem><msItem><note>Auch betr. zahlreiche ausländische Persönlichkeiten.</note></msItem><msItem><note>Vorn in Bd I: <quote>Vorläufige Bemerkungen,</quote> Bd I (J 435): A-B. Bd II (J 436): C-E. Bd III (J 437): F-G. Bd IV (J438): H - J .</note></msItem><msItem><note>Bd V (J439): K-L. Bd VI (J 440): M—O. Bd VII (J441): P-R. Bd VIII (J442): S. Bd IX (J443): T-V. Bd X (J444): W-Z. J445: Verstreute Nachträge.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 17/20. (18..). 10 Bde; I: 321 Bll.; II: 176 Bll.; III: 241 Bll.; IV: 198 Bll.; V: 160 Bll.; VI: 186 Bll.; VII: 139 Bll.; VIII: 215 Bll.; IX: 110 Bll.; X: 137 Bll. Foliierung überall später.</extent></supportDesc></objectDesc><decoDesc><p>Wappenmalereien (z. T. auch nach Siegeln, Ordenszeichen etc.) in kolorierten Federzeichnungen, Pausen etc. Alphabet. geordnet, mit begleitendem Text.</p><p>Einzelnes unvollendet, sowie zahlreiche Felder unausgefüllt.</p></decoDesc><bindingDesc><p>Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 900.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/c81cfd5ede02412c8384751630c70497">Ms J 435-445: Beyträge zur Wappenkunde schweizerischer Geschlechter</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0741-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>J.'J. Scheuchzer: Quaestiones circa ius publicum Helvetiae Msc. (Haller VI Nr. 1653).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0741-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 290</idno><altIdentifier type="weitere"><idno>Ms H 291</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 292</idno></altIdentifier><altIdentifier type="catalog"><idno>H 290-292.</idno></altIdentifier></msIdentifier>
+<head><title>J.'J. Scheuchzer: Quaestiones circa ius publicum Helvetiae Msc. (Haller VI Nr. 1653).</title><origDate when="1724">1724.</origDate></head>
+<msContents><summary>J.'J. <author>Scheuchzer</author>: <title>Quaestiones circa ius publicum Helvetiae</title> <quote>Msc.</quote> (Haller VI Nr. 1653).</summary><msItem><note>Allerlei Notizen und Ausführungen staatsrechtlichen Inhalts betr. Orte, Zugewandte und gemeine Herrschaften.</note></msItem><msItem><note>Ohne Ordnung und inneren Zusammenhang.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>3 Bände. Pp. Ca. 24/19. 1724. 181. Autogr. Bd I: S. 1-531 (urspr. bez.). Bd II: S. 535-1125 (urspr. bez.). Bd III: S. 1127-1443 (urspr. bez. + 62 unbez. Bll. Reg.</extent></supportDesc></objectDesc><additions><p>Hinten in Bd III Reg. Vgl. R. Steiger a. a. O. S. 43 Nr.</p></additions><bindingDesc><p>Pappbände (z. T. mit Leinwand geflickt).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 741.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/e0846633d25446b6bc1d6deddb1d2a52">Ms H 83 - 150, 285 - 352, 366 - 367: Handschriften und Briefe aus dem Nachlass von Johann Jakob Scheuchzer (1672-1733)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0441-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Predigten.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0441-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 212</idno><altIdentifier type="former"><idno>448</idno></altIdentifier><altIdentifier type="catalog"><idno>D 212 (448).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Predigten.</title><origDate when="1648">Ca. 1648.</origDate></head>
+<msContents><summary>Sammelband: Predigten.</summary><msItem><note>fragm.</note></msItem><msItem><note>Thyriss aus Schwyz, von Hch Fäsi und eines Unbekannten, 1634-46. Geschrieben von Joh. Müller, ca. 1647/48.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 15/10. Ca. 1648. 200 urspr. bez. Bll. Predigten des früheren Provinzialvikars der Kapuziner, Joh. Frey, des früheren Pfarrers Theob.</extent></supportDesc></objectDesc><bindingDesc><p>Einband: beschr. Perg.-</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 441.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/428a0c5e28fa4fceac98d9298577cce1">Ms D 212: Predigten. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0200-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Eintragebuch betreffend das Kloster St. Gallen, 15.-17. Jahrhundert.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0200-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 73</idno><altIdentifier type="former"><idno>A 89</idno></altIdentifier><altIdentifier type="former"><idno>121</idno></altIdentifier><altIdentifier type="catalog"><idno>B 73 (A 89; 121).</idno></altIdentifier></msIdentifier>
+<head><title>Eintragebuch betreffend das Kloster St. Gallen, 15.-17. Jahrhundert.</title><origDate notBefore="1500" notAfter="1699">(15..-16..)</origDate></head>
+<msContents><summary>Eintragebuch betreffend das Kloster St. Gallen, 15.-17. Jahrhundert.</summary><msItem n="1">Ausgabenbuch des Abtes Othmar II. von St. Gallen. -<note>Nach Rubriken angelegt (Wahl, Einsetzung, Bauten, Güterankäufe etc.), s. das Verz. vorn.</note><note>Die Blätter zum allerkleinsten Teil beschrieben; auf den leer gebliebenen z. T. Fortsetzung der unter Nr. 2 sich findenden annalistischen Notizen. <locus from="1" to="32">Bl. 1-32</locus></note></msItem><msItem n="2">Annalistisch geordnete Notizen zur Geschichte des äbtischen Gebiets, 1442 bis 1625 (die Fortsetzung über die Jahre 1626-30 auf Bl. 7v—12 von Nr. 1). -<note>Grossenteils mit Verweisen auf die Quellen.</note><note>Zahlreiche unausgefüllte Rubriken und leergelas- Bl.33v—218 sene Blätter. Teilweise lat.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/21. (15..-16..). 218 urspr. bez. Bll. Auf der Innenseite des vordern Deckels Wappen Abt Othmars II. (1564—1577), mit Beischrift (kolor. Federzeichnung).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: gepr. Leder.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 200.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-codices"><ref target="https://www.e-codices.unifr.ch/de/list/one/zbz/B0073">e-codices: Ms B 73</ref> · <ref type="iiif-manifest" target="https://e-codices.ch/metadata/iiif/zbz-B0073/manifest.json">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d288f9dbbd56488bbd6d0b0146262a46">Ms B 73: Eintragebuch betreffend das Kloster St. Gallen, 15.-17. Jahrhundert (Dauerleihgabe St. Gallen)</ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/9200211/en_list_one_zbz_B0073">Europeana: Zürich, Zentralbibliothek, Ms. B 73 : Record book of entries to the Cloister of St. Gall, </ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/92004/object_CHZBZ_MS_B_73_____138B0R5">Europeana: Zürich, Zentralbibliothek, Ms. B 73 : Record book of entries to the Cloister of St. Gall, </ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

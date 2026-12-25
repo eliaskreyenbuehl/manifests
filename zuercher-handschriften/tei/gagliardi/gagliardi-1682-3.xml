@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1682-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Helvetica.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1682-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z I 361</idno><altIdentifier type="catalog"><idno>Z I 361.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Helvetica.</title></head>
+<msContents><summary>Sammelmappe: Helvetica.</summary><msItem n="3">Enthält u.a.: 3.-5. Briefe an Hortensia Amstein- v. Salis und an Joh. Rud. Amstein, sowie weitere Schriftstücke aus dem Nachlasse von Joh. Rud. Amstein.</msItem><msItem n="6">(<author>Ludwig Schulthess</author>): <title>Reise ins Chamonix</title>, (1853 ?).</msItem><msItem n="7">Auszug aus einem Briefe eines 18jährigen Mädchens über seinen Besuch bei Frau von Krüdener, 20. Juli 1817.</msItem><msItem n="8"><author>(Jos.) v. Anderwert</author> : <title>Bemerkungen über das neueste Constitutionsproject</title>; Bern, 21. Mai 1802.</msItem><msItem n="9"><quote>Ein Verzeichnis der Brüder und Schwestern, welche der Abendstunde des Bruders beygewohnt, gehalten zu Meyringen,</quote> 1833.</msItem><msItem n="10">Rechnung von einer Rigi-Reise, 4.-9. Aug. 1829.</msItem><msItem n="12">Aphorismen eines schwyzerischen Politikers aus den 1790-er Jahren. -<note type="ueberlieferung">2 Abschriften.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1682.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1f74a48f4bd74a098fe666b9baf0ef25">Ms Z I 361: Schriftstücke zur Schweizer Geschichte</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

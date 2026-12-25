@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1518-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Auszüge aus den Unterschreiber-Manualen, 1792-98.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1518-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 414</idno><altIdentifier type="weitere"><idno>Ms W 415</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 416</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 417</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 418</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 419</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 420</idno></altIdentifier><altIdentifier type="catalog"><idno>W 414—420.</idno></altIdentifier></msIdentifier>
+<head><title>Auszüge aus den Unterschreiber-Manualen, 1792-98.</title><origDate notBefore="1792" notAfter="1798">(17..)</origDate></head>
+<msContents><summary>Auszüge aus den Unterschreiber-Manualen, 1792-98.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19,5/12. (17..). 7 Pappbände.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1518.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/5ca810525f444599b72b02180ca8ebe2">Ms W 414 - 420: Auszüge aus den Unterschreiber-Manualen 1792-1798</ref></bibl></listBibl></additional>
+<msPart n="Ms W 414"><msIdentifier><idno>Ms W 414</idno></msIdentifier><head>W414: 528 SS. + 12 unbez. Bll. Reg.;</head></msPart><msPart n="Ms W 415"><msIdentifier><idno>Ms W 415</idno></msIdentifier><head>W415: 553 SS. + 11 unbez. Bll. Reg.;</head></msPart><msPart n="Ms W 416"><msIdentifier><idno>Ms W 416</idno></msIdentifier><head>W 416: 568 SS. + 11 unbez. Bl1.</head><physDesc><objectDesc><supportDesc><extent>Reg.;</extent></supportDesc></objectDesc></physDesc></msPart><msPart n="Ms W 417"><msIdentifier><idno>Ms W 417</idno></msIdentifier><head>W 417: 813 SS. + 15 unbez. Bll. Reg.;</head></msPart><msPart n="Ms W 418"><msIdentifier><idno>Ms W 418</idno></msIdentifier><head>W418: 828 SS. + 27 unbez. Bll. Reg.;</head></msPart><msPart n="Ms W 419"><msIdentifier><idno>Ms W 419</idno></msIdentifier><head>W419: 853 SS. + 36 unbez. Bll.</head><physDesc><objectDesc><supportDesc><extent>Reg.;</extent></supportDesc></objectDesc></physDesc></msPart><msPart n="Ms W 420"><msIdentifier><idno>Ms W 420</idno></msIdentifier><head>W 420: 224 SS. + 10 unbez. Bll. Reg. Paginierung in allen Bänden ursprünglich.</head><msContents><msItem><note>W 414: 1792;</note></msItem><msItem><note>W 415: 1793;</note></msItem><msItem><note>W416: 1794;</note></msItem><msItem><note>W 417: 1795;</note></msItem><msItem><note>W 418: 1796;</note></msItem><msItem><note>W419: 1797;</note></msItem><msItem><note>W420: 1798.</note></msItem></msContents><physDesc><handDesc><p>Von einem einzigen Schreiber. -</p></handDesc></physDesc><history><provenance>Frühere Besitzer: Joh. Meister; Pfr Daniel Frdr. Hirzel-Wild, 1889.</provenance></history></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

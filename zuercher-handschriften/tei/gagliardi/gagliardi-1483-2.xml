@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1483-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Acta und Belege zur Geschichte der Re- formirten Kirche im Algäu, 1479-1789.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1483-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 30</idno><altIdentifier type="weitere"><idno>Ms W 31</idno></altIdentifier><altIdentifier type="catalog"><idno>W 30-31.</idno></altIdentifier></msIdentifier>
+<head><title>Acta und Belege zur Geschichte der Re- formirten Kirche im Algäu, 1479-1789.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Acta und Belege zur Geschichte der Re- formirten Kirche im Algäu,  1479-1789.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 40/23. (17..).</quote> <quote>2 Pappbände; I: 492 urspr. bez. SS.; II: 290 unbez. Bll. Früherer Besitzer: Pfr Joh. Kasp. Locher in Witikon.</quote></extent></supportDesc></objectDesc></physDesc><history><provenance><quote>Der Stadtbibliothek geschenkt von Frl. L. Grob.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1483.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/28c4655e7b0c493bab34faf4014795e0">Ms W 30 - 31: Acta und Belege zur Geschichte der Reformirten Kirche im Algäu</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0608-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienbände: Akten betr. das Bündnis zwischen der Eidgenossenschaft und Frankreich (1777), sowie die Verhältnisse der in Frankreich niedergelassenen Schweizer, 1774-81.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0608-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 172</idno><altIdentifier type="weitere"><idno>Ms G 172a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 173</idno></altIdentifier><altIdentifier type="catalog"><idno>G 172 &amp; a und 173.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienbände: Akten betr. das Bündnis zwischen der Eidgenossenschaft und Frankreich (1777), sowie die Verhältnisse der in Frankreich niedergelassenen Schweizer, 1774-81.</title><origDate notBefore="1780" notAfter="1789">(178.)</origDate></head>
+<msContents><summary>Kopienbände: Akten betr. das Bündnis zwischen der Eidgenossenschaft und Frankreich (1777), sowie die Verhältnisse der in Frankreich niedergelassenen Schweizer, 1774-81.</summary><msItem><note>Bd I (G172): 1774-77. Bd II (G172a): 1777-81. Bd III (G173): 1777.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 24/20. (178.). 3 Bde. I: S. 1-502 (dazu Einschiebungen nach S. 56); II: S. 502-962; III: 444 urspr. bez. SS. Bd I &amp; II unmittelbar zusammengehörig, Bd III vorzugsweise betr. die Bündnisververhandlungen von 1777 vor Rat und Bürgern, sowie in den Zünften Zürichs.</extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><bindingDesc><p>Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 608.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/095b2424945b40d6a30e6169acc82d4a">Ms G 172 &amp; a - 173: Akten betr. das Bündnis zwischen der Eidgenossenschaft und Frankreich (1777), sowie die Verhältnisse der in Frankreich niedergelassenen Schweizer, 1774-1781. Sammelbände</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/b2af88b265634d82a243921aa8586d2a">Ms G 1 - 485: Signaturengruppe Ms G: Vermischte Handschriften der Stadtbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1170-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass Joh. Cd Appenzeller.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1170-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 2161</idno><altIdentifier type="weitere"><idno>Ms P 2162</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2163</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 2164</idno></altIdentifier><altIdentifier type="catalog"><idno>P 2161-64.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass Joh. Cd Appenzeller.</title><origDate notBefore="1836" notAfter="1838">Sommer 1836; Spätjahr 1838</origDate></head>
+<msContents><summary>Nachlass Joh. Cd Appenzeller.</summary><msItem>P 2161-62: Tagebuch einer Reise nach München, Sommer 1836, untermischt mit Briefauszügen über einen Kuraufenthalt in Gais etc. -<note type="ueberlieferung">Entwurf und Reinschrift.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 2161-2: 24/18 bzw. 30/24. Pappbände. 588 bezw. 280 später bez. SS. - 2163: 352 urspr. bez. SS. Pappband. - 2164: Schachtel (36 St.).</extent></supportDesc></objectDesc></physDesc><history><provenance>Geschenk von E. Bodmer, .1908.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1170.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/7c04d110d332439f9903da4e5adbc8a9">Ms P 2161 - 2164: Nachlass von Johann Conrad Appenzeller (1775-1850) : Nachlass</ref></bibl></listBibl></additional>
+<msPart n="Ms P 2163"><msIdentifier><idno>Ms P 2163</idno></msIdentifier><head>P 2163: Reise nach Mailand im Spätjahr 1838. -</head><msContents><msItem><note>Tagebuch- und Briefauszüge.</note></msItem><msItem><note type="ueberlieferung">Reinschrift.</note></msItem></msContents></msPart><msPart n="Ms P 2164"><msIdentifier><idno>Ms P 2164</idno></msIdentifier><head>P 2164: Aufsätze, Gelegenheitsschriften, Reden, Gedichte etc.; ferner Briefe von und an A'. -</head><msContents><msItem><note>Einige Stücke betreffend A's Sohn Carl Emil Theodor.</note></msItem></msContents></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

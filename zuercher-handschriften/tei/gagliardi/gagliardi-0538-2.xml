@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0538-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Catalogus bibliothecae Breitingerianae, adornatus a d. Joh. Henrico Ottone, 1642.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0538-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms F 100</idno><altIdentifier type="catalog"><idno>F 100.</idno></altIdentifier></msIdentifier>
+<head><title>Catalogus bibliothecae Breitingerianae, adornatus a d. Joh. Henrico Ottone, 1642.</title><origDate when="1642">1642</origDate></head>
+<msContents><summary><title>Catalogus bibliothecae</title> <quote>Breitingerianae, adornatus a d.</quote> <author>Joh. Henrico Ottone</author>, 1642.</summary><msItem><note>Nach Materien geordnet.</note></msItem><msItem><note>Am Schluss: Anweisung Br's an seinen Vetter Christoph Br', Pfr zu Fällanden, über die Teilung der Bibliothek unter seine Nachkommen (autogr.). - Vgl. auch Ms F 98 Nr. 1.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33,5/10. 1642. 148 urspr. bez. Bll. Der Titel von der Hand des Antistes Br' selber.</extent></supportDesc></objectDesc><handDesc><p>Ueberwiegend von einer Hand (Ott.?).</p></handDesc><additions><p>Nach Bl. 136 Notizen über die Bibliothek und ihre Teilung nach Br's Tod eingeheftet.</p></additions><bindingDesc><p>Moderner Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 538.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e37627d9eeb9476687e561140cbeb8c6">Ms F 100: Katalog der Breitingerischen Bibliothek</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100249485">Ott, Hans Heinrich</persName><persName type="druck" cert="medium">Ott.?</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

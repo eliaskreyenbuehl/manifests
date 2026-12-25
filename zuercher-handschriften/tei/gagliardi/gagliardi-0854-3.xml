@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0854-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Miscellanea numismatica, olim ab Joh. Baptista Ottio, canonico Thuricensi collecta, aucta et ab injuria temporum salvata per Joh. Casparum Ottium reipublicae Thuricensis CC virum, 1780.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0854-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 273</idno><altIdentifier type="weitere"><idno>Ms J 274</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 275</idno></altIdentifier><altIdentifier type="catalog"><idno>J 273—275.</idno></altIdentifier></msIdentifier>
+<head><title>Miscellanea numismatica, olim ab Joh. Baptista Ottio, canonico Thuricensi collecta, aucta et ab injuria temporum salvata per Joh. Casparum Ottium reipublicae Thuricensis CC virum, 1780.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Miscellanea numismatica</title>, <quote>olim ab Joh. Baptista Ottio, canonico Thuricensi collecta, aucta et ab injuria temporum salvata per Joh. Casparum Ottium reipublicae Thuricensis CC virum,</quote> 1780.</summary><msItem><note>Nur selten ausführlicherer Text.</note></msItem><msItem><note>Manches unfertig.</note></msItem><msItem><note>Im ganzen chronol. geordnet.</note></msItem><msItem><note>Bd I (J 273): 878-1650.</note></msItem><msItem><note>Bd II (J 274): 1651-1700.</note></msItem><msItem><note>Bd III (J 275): 1701-77. Von Bl. 70 an Appendix.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 23/17. (17..). 3 Bde; I: 280 später bez. Bll.; II: 316 später bez. Bll.; III: 104 später bez. Bll. Mit zahlreichen Münz- und Medaillenbildern der Schweiz und des Auslands, in Bleistift- oder Federzeichnung und Kupferstich, mit Druckausschnitten, Münztafeln etc., sowie vereinzelten Abdrücken.</extent></supportDesc></objectDesc><handDesc><p>Zum Teil kurze Beischriften, meist von J. Bapt. Otts Hand, z. T. von J. Kasp. Ott (besonders in Bd II &amp; III).</p></handDesc><additions><p>Vereinzelte sonstige Drucke und Kupferstiche (Porträts) eingeheftet.</p><p>Hinten Zeitungen der Jahre 1779-1784 eingeheftet.</p></additions><bindingDesc><p>Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 854.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/f1bb289dbc57403586b10ce174f0eef4">Ms J 273-275: Miscellanea numismatica</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/101117728">Ott, Johann Baptist</persName><persName type="druck" cert="low">Otts</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/142694347">Ott, Hans Kaspar</persName><persName type="druck" cert="low">Otts</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-188">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ein deutsches Andachtsbuch.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-188" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 162</idno><altIdentifier type="former"><idno>438</idno></altIdentifier><altIdentifier type="catalog"><idno>188</idno></altIdentifier></msIdentifier>
+<head><title>Ein deutsches Andachtsbuch.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents>
+<summary>Ein deutsches Andachtsbuch.</summary>
+<msItem n="1">Erwägungen und Gebete für die Fastenzeit bis Ostern:
+<msItem n="a">(<locus from="2r" to="48r">Bl. 2ʳ–48ʳ</locus>) <quote>Hier nach stont yetlich scön under wissungen als gebet vermannungen und ander trostliche Ding wie sich der mensch sol halten dz hailig zit der fasten ...: O du <choice><unclear source="#abbyy">saiger</unclear><unclear source="#gemini">sälger</unclear></choice> cristenlicher mensch;</quote></msItem>
+<msItem n="b">(<locus from="48r" to="143r">48ʳ–143ʳ</locus>) <quote>An dem balmsabend so sprich dis gebett und vermanung ds da haisset die VII zit ...: Alle fröd ward be- trüpt;</quote></msItem>
+<msItem n="c">(<locus from="143r" to="147r">143ʳ–147ʳ</locus>) <quote>Dis ist die ritterschaft unssers heren die sol man anfachen in der kar wuchen uff den balmtag ...: Uff den sunentag kam ihs</quote> (<note>gegen die sieben Hauptsünden</note>);</msItem>
+<msItem n="d">(<locus from="147r" to="151v">147ʳ–151ᵛ</locus>) <quote>an dem balmtag ...: O du künglicher ihs xps:</quote></msItem>
+<msItem n="e">(<locus from="151v" to="188r">151ᵛ–188ʳ</locus>) <quote>Dis gebet und vermanung sprich uff den hochen Donstag ...: Ich ermanen Dich nun;</quote></msItem>
+<msItem n="f">(<locus from="188r" to="204r">188ʳ–204ʳ</locus>) <quote>Dis sint och gar begirliche grützly zu den edlen fünff wunden unssers heren: Her ich ermanen Dich;</quote></msItem>
+<msItem n="g">(<locus from="204r" to="210v">204ʳ–210ᵛ</locus>) <quote>Hie nach folgent zechen inwendige liden unssers heren ...: Her ihu xpe min got;</quote></msItem>
+<msItem n="h">(<locus from="211r" to="214r">211ʳ–214ʳ</locus>) <quote>Hie nach folgent iii gepett die man mit andacht petten sol vor dem crutzifix an dem hailigen carfritag und haissent die iii geschoss unssers heren xpi ...: Her ihu xpe warer got;</quote></msItem>
+<msItem n="i">(<locus from="214r" to="237v">214ʳ–237ᵛ</locus>) Von den Leiden Christi und Mariae in den fünf Sinnen (<note>beg. unvollst.</note>);</msItem>
+<msItem n="k">(<locus from="237v" to="241v">237ᵛ–241ᵛ</locus>) <quote>an dem österlichen abent: An den österlichen abent sollent ir üch gesellen zu unsserer lieben frowen;</quote></msItem>
+<msItem n="l">(<locus from="241v" to="254v">241ᵛ–254ᵛ</locus>) <quote>hie erzell unsser frowen alles dz dir anlig von unssers heren liden schöny stückly ...;</quote></msItem>
+<msItem n="m">(<locus from="254r" to="256r">254ʳ–256ʳ</locus>) <quote>ain andechtig gebett von dem mitliden der hochgelopten junckfrowen Maria ds sy gehept hat mit irem ainigen Kind under dem crütz in der zit siner marter: Es stund die mutter gottes</quote> (<note>Stabat mater, deutsch</note>).</msItem>
+</msItem>
+<msItem n="2">Verschiedene Gebete und Erwägungen:
+<msItem n="a">(<locus from="256r" to="258v">256ʳ–258ᵛ</locus>) <quote>Der anfechtung hab von flaisch- lichen und weltlichen leben</quote> etc.; <quote>ein fruchtbar bett wen ains betrüpt ist oder schwermüttig;</quote></msItem>
+<msItem n="b">(<locus from="259r" to="265v">259ʳ–265ᵛ</locus>) <quote>etliche kostliche stückly von liden;</quote></msItem>
+<msItem n="c">(<locus from="265v" to="266r">265ᵛ–266ʳ</locus>) <quote>Es hat ain gelertter man gepreget welcher mensch disse nach genden iii pr nr und ave maria bettet iii sellen im feyfür ...;</quote></msItem>
+<msItem n="d">(<locus from="266r" to="267r">266ʳ–267ʳ</locus>) <quote>Dis nach geschriben gebet haist dz guldin rösslin ...;</quote></msItem>
+<msItem n="e">(<locus from="257r" to="268r">257ʳ–268ʳ</locus>) <quote>Notta bene sant gregorius spricht: Den bössen gaist bedunckt</quote> u. a.;</msItem>
+<msItem n="f">(<locus from="269v" to="273v">269ᵛ–273ᵛ</locus>) <quote>wie der ynig und andächtig lerer Sant Augustinus kosset mit got;</quote></msItem>
+<msItem n="g">(<locus from="273v" to="274r">273ᵛ–274ʳ</locus>) <quote>Ain andächtige S[chweste]r genampt Margret Fincklin in dem closter Töss preger ordens stünd alnacht uff vor metty als ainer vigilig lang und bettet iii pr nr als unsser here bettet uff dem berg <choice><unclear source="#abbyy">olnety</unclear><unclear source="#gemini">ölnetty</unclear></choice></quote> (<bibl>gedr. Das Leben der Schwestern zu Töß, in: Deutsche Texte des Mittelalters VI, 1906, S. 33, Z. 28-34, 5 von F. Vetter</bibl>). <note>Folgt:</note> (<locus from="274r" to="275v">274ʳ–275ᵛ</locus>) <quote>Unsser lieber here lert sant Trutta; Zu ainem mal do sij den heren batt;</quote></msItem>
+<msItem n="h">(<locus from="275v" to="282v">275ᵛ–282ᵛ</locus>) <quote>yetliche hupsce stückly und sprüchlin; Sant Bernhart der ynig lerer spricht; Also soltu ein hüpsches rossen krenctzlin in dinem hertzen machen ...;</quote></msItem>
+<msItem n="i">(<locus from="282v" to="293v">282ᵛ–293ᵛᵛ</locus>) <quote>Dis ist ain gaistliche gaissel da mit sich der mensch altag sol schlachen ...;</quote></msItem>
+<msItem n="k">(<locus from="293v" to="296v">293ᵛ–296ᵛ</locus>) <quote>Item dis nach geschriben ist unsser lieben fröwen kron.</quote></msItem>
+</msItem>
+</msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="297">297 Bl.</measure><dimensions unit="cm"><note>15,5x11,0 cm.</note></dimensions></extent><collation>
+<p>Unbeschrieben: 297ʳ, 297ᵛ.</p>
+</collation>
+<condition>
+<p>Verloren sind: 20ʳ (Lazarus), 176ʳ (Ecce homo), 181ᵛ (hailgly), 192ᵛ (crütz), (214) zerstört, (1, 117) herausgerissen.</p>
+</condition>
+</supportDesc></objectDesc><handDesc>
+<p>Von einer Hand geschrieben.</p>
+</handDesc>
+<decoDesc>
+<p>Kolorierte Holzschnitte in den Text geklebt: 58ᵛ, 97ᵛ, 146ᵛ, 152ᵛ, 155ᵛ, 179ᵛ, 198ʳ, 201ᵛ (vgl. andere Hss der Sammlung Kemly).</p>
+</decoDesc>
+<additions>
+<p>Hs erwähnt bei F. Vetter, S. XIV.</p>
+</additions>
+<bindingDesc>
+<p>Holzdeckel mit kunstvoller Lederpressung. Von zwei Schliessen (Kupfer und weisses Leder) eine erhalten.</p>
+</bindingDesc>
+</physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 188, S. 72.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 365"><p>Nr. 188 (C 162, alte Nr. 438). Zu (273ᵛ): Margret Fincklin: W. Muschg, Die Mystik der Schweiz 1200-1500 (1935) S. 208, 417. - Nach Bruckner, Scriptoria IV S. 68 stammt diese Hs (wie C 108a, C 108b) vielleicht aus dem Dominikanerinnenkloster Töss. Ebenda: Taf. XXXIX reproduziert die Miniatur von f. 152ᵛ.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="repertorium" source="#Geschichtsquellen"><ref target="https://geschichtsquellen.de/hs/102305">Geschichtsquellen: Zürich, Zentralbibliothek, Ms. C 162</ref></bibl><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11354">Handschriftencensus: Zürich, Zentralbibl., Ms. C 162</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/758af84c10f14f18a4f8be5aa7e4d820">ZBcollections: Ein deutsches Andachtsbuch.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC758af84c10f14f18a4f8be5aa7e4d820">swisscollections: Ein deutsches Andachtsbuch.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

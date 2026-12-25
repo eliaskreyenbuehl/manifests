@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0954-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Bürgermeister Joh. Heinr. Waser]: Zeitgeschichte der Jahre 1601-1620, 1644/45, 1648, 1650, 1653-1657, 1664, 1666.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0954-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 48</idno><altIdentifier type="catalog"><idno>L48.</idno></altIdentifier></msIdentifier>
+<head><title>[Bürgermeister Joh. Heinr. Waser]: Zeitgeschichte der Jahre 1601-1620, 1644/45, 1648, 1650, 1653-1657, 1664, 1666.</title><origDate when="1667">Ca. 1667</origDate></head>
+<msContents><summary>[Bürgermeister Joh. Heinr. Waser]: Zeitgeschichte der Jahre 1601-1620, 1644/45, 1648, 1650, 1653-1657, 1664, 1666.</summary><msItem><note type="ueberlieferung">Autogr., doch mit stark wechselndem Duktus.</note></msItem><msItem><note>Ein verwandtes Werk in Ms L 83.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 39/25. Ca. 1667. 377 später bez. Bll. Entwurf zum Archivum Helveticum" in Ms A 7 a-c. Mit zahlreichen Korrekturen und späteren Einlagen.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband (Rücken mit Lwd geflickt).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 954.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1c6d0ca85f084fe7bca8c6efffc5b96c">Ms L 48: [Johann Heinrich Waser]: Zeitgeschichte der Jahre 1601-1620, 1644/45, 1648, 1650, 1653-1657, 1664, 1666</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="medium">Waser</persName><note type="rolle">Verfasser (aut); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

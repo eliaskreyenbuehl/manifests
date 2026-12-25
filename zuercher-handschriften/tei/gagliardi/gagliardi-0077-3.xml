@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0077-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Verzeichnis der von den Eidgenossen im Schwabenkrieg gewonnenen Feld- und Positionsgeschütze, mit Abbildungen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0077-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 89</idno><altIdentifier type="former"><idno>B 89e</idno></altIdentifier><altIdentifier type="catalog"><idno>A 89 (B 89e).</idno></altIdentifier></msIdentifier>
+<head><title>Verzeichnis der von den Eidgenossen im Schwabenkrieg gewonnenen Feld- und Positionsgeschütze, mit Abbildungen.</title><origDate notBefore="1520" notAfter="1529">(152 ./3.)</origDate></head>
+<msContents><summary>Verzeichnis der von den Eidgenossen im Schwabenkrieg gewonnenen Feld- und Positionsgeschütze, mit Abbildungen.</summary><msItem><note type="ueberlieferung">Geht wohl auf dieselbe Vorlage zurück wie die Serie, die der Kop. von Ger. Edlibachs Chronik in Ms A 77 Nr. 1 Bl. 297vff. beigefügt ist. Die Abbildungen doppelseitig, mit Feder und Wasserfarben ausgeführt; neben den Kanonen z. T. Wappen oder Fahnen des früheren Besitzers.</note></msItem><msItem><note>Auf der Vorderseite je ein kurzer Text.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31/21. (152 ./3.). 124 später bez. Bll., 61 Doppeltafeln.</extent></supportDesc></objectDesc><additions><p>Die Angaben des Vorsatzbl. mit der Jahrzahl 1583 wohl später als der Inhalt des Bandes.</p><p>Auf der Innenseite des vordern Dekkels Exlibris Escher vom Luchs und Diethelm Lavater, Med. Dr.</p></additions><bindingDesc><p>Orig.-einband: gepr. Leder mit Metallschliessen.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 77.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3c1cd6a3c7be41829e8cf18d85dd9d6c">Ms A 89: Verzeichnis der von den Eidgenossen im Schwabenkrieg gewonnenen Feld- und Positionsgeschütze</ref></bibl><bibl type="census" source="#Handschriftencensus" cert="high"><ref target="https://handschriftencensus.de/23446">Handschriftencensus: Zürich, Zentralbibl., Ms. A 89</ref></bibl><bibl type="fachkatalog" source="#KdiH" cert="high"><ref target="https://kdih.badw.de/datenbank/handschrift/39/20/12">KdiH 39.20.12. Zürich, Zentralbibliothek, Ms. A 89</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

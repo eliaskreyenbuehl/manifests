@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1645-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kollegienhefte von J. H. Jucker.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1645-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. XV 89</idno><altIdentifier type="weitere"><idno>Ms Car. XV 90</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 91</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 92</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 93</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 94</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 95</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 96</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 97</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 98</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 99</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 100</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 101</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 102</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. XV 89-102.</idno></altIdentifier></msIdentifier>
+<head><title>Kollegienhefte von J. H. Jucker.</title><origDate notBefore="1841" notAfter="1847"></origDate></head>
+<msContents><summary>Kollegienhefte von J. H. Jucker.</summary><msItem><note>Inhalt: Vorlesungen von F.L. Keller (1841-42), Schauburg (1842), Th. Müller (1844), G. Geib (1844-45), Rüttimann (1845-47).</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>14 Bände. -</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1645.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/8106e11a8cb1448da66b3f20620bf946">Ms Car XV: Ms Car XV</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

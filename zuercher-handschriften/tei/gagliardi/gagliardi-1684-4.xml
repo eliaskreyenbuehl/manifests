@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1684-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ein register Bůchlin [uss] den altenn warhafftenn kroneckenn gezogenn ...</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1684-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z I 603</idno><altIdentifier type="catalog"><idno>Z I 603.</idno></altIdentifier></msIdentifier>
+<head><title>Ein register Bůchlin [uss] den altenn warhafftenn kroneckenn gezogenn ...</title><origDate when="1535">1535</origDate></head>
+<msContents><summary><title>Ein register Bůchlin</title> [uss] <quote>den altenn warhafftenn kroneckenn gezogenn ...</quote></summary><msItem><note>275 Bll. Beginnt Bl. 1v <quote>Annfanng Zürich. Die erst stiftum</quote> [so] <quote>der stat Zürich wirt in der merteill kroneckenn gfunden...</quote></note></msItem><msItem><note>Ursprünglicher Schluss Bl. 110v mit dem Berner Zug nach Savoyen 1536 und einem Brande im selben Jahre.</note></msItem><msItem><note>Auf der folgenden Seite, von anderer Hand nur noch die Überschrift Keyser wider den küng zogen und der Anfang des Textes Im mvc xxxvi jar. Bl. 113-117: Wie das Gricht der Statt Zürich sol besetzt werden.</note></msItem><msItem><note>Bl. 118-120: <quote>Uß- zug... des mörderischen Anschlags... wider die Kilchenn Christi..., 1563.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/16. 1535.</extent></supportDesc></objectDesc><handDesc><p>Geschriben durch mich Hanns Ranen, 1560.</p></handDesc><additions><p>Später Nachträge von Jak. Heitz über die Jahre 1769-73 und von seinem Sohne Philipp Jakob über 1816 bis 1829.</p><p>Vorn Register.</p><p>Davor der Vermerk <quote>Dis Bůch ist geschribenn worden durch Hannsen Ranen..., 1535.</quote></p><p>Darunter Stempel: <quote>Ex libris Friderici de Schennis.</quote></p></additions><bindingDesc><p>Pergamentband mit Pressung.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1684.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8518ad0134c94d28af0d7b016395f99a">Ms Z I 603: Ein register Buchlin [uss] den altenn warhafftenn kroneckenn gezogenn [...]</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-604">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Eusebius: Chronica interprete s. Hieronymo (Bruchstück).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-604" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. Z XIV 7</idno><altIdentifier type="catalog"><idno>604</idno></altIdentifier></msIdentifier>
+<head><title>Eusebius: Chronica interprete s. Hieronymo (Bruchstück).</title><origDate notBefore="0800" notAfter="0899">9. Jahrh.</origDate></head>
+<msContents><summary><author>Eusebius</author>: <title>Chronica</title> interprete s. Hieronymo (Bruchstück).</summary><msItem n="1">(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Incipit</incipit> <title>Chronica</title> <incipit>Euseb[ii ...] Caesariensis episcopi. Eusebius Hieronimus Vin[cen]tio et Gallieno suis salutem: Vetus iste desertorum mos fuit ut exercendi</incipit> i[ngenii] <incipit>causa</incipit> ~ <explicit>interpretor, absurde | ....</explicit></msItem><msItem n="2">(<locus from="1v">1ᵛ</locus>) | [... <incipit>nece]ssitatem aliquid</incipit> [in ordine vel] <incipit>in sermone</incipit> ~ <explicit>quae omnia exametris et pentametris</explicit> | (= <author>S. Hieronymi</author> <title>praefatio in librum II Chronicorum Eusebii</title>. M. 27, 223-224).</msItem><msItem n="3">(<locus from="2r">2ʳ</locus>) | <incipit>usque ad Tiberium ostendimus supputatos</incipit> ~ <explicit>quae uni- versa in suis locis cum summa brevitate ponemus. Explicit Interpraetatio Praefatio</explicit> (M. 234- 235).</msItem><msItem n="4">(<locus from="2v">2ᵛ</locus>) [Regnum] <incipit>Assyriorum. Primus omnis Asiae exceptis Indis</incipit> ~ Hebre[orum] gentis exo]rdium. <explicit>In huius imperio apud Hebraeos nascitur Abraham ... XXI.</explicit> (M. 259-263).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="2">2 Bl.²</measure><dimensions unit="cm"><note>23,7x20,4 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Schöne karolingische Minuskel.</p></handDesc><decoDesc><p>Titel abwechselnd rot und schwarz.</p></decoDesc><bindingDesc><p>Hinter Glas.</p></bindingDesc></physDesc>
+<history><provenance>Das Doppelblatt wurde losgelöst aus Band V S 425 (Martialis 1554). Vgl. 2ᵛ die Spuren des Formates 13,0x8,5 cm (= Deckel) und 3,0 cm (= Rücken) und die Rückenaufschrift <quote>Martialis.</quote></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 604, S. 276.</bibl></source></recordHist></adminInfo><listBibl><bibl>Über die Handschriften: R. Helm in der Ausgabe der Eusebius-Werke VII, 2 (1926) S. IX-XXI.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/75237d11788a48d1b824a2fd9af313a7">ZBcollections: Eusebius: Chronica interprete s. Hieronymo. Fragment</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC75237d11788a48d1b824a2fd9af313a7">swisscollections: Eusebius: Chronica interprete s. Hieronymo. Fragment</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1338-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband zur Geschichte des 17.-18. Jahrhunderts.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1338-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 491</idno><altIdentifier type="catalog"><idno>S 491.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband zur Geschichte des 17.-18. Jahrhunderts.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband zur Geschichte des 17.-18. Jahrhunderts.</summary><msItem><note>120 später bez. Bll. Inhalt: Ratsbeschluss betr. Generalstab, Obersten und Kriegsräte,</note></msItem><msItem><note>29. Juli (ohne Jahr) (Nr. 3) ; Streit von Oberst Rahn und Oberst Escher um eine Kompagnie in französischen Diensten, 1648-63 (Nr. 4); <quote>Remarques über den dißmahligen Zustand der Evang.</quote></note></msItem><msItem><note><quote>Eydtgnoßschafft</quote> (uf. a. betr. den Bau von Hüningen), 1680 (Nr. 6); <quote>Erkantnusen betreffende die Ablößung und Anliehung der Brieffen und Capitalien,</quote> 1702 und 1708 (Nr. 7) etc.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/16. (17..).</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1338.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/5226124459c54c14bd8b85277cfc3dcf">Ms S 491: Dokumente zur Geschichte des 17. bis 18. Jahrhunderts. Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

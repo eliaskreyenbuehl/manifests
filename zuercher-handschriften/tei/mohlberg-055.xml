@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-055">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Betrachtungen für einzelne Feste.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-055" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 19a (801)</idno><altIdentifier type="catalog"><idno>55</idno></altIdentifier></msIdentifier>
+<head><title>Betrachtungen für einzelne Feste.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary>Betrachtungen für einzelne Feste.</summary><msItem n="1"><locus from="1r" to="11v">(Bl. 1ʳ–11ᵛ)</locus> <incipit>Daz XV fest: Das fünfzehend fest ist die hailigen pfingsten</incipit> ~ (<locus from="96v" to="102r">96ᵛ–102ʳ</locus>) <explicit>Das dry und zvainzigost fest ist die heilig zukunfft unsers Herrn.</explicit> <note>Folgt:</note><msItem n="a">(<locus from="102r" to="115r">102ʳ–115ʳ</locus>) eine weitere Adventsbetrachtung</msItem><msItem n="b">(<locus from="115r" to="116r">115ʳ–116ʳ</locus>) <quote>Wiltu so magstu darnach sprechen fünf ave maria. —</quote></msItem></msItem><msItem n="2">(<locus from="117r" to="137r">117ʳ–137ʳ</locus>) <quote>Von dem vest der verkündigung gabrielis</quote> ... | V|on <quote>nun Adamß ybertretung</quote> <note>(unvollst.)</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent>137 Bl².<dimensions unit="cm"><note>31,5x21,5 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc><p>Grobe Zierbuchstaben. (117ʳ) Roter Titel.</p></decoDesc><bindingDesc><p>Pappbd wie Ms C 19.</p></bindingDesc></physDesc>
+<history><provenance><p>(1ʳ) <quote>Civibus dedit J. Rud. Schinz. Past. Ütikon.</quote> (vgl. <bibl>Ms C 19</bibl>)</p></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 55, S. 21.</bibl></source></recordHist></adminInfo></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

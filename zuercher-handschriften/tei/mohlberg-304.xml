@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-304">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Evangelium secundum Marcum mit Marginal- und Interlinearglossen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-304" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 142</idno><altIdentifier type="catalog"><idno>304</idno></altIdentifier></msIdentifier>
+<head><title>Evangelium secundum Marcum mit Marginal- und Interlinearglossen.</title><origDate notBefore="1100" notAfter="1199">12. Jahrh.</origDate></head>
+<msContents><msItem><summary>Evangelium secundum Marcum mit Marginal- und Interlinearglossen</summary>(<locus from="3r">Bl. 3ʳ</locus>) [Initium] <quote>ewangelii Jesu Christi filii dei ... Ecce ego mitto</quote> [Walahfridi Strabi Glossa ordinaria]: <incipit>Angelus dicitur Johannes non societate</incipit> ~ (<locus from="72r">72ʳ</locus>) <explicit>Illi autem ...</explicit> Glosse: <quote>Nota quod Mar­ cus</quote> (<bibl>M. 114, 179-244</bibl>). <note>Voraus:</note><msItem n="a">(<locus from="1v">1ᵛ</locus>) Verse über die Familie Annas und Marias;</msItem><msItem n="b"><title>De septem regulis Ticonii: <author>Augustinus</author> de doctrina christiana</title> (<bibl>vgl. M. 34, 81-90</bibl>);</msItem><msItem n="c">(<locus from="2r" to="2v">2ʳ–2ᵛ</locus>) <title>Argumentum: Marcus evangelista dei dilectus</title> (<bibl>M. 103, 279-280</bibl>). Glosse: <quote>Jer. in cathalago (!) virorum.</quote></msItem></msItem></msContents>
+
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="72">72 Bl.</measure><dimensions unit="cm"><note>23,2x16,0 cm.</note></dimensions></extent><collation><p>Ohne Lagenzeichen.</p></collation></supportDesc></objectDesc><handDesc><p>Von zwei Schreibern (2ʳ–41ᵛ, 42ᵛ–72ʳ).</p></handDesc><additions><p>Auf dem Vorderdeckel (vorne): Etikette: Ewangelium Marci glosatum. (Innen): alte Signatur: D 42 (gestrichen). Auf dem Vorblatt (1ʳ): Vide quis author sit.</p></additions><bindingDesc><p>Holzdeckel mit kunstvoll gepresstem Leder überzogen. Spur einer Schliesse. Haken zum Anketten.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 304, S. 127.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 376"><p>Nr. 304 (Car. C 142). Ueber den Einband von Car. C 142 vgl. Max Joseph Husung, Neue romanische Bucheinbände, in: Archiv für Buchbinderei; Zeitschrift für Einbandkunst 34 (1934) S. 62-64. Abbildung 120, 121.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/f9a3034c90af494c8527eaf57075da3b">ZBcollections: Evangelium secundum Marcum</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCf9a3034c90af494c8527eaf57075da3b">swisscollections: Evangelium secundum Marcum</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

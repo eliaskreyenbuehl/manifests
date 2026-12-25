@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-067">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Speculum humanae salvationis; Theologische Exzerpte.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-067" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 33</idno><altIdentifier type="former"><idno>270</idno></altIdentifier><altIdentifier type="catalog"><idno>67</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Speculum humanae salvationis; Theologische Exzerpte.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Sammelband: Speculum humanae salvationis; Theologische Exzerpte.</summary><msItem n="I">I. (<locus from="9r">Bl. 9ʳ</locus>) <incipit>Speculum humane salvacionis: In quo patent casus hominis et modus repara- cionis</incipit> ~ (<locus from="56v">56ᵛ</locus>) <explicit>Ut sine fine merear gaudio sempiterno frui. Quod nobis omnibus praestare digne- tur.</explicit><note>Voraus: (<locus from="1r" to="8v">1ʳ–8ᵛ</locus>) <quote>Incipit prohemium cuiusdam nove compilacionis ...: In primo capitulo agitur de casu luciferi et suorum sociorum.</quote></note></msItem><msItem n="II">(<locus from="57r" to="107v">57ʳ–107ᵛ</locus>) Theologische Exzerpte <note>(meist unvollständig)</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent>107 Bl².<dimensions unit="cm"><note>29,5x21,5 cm.</note></dimensions></extent><collation><p>Unbeschrieben: Bl. 76ʳ–77ᵛ, 96ʳ–98ʳ.</p></collation></supportDesc></objectDesc><decoDesc><p>Bei I. Auf dem ersten Drittel jeder Seite roh gezeichnete biblische Bilder oder Raum für solche. Zierung der Buchstaben rot und blau. Bei II Raum für neue Anfänge.</p></decoDesc><bindingDesc><p>Weisser Pappband. Rücken helle Leinwand.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 67, S. 24.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 352"><p>Nr. 67 (C 33, alte Nr. 270). Zu I (9ʳ–56ʳ): <hi rend="italic">Speculum humanae salvationis:</hi> Hain  <hi rend="italic">14929,</hi> Proctor 1542; Speculum humanae salvationis. Texte critique; traduction inédite de Jean Mielot (1448); J. Lutz et P. Perdrizet, Les sources et l’influence iconographique principalement sur l’art alsacien du 14ᵉ siècle ..., (Mulhouse 1907-1909); E. Breitenbach, Speculum humanae salvationis; eine typengeschichtliche Untersuchung = Studien zur deutschen Kunstgeschichte 272 (1930). Vgl. andere Hss: Vat. Reg. lat. Cod. 99, A. Wilmart, Codices Reginenses latini 1 (1937) S. 215, Auszüge aus dem Speculum: Reg. lat. 121, fol. 92ᵛ, 223ᵛ, 227ᵛ, A. Wilmart S. 266, 279, 280. — Zu II: handelt über die Sentenzen des Petrus Lombardus.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="repertorium" source="#Geschichtsquellen"><ref target="https://geschichtsquellen.de/hs/54438">Geschichtsquellen: Zürich, Zentralbibliothek, Ms. C 33</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/313cd8262f394ada8408dcd549e9814c">ZBcollections: Sammelband: Speculum humanae salvationis; Theologische Exzerpte.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC313cd8262f394ada8408dcd549e9814c">swisscollections: Sammelband: Speculum humanae salvationis; Theologische Exzerpte.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1099-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelbände: Aktenstücke betr. die amtliche Tätigkeit von Bürgermeister Joh. Hch Waser, ca. 1653-67.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1099-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 841</idno><altIdentifier type="weitere"><idno>Ms L 842</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 843</idno></altIdentifier><altIdentifier type="catalog"><idno>L 841-843.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelbände: Aktenstücke betr. die amtliche Tätigkeit von Bürgermeister Joh. Hch Waser, ca. 1653-67.</title><origDate notBefore="1653" notAfter="1667">(16../17..)</origDate></head>
+<msContents><summary>Sammelbände: Aktenstücke betr. die amtliche Tätigkeit von Bürgermeister Joh. Hch Waser, ca. 1653-67.</summary><msItem><note>Bd I (L 841): 1653-58. Bd II (L 842): ca. 1658-60. Bd III (L 843): ca. 1661-67.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 17/10. (16../17..). 3 Bde; I: 846 z. T. urspr. bez. BS.; II: 853 z. T. urspr. bez. SS.; III: 877 meist urspr. bez. SS. Teilweise Autogr. Ohne durchgehende chronologische Ordnung.</extent></supportDesc></objectDesc><additions><p>Hinten jeweilen Inhaltsverzeichnisse.</p></additions><bindingDesc><p>Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1099.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/48730aec51da45969b67c9ee2b561a5c">Ms L 841-843: Aktenstücke betreffend die amtliche Tätigkeit von Bürgermeister Johann Heinrich Waser</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Waser</persName><note type="rolle">Schreiber (scr); Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

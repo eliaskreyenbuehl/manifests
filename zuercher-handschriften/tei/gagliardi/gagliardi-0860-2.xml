@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0860-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>H. J. v. Sch[önau]: Verzeichnis zürcherischer Adels- und Bürgergeschlechter, 1673.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0860-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 292</idno><altIdentifier type="catalog"><idno>J292.</idno></altIdentifier></msIdentifier>
+<head><title>H. J. v. Sch[önau]: Verzeichnis zürcherischer Adels- und Bürgergeschlechter, 1673.</title><origDate when="1673">1673</origDate></head>
+<msContents><summary><author>H. J. v. Sch[önau]</author>: <title>Verzeichnis zürcherischer Adels- und Bürgergeschlechter</title>, 1673.</summary><msItem><note>Ohne alphab. oder chronol. Ordnung.</note></msItem><msItem><note>Von Bl. 30 an ausführlichere Notizen.</note></msItem><msItem><note>Als Einleitung (<locus from="1" to="10">Bl. 1-10</locus>): Entstehung von Leibeigenschaft und Adel etc. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 21/16. 1673. 103 urspr. bez. Bll. + 1 Bl. Reg. Autogr. Mit genealogischen Notizen und Wappen (Federzeichnung).</extent></supportDesc></objectDesc><decoDesc><p>Auf der Rückseite des Titelblatts Wappen von Schönau (kolor. Kupferstich).</p></decoDesc><additions><p>Auf Bl. 101-103 Nachtrag über die Familie Muralt.</p></additions><bindingDesc><p>Orig.-einband: beschriebenes Perg.-fragm.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 860.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a5529cbc0fc6480b8f48ee98da63ea96">Ms J 292: Verzeichnis zürcherischer Adels- und Bürgergeschlechter</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

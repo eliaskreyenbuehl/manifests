@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0867-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Genealogie-Buch der Familie Rordorf in Zürich, ca. 1324—1860.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0867-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 313a</idno><altIdentifier type="catalog"><idno>J 313a.</idno></altIdentifier></msIdentifier>
+<head><title>Genealogie-Buch der Familie Rordorf in Zürich, ca. 1324—1860.</title><origDate notBefore="1800" notAfter="1899">(18..)</origDate></head>
+<msContents><summary><title>Genealogie-Buch der Familie Rordorf in Zürich</title>, ca. 1324—1860.</summary><msItem><note>Stammbäume, sowie biographische und genealogische Notizen über die einzelnen Glieder des Geschlechts.</note></msItem><msItem><note>Im ganzen chronol. geordnet.</note></msItem><msItem><note>Mit einem Anhang biographischgenealogischer Notizen, wie im Hauptteil des Bandes (ca. 1390-1600).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 21/17. (18..). 128 urspr. bez. SS. + 26 später bez. BIl. + 12 Bll. Reg. (Rest des Bandes leer).</extent></supportDesc></objectDesc><handDesc><p>Verschiedene Hände, darunter diejenige J. R. Rordorfs u. Sal. Rordorf-Gwalthers.</p></handDesc><additions><p>Auf dem ersten Vorsatzblatt Notiz des letztern (1893), auf dem zweiten Wappen Rordorf (kolor.).</p><p>Vorn: Erklärung der Abkürzungen etc.</p><p>Hinten: Personenreg.</p></additions><bindingDesc><p>Orig.-einband: Halbleder.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 867.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/61a0f467a02d4fafb17688c0239cc9aa">Ms J 313a: Genealogie-Buch der Familie Rordorf in Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

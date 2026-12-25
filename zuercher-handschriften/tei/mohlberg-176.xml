@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-176">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Sermones.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-176" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 149</idno><altIdentifier type="former"><idno>App. 53</idno></altIdentifier><altIdentifier type="catalog"><idno>176</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Sermones.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary>Sammelband: Sermones.</summary><msItem n="I"><summary>Sermones:</summary><msItem n="1">(<locus from="1r" to="1v">Bl. 1ʳ–1ᵛ</locus>) <title>De adventu Domini</title>: <incipit>Vidi Angelum ... Angelus iste Christum significat</incipit>~(<locus from="72r" to="73r">72ʳ–73ʳ</locus>) <explicit><title>In decollatione Johannis</title>: Expectacio iustorum leticia</explicit> <note>(die ersten zwei Stücke unbestimmt, die andern 42 von Berthold v. Regensburg, <bibl>vgl. Ms C 145</bibl>)</note></msItem><msItem n="2">(<locus from="73v" to="74r">73ᵛ–74ʳ</locus>) <title>Anonymi Sermones</title>: <title>In festo s. Bartholomei</title>: <incipit>Invenerunt me qui circumeunt civitatem ... Verba pro- posita</incipit>~(<locus from="106r" to="107r">106ʳ–107ʳ</locus>) <explicit><title>de passione domini</title>: Jesus autem voce magna ... Circa passionem dni V sunt consideranda.</explicit> <note>Folgt: (<locus from="107r">107ʳ</locus>) <title>Hec sunt XV signa ante diem iudicii ventura;</title> (<locus from="107v">107ᵛ</locus>) Notiz.</note></msItem></msItem><msItem n="II"><summary>Sermones:</summary>(<locus from="108r" to="110r">108ʳ–110ʳ</locus>) <incipit>In illo tempore cum descendisset ... Dicitur in libro sapientiae</incipit>~(<locus from="130r" to="131v">130ʳ–131ᵛ</locus>) <explicit>Erunt signa ... Per solem vir iustus intelligitur.</explicit></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="131">131 Bl.²</measure><dimensions unit="cm"><note>16,7x11,5 cm.</note></dimensions></extent><collation><p>Alte Lagenbezeichnung: (10ᵛ) VII~(99ᵛ) XVI, (100ʳ) XVII, (115ᵛ) I, (123ᵛ) II.</p></collation></supportDesc></objectDesc><decoDesc><p>In I rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p>Als Vorblätter Psalterstücke (12./13. Jh.).</p></additions><bindingDesc><p>Holzdeckel mit rosa Leder überzogen, linienverziert. 10 Buckeln verloren. Rest einer Schliesse.</p></bindingDesc></physDesc>
+<history><provenance>Aus St. Gallen. (<locus from="131v">131ᵛ</locus>) Klosterstempel.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 176, S. 68.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/71e135ab74b74bb790f377c2e644286a">ZBcollections: Sammelband: Sermones</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC71e135ab74b74bb790f377c2e644286a">swisscollections: Sammelband: Sermones</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

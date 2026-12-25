@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-216">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Astronomische Abhandlungen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-216" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 364</idno><altIdentifier type="catalog"><idno>216</idno></altIdentifier></msIdentifier>
+<head><title>Astronomische Abhandlungen.</title><origDate notBefore="1500" notAfter="1599">16. Jahrh.</origDate></head>
+<msContents><summary>Astronomische Abhandlungen.</summary><msItem n="1">(<locus from="1r">Bl. 1ʳ</locus>) Einteilungsschema der astronomischen Wissenschaft.</msItem><msItem n="2">(<locus from="2r" to="4v">2ʳ–4ᵛ</locus>) Ueber das Astrolabium Messahalath: <quote>Astrolabium ita construitur</quote> mit Randbemerkungen.</msItem><msItem n="3">(<locus from="5r" to="8v">5ʳ–8ᵛ</locus>) <quote>Utilitates Astrolabii Messahalath. —</quote></msItem><msItem n="4">(<locus from="10v">10ᵛ</locus>) Anwendungen des Astrolabium zu astronomischen Berechnungen <bibl>(E. Zinner, Verz. der astronom. Hss., 1925, Nr. 928)</bibl>.</msItem><msItem n="5">(<locus from="11v" to="13v">11ᵛ–13ᵛ</locus>) <quote>Compositio novi quadrantis: Compositurus novum quadrantem. —</quote></msItem><msItem n="6">(<locus from="13v" to="16v">13ᵛ–16ᵛ</locus>) <quote>Utilitates novi quadrantis breviter. —</quote></msItem><msItem n="7">(<locus from="17r" to="17v">17ʳ–17ᵛ</locus>) <quote>De Mensurationibus rerum.</quote> <bibl>(E. Zinner, Nr. 7305)</bibl>.</msItem><msItem n="8">(<locus from="18r" to="20v">18ʳ–20ᵛ</locus>) <quote>Pro confectione cuiusdam instrumenti</quote> ... <bibl>(E. Zinner, Nr. 3018)</bibl>.</msItem><msItem n="9">(<locus from="22r" to="31v">22ʳ–31ᵛ</locus>) Bruchstück einer Astronomie <bibl>(E. Zinner, Nr. 9124)</bibl>,</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="31">31 Bl. (+ 26 a.)</measure><dimensions unit="cm"><note>29,5x21,5 cm.</note></dimensions></extent><collation><p>Unrichtig paginiert: 26, 26a, 27. Unbeschrieben: 9ᵛ–10ʳ, 11ʳ, 20ᵛ, 21ʳᵛ. Zwischen 21/22 vier Blätter ausgeschnitten.</p></collation></supportDesc></objectDesc><additions><p>Auf dem ersten Vorblatt: <quote>Ancien mscr. du 16ᵉ siècle, traitant de l'Astronomie par Arnold Künig de Mergetheim Savant du 15e et 16ᵉ siècle.</quote></p><p>(<locus from="11v" to="26v">11ᵛ–26ᵛ</locus>) = <bibl>E. Zinner, Nr. 6819</bibl>.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc>
+<history><provenance><p>Auf der Innenseite: <quote>appartient à moi Sigismond Wagner de Berne 1800.</quote></p></provenance><origin><p>(<locus from="1v">1ᵛ</locus>) <quote>Anno Dni 1500 ipsa die Dorothee feci Astrolabium Argentine magister Arnoldus Kunig de Mergentheim, plebanus s. Nicolai. —</quote></p></origin></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 216, S. 85.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/91d733d1719844d88f648103b51d0204">ZBcollections: Astronomische Abhandlungen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC91d733d1719844d88f648103b51d0204">swisscollections: Astronomische Abhandlungen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

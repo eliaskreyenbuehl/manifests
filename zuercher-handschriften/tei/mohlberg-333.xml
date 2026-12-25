@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-333">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Variaband: Tractatus de poenitentia; Sermones.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-333" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 169 a</idno><altIdentifier type="catalog"><idno>333</idno></altIdentifier></msIdentifier>
+<head><title>Variaband: Tractatus de poenitentia; Sermones.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary>Variaband: Tractatus de poenitentia; Sermones.</summary><msItem n="1"><title>Tractatus de poenitentia</title>: (<locus from="1r">Bl. 1ʳ</locus>) <incipit>Ut de petra duricie fontem lacrimarum</incipit> ~ (<locus from="3v">3ᵛ</locus>) <explicit>Glosa super hoc verbum: Maria ... illuminatrix v. a. amatrix.</explicit></msItem><msItem n="2">Sermones: <msItem n="a">(<locus from="4r">4ʳ</locus>) <incipit>Cum esset Jesus annorum XII, ascendentibus. Fuit consuetudo</incipit> ~ (<locus from="19r">19ʳ</locus>) <explicit>ideo officium incipit dicendo ego cogito etc. ... ideo epistola sequitur Ecce dies veniunt. Oremus: Domine etc.;</explicit></msItem><msItem n="b">(<locus from="19r">19ʳ</locus>) <incipit>Hora est iam nos de sompno surgere etc. Jacobus. Quid est vita</incipit> ~ (<locus from="25v">25ᵛ</locus>) <explicit>Ysaias: Revertere ad me Israhel ...</explicit></msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="25">25 Bl. (19ʳ–24ʳ)².</measure><dimensions unit="cm"><note>18,7 X 13,0 (13,6) cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Kleine enge Schrift von mehreren Schreibern. (<locus from="19r" to="24r">19ʳ–24ʳ</locus>) zweispaltig.</p></handDesc><decoDesc><p>Ohne Titel und Anfangsbuchstaben.</p></decoDesc><additions><p>(<locus from="1v">1ᵛ</locus>) Notiz: In gravibus kausis hostis ferit impius hostis | Laudatur ius gratia karis hoste gra- vandis f Krudeles homines furor incitat hoste karentes. Über jedem Wort eine Zahl: IX, VII, X, VIII, VI, IX, VIII | XI, IX, VII, X, VIII, VII | X, VIII, VI, IX, VIII, X.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc>
+<history><provenance>Die Hs gehörte früher zu Ms Car C 169. Sie wurde wie die folgenden Car C 169 b-g von dem Bibliothekar Fritzsche auseinandergenommen.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 333, S. 139.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/b7a1be5314f64b11abd17c4611f34e19">ZBcollections: Variaband: Tractatus de poenitentia</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCb7a1be5314f64b11abd17c4611f34e19">swisscollections: Variaband: Tractatus de poenitentia</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

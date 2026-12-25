@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-097">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>S. Hieronymus: Brief an Ktesiphon u. a.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-097" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 67</idno><altIdentifier type="former"><idno>279</idno></altIdentifier><altIdentifier type="catalog"><idno>97</idno></altIdentifier></msIdentifier>
+<head><title>S. Hieronymus: Brief an Ktesiphon u. a.</title><origDate notBefore="0800" notAfter="0999">9/10. Jahrh.</origDate></head>
+<msContents><summary>S. Hieronymus: Brief an Ktesiphon u. a.</summary><msItem n="1">(<locus from="1r" to="7v">Bl. 1ʳ–7ᵛ</locus>) <author>[S. Hieronymi]</author> <title>epistola ad Ctesiphontem</title> <note>(Hs Bl. 7ᵛ: Tesifontem)</note> <bibl>(M. 22, 1147-1161)</bibl></msItem><msItem n="2">(<locus from="9v" to="53v">9ᵛ–53ᵛ</locus>) <title>Incipit Dialogus Attici et Cretoboli</title> <note>(unvollst.)</note> <note>Voraus: (<locus from="8r" to="9v">8ʳ–9ᵛ</locus>) <title>Incipit pro- logus dialogi Attici cognomento Hieronimi presb. et Cretoboli cognomento Pelagii</title> <bibl>(M. 23, 517—613)</bibl></note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="53">53 Bl.</measure><dimensions unit="cm"><note>26,0x18,5 cm.</note></dimensions></extent><collation><p>Titelblatt (vor Bl. 1) herausgeschnitten.</p></collation><condition><p>Text Nr. 2 lückenhaft: Von Lib. I fehlen Kap. 10-12, 26-29, 34-39. Von Lib. II fehlen: der Anfang und die Kap. 10-15, 17-22, 24-29, trotzdem die Hs vollständig ist.</p></condition></supportDesc></objectDesc><handDesc><p>Von mehreren Schreibern.</p></handDesc><bindingDesc><p>Holzdeckel mit braunem Leder überzogen. Ohne Schliessen.</p></bindingDesc></physDesc>
+<history><provenance>Aus St. Gallen: (53ᵛ) Klosterstempel.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 97, S. 39.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/1cb75577fb6548ea96042a601bf2bb3b">ZBcollections: S. Hieronymus: Brief an Ktesiphon u.a.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC1cb75577fb6548ea96042a601bf2bb3b">swisscollections: S. Hieronymus: Brief an Ktesiphon u.a.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0802-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband betr. Joh. Bapt. und Joh. Kasp. Ott, ca. 1680-1788.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0802-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 120</idno><altIdentifier type="catalog"><idno>J 120.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband betr. Joh. Bapt. und Joh. Kasp. Ott, ca. 1680-1788.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband betr. Joh. Bapt. und Joh. Kasp. Ott, ca. 1680-1788.</summary><msItem n="1"><quote>Joh.</quote> <author>Baptistae Ottii</author>, <quote>Archidiaconi Tig. ...</quote> <title>volumen epistolarum ad amicos ipsa manu conscriptarum</title>: <quote>ab injuria temporum alienisque manibus salvatum voluit esse Joh. Casparus Ottius ...,</quote> 1778. -<note>Die Briefe z. T. in blossen Auszügen, von der Hand von Joh. Bapt. Ott, ca. 1680-1705, resp. 1729.</note><note>Lat., franz. und deutsch.</note><note>Im Allgemeinen chronol., nach Zenturien geordnet.</note><note>Vereinzelte Briefe von andern.</note></msItem><msItem n="2"><quote>Epistolae J.</quote> <author>Caspari Ottii</author>, <quote>1784—88.</quote> - Meist in blossen Auszügen, von J. Kasp. O's Hand: Deutsch und franz.<note>Ebenfalls in Zenturien geordnet.</note><note>Dazwischen geschoben (<locus from="139" to="143">Bl. 139-143</locus>) : Briefe, resp. Briefauszüge von Joh. Bapt. Ott, 1722-1737.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 33/20. (17..). 188 später bez. Bll. Auf der Innenseite des vorderen Titelbl.'s eingeklebt: Exlibris Ott und ein <quote>Calendarium Romanum.</quote></extent></supportDesc></objectDesc><handDesc><p>Der Titel von der Hand von Joh. Kasp. Ott (s. unter Nr. 2).</p><p>Z. T. von dessen Hand. Bl. 96—188</p></handDesc><additions><p>Auf der Rückseite des Titelbl.'s einige Worte von der Hand J. J. Simlers. Bl. 1-95</p></additions><bindingDesc><p>Orig.-einband: beschriebenes Perg.-fragm.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 802.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ce0714bd90f9468ea3cc722ad7de4e22">Ms J 120: Briefe von Johann Baptist Ott (1661-1744) und Hans Kaspar Ott (1740-1799). Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/142694347">Ott, Hans Kaspar</persName><persName type="druck" cert="low">Ott</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/101117728">Ott, Johann Baptist</persName><persName type="druck" cert="low">Ott</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

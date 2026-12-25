@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0143-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefband, enthaltend Briefe von J. J. Rousseau an Daniel Roguin zu Yverdon, ca. 1764 bis 1769.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0143-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 167</idno><altIdentifier type="catalog"><idno>A 167.</idno></altIdentifier></msIdentifier>
+<head><title>Briefband, enthaltend Briefe von J. J. Rousseau an Daniel Roguin zu Yverdon, ca. 1764 bis 1769.</title><origDate notBefore="1764" notAfter="1769">Ca. 1764-69.</origDate></head>
+<msContents><summary>Briefband, enthaltend Briefe von J. J. Rousseau an Daniel Roguin zu Yverdon, ca. 1764 bis 1769.</summary><msItem><note>7 St. Autogr. Originale, nur z. T.datiert. -</note></msItem><msItem><note>Franz.</note></msItem><msItem><note>Das auf dem Vorsatzbl. erwähnte Herbarium jetzt unter der Signatur Var. 16 aufgestellt.</note></msItem><msItem><note>Hg. in der Literar.</note></msItem><msItem><note>Beil. <quote>z.</quote></note></msItem><msItem><note>Progr.</note></msItem><msItem><note>d. Kantonssch. in Zürich 1886 <locus from="37">S. 37 ff.</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 24,5/19,5. Ca. 1764-69. Moderner Halbleinwandband.</extent></supportDesc></objectDesc></physDesc><history><provenance>Von Henri Faesi und seiner Frau Julie geb. Willading der Stadtbibl. geschenkt.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 143.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a2efab53a3ae4347922340c8819aa8c6">Ms A 167: Briefband, enthaltend Briefe von Jean Jacques Rousseau an Daniel Roguin zu Yverdon, ca. 1764 bis 1769</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118603426">Rousseau, Jean-Jacques</persName><persName type="druck" cert="high">J. J. Rousseau</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

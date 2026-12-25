@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0222-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Auszug aus der Schweizerchronik des Hans Füssli.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0222-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 105</idno><altIdentifier type="former"><idno>156</idno></altIdentifier><altIdentifier type="catalog"><idno>B 105 (156).</idno></altIdentifier></msIdentifier>
+<head><title>Auszug aus der Schweizerchronik des Hans Füssli.</title><origDate when="1576">1576</origDate></head>
+<msContents><summary>Auszug aus der <title>Schweizerchronik</title> des <author>Hans Füssli</author>.</summary><msItem><note><title>Kurzer, aber doch war/haffter ußzug der Chronnegka</title> <quote>von / Anfanng der Stifftung der / Statt Zürich Bis uff die / Reygierung Keysser</quote> / <quote>Caroli deß / fünfftenn</quote> (1519) (Haller IV Nr. 543).</note></msItem><msItem><note type="ueberlieferung">Die Chronik wird bei Haller IV Nr. 543 irrtümlich dem Byel zugeschrieben: in Wahrheit ist sie ident. mit dem Kern des in Ms K 39 erhaltenen ,Handtbüchli', d. h. dem Auszug aus der Chronik des Hans Füssli (Ms A 62), jedoch ohne die in Ms K 39 beigefügten und in den weiteren Abschriften meist mit dem Text verschmolzenen Randnotizen und Zusätze Hch Bullingers (s. Ms K 39). -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/14. 1576.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Perg. 125 später bez. Bll. Vorangestellt: Widmung des Kopisten <quote>Hanns Rudolff Byel</quote> an seinen Vetter <quote>Ludw. Meyger,</quote> in Versen (1576).</p></bindingDesc></physDesc><history><provenance>Der Stadtbibl. 1706 von Hch Füssli geschenkt (s. die Notiz auf der Innenseite des vorderen Deckels). Dadurch erfährt die Vermutung, Hans Füssli selber sei der Epitomator gewesen (s. E. Gagliardi im ASG 1909 S. 436), eine gewisse Stütze.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 222.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e782619c7e374adc850b34729e8251b2">Ms B 105: Auszug aus der Schweizerchronik des Hans Füssli</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/128874945">Füssli, Hans</persName><persName type="druck" cert="high">Hans Füssli</persName><note type="rolle">Verfasser (aut)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089279876">Beyel, Hans Rudolf</persName><persName type="druck" cert="medium">Rudolff Byel</persName><note type="rolle">Schreiber (scr)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136012124">Füßli, Heinrich</persName><persName type="druck" cert="high">Hch Füssli</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

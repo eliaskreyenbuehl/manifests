@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0410-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Jak. Gretser: Vorlesungen und Abhandlungen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0410-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 83</idno><altIdentifier type="former"><idno>325</idno></altIdentifier><altIdentifier type="catalog"><idno>D 83 (325).</idno></altIdentifier></msIdentifier>
+<head><title>Jak. Gretser: Vorlesungen und Abhandlungen.</title><origDate when="1615">Ca. 1615.</origDate></head>
+<msContents><summary><author>Jak. Gretser</author>: Vorlesungen und Abhandlungen.</summary><msItem n="1"><title>De peccatis in genere</title>. - Ident. mit Ms D 82 Nr. 3. Bl. 159ᵛ: <quote>Finis hujus tractatus</quote> Bl. 1-159 <quote>dictat. 1615.</quote></msItem><msItem n="2"><title>De clerico</title>. <locus from="163" to="287">Bl. 163-287</locus></msItem><msItem n="3"><title>De justitia</title>. - Ident. mit Ms D 82 Nr. 2. <locus from="293" to="406v">Bl. 293—406v</locus></msItem><msItem n="4"><title>De religione</title>. - Bl. 429-431r leer Bl. 406v-438 (Lücke im Text).</msItem><msItem n="5"><title>Commentarius in VIII libros Aris[to- telis] de physica auscultatione</title>. <locus from="442" to="551">Bl. 442-551</locus></msItem><msItem n="6">Disputationen über Fragen der praktischen Theologie. <locus from="556" to="591">Bl. 556-591</locus></msItem><msItem n="7"><title>Controversia de sacramento confirma-</title> Bl. 596—622 <quote>tionis.</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/15. Ca. 1615. 622 später bez. Bll. Innen auf dem Vorderdeckel: <quote>Sum ex libris Joannis Wittmayeri capellani cellae Badoldi.</quote></extent></supportDesc></objectDesc><bindingDesc><p>Perg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 410.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/73361d73d09149b0a439f34c84a2874d">Ms D 83: Vorlesungen und Abhandlungen von Jacob Gretser (1562-1625)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118542087">Gretser, Jacob</persName><persName type="druck" cert="high">Jak. Gretser</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

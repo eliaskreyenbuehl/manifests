@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1779-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Wiedertäufer-Schriften.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1779-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z V 703</idno><altIdentifier type="catalog"><idno>Z V 703.</idno></altIdentifier></msIdentifier>
+<head><title>Wiedertäufer-Schriften.</title><origDate notBefore="1641" notAfter="1684"></origDate></head>
+<msContents><summary>Wiedertäufer-Schriften.</summary><msItem><note>S. 28 ff. ein <quote>christliches Bedencken,</quote> datiert 8. Jan. 1641 ; S. 40ff. verschiedene Bekenntnisse“ (betr. Taufe, Bann, Krieg, Eid); S. 71 ff. Bitte an die Obrigkeit, dat. 2. April 1641; S. 173: <quote>Datum Dentztag foländt</quote> ... <quote>Datum den 3. Tag Mertzen . .. 1684. -</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19,5/16,5. Pergamentband. 173 z.T. urspr. bez. SS. Enthält u.a. S. 11 ff. eine <quote>Sublikazion an die Oberkeit;</quote></extent></supportDesc></objectDesc></physDesc><history><provenance>Geschenk des Staatsarchives.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1779.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4d0016f56b484377a626aa33b00d2f0c">Ms Z V 705: Schriften der Wiedertäuferbewegung</ref></bibl><bibl type="katalog" source="#Mohlberg" cert="high">Mohlberg Nr. 590: Z V 703</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

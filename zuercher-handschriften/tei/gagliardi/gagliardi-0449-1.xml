@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0449-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Miszellaneenband: Pfründenbuch; Reformationsgeschichte; Predigten etc.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0449-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 240</idno><altIdentifier type="former"><idno>820</idno></altIdentifier><altIdentifier type="catalog"><idno>D 240 (820).</idno></altIdentifier></msIdentifier>
+<head><title>Miszellaneenband: Pfründenbuch; Reformationsgeschichte; Predigten etc.</title><origDate notBefore="1618" notAfter="1619">Ca. 1618/19.</origDate></head>
+<msContents><summary>Miszellaneenband: Pfründenbuch; Reformationsgeschichte; Predigten etc.</summary><msItem n="1"><title>Das weltlich Pfrundenbuch</title> <quote>... einer loblichen Statt und Landschafft Zürich.</quote> - Mit den Sprüchen auf die Bürgermeister, Verz. der zürch. Landvögte in den eidg. Vogteien etc. Nachträge von anderen Händen bis ca. 1690. <locus from="1" to="263">Bl. 1-263</locus></msItem><msItem n="2"><author>Hch Bullinger</author>: <title>Reformationsgeschichte</title> 1523-74. -<note type="ueberlieferung">Kop. Ident. mit Ms A 93 Bl. 322ff., B 316 Nr. 2 und S 203 Nr. 5, dagegen abweichend von S 203 Nr. 2. <locus from="265" to="358">Bl. 265-358</locus></note></msItem><msItem n="3">Beschreibung des Waldmann'schen Auflaufs, 1489, nach Hch Bullingers Ti- Bl. 359—394 gurinern.</msItem><msItem n="4">-5. <author>Joh. Rud. Lavater</author>: Zwei Predig- Bl. 395—420 ten, 1619.</msItem><msItem n="6"><author>Joh. Wirz</author>: <title>Declamatio panegyrica de gratiosissimo reformationis opere</title> ... - Carmen heroicum, 1619. <locus from="421" to="432">Bl. 421-432</locus></msItem><msItem n="7">Burkh. <author>Leemann</author>: <title>Etlich Prophetien</title> <quote>… der Zukunfft Christi .….,</quote> 1573. <locus from="433" to="444">Bl. 433-444</locus></msItem><msItem n="8"><quote>Vaticinium</quote> von 1444, aus den Papieren von Joh. Stumpf.</msItem><msItem n="9">Bl. 445 9.-10. Lat. Hochzeitsgedichte für F. Wyss, 1618 und für Fel. Rothmund und Barb. Widler (Vitlera), 1619. <locus from="447" to="454r">Bl. 447—454r</locus></msItem><msItem n="11">Erbeinung mit Oesterreich; Baden, 7. Febr. 15l1, und Borromäischer Bund, 5. Okt. 1586. <locus from="454v" to="466">Bl.454v—466</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/16. Ca. 1618/19. Einband: gepr. Leder mit Metallschliessen. 466 später bez. Bll. Von einer einzigen Hand.</extent></supportDesc></objectDesc></physDesc><history><provenance>Auf dem Vorsatzbl.: <quote>Ex bibl. Dursteleriana.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 449.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c3fadd05e42f4b838c2bc8c0e8ede189">Ms D 240: Pfründenbuch, Reformationsgeschichte, Predigten und anderes. Miszellaneenband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

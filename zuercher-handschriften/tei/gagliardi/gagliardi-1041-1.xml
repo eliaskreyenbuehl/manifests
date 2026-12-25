@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1041-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband zur zürcherischen Ortsgeschichte, von der Hand Joh. Leus.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1041-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 465</idno><altIdentifier type="catalog"><idno>L465.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband zur zürcherischen Ortsgeschichte, von der Hand Joh. Leus.</title><origDate when="1762">1762</origDate></head>
+<msContents><summary>Sammelband zur zürcherischen Ortsgeschichte, von der Hand Joh. Leus.</summary><msItem n="1"><title>Pagus Tigurinus oder</title> ... <title>Beschreibung aller und jeder Ortheren, Flecken, Dörfferen, Höfen etc. in dem Gebieth der Stadt Zürich</title> <quote>...,</quote> nach dem Stand von 1762. -<note>Mit Angaben der Bevölkerungszahlen, Schulen, Pfarreien etc., nach den einzelnen Herrschaften.</note><note>Innerhalb dieser alphab. aufgeführt.</note></msItem><msItem n="2"><quote>Verzeichnis</quote> eben der selben, mit Angabe der Vogteizugehörigkeit. - Alphab. 64 unbez. Bll.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/18. 1762. 275 urspr. bez. SS. + 25 + 64 unbez. Bll. Auf der Rückseite des Titelblatts von Nr. 1 Exlibris Nr. 1 J. Leu.</extent></supportDesc></objectDesc><additions><p>Hinten Reg. 275 SS. + 25 unbez. Bll. Reg.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1041.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6bab46c5e6f648e1ba8590974794ce6b">Ms L 465: Johannes Leu: Pagus Tigurinus oder [...] Beschreibung aller und jeder Ortheren [...] in dem Gebieth der Stadt Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1315-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Rud. Füssli: Genealogische Vor- stellung aufs höchst gesegneter Ehe des ... Hrn Heinrich Eschers, ... Bür- germeister ... und ... Fr. Regula Werd- müllerin endtsproßnen Kindern und Kindskinderen biß in das vierte Glid, 1706.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1315-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 394</idno><altIdentifier type="catalog"><idno>S 394.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Rud. Füssli: Genealogische Vor- stellung aufs höchst gesegneter Ehe des ... Hrn Heinrich Eschers, ... Bür- germeister ... und ... Fr. Regula Werd- müllerin endtsproßnen Kindern und Kindskinderen biß in das vierte Glid, 1706.</title><origDate when="1706">1706</origDate></head>
+<msContents><summary>Hans Rud. Füssli: Genealogische Vor- stellung aufs höchst gesegneter Ehe des ... Hrn Heinrich Eschers, ... Bür- germeister ... und ... Fr. Regula Werd- müllerin endtsproßnen Kindern und Kindskinderen biß in das vierte Glid, 1706.</summary><msItem><note><quote>Zahlreiche Zusätze, z. T. von späteren Händen.</quote></note></msItem><msItem><note><quote>Auf dem Titelbl. :</quote> Hans Caspar Stockers <quote>(Stokkar),</quote> 1707.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 20/16. 1706.</quote> <quote>141 später bez. Bll. Mit zahlreichen Wappen in Wasserfarben.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Orig.-Lederband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1315.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8f65702523a7406fbda21aa0e4d2d1b2">Ms S 394: Johann Rudolf Füssli: Genealogie der Familie Escher (Linie Heinrich Escher und Regula Werdmüller)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089683561">Füssli, Johann Rudolf</persName><persName type="druck" cert="high">Hans Rud. Füssli</persName><note type="rolle">Verfasser (aut)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118853635">Escher, Heinrich</persName><persName type="druck" cert="high">Heinrich Eschers</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

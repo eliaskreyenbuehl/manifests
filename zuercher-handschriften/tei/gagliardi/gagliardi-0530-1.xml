@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0530-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Schriften des Antistes J. J. Breitinger.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0530-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms F 88</idno><altIdentifier type="catalog"><idno>F 88.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Schriften des Antistes J. J. Breitinger.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Kopienband: Schriften des Antistes J. J. Breitinger.</summary><msItem n="1"><title>Ἀποκάλυφις oder die Offenbahrung Jesu Christi</title> <quote>..., erklëhret und ausgelegt Anno 1641, 42 et 43 biß zu dem 13. Cap. von Hr.</quote> <author>J' J' B'</author> ... <quote>Xeipόγpaφov, seu manu-scriptum perdil. fratris d. Joh. Jacobi Waseri, nunc inserviens studiis Johañis Henrici Waseri</quote> .... -<note>In Predigten.</note></msItem><msItem n="2">Predigten, bei verschiedenen Gelegenheiten gehalten, 1620-45. -<note>Nicht durchgehend chronol. geordnet.</note><note type="ueberlieferung">Teilweise auch in Ms A 3 und den dort verzeichneten Hss. erhalten.</note></msItem><msItem>Andere Stücke: Bl. 237v—238v Predigt von <author>Pfr J. J. Ulrich</author> zum Prediger über die Befestigung Zürichs, 1642.</msItem><msItem>Bl. 238v-— 241r Glaubensbekenntnis des <author>Patriarchen Cyrillus von Konstantinopel</author>, 1629. Bl. 221 (resp. 321)-262 (resp. 362)</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/21,5. (16..). 262 urspr. bez. + 100 in der Foliierung übersprungene Bll. Die im Standortskatalog angenommene Zugehörigkeit zum ‚Thesaurus Hottingerianus‘ wie bei Ms F 89 &amp; 90 nicht nachweisbar.</extent></supportDesc></objectDesc><handDesc><p>Das Titelbl. von der Hand J. Bl. 1-218, resp. 318 H. W's ( ?).</p></handDesc><bindingDesc><p>Moderner Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 530.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/eebfed54310547fbbcb550e1699a574b">Ms F 88: Kopienband: Schriften des Antistes Johann Jakob Breitinger</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118659952">Breitinger, Johann Jakob</persName><persName type="druck" cert="high">J. J. Breitinger</persName><note type="rolle">Verfasser (aut)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117289701">Ulrich, Johann Jacob</persName><persName type="druck" cert="high">J. J. Ulrich</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

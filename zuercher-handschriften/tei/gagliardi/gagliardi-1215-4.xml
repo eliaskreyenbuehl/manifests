@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1215-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Instruktionen für BM Joh. Hch Ott und Seckelmeister Sal. Hirzel für die Jahrrechnungstagsatzungen zu Frauenfeld und Baden, 1787 und</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1215-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6259</idno><altIdentifier type="weitere"><idno>Ms P 6260</idno></altIdentifier><altIdentifier type="catalog"><idno>P 6259-60.</idno></altIdentifier></msIdentifier>
+<head><title>Instruktionen für BM Joh. Hch Ott und Seckelmeister Sal. Hirzel für die Jahrrechnungstagsatzungen zu Frauenfeld und Baden, 1787 und</title><origDate notBefore="1787" notAfter="1793">1787 bzw. 1793.</origDate></head>
+<msContents><summary>Instruktionen für BM Joh. Hch Ott und Seckelmeister Sal. Hirzel für die Jahrrechnungstagsatzungen zu Frauenfeld und Baden, 1787 und</summary><msItem><note>41 bzw. 76 urspr. bez. SS. Perg.-bände.</note></msItem><msItem><note>Besiegelte Originale.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>1793. Pp. 21/18. 1787 bzw. 1793.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1215.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/eae561e7cf5c41d49d3dc58451c6eceb">Ms P 6259: Instruktionen für Johann Heinrich Ott (1719-1796) und Salomon Hirzel (1727-1818) für die Jahrrechnungstagsatzung 1787</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3f1d19af90f04c90ac1abec7d96daa94">Ms P 6260: Instruktionen für Johann Heinrich Ott (1719-1796) und Salomon Hirzel (1727-1818) für die Jahrrechnungstagsatzung 1793</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116916699">Hirzel, Salomon</persName><persName type="druck" cert="high">Sal. Hirzel</persName><note type="rolle">Erwähnt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1023473798">Ott, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Ott</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

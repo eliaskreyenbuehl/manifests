@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-512">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gebetbuch aus dem Kloster Allerheiligen zu Schaffhausen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-512" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 142</idno><altIdentifier type="catalog"><idno>512</idno></altIdentifier></msIdentifier>
+<head><title>Gebetbuch aus dem Kloster Allerheiligen zu Schaffhausen.</title><origDate notBefore="1400" notAfter="1599">15./16. Jahrh.</origDate></head>
+<msContents>
+<summary>Gebetbuch aus dem Kloster Allerheiligen zu Schaffhausen.</summary>
+<msItem n="I">I.
+<msItem n="1">(<locus from="1r" to="5v">Bl. 1ʳ–5ᵛ</locus>) Kalendar (Januar und Februar fehlen) aus Rheinau mit zwei nekrologischen Notizen.</msItem>
+<msItem n="2">Gebete:
+<msItem n="a">(<locus from="6r" to="8r">6ʳ–8ʳ</locus>) <quote>Oracio s. Ambrosii archiepiscopi. Mediolanensis doc- toris eximii de totali passione Domini, tam valet ad meditandum quam ad orandum: Domine Jhesu Christe, fili Dei vivi, creator et resuscitator generis humani;</quote></msItem>
+<msItem n="b">(<locus from="8r" to="9r">8ʳ–9ʳ</locus>) <quote>De Veronica. Ant.: Ave facies praeclara</quote> <bibl>(vgl. Rh. 141, 2ʳ)</bibl></msItem>
+<msItem n="c">(<locus from="9r" to="11r">9ʳ–11ʳ</locus>) <quote>Oratio pulchra et utilis de beata virgine: Ad sanctitatis tue pedes;</quote> <note>folgt: (<locus from="11r" to="11v">11ʳ–11ᵛ</locus>) <quote>De beata virgine alia oratio: Virginum o virgo;</quote> (<locus from="11v">11ᵛ</locus>) <quote>Sanctissima Domina mea et spes mea;</quote></note></msItem>
+<msItem n="d">(<locus from="11v" to="12v">11ᵛ–12ᵛ</locus>) <quote>Pro fidelibus defunctis oratio bona: Avete omnes Christi fideles;</quote></msItem>
+<msItem n="e">(<locus from="12v" to="13r">12ᵛ–13ʳ</locus>) Kommunionritus: <quote>De communicantibus qui flectunt genua ante altare.</quote> <note>Folgt: (<locus from="13v">13ᵛ</locus>) <quote>Gloria in excelsis; Domine Jhesu Christe fili Dei vivi qui es verus; Credo; Spiritus sancte Deus miserere nobis.</quote></note></msItem>
+</msItem>
+</msItem>
+<msItem n="II">II.
+<msItem n="1">(<locus from="14r" to="59r">14ʳ–59ʳ</locus>) <title>Officium beatae Mariae virginis</title>. <note>Darunter: (<locus from="54v" to="55r">54ᵛ–55ʳ</locus>) Gebete für Verstorbene ohne Fürsprecher mit Ablassprivileg von Pius II. <bibl>(vgl. Rh. 122, Bl. 51ᵛ)</bibl>.</note></msItem>
+<msItem n="2">(<locus from="59v" to="70r">59ᵛ–70ʳ</locus>) <quote>Suffragia</quote> der Heiligen: Engel, Johannes Bapt., Petrus und Paulus, Johannes Ev., Bartholomäus, Stephanus, Constantius, Alexander, Leguntius (Patrone von Schaffhausen), Gregor, Martinus, Nicolaus, Maria Magdalena.</msItem>
+<msItem n="3">(<locus from="70v" to="79r">70ᵛ–79ʳ</locus>) Litanei mit Heiligen von Schaffhausen und Rheinau.</msItem>
+<msItem n="4">(<locus from="79r" to="118v">79ʳ–118ᵛ</locus>) Totenofficium.</msItem>
+<msItem n="5">(<locus from="119r" to="126v">119ʳ–126ᵛ</locus>) Busspsalmen. <note>Folgt: (<locus from="126v" to="133v">126ᵛ– 133ᵛ</locus>) Gradualpsalmen.</note></msItem>
+<msItem n="6">(<locus from="134r" to="205v">134ʳ–205ᵛ</locus>) Benediktiner-Diurnale.</msItem>
+</msItem>
+<msItem n="III">III. Anhang zu Brevier u. Rituale (inhaltlich wie Rh. 141):
+(<locus from="206r" to="207r">206ʳ–207ʳ</locus>) <quote>In Adventu de beata Virgine. Ad vesp. super psalmos.</quote> <note>Folgen:</note>
+<msItem n="a">(<locus from="207r" to="208v">207ʳ–208ᵛ</locus>) <quote>Absolutiones et benedictiones;</quote></msItem>
+<msItem n="b">(<locus from="208v" to="212v">208ᵛ–212ᵛ</locus>) Lectiones breves; Preces ad Primam;</msItem>
+<msItem n="c">(<locus from="213r" to="221v">213ʳ–221ᵛ</locus>) Benediktionen: <quote>pro hospitibus suscipiendis; pro fratribus in viam dirigendis: in mandato hospitum; benedictio mense.</quote></msItem>
+</msItem>
+</msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="221">221 Bl.</measure><dimensions unit="cm"><note>13,9x9,0 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc>
+<p>Rote Titel und Anfangsbuchstaben.</p>
+</decoDesc>
+<bindingDesc>
+<p>Schwarzer Holzdeckel mit Lederrücken. Zwei Lederriemchen zum Zubinden.</p>
+</bindingDesc>
+</physDesc>
+<history>
+<origin>Der Hauptteil II (<locus from="14r" to="205v">14ʳ–205ᵛ</locus>) wurde im 15. Jahrh. in Schaffhausen geschrieben und im 16. Jahrh. zu Rheinau um I (<locus from="1r" to="13v">1ʳ–13ᵛ</locus>) und III (<locus from="206r" to="221v">206ʳ–221ᵛ</locus>) ergänzt.</origin>
+</history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 512, S. 231.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/5bff6e00a0ae43d0a68745ebd93f15a4">ZBcollections: Gebetbuch aus dem Kloster Allerheiligen zu Schaffhausen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC5bff6e00a0ae43d0a68745ebd93f15a4">swisscollections: Gebetbuch aus dem Kloster Allerheiligen zu Schaffhausen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

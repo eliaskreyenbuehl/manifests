@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-432">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Antiphonale officii mit Neumen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-432" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 65</idno><altIdentifier type="catalog"><idno>432</idno></altIdentifier></msIdentifier>
+<head><title>Antiphonale officii mit Neumen.</title><origDate notBefore="1000" notAfter="1099">11. Jahrh.</origDate></head>
+<msContents><summary>Antiphonale officii mit Neumen.</summary><msItem n="1">Temporale: (<locus from="1">S. 1</locus>) | <incipit>nostri adnuntiaverunt nobis. Testimonium.</incipit> <note>(Resp. der II. Noct. S. Johannes Evang.)</note> ~ (<locus from="228">228</locus>) <explicit>O Christi pietas omni prosequenda laude</explicit> <note>(Ant. S. Nicolai ep.)</note></msItem><msItem n="2">(<locus from="229" to="256">229-256</locus>) Commune sanctorum. <note>Folgt:</note><msItem n="a">(<locus from="256" to="259">256-259</locus>) <quote>In Vigilia defunctorum;</quote></msItem><msItem n="b">(<locus from="259" to="263">259-263</locus>) <quote>De sancta Trinitate. —</quote></msItem></msItem><msItem n="3">(<locus from="263">263</locus>) <incipit>Incipiunt responsoria de istoria regum: Deum time</incipit> ~ (<locus from="286">286</locus>) <explicit>Dixit autem dominus</explicit> | <note>(unvollständig)</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="pagesCount" quantity="286">286 S.</measure><dimensions unit="cm"><note>25,0x17,5 cm.</note></dimensions></extent><collation><p>Pagination fehlerhaft, beim Katalogisieren verbessert.</p></collation><condition><p>Vier Bänder zum Zubinden abgerissen.</p></condition></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand geschrieben und neumiert.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben. Erloschener Zierbuchstabe: 102.</p></decoDesc><bindingDesc><p>Pappband mit Lederrücken und Lederecken.</p></bindingDesc></physDesc>
+<history><provenance>Ursprünglich nicht für Rheinau, sondern für eine Kirche im Bezirk von St. Gallen.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 432, S. 186.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 386"><p>Nr. 432 (Rh. 65). Nach Bruckner, Scriptoria IV S. 43, „mit Neumen st. gallischen Charakters“, „die Initiale A auf f. 102ʳ nicht st. gallischer Art“.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/6b685cd1ad324107a0845a0103d70cb3">ZBcollections: Antiphonale officii mit Neumen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC6b685cd1ad324107a0845a0103d70cb3">swisscollections: Antiphonale officii mit Neumen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

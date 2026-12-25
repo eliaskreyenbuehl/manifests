@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0670-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Lavater: Aufzeichnungen über Tagsatzungsverhandlungen und über Amtsgeschäfte als Landvogt zu Baden, 1770-73.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0670-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 468</idno><altIdentifier type="weitere"><idno>Ms G 469</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 470</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 471</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 472</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 473</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 474</idno></altIdentifier><altIdentifier type="catalog"><idno>G 468-474.</idno></altIdentifier></msIdentifier>
+<head><title>Hch Lavater: Aufzeichnungen über Tagsatzungsverhandlungen und über Amtsgeschäfte als Landvogt zu Baden, 1770-73.</title><origDate notBefore="1770" notAfter="1773">1770-73</origDate></head>
+<msContents><summary><author>Hch Lavater</author>: Aufzeichnungen über Tagsatzungsverhandlungen und über Amtsgeschäfte als Landvogt zu Baden, 1770-73.</summary><msItem>469: <title>Pro memoria und Auszüge</title>, <quote>was seith der Frauenfeldischen Jahr-Rechungs Tagsatzung von Aº 1771 biß wieder dahin 1772 ... verhandlet worden.</quote> - Vorn Inh.-verz. 470: Ebenso, 1772-73. -</msItem><msItem>Vorn Inh.-verz. 471-472: Diarium über Amtsgeschäfte als Landvogt zu Baden. -</msItem><msItem>Je am Schluss Reg. 473474: Verhandlungen der Tagsatzung zu Baden, 31. Juli-12. Aug. 1775 und 26. Juli bis 6. Aug. 1776.</msItem><msItem>475: <title>Syndicats-Protocoll und Abscheid im Augusto Aº 1778</title> (Tagsatzung zu Baden).</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/11. 1770-73. 7 Hefte; 468: 64 später bez. Bll.; 469: 102 später bez. Bll.; 470: 127 später bez. Bll.; 471: 174 urspr. bez. SS. + 33 unbez. Bll.; 472: 140 urspr. bez. SS. + 40 unbez. Bll.; 473: 35 + 27 urspr. bez. SS.; 474: 38 urspr. bez. SS. Durchwegs autogr. 468: Aus den Abschieden von Frauenfeld und Baden, Aug. 1770-Mai 1771.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 670.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/d7ff6f49da6e4508956c10a2f30a1e0f">Ms G 468-474: Aufzeichnungen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/107608740X">Lavater, Heinrich</persName><persName type="druck" cert="high">Hch Lavater</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

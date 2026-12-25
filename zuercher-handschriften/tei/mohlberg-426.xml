@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-426">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Liber ordinarius von Rheinau.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-426" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 59</idno><altIdentifier type="catalog"><idno>426</idno></altIdentifier></msIdentifier>
+<head><title>Liber ordinarius von Rheinau.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary>Liber ordinarius von Rheinau.</summary>(<locus from="5">S. 5</locus>) <incipit>Incipit Ordo operis Dei per circulum anni. Dominica IIII ante Natale Domini. Ad vesperas. Capitulum: Deus pacis</incipit> ~ (<locus from="232">232</locus>) <explicit>De sancto spiritu: Dum sanctificatus.</explicit> <note>(= Kopie des ältern Ordinarius: Ms Rh. 80, S. 13-219).</note><note>Voraus: (<locus from="1" to="5">1-5</locus>) <incipit>Quedam sunt festivitates in qui- bus nichil amplius agitur</incipit> ~ <explicit>De vespera que in duas festivitates est media: ... si proprium habet antiphonam tribuimus.</explicit> (<bibl>Vgl. Ms Rh. 80</bibl>)</note><note>Folgt:</note><msItem n="a">(<locus from="233" to="237">233-237</locus>)<note>Initien der liturgischen Texte für Sonntags- und Ferialoffizien, mit Neumen;</note></msItem><msItem n="b">(<locus from="238" to="239">238-239</locus>)<note>ein Tonarius. Modulationsbuchstaben am Rande.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>240 S2.<dimensions unit="cm"><note>24,9x18,0 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p><provenance>(1) Monasterii Rheinau.</provenance></p></additions><bindingDesc><p>Gepresster Lederband.</p><p>Eine defekte Metallschliesse.</p><p>Auf dem Vorderdeckel (innen): neumierte Texte.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 426, S. 184.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 386"><p>Nr. 426 (Rh. 59). (S. 112-113) gedruckt: Carl Lange, Die lateinischen Osterfeiern (München 1887) S. 51-52. Vgl. S. 8, 59. S. 9 zitiert Lange: „Rheinau II, Antiphonar, XVI. Jahrh., Einsiedeln, cod. 757, fol. 63“. Text bei A. Schubiger, Musikalische Spicilegien (Berlin 1876) S. 73-75. Ein anderer Text: M. Gerbert, Vetus Liturgia Alemannica II (S. Blas. 1776) S. 864: „Ritus Christi corpus e sepulchro levandi ... qualis in ordine div. Officii Turicensi an. 1260 ...“ Der Tonar (S. 238 u. 239) gedruckt: E. Omlin, Die St. Gallischen Tonarbuchstaben = Veröffentlichungen der ^Gregor. Akademie zu Freiburg (Schweiz) 18 (1934) S. 140- 142. - Bruckner, Scriptoria IV S. 52: „In Rheinau möchte ich Rh. 59 lokalisieren, da dieser Band die Abschrift des Rh. 80, des Rheinauer Liber ordinarius aus dem 12. Jh. darstellt ...“</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/37bf2bdbe0274206a133ea46109fa098">ZBcollections: Liber ordinarius von Rheinau</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC37bf2bdbe0274206a133ea46109fa098">swisscollections: Liber ordinarius von Rheinau</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

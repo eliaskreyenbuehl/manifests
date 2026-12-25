@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0420-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Predigten.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0420-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 131</idno><altIdentifier type="former"><idno>357</idno></altIdentifier><altIdentifier type="catalog"><idno>D 131 (357) .</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Predigten.</title><origDate notBefore="1548" notAfter="1555">1548-55.</origDate></head>
+<msContents><summary>Sammelband: Predigten.</summary><msItem n="1">Lat. Inhaltsangaben von Predigten Hch Bullingers über den Römerbrief, den ersten Brief an Timotheus und den Hebräerbrief, 1548-52. <locus from="1" to="203">Bl. 1-203</locus></msItem><msItem n="2">Lat. Inhaltsangaben von Predigten Rud. Gwalthers über den 2. Petrusbrief, 1551. <locus from="207" to="230">Bl. 207-230</locus></msItem><msItem n="3"><title>SERMONES SOLENNES</title>. <quote>1555. -</quote> Deutsch. ' Bl. 231-350</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/16. 1548-55. Orig.-Einband: Perg. 350 später bez. Bll. Von einer unbekannten Hand (nicht, wie der Wasersche Katalog angibt, von der Rud. Gwalthers).</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 420.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b11859aa8ade48e0a17690212922039f">Ms D 131: Predigten. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

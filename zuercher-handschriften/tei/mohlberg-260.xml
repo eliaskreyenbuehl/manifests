@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-260">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Vocabularius.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-260" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 93</idno><altIdentifier type="catalog"><idno>260</idno></altIdentifier></msIdentifier>
+<head><title>Vocabularius.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Vocabularius.</summary><msItem>(<locus from="2r">Bl. 2ʳ</locus>) <incipit>Aula quoque est dictio latina</incipit> ~ (<locus from="287v">287ᵛ</locus>) <explicit>Nux ... large sumitur et stricte quandocumque</explicit> | <note>(unvollst.)</note><note>Voraus: a) (<locus from="1r" to="1v">1ʳ–1ᵛ</locus>) <title>Vocabularius</title> (von späterer Hand): <quote>Pro iuvenum informacione ad sacrarum intelligenciam scripturarum;</quote> b) (<locus from="1v" to="2r">1ᵛ–2ʳ</locus>) <quote>Sequitur ergo pars executiva huius libri.</quote></note><note>Der Autor nennt als Quellen: (<locus from="1r">1ʳ</locus>) <quote>in libro Hugowicionis</quote> = Hugo de Vercellis, Catholicum abbreviatum und <quote>in speculo gramatice a venerabilis memorie domino Hugone Spechtzhardo metrice composito</quote> = Hugo Spechtshart.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="287">287 Bl.2</measure><dimensions unit="cm"><note>31,2x21,8 cm.</note></dimensions></extent><collation><p>24 auf der ersten Seite gezeichnete Lagen.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Anfangsbuchstaben.</p></decoDesc><bindingDesc><p>Starker Holzdeckel mit weissem Leder überzogen. Spur von zwei Schliessen. Auf dem zweiten Deckel Abdruck.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 260, S. 108.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 370"><p>Nr. 260 (Car. C 93). Diese Hs ist von einer einzigen Hand geschrieben, die mit der Haupthand von Car. C 92 (f. 1 ff.) große Verwandtschaft besitzt. Sie gehört zu einer Gruppe von Hss, die in dem Chorherrenstift St. Martin auf dem Zürichberg beheimatet sind: Car. C 67 (Nr. 255), Car. C 92 (Nr. 259), Car. C 97 (Nr. 263), Car. C 107 (Nr. 271), Car. C 111 (Nr. 276), A 118 (Nr. 8). Hierher gehört auch das Urbar des Stiftes und sein Zinsbuch (Staatsarchiv Zürich sowie Zentralbibliothek Zürich Ms. F. 48), vgl. Bruckner, Scriptoria IV S. 114-116.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/11a14b8f83144a75840c454ec3968f56">ZBcollections: Vocabularius</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC11a14b8f83144a75840c454ec3968f56">swisscollections: Vocabularius</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

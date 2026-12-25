@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0531-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>J. J. Breitinger: Predigten über Kap. 1-5 des ersten Petrusbriefes. Prolegomenon, sive Titulus. Deß heiligen Apostels Petri erste catholische Epistel ....</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0531-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms F 89</idno><altIdentifier type="catalog"><idno>F 89.</idno></altIdentifier></msIdentifier>
+<head><title>J. J. Breitinger: Predigten über Kap. 1-5 des ersten Petrusbriefes. Prolegomenon, sive Titulus. Deß heiligen Apostels Petri erste catholische Epistel ....</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary><author>J. J. Breitinger</author>: <title>Predigten über Kap. 1-5 des ersten Petrusbriefes</title>. <quote>Prolegomenon, sive Titulus. Deß heiligen Apostels Petri erste catholische Epistel</quote> ....</summary><msItem>Im Anhang (<locus from="724" to="729">S. 724- 729</locus>): <author>Hch Bullinger</author>: <title>Von dem Lüten mit den Gloggen</title> (vgl. Ms A 70 S. 75 ff.).</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/21. (16..). 729 urspr. bez. SS. + 28 unbez. Bll. Reg. Kop. Am Ende des Bandes Inh.-verzeichnisse und Reg. Die Zugehörigkeit zum ,Thesaurus Hottingerianus' nicht nachweisbar. -</extent></supportDesc></objectDesc><additions><p>Hierauf Inh.-verz. und Reg.</p></additions><bindingDesc><p>Orig.-einband: Leder mit Metallschliessen.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 531.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/207c500e68f344beba13223635a25367">Ms F 89: Johann Jakob Breitinger: Predigten</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Beteiligt</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118659952">Breitinger, Johann Jakob</persName><persName type="druck" cert="high">J. J. Breitinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

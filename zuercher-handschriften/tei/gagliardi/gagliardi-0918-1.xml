@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0918-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[G. L. Hartmann]: Notizen über ältere und neuere schweizerische oder in der Schweiz beschäftigte Künstler</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0918-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 621</idno><altIdentifier type="weitere"><idno>Ms J 622</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 623</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 624</idno></altIdentifier><altIdentifier type="catalog"><idno>J 621-624.</idno></altIdentifier></msIdentifier>
+<head><title>[G. L. Hartmann]: Notizen über ältere und neuere schweizerische oder in der Schweiz beschäftigte Künstler</title><origDate notBefore="1800" notAfter="1999">(19../18..)</origDate></head>
+<msContents><summary>[G. L. Hartmann]: Notizen über ältere und neuere schweizerische oder in der Schweiz beschäftigte Künstler</summary><msItem><note> <quote>(Titel von der Hand von Friedr. Sal. Voegelin).</quote></note></msItem><msItem><note><quote>4 Pappschachteln 8º (19../18..).</quote></note></msItem><msItem><note><quote>Alphabet. geordnete Notizen auf losen Blättern, meist Zitate aus gedruckten Werken (nach des Verf.'s Angabe Ergänzungen und Nachträge zum ,Allgemeinen Künstlerlexikon von Joh. Hch Füssli').</quote></note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 918.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/e8dbb166ed8e477286a441c7fad794ba">Ms J 621-628: Notizen über Künster</ref></bibl></listBibl><listBibl><bibl><quote>Vgl. Ms B 326. J621: A-D. J622: E-K. J623: L-R. J 624: S—Z.</quote></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/123840104">Hartmann, Georg Leonhard</persName><persName type="druck" cert="high">G. L. Hartmann</persName><note type="rolle">Verfasser (aut)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118536745">Füssli, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Füssli</persName><note type="rolle">Erwähnt</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115552855">Vögelin, Salomon</persName><persName type="druck" cert="medium">Sal. Voegelin</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

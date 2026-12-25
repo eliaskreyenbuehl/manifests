@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-184">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bibel (Vulgata) mit Prologen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-184" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 158</idno><altIdentifier type="former"><idno>891</idno></altIdentifier><altIdentifier type="catalog"><idno>184</idno></altIdentifier></msIdentifier>
+<head><title>Bibel (Vulgata) mit Prologen.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary>Bibel (Vulgata) mit Prologen.</summary>
+<msItem n="1"><summary>Altes Testament:</summary>
+<msItem>(<locus from="3v" to="22v">Bl. 3ᵛ–22ᵛ</locus>) <incipit>Incipit Liber Genesis</incipit> ~ (<locus from="367v" to="374v">367ᵛ–374ᵛ</locus>) <explicit>Liber Machabeorum secundus.</explicit></msItem>
+<note>Darunter:</note>
+<msItem>(<locus from="170r">170ʳ am Rande</locus>): <title>Gebet des Manasses</title>;</msItem>
+<msItem>(<locus from="170v" to="195r">170ᵛ–195ʳ</locus>) <title>Sechs Bücher Esdras</title>;</msItem>
+<msItem>(<locus from="245v">245ᵛ</locus>) Psalm: <quote>Pusillus eram;</quote></msItem>
+<msItem>(<locus from="278r">278ʳ</locus>) <title>Gebet Salomons</title>;</msItem>
+<msItem>(<locus from="315v" to="317r">315ᵛ–317ʳ</locus>) <title>Liber Baruch</title>.</msItem>
+<note>Voraus: Prologe:</note>
+<msItem n="a">(<locus from="1r" to="3r">1ʳ–3ʳ</locus>) <quote>Frater Ambrosius</quote> (<bibl>M. 22, 540-549</bibl>);</msItem>
+<msItem n="b">(<locus from="3r" to="3v">3ʳ–3ᵛ</locus>) <quote>Desiderii mei</quote> (<bibl>M. 28, 177-184</bibl>)</msItem>
+<note>Folgt:</note>
+<msItem>(<locus from="375v">375ᵛ</locus>) Nachtrag (15. Jh.): <title>Legende der 30 Silberlinge</title>: <quote>Considera consilium tractandi pecuniam.</quote></msItem>
+</msItem>
+<msItem n="2"><summary>Neues Testament:</summary>
+<msItem>(<locus from="376v" to="389r">376ᵛ–389ʳ</locus>) <incipit>Incipit Matheus evangelista</incipit> ~ (<locus from="472r" to="477v">472ʳ–477ᵛ</locus>) <explicit>Incipit Liber Apocalipsis.</explicit></msItem>
+<note>Zu bemerken: Apostelgeschichte nach den Paulusbriefen.</note>
+<note>Voraus: Prologe:</note>
+<msItem n="a">(<locus from="374v" to="375r">374ᵛ–375ʳ</locus>) <quote>Novum opus</quote> (<bibl>M. 29, 557-562</bibl>);</msItem>
+<msItem n="b">(<locus from="376r" to="376v">376ʳ–376ᵛ</locus>) <quote>Plures fuisse</quote> (<bibl>M. 26, 15-20</bibl>);</msItem>
+<msItem n="c">(<locus from="376v">376ᵛ</locus>) Argumentum: <quote>Mattheus ex Judea</quote> (<bibl>M. 103, 273-274</bibl>)</msItem>
+</msItem>
+</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="477">477 Bl.² ,</measure><dimensions unit="cm"><note>23,3x17,2 cm.</note></dimensions></extent><collation>
+<p>Bl. 375ᵛ ursprünglich unbeschrieben.</p>
+</collation>
+</supportDesc></objectDesc><decoDesc>
+<p>Rote und blaue Initialen.</p>
+</decoDesc>
+<additions>
+<p>Auf dem inneren Deckel kleben zwei Zettel mit Inhaltsangaben. Auf dem ersten Vorblatt: Exlibris-Wappen der Zoller.</p>
+</additions>
+<bindingDesc>
+<p>Holzdeckel mit hellbraunem Leder überzogen. Vorne zwei Metallscheiben. Spuren von zwei Schliessen und vier Eckverkleidungen. Goldschnitt.</p>
+</bindingDesc>
+</physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 184, S. 71.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 365"><p>Nr. 184 (C 158, alte Nr. 891). Die „zwei Zettel mit Inhaltsangaben“ sind von der Hand des Wilpert Zoller.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/36e6a4386b934084a09a29ff5ebc01c2">ZBcollections: Bibel (Vulgata) mit Prologen.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC36e6a4386b934084a09a29ff5ebc01c2">swisscollections: Bibel (Vulgata) mit Prologen.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

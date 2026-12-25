@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1370-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Aus dem Nachlasse des Generals Joh. Rud. Werdmüller.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1370-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 70</idno><altIdentifier type="weitere"><idno>Ms T 71</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 72</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 73</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 74</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 75</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 76</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 76a</idno></altIdentifier><altIdentifier type="catalog"><idno>T 70-76 &amp; a.</idno></altIdentifier></msIdentifier>
+<head><title>Aus dem Nachlasse des Generals Joh. Rud. Werdmüller.</title></head>
+<msContents><summary>Aus dem Nachlasse des Generals Joh. Rud. Werdmüller.</summary><msItem><note>T 70: 68 Schriftstücke betr. den Bauernkrieg, den Rapperswilerkrieg und den Prozess wegen Ketzerei, 1653-59.</note></msItem><msItem><note>T 71: 69 Schriftstücke betr. W's schwedischen und französischen Dienst, 1642-47 und 1654-1663.</note></msItem><msItem><note>Darunter eigenhändige Briefentwürfe W's.</note></msItem><msItem><note>Nr. 31, 39 und 50 Briefe Mazarins mit eigenhändiger Unterschrift.</note></msItem><msItem><note>T 72: 143 Schriftstücke betr. W's venetianische Dienste, 1648-51 und 1663-72. -</note></msItem><msItem><note>Zahlreiche Familienbriefe.</note></msItem><msItem><note>T 73-74: 90 + 109 Schriftstücke betr. W's kaiserlichen Dienst, 1664-74.</note></msItem><msItem><note>T 75: 93 teilweise undatierte Schriftstücke, darunter eine politische Denkschrift für den Grafen Olivarez, Denkschriften für Venedig, Schriftstücke betr. W's Tod und Begräbnis, testamentarische Verfügungen, Inventare, Teilrodel etc.</note></msItem><msItem><note>T 76: Karten, Pläne, Zeichnungen und Skizzen, auf die Feldzüge des Generals Joh. Rud. W’ (Nr. 1-42) und des Obersten Hans Konrad W'(Nr. 43–52) bezüglich.</note></msItem><msItem><note>T 76a: Schriftstücke (Briefe, Abrechnungen, Lebenslauf etc.), meist den General Joh. Rud. W', z. T. aber auch Joh. Georg W' betreffend, ca. 1650-78.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 35/23 bzw. (T 76) 53/43. 7 Bde + 1 Heft. T 76a: 1 Heft (fo).</extent></supportDesc></objectDesc><bindingDesc><p>T 70-76: 6 einheitlich gebundene Bände mit Rückentiteln von einer Hand des 19.Jahrhunderts;</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1370.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/3e2f6df3146f4e3e8ca34b4b9a951652">Ms T 70 - 76 &amp; a, 301, 303, 305 - 306, 308 - 310: Nachlass von Hans Rudolf Werdmüller (1614-1677)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

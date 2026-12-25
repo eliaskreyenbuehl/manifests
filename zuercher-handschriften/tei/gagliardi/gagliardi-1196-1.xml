@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1196-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Wernher Zeyer: Sammlung medizinischer Rezepte.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1196-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6118</idno><altIdentifier type="catalog"><idno>P 6118.</idno></altIdentifier></msIdentifier>
+<head><title>Wernher Zeyer: Sammlung medizinischer Rezepte.</title><origDate when="1350">1350</origDate></head>
+<msContents><summary>Wernher Zeyer: Sammlung medizinischer Rezepte.</summary><msItem><note>Von letzterem auch vorn und hinten im Bande Nachträge.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/15. 1350. 11 + 260 urspr. bez. BIl. Ursprünglich angelegt von W Z' von Rheinfelden (s. den Eintrag innen auf dem vorderen Deckel); 1581 im Besitze von Theobaldus Baldinger von Tägermoos, später Bürger von Baden.</extent></supportDesc></objectDesc><additions><p>Vorn Reg.</p></additions><bindingDesc><p>Einband: Perg.-überzogene Holzdeckel.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1196.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a0886c16e1294019bcda9e897edb2191">Ms P 6118: Wernher Zeyer: Sammlung medizinischer Rezepte.</ref></bibl><bibl type="census" source="#Handschriftencensus" cert="high"><ref target="https://handschriftencensus.de/9521">Handschriftencensus: Zürich, Zentralbibl., Ms. P 6118</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

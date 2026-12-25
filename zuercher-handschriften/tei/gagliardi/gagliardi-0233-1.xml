@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0233-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband zur Geschichte des zweiten Kappelerkriegs, 1531.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0233-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 137</idno><altIdentifier type="former"><idno>538a</idno></altIdentifier><altIdentifier type="catalog"><idno>B 137 (538a).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband zur Geschichte des zweiten Kappelerkriegs, 1531.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Kopienband zur Geschichte des zweiten Kappelerkriegs, 1531.</summary><msItem n="1">[<author>Aeg. Tschudi</author>]: Beschreibung des 2. Kappelerkriegs.<note>Hier unter dem Titel: <title>Der fünff catholischen Orthenn Krieg wider die Zürcher anno 1531</title> ... -</note><note type="ueberlieferung">Vgl. Ms B 91. <locus from="1" to="178">Bl. 1-178</locus></note></msItem><msItem n="2">Volkslied auf die Schlacht von Kappel. -<note>Ohne Titel.</note><note>Anfang: O <quote>güetiger Gott inn dynem Rych, / Solls nit erbarmen Arm und Rych</quote> / ...</note><note type="ueberlieferung">Gedr. bei Liliencron Bd IV Nr. 427. Die vorliegende Kop. im Wortlaut z. T. abweichend, mit Umstellung der Strophenfolge und Bl.179—181 stark gekürzt.</note></msItem><msItem n="3">[<author>Hans Salat</author>]: ,<title>Der Tanngrotz</title>'. -<note type="ueberlieferung">Vgl. Ms A 125, Nr. 9. <locus from="181v" to="199">Bl. 181v—199</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 16/10. (16..). 199 später bez. Bll. Der ganze Band am oberen Rand stark beschnitten.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 233.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b49abfffa03048319df0553bc083e649">Ms B 137: Kopienband zur Geschichte des zweiten Kappelerkriegs 1531</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118624326">Tschudi, Aegidius</persName><persName type="druck" cert="medium">Tschudi</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118750844">Salat, Johannes</persName><persName type="druck" cert="high">Hans Salat</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

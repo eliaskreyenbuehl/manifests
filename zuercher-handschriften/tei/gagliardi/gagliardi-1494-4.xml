@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1494-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Geistliches Pfrundenbuch.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1494-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 100o</idno><altIdentifier type="catalog"><idno>W 100 o.</idno></altIdentifier></msIdentifier>
+<head><title>Geistliches Pfrundenbuch.</title><origDate notBefore="1700" notAfter="1799">(17 ..)</origDate></head>
+<msContents><summary>Geistliches Pfrundenbuch.</summary><msItem n="1">Verzeichnis aller Pfrundeinkommen in Stadt und Landschaft, im Thurgau, Rheintal und Toggenburg, 1752. -<note>Nach Kapiteln geordnet.</note></msItem><msItem n="2"><title>Compendioses geistliches Pfrundenbuch</title>, <quote>worinn enthalten... aller Pfrunden Einkommen ..., auch von der Reformation, Haltung des Synodi ... samt anderen Sachen mehr,</quote> 1751. -</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/22. (17 ..). 58 + 88 urspr. bez. SS. Schreiber: Hch Kambli. 58 urspr. bez. SS. 88 urspr. bez. SS.</extent></supportDesc></objectDesc><decoDesc><p>Mit teilweise kolorierten Wappenzeichnungen.</p></decoDesc><bindingDesc><p>Halbleinwandband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1494.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8251fa935ded4079a266e665be0ca202">Ms W 100o: Geistliches Pfrundenbuch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

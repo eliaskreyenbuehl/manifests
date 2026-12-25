@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-614">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>S. Augustini tractatus in Johannem (Bruchstücke).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-614" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. Z XIV 17</idno><altIdentifier type="catalog"><idno>614</idno></altIdentifier></msIdentifier>
+<head><title>S. Augustini tractatus in Johannem (Bruchstücke).</title><origDate notBefore="1100" notAfter="1199">12. Jahrh.</origDate></head>
+<msContents><summary><author>S. Augustini</author> <title>tractatus in Johannem</title> (Bruchstücke).</summary><msItem n="1">(<locus from="1r" to="1v">Bl. 1ʳ–1ᵛ</locus>) [nam si non diligit Deum, non di]ligit <incipit>seipsum.</incipit> ~ <explicit>propter hoc mali pa- tiuntur quia faciunt</explicit> bo[ni propter iustitiam]. (= Tractatus 87-88. M. 35, 1852-1855).</msItem><msItem n="2">(<locus from="2r" to="3v">2ʳ–3ᵛ</locus>) [Convenienter] <incipit>igitur septenario numero significatur spiritus sanctus</incipit> ~ <explicit>et ducet non quo tu vis, sed quo non vis. Prius</explicit> [dixit quod fieret] (= Tractatus 123. M. 1963-1969).</msItem><msItem n="3">(<locus from="4r" to="4v">4ʳ–4ᵛ</locus>) [discubuerit super pectus ipsius] <incipit>salvatoris? Porro quod</incipit> ~ <explicit>una fortis est in adversis, altera nihil sentit</explicit> ad[versi] (— Tractatus 124. M. 1971-1974).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>(27,0x20,0 cm). 4 Bl.²<dimensions unit="cm"><note>36,5x26,4 cm</note></dimensions></extent><condition><p>(2. 3. 4.) unten und am Rande stark beschnitten, so dass einige Zeilen des Textes fehlen.</p><p>(<locus from="1r">1ʳ</locus>) stark geschwärzt.</p><p>Ursprüngliche normale Blattgrösse 36,5x24,5 cm.</p></condition></supportDesc></objectDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p>Auf Bl. 2 ein hebräisches und griechisches Alphabet.</p></additions><bindingDesc><p>In Pappband gebunden.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 614, S. 279.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/f474afb9eee9432ca7bcf9c0867cd71a">ZBcollections: S. Augustini tractatus in Johannem. Fragmente</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCf474afb9eee9432ca7bcf9c0867cd71a">swisscollections: S. Augustini tractatus in Johannem. Fragmente</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

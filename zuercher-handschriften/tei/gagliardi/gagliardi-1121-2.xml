@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1121-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Rechnungen sowie Kassa- und Zinsbuch der Baugartengesellschaft.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1121-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 1</idno><altIdentifier type="weitere"><idno>Ms P 2</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 3</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 4</idno></altIdentifier><altIdentifier type="catalog"><idno>P 1-4.</idno></altIdentifier></msIdentifier>
+<head><title>Rechnungen sowie Kassa- und Zinsbuch der Baugartengesellschaft.</title><origDate notBefore="1834" notAfter="1905">1834-1905</origDate></head>
+<msContents><summary>Rechnungen sowie Kassa- und Zinsbuch der Baugartengesellschaft.</summary><msItem><note>Die Protokolle der Baugartenkommission sind unter Ms P 135 &amp; a, die Protokolle der Baugartengesellschaft (früher Gesellschaft auf der Waag") unter Ms P 6004 a-6008 aufgestellt.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>Pp. 1834-1905. 3 Mappen + 1 Pappband (104 unbez. Bll.).</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1121.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/2dbe9b56929b4df7aaf051a2ed48c37f">Ms P 1 - 4: Rechnungen sowie Kassa- und Zinsbuch der Baugartengesellschaft</ref></bibl></listBibl><listBibl><bibl>Ueber die Baugartengesellschaft s. Fritz Hunziker-Meyer: Zur Erinnerung an die B', im Zürcher Taschenbuch 1905. -</bibl></listBibl></additional>
+<msPart n="Ms P 1"><msIdentifier><idno>Ms P 1</idno></msIdentifier><head>P 1: Rechnungen 1834-55.</head></msPart><msPart n="Ms P 2"><msIdentifier><idno>Ms P 2</idno></msIdentifier><head>P 2: Rechnungen 1856-72.</head></msPart><msPart n="Ms P 3"><msIdentifier><idno>Ms P 3</idno></msIdentifier><head>P 3 : Rechnungen 1873-90, 1897-1902.</head></msPart><msPart n="Ms P 4"><msIdentifier><idno>Ms P 4</idno></msIdentifier><head>P 4: Kassa- und Zinsbuch, 1867-1905.</head></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

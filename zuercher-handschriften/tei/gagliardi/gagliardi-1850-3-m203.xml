@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1850-3-m203">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Angela Borgia.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1850-3-m203" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Conrad Ferdinand Meyer</collection><idno>Ms CFM 194</idno><altIdentifier type="catalog"><idno>194</idno></altIdentifier></msIdentifier>
+<head><title>Angela Borgia.</title></head>
+<msContents><summary><title>Angela Borgia</title>. -</summary><msItem n="1">Autogr. -</msItem><msItem n="2">Kopie von Betsys Hand. -<note type="ueberlieferung">Mit Korrekturen von ihr und von Meyer.</note></msItem><msItem n="3">Kopie durch Meyers Gärtner. -</msItem><msItem n="4">Photokopie der 2. Auflage mit Korrekturen Meyers. -<note type="ueberlieferung">Original im Besitze von Dr. h. o. Martin Bodmer.</note></msItem><msItem n="5">Entwürfe und Pläne. -<note type="ueberlieferung">Grösstenteils autogr. Ein Blatt datiert: 17. Dez. 1889.</note></msItem><msItem n="6">Zehn autogr. Entwürfe zu einem Drama Angela Borgia". -</msItem><msItem n="7">Abschriften von Nr. 5 und 6 durch Adolf und Lina Frey; mit Studien Freys zur Angela Borgia. -</msItem></msContents><physDesc><objectDesc><supportDesc><extent>119 Bll. 89 Bll. 1 Band (136 Bll.). 13 Bll. 21 Bll. 55 Bll.</extent></supportDesc></objectDesc><decoDesc><p>Mit 2 Bleistiftzeichnungen.</p></decoDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1875.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1850-3 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1c2e9c4bbe7d4206b3fc86916fa5480d">Ms CFM 194: Angela Borgia</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118581775">Meyer, Conrad Ferdinand</persName><persName type="druck" cert="low">Meyer</persName><note type="rolle">Verfasser (aut)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118581759">Meyer, Betsy</persName><persName type="druck" cert="low">Meyer</persName><note type="rolle">Beteiligt</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089407114">Frey, Lina</persName><persName type="druck" cert="high">Lina Frey</persName><note type="rolle">Schreiber (scr)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116782544">Frey, Adolf</persName><persName type="druck" cert="medium">Frey</persName><note type="rolle">Schreiber (scr)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116216387">Bodmer, Martin</persName><persName type="druck" cert="high">Martin Bodmer</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1154-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Der Statt und Landschafft Zürich .. . Ehe-Gerichts Satz- und Ordnungen . . ., ratificiert im Dec. A° 1719, verfasset durch Hans Jacob Leuw, Ober Raths Substitut.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1154-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 2057</idno><altIdentifier type="catalog"><idno>P 2057.</idno></altIdentifier></msIdentifier>
+<head><title>Der Statt und Landschafft Zürich .. . Ehe-Gerichts Satz- und Ordnungen . . ., ratificiert im Dec. A° 1719, verfasset durch Hans Jacob Leuw, Ober Raths Substitut.</title><origDate when="1719">1719</origDate></head>
+<msContents><summary>Der Statt und Landschafft Zürich .. . Ehe-Gerichts Satz- und Ordnungen . . ., ratificiert im Dec. A° 1719, verfasset durch Hans Jacob Leuw, Ober Raths Substitut.</summary><msItem><note> <quote>Perg. 33/21. 1719.</quote></note></msItem><msItem><note><quote>Schreiber: J. H. Waser.</quote></note></msItem><msItem><note><quote>Mit Zusätzen und Einschiebungen von anderen Händen bis ca. 1793.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="perg"><extent><quote>122 urspr. bez. SS. + 19 unbez. Bll. Perg.-band.</quote></extent></supportDesc></objectDesc><additions><p><quote>Hinten Inh.-verz. und Reg.</quote></p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1154.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/448eb653b6b94b509e268f294cfedd2e">Ms P 2057: Der Statt und Landschafft Zürich [...] Ehe-Grichts Satz- und Ordnungen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

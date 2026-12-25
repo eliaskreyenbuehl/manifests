@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1505-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schriftstücke betr. die Hilfe an Griechenland, 1821-23.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1505-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 174</idno><altIdentifier type="weitere"><idno>Ms W 174a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 174b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 174c</idno></altIdentifier><altIdentifier type="catalog"><idno>W 174 &amp; a-c.</idno></altIdentifier></msIdentifier>
+<head><title>Schriftstücke betr. die Hilfe an Griechenland, 1821-23.</title><origDate notBefore="1821" notAfter="1823">1821-23</origDate></head>
+<msContents><summary>Schriftstücke betr. die Hilfe an Griechenland, 1821-23.</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1505.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/53a4bf481aa540188eb3b9f694301801">Ms W 174 &amp; a - c: Dokumente betreffend die Hilfe an Griechenland</ref></bibl></listBibl></additional>
+<msPart n="Ms W 174"><msIdentifier><idno>Ms W 174</idno></msIdentifier><head>W174: Aktenstücke über die Beratungen der Delegierten schweizerischer und süddeutscher Hilfsvereine für Griechenland in Stuttgart, Sept. 1822, mit weiteren einschlägigen Stücken. -</head><physDesc><objectDesc><supportDesc><extent>1 Band (fº).</extent></supportDesc></objectDesc></physDesc></msPart><msPart n="Ms W 174a"><msIdentifier><idno>Ms W 174a</idno></msIdentifier><head>W 174a: Aktenstücke (Kop.) betr. den zürcherischen Hülfsverein für Griechenland, 1821 -23. -</head><physDesc><objectDesc><supportDesc><extent>1. 1 Mappe (f°).</extent></supportDesc></objectDesc></physDesc><additional><listBibl>Vgl. <bibl>Alfred Stern im Nbl, Stadtbibl. Zürich 1904 S. 3 und 17 Anm.</bibl></listBibl></additional></msPart><msPart n="Ms W 174b"><msIdentifier><idno>Ms W 174b</idno></msIdentifier><head>W 174b: <title>Cassa-Buch über das griechische Darlehen, eröffnet den 19. August 1822</title>. - 1 Band (Kleinquart).</head></msPart><msPart n="Ms W 174c"><msIdentifier><idno>Ms W 174c</idno></msIdentifier><head>W174c: <title>Haupt-Buch über das griechische Darlehen, eröffnet den 19. August 1822</title>. - 1 Band (Kleinquart).</head></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

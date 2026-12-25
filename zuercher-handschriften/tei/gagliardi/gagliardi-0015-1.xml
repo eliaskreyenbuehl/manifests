@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0015-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bund- und Vogteienbuch aus dem Besitz von Hanns Jacob Haller, ca. 1600 (wohl nicht ident. mit Haller I Nr. 685).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0015-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 35</idno><altIdentifier type="former"><idno>22</idno></altIdentifier><altIdentifier type="catalog"><idno>A 35 (22).</idno></altIdentifier></msIdentifier>
+<head><title>Bund- und Vogteienbuch aus dem Besitz von Hanns Jacob Haller, ca. 1600 (wohl nicht ident. mit Haller I Nr. 685).</title><origDate notBefore="1500" notAfter="1699">(15/16..)</origDate></head>
+<msContents><summary>Bund- und Vogteienbuch aus dem Besitz von <quote>Hanns Jacob Haller,</quote> ca. 1600 (wohl nicht ident. mit Haller I Nr. 685).</summary><msItem n="1">Teil : Bundbuch, Regesten und Kopien von Bundesbriefen, Verträgen, Kaufbriefen, Verkommnissen etc. Zürichs und der Eidgenossen unter sich und mit Auswärtigen, 1251 (so irrtümlich, statt 1291)-1586. -<note>Nicht durchgehend chronol. geordnet.</note></msItem><msItem n="2">Teil: Notizen über zürch. und eidg. Vogteien und Gemeinden, kirchliche Zuteilungen, Vogtlisten etc., Beschreibungen der eidg. Orte und Zugewandten, sowie der gemeinen Vogteien, z. T. von Joh. H', z. T. von fremden Händen, mit späteren Zusätzen bis ca. 1709.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 30/21. (15/16..). 290 später bez. Bll.</extent></supportDesc></objectDesc><handDesc><p>Verschiedene Hände, doch der ursprüngliche Bestand, wie es scheint, von einer einzigen, mit Bl. 1-197 mehrfachen Nachträgen.</p></handDesc><decoDesc><p>Kolor.</p><p>Holzschnitte aus Stumpf etc. eingeklebt; Wappen in Federzeichnung, z. T. kolor. Bl. 202-290</p></decoDesc><additions><p>Von Joh. H's (des Sohnes von Joh. Jak.) Hand das Inh.- verz. auf Bl. 11v—13v; die Regesten auf Bl. 1-11 wohl erst nachträglich hinzugekommen.</p></additions><bindingDesc><p>Orig.-einband: gepr. Leder mit Metallschliessen und aufgemalten Initialen <quote>HIHVZ.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 15.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/783fced1cb384e04bad139e75032decb">Ms A 35: Bund- und Vogteienbuch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

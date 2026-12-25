@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0157-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Alt-Helvetisches, auch Neu-Eidtgnö- ßisches Inventarium oder allgemeines Register: Geographisch, Personal, Real, Geistlich, Weltlich etc. (Haller IV Nr. 453).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0157-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 10</idno><altIdentifier type="former"><idno>A 40</idno></altIdentifier><altIdentifier type="former"><idno>229</idno></altIdentifier><altIdentifier type="catalog"><idno>B 10 (A 40; 229).</idno></altIdentifier></msIdentifier>
+<head><title>Alt-Helvetisches, auch Neu-Eidtgnö- ßisches Inventarium oder allgemeines Register: Geographisch, Personal, Real, Geistlich, Weltlich etc. (Haller IV Nr. 453).</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Alt-Helvetisches, auch Neu-Eidtgnö- ßisches Inventarium oder allgemeines Register</title>: <quote>Geographisch, Personal, Real, Geistlich, Weltlich etc.</quote> (Haller IV Nr. 453).</summary><msItem n="1">zu <quote>Sansons Index Helveticus über alle Orth der Eidtgnoßschafft,</quote> d. h. offenbar zu einem Namensverzeichnis der Schweizerkarten des N. Sanson d'Abbeville. -</msItem><msItem n="2">zum Urbar von Wettingen (,Archiv deß hochloblichen Gottshauses Wettingen', Dr. von 1694). -</msItem><msItem n="3">zu zürch. Ehegerichtssatzungen. -</msItem><msItem n="4">zur Baslerschen Sammlung im Staatsarchiv (BIX Nr. 16-25). -</msItem><msItem n="5">zur Tschudischen Sammlung (ib. B VIII Nr. 268 bis 280) u. a. Alles in ein Alphabet zusammengezogen.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 35,5/23. (17..). 164 später bez. Bll. Inhalt: Register:</extent></supportDesc></objectDesc><handDesc><p>Das Inh.-verz. auf Bl. 2r von derselben Hand wie die Verzeichnisse vorn in Ms B 5 ff.</p></handDesc><additions><p>Vereinzelte Nachträge von anderen Händen.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 157.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/51355528ceb14d9db68177a209bf9d58">Ms B 10: Alt-Helvetisches, auch Neu-Eidtgnößisches Inventarium oder allgemeines Register: Geographisch, Personal, Real, Geistlich, Weltlich etc.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/12360978X">Sanson, Nicolas</persName><persName type="druck" cert="high">N. Sanson</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

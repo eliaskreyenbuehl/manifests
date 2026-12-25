@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0602-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Dise Prophecej ist in Osterreich funden worden</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0602-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 87</idno><altIdentifier type="catalog"><idno>G 87.</idno></altIdentifier></msIdentifier>
+<head><title>Dise Prophecej ist in Osterreich funden worden</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Dise Prophecej ist in Osterreich funden worden</summary><msItem><note>uff einem Schloss Altenburg und gemacht von einem Munch Carmeliten Ordens von Brag anno 1462.</note></msItem><msItem><note>Jar.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 29/20. (15..).</quote> <quote>4 unbez. SS. + 17 urspr. bez. Bll. 2 Bll. Text, mit 17 numerierten, aber z. T. ausser der Reihenfolge befindlichen Blättern mit kolor. Federzeichnungen.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 602.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/2aef99544a08427c8d8a0c5a1353ddbc">Ms G 87: Dise Prophecej ist in Osterreich funden worden uff einem Schloss Altenburg und gemacht von einem Munch Carmeliten Ordens von Brag anno 1462. Jar</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

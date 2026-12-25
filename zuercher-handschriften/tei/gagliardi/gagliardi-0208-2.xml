@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0208-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Ardüser: Theorie der fünf Säulenordnungen und ihrer Anwendung, sowie anderer architektonischer Aufgaben; ca. 1654? Baukunst der fünff Orden der Saullen und wie solche werkstellig zue machen, mitt Einfügung viller im Werkh stender Gebauen und viller nüwer Erfindungen ...</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0208-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 82</idno><altIdentifier type="former"><idno>118</idno></altIdentifier><altIdentifier type="catalog"><idno>B 82 (118).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Ardüser: Theorie der fünf Säulenordnungen und ihrer Anwendung, sowie anderer architektonischer Aufgaben; ca. 1654? Baukunst der fünff Orden der Saullen und wie solche werkstellig zue machen, mitt Einfügung viller im Werkh stender Gebauen und viller nüwer Erfindungen ...</title><origDate when="1654">Ca. 1654?</origDate></head>
+<msContents><summary><author>Joh. Ardüser</author>: Theorie der fünf Säulenordnungen und ihrer Anwendung, sowie anderer architektonischer Aufgaben; ca. 1654? <title>Baukunst der fünff Orden der Saullen</title> <quote>und wie solche werkstellig zue machen, mitt Einfügung viller im Werkh stender Gebauen und viller nüwer Erfindungen</quote> ...</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21. Ca. 1654?. 16 später bez. Bll. Text.</extent></supportDesc></objectDesc><decoDesc><p>Titelbl. : Kupferstichporträt A's von 1654 mit Umrahmung in Tusch- und Federzeichnung.</p><p>Hierauf 181 Tafeln mit Tusch- und Federzeichnungen, z. T. kolor. : architektonische Schemata von Säulen und Säulenstellungen, Pfeilern, Gebälken etc., meist des italienischen Barocks, ferner Grundrisse und Fassaden besonders römischer Gebäude (Gesù, Palazzo Farnese u. a.), Höfe (Pal. Farnese), Innenräume, Brunnen, Gartenanlagen etc., sowie mechanische,besonders hydraulische Anlagen.</p></decoDesc><bindingDesc><p>Orig.-einband: Perg. Autogr. -</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 208.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-48134">e-manuscripta: Ms B 82</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/1535493/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e569b2d5506c493fb13759ea4d950a32">Ms B 82: Theorie der fünf Säulenordnungen und ihrer Anwendung, sowie anderer architektonischer Aufgaben</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/121810356">Ardüser, Johann</persName><persName type="druck" cert="high">Joh. Ardüser</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

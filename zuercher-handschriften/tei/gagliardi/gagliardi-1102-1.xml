@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1102-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Register zu Werken der Leuschen Sammlung und Büchern aus Leus Besitz, angelegt von Joh. Leu.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1102-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 851</idno><altIdentifier type="catalog"><idno>L 851.</idno></altIdentifier></msIdentifier>
+<head><title>Register zu Werken der Leuschen Sammlung und Büchern aus Leus Besitz, angelegt von Joh. Leu.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Register zu Werken der Leuschen Sammlung und Büchern aus Leus Besitz, angelegt von <author>Joh. Leu</author>.</summary><msItem n="1">Reg. zu Ms. L 480. <locus from="1" to="72">Bl. 1-72</locus></msItem><msItem n="2">Reg. zu Joh. Hch Hottinger: ,Speculum Tigurinum'. <locus from="76" to="131">Bl. 76-131</locus></msItem><msItem n="3">Index zu der Wick'schen Sammlung in Ms F 12 ff., angelegt von J. J. Scheuchzer, 1716. -<note type="ueberlieferung">Kop. von Joh. Leu. Vgl. Ms L 10 Nr. 8. <locus from="133" to="137">Bl. 133-137</locus></note></msItem><msItem n="4">Reg. zum Jahrzeitbuch der Probstei Zürich. <locus from="158" to="192">Bl. 158-192</locus></msItem><msItem n="5">Reg. zu dem Chronikwerk in Ms L 8. <locus from="193" to="251">Bl. 193-251</locus></msItem><msItem n="6">&amp; 7. Reg. über eine Sammlung zürcherischer Mandate in fol. &amp; 4°, 1521- 1699. <locus from="253" to="298">Bl. 253-298</locus></msItem><msItem n="8">Reg. über den 2. Bd von Joh. Hch Hottinger: ,Helvet. Kirchengeschichte'. <locus from="299" to="317">Bl. 299-317</locus></msItem><msItem n="9">Reg. über <quote>Chronicon Thuricense</quote> Bl. 319-380 <quote>praetiosum.</quote></msItem><msItem n="10">Reg. über die ,Annales ecclesiae S.Petri Thuricensis' von Diakon Prof. Müller. <locus from="384" to="401">Bl. 384-401</locus></msItem><msItem n="11">Reg. über die Winterthurer Chronik des Laurenzius Bosshard in Ms L49. <locus from="402" to="423">Bl. 402—423</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/11. (17..). 423 später bez. Bll. Auf dem Titelbl. von Nr. 1 Exlibris Nr. 2 J. Leu.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1102.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4e1a3199da96496ebbaa85c178755224">Ms L 851: Register zu Werken der Leuschen Sammlung und Büchern aus Leus Besitz</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">Joh. Leu</persName><note type="rolle">Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

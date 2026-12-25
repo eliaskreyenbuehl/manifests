@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0659-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Rechnungsbuch der Safranzunft.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0659-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 408</idno><altIdentifier type="catalog"><idno>G 408.</idno></altIdentifier></msIdentifier>
+<head><title>Rechnungsbuch der Safranzunft.</title><origDate notBefore="1440" notAfter="1483">Ca. 1440-83.</origDate></head>
+<msContents><summary>Rechnungsbuch der Safranzunft.</summary><msItem><note>Die Einträge zum Zeichen der Erledigung gestrichen.</note></msItem><msItem><note>Im Ganzen chronol. geordnet, ca. 1440-83. Versch.</note></msItem><msItem><note>Hände.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/14,5. Ca. 1440-83. Einband: Perg. mit gemaltem Zunftwappen. 153 später bez. Bll. Abrechnungen, Notizen über Käufe und Verkäufe, Guthaben, Aufnahmegebühren usw. Bl. 101v-102v Notizen über Ausgaben beim Bellenzerzug 1478.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 659.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/933e31ef128b4901b49cdc01b94548d9">Ms G 408: Rechnungsbuch der Safranzunft</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

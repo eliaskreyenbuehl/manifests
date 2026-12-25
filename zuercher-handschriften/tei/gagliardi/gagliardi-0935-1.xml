@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0935-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Aufzeichnungen zur Geschichte des 17. Jahrhunderts von Antistes J. J. Breitinger und Pfarrer Kd Wirz am Prediger.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0935-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 9</idno><altIdentifier type="catalog"><idno>L9.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Aufzeichnungen zur Geschichte des 17. Jahrhunderts von Antistes J. J. Breitinger und Pfarrer Kd Wirz am Prediger.</title><origDate notBefore="1600" notAfter="1799">(16../17..)</origDate></head>
+<msContents><summary>Sammelband: Aufzeichnungen zur Geschichte des 17. Jahrhunderts von Antistes J. J. Breitinger und Pfarrer Kd Wirz am Prediger.</summary><msItem n="1">Antistes <author>J. J. Breitinger</author>: <title>Res gestae Tiguri Helvet. ab a.° 1637 usque ad annum 1659 conscriptae</title> ...<note>Chronologisch geordnete Aufzeichnungen über zürcherische, schweizerische und europäische Ereignisse.</note><note>Nur bis 1643 reichend.</note><note type="ueberlieferung">Autogr. <locus from="1" to="53">Bl. 1—53</locus></note></msItem><msItem n="2"><author>Kd Wirz</author>, Pfr am Prediger: Zeitgeschichtliche Aufzeichnungen und Materialien, 1649-1656. -<note>Mit vorangestellten Aktenstücken, so dem Widerruf des Paulus Roth von Freiburg (1645, vgl. Ms A 67 Nr. 30) und Tagsatzungsabschieden von 1645.</note><note>Chronol. geordnet.</note><note>Vielleicht Fortsetzung zu Ms L 8, doch bedeutend ausführlicher.</note><note type="ueberlieferung">Autogr. ? Bl. 79, resp. 92v—198</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 34/21. (16../17..). 198 urspr. bez. Bll. + 7 unbez. Bll. Inh.-verz. (Rest des Bandes leer).</extent></supportDesc></objectDesc><additions><p>Auf dem von J. Leu geschriebenen Titelbl. von Nr. 1 Exlibris J. L' Nr.</p><p>1. Vorangestellt: gemeinsames Inh.-verz. für Nr. 1-2 von J.L's Hand.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 935.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a577c234f7e2495099106fb9553f3067">Ms L 9: Aufzeichnungen zur Geschichte des 17. Jahrhunderts</ref></bibl></listBibl><listBibl><bibl>(Haller IV Nr. 565). -</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118659952">Breitinger, Johann Jakob</persName><persName type="druck" cert="high">J. J. Breitinger</persName><note type="rolle">Verfasser (aut); Schreiber (scr)</note></person><person role="aut scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/121735060">Wirz, Hans Konrad</persName><persName type="druck" cert="high">Kd Wirz</persName><note type="rolle">Verfasser (aut); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

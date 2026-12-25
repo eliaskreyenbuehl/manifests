@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-038">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Jahrzeitbuch des Grossmünsters.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-038" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 9</idno><altIdentifier type="former"><idno>699</idno></altIdentifier><altIdentifier type="catalog"><idno>38</idno></altIdentifier></msIdentifier>
+<head><title>Jahrzeitbuch des Grossmünsters.</title><origDate notBefore="1300" notAfter="1599">14.-16. Jahrh.</origDate></head>
+<msContents><summary>Jahrzeitbuch des Grossmünsters.</summary>(<locus from="13r" to="18r">Bl. 13ʳ–18ʳ</locus>) <incipit>Kal. Jan. Circumcisio dni: Elizabeth uxor Johannis de Seon obiit</incipit> ~ (<locus from="67v" to="72v">67ᵛ–72ᵛ</locus>) <explicit>Kal. Dec. Johannes dictus Nitbrugger obiit.</explicit><note>Voraus: (<locus from="1r" to="12v">1ʳ–12ᵛ</locus>) Urkunden: <quote>Nota quod vir discretus dominus Ůlricus Bokli canonicus Ecclesie Thur. libere tradidit et assignavit Cappellanis Ecclesie prefate librum suum temporaneum qui vulgo dicitur zitbuch</quote> ... (<bibl>gedr. Urkundenbuch der Stadt u. Landschaft Zürich VIII, 1909, Nr. 2846</bibl>). Folgt: (<locus from="73r" to="81v">73ʳ–81ᵛ</locus>) Urkunden (<bibl>gedr. Urkundenbuch XI, 1917, Nr. 4063; X, 1916, Nr. 3861, 3688</bibl>).</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="81">81 Bl.</measure><dimensions unit="cm"><note>33,0x21,8 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 76ʳ–78ʳ.</p></collation></supportDesc></objectDesc><additions><p>Diente den Kaplänen.</p></additions><bindingDesc><p>Holzdeckel mit weissem gepresstem Lederrücken. Eine Schliesse erhalten.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 38, S. 16.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 347"><p>Nr. 38 (C 9). Bruckner, Scriptoria IV, Taf. XXXVII reproduziert f. 32ʳ.</p></note></adminInfo><listBibl>Vgl. <bibl>P. Lehmann, Mittelalterl. Bibliothekskataloge I (1918) 463 f</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="provenienz" source="#MBK"><ref target="https://dienste.badw.de/mbk/">MBK Nr. 324: Testament des Jacob Rufi (Jakob Roth), 1321 (Zürich (Schweiz), Großmünster und Stift)</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/c3ad6a07c9ad439d91f1d3a61a875187">ZBcollections: Jahrzeitbuch der Kaplanei des Grossmünsters</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCc3ad6a07c9ad439d91f1d3a61a875187">swisscollections: Jahrzeitbuch der Kaplanei des Grossmünsters</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0443-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Lateinische Gedichte von P. Athanasius Gugger.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0443-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 221</idno><altIdentifier type="former"><idno>478</idno></altIdentifier><altIdentifier type="catalog"><idno>D 221 (478).</idno></altIdentifier></msIdentifier>
+<head><title>Lateinische Gedichte von P. Athanasius Gugger.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Lateinische Gedichte von <author>P. Athanasius Gugger</author>.</summary><msItem n="1"><title>Translatio SS. Othmari, Notkeri caeterorumque monasterii St. Galli patronorum</title>, <quote>celebrata anno 1628.</quote> - Hexameter.<note>In 12 Büchern.</note><note>Vorrede von 1654.</note></msItem><msItem n="2">Lateinische Hymnen. Bl.213406</msItem><msItem n="3"><title>Lignum vitae adferens fructus duodecim</title>. <quote>Apoc. 24.</quote> - Lat. Hexameter.<note>Anschliessend (<locus from="452" to="454">Bl. 452-454</locus>): <quote>Correctio.</quote> <locus from="409" to="451">Bl. 409—451</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 16/10. (16..). 454 z. T. später bez. Bll. Von einer einzigen Hand.</extent></supportDesc></objectDesc><bindingDesc><p>Perg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 443.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-codices"><ref target="https://www.e-codices.unifr.ch/de/list/one/zbz/D0221">e-codices: Ms D 221</ref> · <ref type="iiif-manifest" target="https://e-codices.ch/metadata/iiif/zbz-D0221/manifest.json">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b7776f1fb232460eacc5af7ff5250f03">Ms D 221: Lateinische Gedichte von Athanasius Gugger (1608-1669) (Dauerleihgabe in St. Gallen)</ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/9200211/en_list_one_zbz_D0221">Europeana: Zürich, Zentralbibliothek, Ms. D 221 : Latin poetry composed by St. St. Gall monk P. Athan</ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/92004/object_CHZBZ_MS_D_221____2X6EFV2">Europeana: Zürich, Zentralbibliothek, Ms. D 221 : Latin poetry composed by St. St. Gall monk P. Athan</ref></bibl></listBibl><listBibl><bibl><quote>Vgl.</quote> R. Henggeler: Professbuch der fürstl. Benediktinerabtei ... zu St. Gallen (1929) S. 299. Bl. 1-203</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1013261550">Gugger, Athanasius</persName><persName type="druck" cert="high">Athanasius Gugger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

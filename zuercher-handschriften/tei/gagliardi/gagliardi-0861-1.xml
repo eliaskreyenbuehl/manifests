@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0861-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Die in der Statt Underschriberey ver- handene Bücher und Schrifften, so in der Cantzley Stuben und Camer sich befinden ...,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0861-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 296</idno><altIdentifier type="catalog"><idno>J296.</idno></altIdentifier></msIdentifier>
+<head><title>Die in der Statt Underschriberey ver- handene Bücher und Schrifften, so in der Cantzley Stuben und Camer sich befinden ...,</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Die in der Statt Underschriberey ver- handene Bücher und Schrifften, so in der Cantzley Stuben und Camer sich befinden ...,</summary><msItem><note>Dem neü erwehlten Underschreiber Junker Hans Wilperth Zoller durch Hans Ludwig Escher, gewesnen Statt Underschriber. und dermahligen Obervogt gen Weinfelden, übergeben ...</note></msItem><msItem><note><quote>Nicht von dessen Hand.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>1720. <quote>Pp. Ca. 21/17. (17..).</quote></extent></supportDesc></objectDesc><additions><p><quote>Vorn Ex libris Zoller.</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Perg. 44 später bez. Bll. (Rest des Bandes leer).</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 861.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/71501bfd5448439fb63210763f7a4681">Ms J 296: Cantzley Register</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilperth Zoller</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

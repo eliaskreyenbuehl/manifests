@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1353-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Abscheide - Allegations - Register oder Alphabetischer Extract aus den im Archiv beym Frau-Münster liegenden Abscheids-Register-Tömen, 1424-1789.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1353-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 568</idno><altIdentifier type="catalog"><idno>S 568.</idno></altIdentifier></msIdentifier>
+<head><title>Abscheide - Allegations - Register oder Alphabetischer Extract aus den im Archiv beym Frau-Münster liegenden Abscheids-Register-Tömen, 1424-1789.</title><origDate notBefore="1790" notAfter="1799">(179.)</origDate></head>
+<msContents><summary><quote>Abscheide</quote> - <quote>Allegations</quote> - <quote>Register oder Alphabetischer Extract aus den im Archiv beym Frau-Münster liegenden Abscheids-Register-Tömen,</quote> 1424-1789.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/19. (179.). 353 später bez. Bll.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1353.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/2a868ce455bf4164bd8e70496c6905ef">Ms S 568: Abscheids-Allegations-Register oder Alphabetischer Extract aus den im Archiv beym Frau-Münster liegenden Abscheids-Register-Tömen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

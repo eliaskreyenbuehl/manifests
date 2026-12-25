@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1658-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Beschrieben im Katalog der mittelalterlichen Handschriften von P. Cunibert Mohlberg unter Nr. 565-566.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1658-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Rh. hist. 27</idno><altIdentifier type="weitere"><idno>Ms Rh. hist. 28</idno></altIdentifier><altIdentifier type="catalog"><idno>Rh. hist. 27-28.</idno></altIdentifier></msIdentifier>
+<head><title>Beschrieben im Katalog der mittelalterlichen Handschriften von P. Cunibert Mohlberg unter Nr. 565-566.</title></head>
+<msContents><summary>Beschrieben im Katalog der mittelalterlichen Handschriften von P. Cunibert Mohlberg unter Nr. 565-566.</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1658.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-codices"><ref target="https://www.e-codices.unifr.ch/de/list/one/zbz/Ms-Rh-hist0027">e-codices: Ms Rh. hist. 27</ref> · <ref type="iiif-manifest" target="https://e-codices.ch/metadata/iiif/zbz-Ms-Rh-hist0027/manifest.json">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/780e77489b8f40478d4e94db943cf227">Ms Rh hist 27: Reichenauer Verbrüderungsbuch</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/0749fb0657ec426a8ad0684b4f5879d3">Ms Rh hist 28: Ordensregeln, Brevarium Martyrologie Hieronymiani u.a.</ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/782/object_CHZBZ_MSRHHIST27__2D8U4U8">Europeana: Zürich, Zentralbibliothek, Ms. Rh. hist. 27 : Codex of Fraternisation</ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/9200211/en_list_one_zbz_Ms_Rh_hist0027">Europeana: Zürich, Zentralbibliothek, Ms. Rh. hist. 27 : Codex of Fraternisation</ref></bibl><bibl type="repertorium" source="#Geschichtsquellen" cert="high"><ref target="https://geschichtsquellen.de/hs/48886">Geschichtsquellen: Zürich, Zentralbibliothek, Ms. Rh. hist. 27</ref></bibl><bibl type="katalog" source="#Mohlberg" cert="high">Mohlberg Nr. 565: Rh. hist. 27</bibl><bibl type="katalog" source="#Mohlberg" cert="high">Mohlberg Nr. 566: Rh. hist. 28</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

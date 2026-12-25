@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1620-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Jak. Böhme: Schriften.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1620-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. I 257</idno><altIdentifier type="weitere"><idno>Ms Car. I 258</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. I 257-258.</idno></altIdentifier></msIdentifier>
+<head><title>Jak. Böhme: Schriften.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary><author>Jak. Böhme</author>: Schriften.</summary><msItem n="1"><title>Von der Menschwerdung Jesu Christi</title>.. <quote>-</quote> 247 urspr. bez. SS.</msItem><msItem n="2"><title>Clavis</title><quote>...; Tabel von den dreyen Principien göttlicher Offenbarung...</quote> (mit Erklärung); <quote>Ein grundtlicher Bericht vom irdischen und vom himmlischen Mysterio...</quote> ; <quote>Ein kurtze Erklärung von sechs Puncten...: Die hochwürdige Porte der göttlichen Beschauwlichkeit ; Betrachtung von der göttlichen Offenbarung...</quote> - 199 urspr. bez. SS.</msItem><msItem n="3"><title>Philosophi Teutonici underschidliche Send- brieff</title>, <quote>auß dem Niederländischen abgeschriben.</quote> - 325 urspr. bez. SS.</msItem><msItem n="4"><title>Ein kurzte Erklärung, wie die Testamente Jesu Christi müßen bedient und empfangen wer-</title> <quote>den; ein Spiegel für die Lehrer und Zuhörer.</quote> Anschliessend: <quote>Kurtzer ... Außzug aus den Schrifften ..; D. Johannis Tauleri</quote> ... -</msItem><msItem>120 urspr. bez. SS. 258 : <quote>Das andere Buch des Authors, handelnde von den dreyen Principiis</quote> ... und <quote>Das dritte Buch ... Hoch und tieffe Gründe von dem drey- fachen Leben des Menschen.</quote> - 497 + 336 urspr. bez. SS.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20,5/16. (16..).</extent></supportDesc></objectDesc><handDesc><p>Derselbe Schreiber wie 256. Inhalt: 257 :</p></handDesc><bindingDesc><p>2 Perg.-bände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1620.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/f2568b577d054ad29d9f696950e569f0">Ms Car I 257-258: Jakob Böhme: Schriften</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118512579">Böhme, Jakob</persName><persName type="druck" cert="high">Jak. Böhme</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118621009">Tauler, Johannes</persName><persName type="druck" cert="medium">Johannis Tauleri</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

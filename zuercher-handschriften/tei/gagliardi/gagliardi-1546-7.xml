@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1546-7">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Mappe, enthaltend :</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1546-7" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 49</idno><altIdentifier type="catalog"><idno>49 :</idno></altIdentifier></msIdentifier>
+<head><title>Mappe, enthaltend :</title></head>
+<msContents><summary>Mappe, enthaltend :</summary><msItem n="1">Entwurf eines Briefes Lavaters an Spalding über die Vergiftung des Nachtmahlweines. -<note type="ueberlieferung">Autogr. Undat.</note></msItem><msItem n="2">Schriftstücke betreffend Joh. Hch Waser. -</msItem><msItem n="3">Briefe von J. J. Hess an Lavater über Magnetismus. -<note type="ueberlieferung">Autogr. 1 Heft.</note></msItem><msItem n="4"><title>Meine jezigen Gedanken über den sogenannten animalischen Magnetismus</title>. Im Jenner 1786. -<note type="ueberlieferung">Autogr. 1 Heft.</note></msItem><msItem n="5"><title>Historischer Beytrag zur Geschichte des sogenannten thierischen Magnetismus</title>, Sept. 1785. —→ Von unbekannter Hand.<note>Mit weiteren, teilweise autogr. Schriftstücken.</note></msItem><msItem n="6"><author>Diakon (Joh.) Jak. Hess</author>: <title>Etwas über Metempsychose</title>. -</msItem><msItem n="7">Verhör mit der Wasserschmeckerin Elisabeth Aeschlimann, 1769.<note>Mit anschliessenden Notizen Lavaters.</note><note>Ferner: Fragen betreffend die Hellseherin Tüscher, 1769. -</note></msItem><msItem n="8">Notizen betreffend den wundertätigen Priester Antonio Rubbi in Sorisola, 1772. -</msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Konvolut. 1 Konvolut. 1 Heft. 2 Hefte. 1 Konvolut.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1546.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/0ea978828fd44dd4a0053a2eda5331af">FA Lavater Ms 1 - 606: Dokumente von Johann Caspar Lavater (1741-1801) aus dem Besitz Georg Finsler (1819-1899)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

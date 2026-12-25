@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1707-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammlung von Briefen an Chorherr Leonhard Usteri († 1789), Prof. Leonhard Usteri († 1833), Chorherr Leonhard Usteri († 1859) und Andere.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1707-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z II 390</idno><altIdentifier type="weitere"><idno>Ms Z II 391</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 392</idno></altIdentifier><altIdentifier type="catalog"><idno>Z II 390—392.</idno></altIdentifier></msIdentifier>
+<head><title>Sammlung von Briefen an Chorherr Leonhard Usteri († 1789), Prof. Leonhard Usteri († 1833), Chorherr Leonhard Usteri († 1859) und Andere.</title><origDate notBefore="1765" notAfter="1821"></origDate></head>
+<msContents><summary>Sammlung von Briefen an Chorherr Leonhard Usteri († 1789), Prof. Leonhard Usteri († 1833), Chorherr Leonhard Usteri († 1859) und Andere.</summary><msItem><note>Weitere Empfänger: Dr. Joh. Füssli, C. D. Hardmeyer, Matthias Landolt, a. Stiftsverwalter Joh. Christoph Tobler, Joh. Martin Usteri (Nr. 49; † 1841), und der Abt von Pfäfers. -</note></msItem><msItem><note>Absender u. a. : Giuseppe Bartoli, C. Beauchateau, stud. theol. Bornhauser (1821), Isaak Iselin, Landvogt Sal. Landolt in Eglisau (1797), Banneret Ostervald (1769), Jean Lullin (1767-68), Mme Necker née Curchod (1765), Konrad Pfeffel, Prof. K. H. Rau, J. A. Roustan, Abbé de Saintnon.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>3 Mappen.</extent></supportDesc></objectDesc></physDesc><history><provenance>Geschenk von Prof. Ulrich Stutz (Berlin), 1932.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1707.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/56d16111345e4102b5f18784fcc6ec43">Ms Z II 390-392: Sammlung von Briefen an Leonhard
+ Usteri († 1789), Leonhard Usteri († 1833),
+ Leonhard Usteri († 1859) und Andere.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117322962">Usteri, Leonhard</persName><persName type="druck" cert="high">Leonhard Usteri</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

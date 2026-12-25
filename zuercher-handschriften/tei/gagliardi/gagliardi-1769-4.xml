@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1769-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bibliographie der Zürcher Bibeln, bis 1855.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1769-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z V 101</idno><altIdentifier type="weitere"><idno>Ms Z V 101a</idno></altIdentifier><altIdentifier type="catalog"><idno>Z V 101 &amp; a.</idno></altIdentifier></msIdentifier>
+<head><title>Bibliographie der Zürcher Bibeln, bis 1855.</title><origDate notBefore="1824" notAfter="1855">1824-55</origDate></head>
+<msContents><summary>Bibliographie der Zürcher Bibeln, bis 1855.</summary><msItem><note>101: Ursprünglich 1824 angelegt; 1855 ergänzt.</note></msItem><msItem><note>101a: Reinschrift von 101; mit Zusätzen.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 39,5/23,5. 1824-55. Geheftet. 10 SS..</extent></supportDesc></objectDesc></physDesc><history><provenance>Frühere Besitzerin: Evangelische Gesellschaft.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1769.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/58b30a344bf44c0d9bd2e5d88ce2987d">Ms Z I - XIV, LKR: Handschriftensammlung der Zentralbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

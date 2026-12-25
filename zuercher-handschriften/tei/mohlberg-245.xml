@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-245">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>S. Augustinus: Enarrationes in psalmos LX X V II—CI.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-245" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 31</idno><altIdentifier type="catalog"><idno>245</idno></altIdentifier></msIdentifier>
+<head><title>S. Augustinus: Enarrationes in psalmos <choice><unclear source="#abbyy">LX X V II—CI.</unclear><unclear source="#gemini">LXXVII–CL.</unclear></choice></title><origDate notBefore="1000" notAfter="1199">11./12. Jahrh.</origDate></head>
+<msContents><msItem><summary><author>S. Augustinus</author>: <title>Enarrationes in psalmos <choice><unclear source="#abbyy">LX X V II—CI.</unclear><unclear source="#gemini">LXXVII–CL.</unclear></choice></title></summary> (<locus from="1r">Bl. 1ʳ</locus>) <incipit>Incipit expositio Aurelii Augustini disertissimi presulis a psalmo septuagesimo septimo usque ad centesimum primum: Psalmus iste ea continet</incipit> ~ (<locus from="138r">138ʳ</locus>) <explicit>et ad beatitudinem suam perducat per J. Chr. ...</explicit> (<bibl>M. 36,982-37,1293</bibl>).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="140">140 Bl. (+ I, II).</measure><dimensions unit="cm"><note>29,7x21,6 cm.</note></dimensions></extent><collation><p>Unbeschrieben: Iʳ, IIᵛ.</p></collation></supportDesc></objectDesc><decoDesc><p>Roter Titel, rote Anfangsbuchstaben.</p></decoDesc><additions><p>(<locus>Iᵛ</locus>) Iste liber est monasterii Abbacie; <choice><unclear source="#abbyy">(lr)</unclear><unclear source="#gemini">(Iʳ)</unclear></choice> Abaccie Thuricensis; (<locus from="139v">139ᵛ</locus>) Liber hic est monasterii Abbacie Thuricensis. Diese Einträge 15./16. Jahrh.</p><p><choice><unclear source="#abbyy">(Ilv)</unclear><unclear source="#gemini">(IIᵛ)</unclear></choice> expositiones Aurelii et Augustini (12./13. Jh.); (<locus from="1r">1ʳ</locus>) Glosa psalterii pars secunda (15. Jh.).</p></additions><bindingDesc><p>Holzdeckel mit weissem Leder überzogen. Reste von zwei Schliessen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 245, S. 100.</bibl></source></recordHist></adminInfo><note>Zu vergleichen Ms Car. C 12.</note><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/05734f4b0e08414ea41beeb7714bdced">ZBcollections: S. Augustinus: Enarrationes in psalmos LXXVII-CI.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC05734f4b0e08414ea41beeb7714bdced">swisscollections: S. Augustinus: Enarrationes in psalmos LXXVII-CI.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

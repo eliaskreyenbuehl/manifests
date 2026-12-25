@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1833-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Vorlesungen, nachgeschrieben von Johannes Wild.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1833-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VIII 743</idno><altIdentifier type="weitere"><idno>Ms Z VIII 744</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VIII 745</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VIII 746</idno></altIdentifier><altIdentifier type="catalog"><idno>Z VIII 743-746.</idno></altIdentifier></msIdentifier>
+<head><title>Vorlesungen, nachgeschrieben von Johannes Wild.</title><origDate notBefore="1833" notAfter="1834">1833/34</origDate></head>
+<msContents><summary>Vorlesungen, nachgeschrieben von Johannes Wild.</summary><msItem><note>744: Strassen- und Brückenbau, von (Karl Ferdinand von) Ehrenberg, 1833. -</note></msItem><msItem><note>Diktate.</note></msItem><msItem><note>745 : Integralrechnung, von J. L. Raabe, 1833/34. 746 : Beschreibende und praktische Geometrie, von (Karl) F(erdinand) von Ehrenberg, 1833.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>4 Bände.</extent></supportDesc></objectDesc></physDesc><history><provenance>Herkunft: wie 741. 743: Höhere Arithmetik, von (Carl Heinrich) Graeffe, 1833.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1833.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/75fd8a1cb8b04afc90a0822d351679f9">Ms Z VIII 743 - 746: Vorlesungsnachschriften von Johannes Wild (1814-1894)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/129348848">Ehrenberg, Karl Ferdinand von</persName><persName type="druck" cert="medium">Ehrenberg</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100814719">Raabe, Joseph Ludwig</persName><persName type="druck" cert="high">J. L. Raabe</persName><note type="rolle">Verfasser (aut)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119421054">Wild, Johannes</persName><persName type="druck" cert="high">Johannes Wild</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

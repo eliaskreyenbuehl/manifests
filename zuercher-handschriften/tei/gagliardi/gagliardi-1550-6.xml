@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1550-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Mappe, enthaltend :</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1550-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 68</idno><altIdentifier type="catalog"><idno>68 :</idno></altIdentifier></msIdentifier>
+<head><title>Mappe, enthaltend :</title></head>
+<msContents><summary>Mappe, enthaltend :</summary><msItem n="1"><title>Von der Liebe des Liebenswürdigsten</title> (autograph ; 1 Heft) ; Betrachtung über Pflichten der Christen (autogr. ; 1 Heft).</msItem><msItem n="2"><title>Mein Glaubensbekenntnis von Christo</title>, 1778. -<note type="ueberlieferung">Autogr. 1 Heft.</note></msItem><msItem n="3"><title>Jesus, der Nazarener, der König der Juden</title>, Jan. 1791. -</msItem><msItem n="4"><title>Jesus von Nazareth, König der Juden</title>.<note type="ueberlieferung">Autogr. 1 Heft.</note></msItem><msItem n="5">Vorlesungen über die Geschichte Josephs..., 1794 (autogr. Fragm.; am Schlusse Widmung an Gräfin Bernstorf-Stolberg in Kopenhagen); Predigt am ausserordentlichen eidg. Bettag, 16. März 1794 (autograph); Gedanken zur Predigt vom 13. Sept. 1789 (auf der Rückseite: Wochenpromemoria; autogr.) etc. 1 Konvolut.</msItem></msContents><physDesc><objectDesc><supportDesc><extent>3 Hefte ; nur die Ueberschrift des ersten autograph.</extent></supportDesc></objectDesc></physDesc><history><origin>Geschrieben im Julius 1796. -</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1550.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/0ea978828fd44dd4a0053a2eda5331af">FA Lavater Ms 1 - 606: Dokumente von Johann Caspar Lavater (1741-1801) aus dem Besitz Georg Finsler (1819-1899)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

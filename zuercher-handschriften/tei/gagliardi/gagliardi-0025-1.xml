@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0025-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Aegidius Tschudi]: Wappenbuch schweizerischer und ausländischer Geschlechter.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0025-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 53</idno><altIdentifier type="former"><idno>39</idno></altIdentifier><altIdentifier type="catalog"><idno>A 53 (39).</idno></altIdentifier></msIdentifier>
+<head><title>[Aegidius Tschudi]: Wappenbuch schweizerischer und ausländischer Geschlechter.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary><author>[Aegidius Tschudi]</author>: <title>Wappenbuch schweizerischer und ausländischer Geschlechter</title>.</summary><msItem><note type="ueberlieferung">Nach einem früheren Katalogvermerk Kop. von Codex 174 der Stiftsbibl. Engelberg (s. den Katalog von Bened. Gottwald S. 162), der seinerseits von Nr. 1085 der Stiftsbibl. St. Gallen stammt (S. 401 des Katalogs von Gust. Scherrer).</note></msItem><msItem><note type="ueberlieferung">Das Orig. Tsch's verloren, vielfach von Joh. Stumpf für die Anlegung von Ms. A 42 a benutzt.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/21. (16..). 403 später bez. Bll. (Rest des Bandes leer).</extent></supportDesc></objectDesc><handDesc><p>Textergänzungen auf den linken Seiten, von derselben Hand.</p><p>Verweise auf St[umpf ?] etc. von einer späteren.</p></handDesc><decoDesc><p>1. Vgl. auch Ms B 132. Die Wappen ohne Vordruck in Wasserfarben und Tuschzeichnung, mit kurzen Beischriften.</p></decoDesc><additions><p>Vorn eingeklebt: Notiz J. J. Leus über Ergänzungen, die sich aus der <quote>Murischen Copey des Tschudi'schen Waapenbuchs</quote> ergeben.</p></additions><bindingDesc><p>Perg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 25.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-39816">e-manuscripta: Ms A 53</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/1368135/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4a0e9a720db445d592d669d95d741b1a">Ms A 53: Aegidius Tschudi: Wappenbuch schweizerischer und ausländischer Geschlechter</ref></bibl></listBibl><listBibl><bibl>(Haller II Nr. 1836.)</bibl></listBibl><listBibl><bibl>Ueber das Werk s. ferner Ild. Fuchs : Egidius Tschudis von Glarus Leben und Schriften (1805) Bd II S. 29 Nr. 6, und S. 31 Nr. 12, sowie Müller: Quellen Stumpfs S. 169ff.</bibl></listBibl><listBibl><bibl>Ein Register des vorliegenden Bandes von der Hand Joh. Leus in Ms L 535 Nr.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118624326">Tschudi, Aegidius</persName><persName type="druck" cert="high">Aegidius Tschudi</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

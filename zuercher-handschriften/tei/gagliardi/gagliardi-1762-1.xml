@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1762-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bauernchronik aus der Gegend von Weiningen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1762-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 677</idno><altIdentifier type="catalog"><idno>Z IV 677.</idno></altIdentifier></msIdentifier>
+<head><title>Bauernchronik aus der Gegend von Weiningen.</title><origDate notBefore="1700" notAfter="1899">(17. .-18..)</origDate></head>
+<msContents><summary>Bauernchronik aus der Gegend von Weiningen.</summary><msItem><note>Bl. 39r <quote>dem schwahger Schmid hab ich in Afholteren 6 R.</quote> 20 <quote>ß geben.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 4º. (17. .-18..). 40 Bll. Inhalt: Weinpreise 1428-1709 (<locus from="1">Bl. 1ff.</locus>); Notizen über Ereignisse der Jahre 1798-1802 (<locus from="11">Bl. 11 ff.</locus>) und, von anderen Händen, über die Jahre 1785 und 1805 (<locus from="17">Bl. 17f.</locus>) sowie 1767-73 und 1788-95 (<locus from="20">Bl. 20ff.</locus>); Erträgnisse des Jahres 1816 (<locus from="37r">Bl. 37r</locus>) sowie der Jahre 1782-83, 1807, 1777-84, 1786, 1771-73, 1778 (gestrichen), 1777-78, 1780, 1767-70 (<locus from="38" to="40">Bl. 38-40</locus>).</extent></supportDesc></objectDesc><bindingDesc><p>Geheftet.</p></bindingDesc></physDesc><history><origin>Die Chronik stammt aus Weiningen; s. Bl. 9 r und die Notiz betreffend den Pfarreinsatz im Jahre 1769. -</origin><provenance>Gesçhenk von Dr. R. Wegeli.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1762.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/16d0b9fffed64ec09aa25b4292428046">Ms Z IV 677: Bauernchronik aus der Gegend von Weiningen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/137350775">Wegeli, Rudolf</persName><persName type="druck" cert="high">R. Wegeli</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

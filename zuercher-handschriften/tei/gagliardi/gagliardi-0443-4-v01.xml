@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0443-4-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Schriften Martin Luthers.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0443-4-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 224</idno><altIdentifier type="former"><idno>App. 44</idno></altIdentifier><altIdentifier type="catalog"><idno>D. 224 (App. 44).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Schriften Martin Luthers.</title><origDate notBefore="1520" notAfter="1529">(152 .)</origDate></head>
+<msContents><summary>Kopienband: Schriften <author>Martin Luthers</author>.</summary><msItem n="1"><title>Tessaradecas consolatoria / pro la- borantibus et oneratis</title> <quote>/</quote> ... -<note type="ueberlieferung">Kop. nach dem Dr. Basel 1521. <locus from="1" to="54">Bl. 1-54</locus></note></msItem><msItem n="2"><title>De Libertate Christiana / disputacio</title> <quote>… / per autorem recognita. / Epistola eiusdem ad / Leonem decimum summum</quote> / <quote>pontificem.</quote> - Kop. nach dem Dr. Wittenberg 1521. <locus from="55" to="109">Bl. 55-109</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 15/10. (152 .). 109 später bez. Bil. Von einer einzigen Hand wohl ziemlich bald nach Erscheinen der Drucke kopiert.</extent></supportDesc></objectDesc><bindingDesc><p>Einband: gepr. Leder, mit Metallschliessen.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 444.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-0443-4 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1d5d263ab6a44796b42021d6b4eb1a4a">Ms D 224: Schriften Martin Luthers (1483-1546). Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118575449">Luther, Martin</persName><persName type="druck" cert="high">Martin Luthers</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

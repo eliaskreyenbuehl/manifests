@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0695-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[J. J. Scheuchzer] :</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0695-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 101</idno><altIdentifier type="weitere"><idno>Ms H 102</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 103</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms H 104</idno></altIdentifier><altIdentifier type="catalog"><idno>H 101-104.</idno></altIdentifier></msIdentifier>
+<head><title>[J. J. Scheuchzer] :</title><origDate when="1726">Ca. 1726.</origDate></head>
+<msContents><summary>[J. J. Scheuchzer] :</summary><msItem><note><quote>Index historiae patriae.</quote></note></msItem><msItem><note>4 Bände; I: 428 Bll.; I: 413 Bll.; III: 393 Bll.; IV: 324 Bll. (Foliierung in allen Bänden später).</note></msItem><msItem><note>Zu Ms H 41 gehörend (s. R. Steiger: Verz. des wiss. Nachlasses von J' J' Sch' [1933] S. 26 Nr. 42).</note></msItem><msItem><note type="ueberlieferung">Autogr. ; im Frühjahr 1726 vollendet.</note></msItem><msItem><note>Bd I (H 101): A-Escher.</note></msItem><msItem><note>Bd II (H 102): Eschi-Mathys.</note></msItem><msItem><note>Bd III (H 103): Mathys-Speir.</note></msItem><msItem><note>Bd IV (H 104): Speiser-Z.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 38/24. Ca. 1726.</extent></supportDesc></objectDesc><additions><p>Vorn in Bd I (H 101) Vorrede, mit Erklärung.</p></additions><bindingDesc><p>Orig.-einbände: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 695.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/e0846633d25446b6bc1d6deddb1d2a52">Ms H 83 - 150, 285 - 352, 366 - 367: Handschriften und Briefe aus dem Nachlass von Johann Jakob Scheuchzer (1672-1733)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

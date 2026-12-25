@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-106">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Evangelium Johannis.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-106" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 75</idno><altIdentifier type="former"><idno>App. 14</idno></altIdentifier><altIdentifier type="catalog"><idno>106</idno></altIdentifier></msIdentifier>
+<head><title>Evangelium Johannis.</title><origDate notBefore="1100" notAfter="1299">12./13. Jahrh.</origDate></head>
+<msContents><summary>Evangelium Johannis.</summary><msItem>(<locus from="2v" to="63v">Bl. 2ᵛ–63ᵛ</locus>) <title>Ewangelium secundum Johannem</title> (<locus from="63v">63ᵛ</locus>). <note>Voraus: (<locus from="1v" to="2r">1ᵛ–2ʳ</locus>) [Bedae] prologus: <quote>Hic est Johannes evangelista</quote> (<bibl>M. 92, 633-636</bibl>).</note> <note>Glossen zu beiden Seiten des Textes und zwischen den Zeilen: <quote>Omnibus divinae scripturae paginis evangelium excellit. 41</quote></note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="63">63 Bl.</measure><dimensions unit="cm"><note>25,8x15,5 cm.</note></dimensions></extent><collation><p>Alte Lagenbezeichnung: (<locus from="8v" to="9r">8ᵛ, 9ʳ</locus>) I, II ~ (<locus from="56v" to="57r">56ᵛ, 57ʳ</locus>) VII, VIII.</p></collation></supportDesc></objectDesc><additions><p><provenance>(<locus>Iᵛ</locus>): <quote>Ad testificandam laetitiam singularem, ex Bibliorum Hebraicorum manuscr. veré regio munere, quo Illustriss. Princeps Rohanaeus ornavit Bibliothecam civicam Tigur. levidense hoc munusculum offere eidem Bibliothecae, cen praerogativam, Joh. Jac. Vuolphius L. Gr. Prof. Idib. Septembr. 1632.</quote></provenance></p></additions><bindingDesc><p>Alter Holzdeckel mit weissem Leder. Pressung auf dem zweiten Deckel. Schliessen und Metallschmuck abgerissen. Auf dem zweiten Deckel (innen) aufgeklebt: Moralprinzipien in Schemata. Auf dem ersten (innen): <quote>Ewangelium Johannis glosatum</quote> (15. Jh.).</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 106, S. 41.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/1c4dc7a2330243e4b8557962a55dd45e">ZBcollections: Evangelium Johannis.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC1c4dc7a2330243e4b8557962a55dd45e">swisscollections: Evangelium Johannis.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

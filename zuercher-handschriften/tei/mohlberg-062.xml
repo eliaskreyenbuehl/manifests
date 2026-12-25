@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-062">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Jacobini de s. Georgio Recollectae primi libri decretalium.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-062" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 28</idno><altIdentifier type="former"><idno>127</idno></altIdentifier><altIdentifier type="catalog"><idno>62</idno></altIdentifier></msIdentifier>
+<head><title>Jacobini de s. Georgio Recollectae primi libri decretalium.</title><origDate notBefore="1500" notAfter="1599">16. Jahrh.</origDate></head>
+<msContents><summary><author>Jacobini de s. Georgio</author> <title>Recollectae primi libri decretalium</title>.</summary> (<locus from="1r" to="470r">Bl. 1ʳ–470ʳ</locus>) <incipit>De constitutionibus</incipit> ~ (<locus from="137v" to="470r">137ᵛ–470ʳ</locus>) <explicit>de arbitris.</explicit></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="476">476 Bl.</measure><dimensions unit="cm"><note>28,5x20,5 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 470ᵛ–476ᵛ.</p></collation><condition><p>Vorderdeckel halb verloren.</p></condition></supportDesc></objectDesc><handDesc><p>Von einer Hand geschrieben.</p></handDesc><additions><p>Vorne: Recolecte I. libri d[ecretalium Jac. de sancto] <choice><unclear source="#abbyy">lorgio utriusque__</unclear><unclear source="#gemini">iorgio utriusque ....</unclear></choice></p></additions><bindingDesc><p>Holzdeckel mit breitem gelblichem Lederrücken. Spur einer Schliesse.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 62, S. 23.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/e54e193be8424ca1b1857747105abdba">ZBcollections: Jacobini de s. Georgio Recollectae primi libri Decretalium.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCe54e193be8424ca1b1857747105abdba">swisscollections: Jacobini de s. Georgio Recollectae primi libri Decretalium.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

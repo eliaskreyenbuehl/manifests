@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-349">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bibel (Vulgata) mit Prologen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-349" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 179</idno><altIdentifier type="catalog"><idno>349</idno></altIdentifier></msIdentifier>
+<head><title>Bibel (Vulgata) mit Prologen.</title><origDate notBefore="1200" notAfter="1399">13./14. Jahrh.</origDate></head>
+<msContents>
+<summary>Bibel (Vulgata) mit Prologen.</summary>
+<msItem n="1">
+Altes Testament: (<locus from="4v" to="27r">Bl. 4ᵛ–27ʳ</locus>) <incipit>Incipit liber Geneseos</incipit> ~ (<locus from="387v" to="396v">387ᵛ–396ᵛ</locus>) <explicit>Incipit liber Macha­beorum secundus.</explicit>
+<note>Voraus:</note>
+<msItem n="a">(<locus from="1r" to="4r">1ʳ–4ʳ</locus>) <quote>Incipit prefacio s. Jeronimi presb. ad Paulinum de om- nibus diuinę hystorie libris: Frater Ambrosius</quote> (<bibl>M. 22, 540-549</bibl>)</msItem>
+<msItem n="b">(<locus from="4r" to="4v">4ʳ–4ᵛ</locus>) <quote>Incipit prologus s. Jeronimi presbiteri: Desiderii mei</quote> (<bibl>M. 28, 177-184</bibl>)</msItem>
+<note>Die Reihenfolge der Bücher ist die der Pariser Ueberlieferung des 13. Jahrh.</note>
+<note>Auf Nehemias (= Erdras II) folgt:</note> (<locus from="191v" to="197v">191ᵛ–197ᵛ</locus>) <title>Esdras II</title> <note>(= apocr. Esdras III)</note>
+<note>Vor den Parabolae Salomonis:</note> (<locus from="244r">244ʳ</locus>) <note>der Prolog:</note> <quote>Jungat epistola quos iungit sacerdotium</quote> (<bibl>M. 28, 1305-1308</bibl>)
+<note>Vor dem I. Buche der Machabäer:</note>
+<msItem n="a">(<locus from="374r">374ʳ</locus>) <note>Prologus:</note> <author>Rabanus</author> ad Ludovicum regem: <quote>Cum sim promptus;</quote></msItem>
+<msItem n="b">(<locus from="374r" to="374v">374ʳ–374ᵛ</locus>) <note>Item alius prologus:</note> <author>Rabanus</author> ad Geroldum: <quote>Memini me</quote> (<bibl>M. 109, 1125-1128</bibl>)</msItem>
+</msItem>
+<msItem n="2">
+Neues Testament: (<locus from="396v" to="411v">396ᵛ–411ᵛ</locus>) <incipit>Incipit Matheus evangelista</incipit> ~ (<locus from="490v" to="497r">490ᵛ–497ʳ</locus>) <explicit>Incipit liber Apocalipsis.</explicit>
+<note>Voraus: Prologi:</note>
+<msItem n="a">(<locus from="396v">396ᵛ</locus>) <quote>Matheus ex Judea</quote> (<bibl>M. 103, 273-274</bibl>)</msItem>
+<msItem n="b">(<locus from="396v" to="397r">396ᵛ–397ʳ</locus>) <quote>Matheus cum primo</quote> (<bibl>M. 114, 64-65</bibl>)</msItem>
+<note>Folgt:</note> (<locus from="497v" to="540v">497ᵛ–540ᵛ</locus>) <title>Incipiunt interpretationes Hebrei- corum nominum</title> <author>[Remigii Antissiodorensis]</author>: <incipit>Aaz apprehendens</incipit> ~ <explicit>Zusim consiliantes vel consiliatores eorum.</explicit>
+</msItem>
+</msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="540">540 Bl.²</measure><dimensions unit="cm"><note>14,9x10,7 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc>
+<p>Eine zierliche kleine Schrift. Von einer einzigen Hand.</p>
+</handDesc>
+<decoDesc>
+<p>Rote und blaue Anfangsbuchstaben. Zierliche Initialen. Einige figürliche Buchstaben: 1ʳ, 4ᵛ, 27ʳ, 145ʳ, 366ʳ, 432ᵛ, 464ᵛ u. a.</p>
+</decoDesc>
+<additions>
+<p>(1ʳ) Sum Rodolphi Gualtheri Tigurini, ex dono Jacobi Leonis. Anno 1547, 25. April.</p>
+<p>(IIᵛ) Rod. Gualtherus: Desine mirari, quod parvae tegmine nucis / Iliadam clausam fama vetusta refert: / Scribitur exiguo hoc, si nescis, codice Lector / Omnipatens maius quo nihil orbis habet.</p>
+<p>Der Handschrift lag bis 1929 ein Blatt bei, mit der Notiz: Codicem hunc membranaceum Sacrorum Bibliorum, venerandae antiquitatis, qui ex suppelectili libraria Rodolphi Gualtheri, Antistitis de Ecclesia Tigurina meritissimi haereditatis jure integer et incolumis ad me pervenit, ne posterum, nescientium sorte, quid distent aera lupinis, incuria male aliquando periret, Bibliothecae publicae Carolinae dono dedit. Joh. Casparus Hoffmeisterus Ling. Graec. Prof. Publ. atque Praepositus sacrorum redituum. Anno Chr. 1731. Aetatis suae LXXVII. —</p>
+</additions>
+<bindingDesc>
+<p>Gepresster Lederband (16. Jahrh.). Von zwei Schliessen eine erhalten. Auf den Kupferagraffen das Monogramm MA.</p>
+</bindingDesc>
+</physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 349, S. 150.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/46011478acd540998fc29f011fbebeb3">ZBcollections: Bibel (Vulgata) mit Prologen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC46011478acd540998fc29f011fbebeb3">swisscollections: Bibel (Vulgata) mit Prologen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

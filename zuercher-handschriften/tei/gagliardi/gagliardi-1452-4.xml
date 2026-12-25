@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1452-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Urbar des Schlosses Kefikon.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1452-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms V 122</idno><altIdentifier type="catalog"><idno>V 122.</idno></altIdentifier></msIdentifier>
+<head><title>Urbar des Schlosses Kefikon.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Urbar des Schlosses Kefikon.</summary><msItem><note>151 Bll. Anscheinend 1669 angelegt (Bl. 5 ^r^ das von diesem Jahre. datierte Allianzwappen von BM Joh. Kaspar Hirzel und seiner Gattin Katharina Orell), mit Nachträgen bis 1796.-Inhalt: Kaufbrief von 1650, Offnung von 1536, Rechte am Kefikerbach, Kaufbriefe von 1529 und 1626, Vertrag betr. den Ehrschatz von 1629, Eide, Bericht über die Huldigung vom 6. April 1651, Marchenbeschreibung von 1651, amtliche Zuschriften, Marchenbesetzung zwischen Ellikon und Kefikon (1781), Lehenbriefe, Erläuterung des Leibeigenrechtes, etc. Am Schlusse Verzeichnisse der Leibeigenen von Kefikon in Stammheim, Nussbaumen, Kilchberg, Lustorf, Hüttlingen und Mettendorf (<locus from="89">Bl. 89 ff.</locus>), 1770, sowie der Haushaltungen von Lustorf aus demselben Jahre (<locus from="98">Bl. 98ff.</locus>).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/20. (16..).</extent></supportDesc></objectDesc><bindingDesc><p>Lederband mit Pressung.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1452.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/258b6fe4b2f54dd695d3ccc7396f8ea5">Ms V 122: Urbar des Schlosses Kefikon</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

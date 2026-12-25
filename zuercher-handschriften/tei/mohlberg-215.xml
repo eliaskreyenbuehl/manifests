@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-215">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Einhardi vita et gesta Karoli M.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-215" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 363</idno><altIdentifier type="catalog"><idno>215</idno></altIdentifier></msIdentifier>
+<head><title>Einhardi vita et gesta Karoli M.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Einhardi vita et gesta Karoli M.</summary><msItem>(<locus from="2v">2ᵛ</locus>) <incipit>Gens Meroingorum de qua Franci</incipit> (<note>= c. 1</note>) ~ (<locus from="16v">16ᵛ</locus>) <explicit>summa devocione adimplere curavit</explicit> (<note>= c. 40</note>) (<bibl>gedr. O. Holder-Egger, Script. Rer. Germ. in usum scholarum, 1911, S. 2-41.</bibl>)</msItem><note>Voraus: a) (<locus from="1r" to="1v">1ʳ–1ᵛ</locus>) <author>[Walahfridi]</author> Prologus: <quote>Gloriosissimi imperatoris Karoli</quote> (<bibl>O. Holder-Egger, S. XXVIII f.</bibl>); b) (<locus from="1v" to="2v">1ᵛ–2ᵛ</locus>) Capitula libelli. Folgt: a) (<locus from="16v">16ᵛ</locus>) <quote>Hos tibi versiculos ad laudem maxime princeps</quote> (nur dieser Vers; <bibl>O. Holder-Egger, S. XXIX</bibl>); b) (<locus from="17r">17ʳ</locus>) Bemerkungen (von P. Nümagen) über Karolus Marcellus, Pippinus, Karolus Magnus.</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="17">17 Bl.</measure><dimensions unit="cm"><note>29,6x21,7 cm.</note></dimensions></extent><collation><p>Wasserzeichen: Ochsenkopf.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer Hand.</p></handDesc><decoDesc><p>Rote Überschriften, Kapitelzahlen, Initialen.</p></decoDesc><bindingDesc><p>Hellbrauner Pappband.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 215, S. 84.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 366"><p>Nr. 215 (C 363). Zu b (17ʳ): Statt: „über Karolus Marcellus“, lies: über Karolus Martellus.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/727de615cb58485491fc6ae6cb1750aa">ZBcollections: Einhardi vita et gesta Karoli M.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC727de615cb58485491fc6ae6cb1750aa">swisscollections: Einhardi vita et gesta Karoli M.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

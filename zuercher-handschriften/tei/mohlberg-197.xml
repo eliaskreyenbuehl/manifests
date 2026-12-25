@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-197">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Psalmi invitatorii et Officia propria mit Neumen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-197" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 174</idno><altIdentifier type="former"><idno>696</idno></altIdentifier><altIdentifier type="catalog"><idno>197</idno></altIdentifier></msIdentifier>
+<head><title>Psalmi invitatorii et Officia propria mit Neumen.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary>Psalmi invitatorii et Officia propria mit Neumen.</summary><msItem n="1">(<locus from="1r" to="10r">Bl. 1ʳ–10ʳ</locus>) Invitatoriumspsalm: <quote>Venite exultemus</quote> für 11 Feste.</msItem><msItem n="2">Officia propria:<msItem n="a">(<locus from="10r" to="13v">10ʳ–13ᵛ</locus>) <quote>De sancto Gregorio: Gloriosa sanctissimi sollempnia</quote> (RH. 7324);</msItem><msItem n="b">(<locus from="13v" to="16v">13ᵛ–16ᵛ</locus>) <quote>De annunciacione: Missus est;</quote></msItem><msItem n="c">(<locus from="16v" to="21r">16ᵛ–21ʳ</locus>) <quote>De s. Maria Magd.: Rogabat Ihesum quidam.</quote><note>Folgt: (<locus from="21v" to="36r">21ᵛ–36ʳ</locus>) Gesänge für: Lichtmess, Palmsonntag, Karfreitag, Karsamstag, Osterprozession und andere Prozessionen;</note></msItem><msItem n="d">(<locus from="36v" to="39v">36ᵛ–39ᵛ</locus>) <quote>de s. Gallo: Venerabilis Gallus diaconum;</quote></msItem><msItem n="e">(<locus from="40r" to="41r">40ʳ–41ʳ</locus>) <quote>de s. Petro: In plateis</quote> (Antiphonen);</msItem><msItem n="f">(<locus from="41r" to="44r">41ʳ–44ʳ</locus>) <quote>Vigilia mortuorum;</quote></msItem><msItem n="g">44ᵛ–45ᵛ) <quote>In dedicatione ecclesie: Visita quesumus domine</quote> (Responsorien);</msItem><msItem n="h">(<locus from="45v" to="46r">45ᵛ–46ʳ</locus>) <quote>de s. Afra: Gratias tibi domine</quote> (Antiphonen und ein Resp.);</msItem><msItem n="i">(<locus from="46v" to="49v">46ᵛ–49ᵛ</locus>) <quote>De s. Elisabeth: Letare Germania</quote> (unvollst.).<note>Folgt: (<locus from="50r" to="51v">50ʳ–51ᵛ</locus>) Fragment eines Totenoffiziums.</note></msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="51">51 Bl.</measure><dimensions unit="cm"><note>12,0x9,0 cm.</note></dimensions></extent></supportDesc></objectDesc><musicNotation><p>Mit Neumen.</p></musicNotation><decoDesc><p>Rote, zum Teil verzierte Anfangsbuchstaben und Titel.</p></decoDesc><bindingDesc><p>Holzdeckel mit rosa Leder überzogen.</p><p>Schliesse verloren.</p></bindingDesc></physDesc>
+<history><provenance>Aus einem Dominikanerinnenkloster (Oetenbach?; vgl. Ms C 172).</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 197, S. 76.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/edca4c28306441459776852e5733e060">ZBcollections: Psalmi invitatorii et officia propria</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCedca4c28306441459776852e5733e060">swisscollections: Psalmi invitatorii et officia propria</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

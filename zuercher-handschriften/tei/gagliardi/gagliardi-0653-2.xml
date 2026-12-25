@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0653-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Anonyme Zürcher- und Schweizerchronik. - [Von] der Statt Zürich Harkomen und Ihren Kriegen wass auch sonsten sich zugetragen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0653-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 401</idno><altIdentifier type="catalog"><idno>G 401.</idno></altIdentifier></msIdentifier>
+<head><title>Anonyme Zürcher- und Schweizerchronik. - [Von] der Statt Zürich Harkomen und Ihren Kriegen wass auch sonsten sich zugetragen.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Anonyme Zürcher- und Schweizerchronik. - [Von] <quote>der Statt Zürich Harkomen und Ihren Kriegen wass auch sonsten sich zugetragen.</quote></summary><msItem><note>Anscheinend Kompilation aus verschiedenen Quellen. .</note></msItem><msItem>S. 1-9 : <title>Die warhafftige Historia von 8: Felix und Regula</title>, <quote>wie die allhie zu Zürich ... sind gemartret worden.</quote></msItem><msItem>S. 11 -156 : <title>Der Siben Jehrige Zürrich Krieg</title>.</msItem><msItem>S. 157-221 : <title>Von der Statt Zürrich Sachen</title>, <quote>wie sy anfangs erbauwen, wer sy gstifft, auch wie alle ihre kilchen erbauwen worden.</quote> - Auszug der zürcherischen Materien aus der Chronik Brennwalds.</msItem><msItem>S. 222-293: <title>Der Schwaben Krieg</title>.</msItem><msItem>S. 294-311 : <quote>Folgen andere Sachen So sich hin und wider begeben</quote> (Locarner Flüchtlinge 1554, Plappartkrieg 1458, Ungewitter 1658).</msItem><msItem>S. 312-407: <title>Waldmans Ufflauff</title>.</msItem><msItem>S. 408-518: <title>Hertzog Carle von Burgund</title> (Burgunderkriege).</msItem><msItem>S. 518-526 : <title>Ein neuwe Unruhe zu Zürrich</title> (Hohenburghandel).</msItem><msItem>S. 526: <quote>Conrad Hoffman,</quote> 1512.</msItem><msItem>S. 527-532: <title>Der Bundt mit Strassburg</title>, 1584.</msItem><msItem>S. 533-538: <title>Pulffers Enttzündung</title> (Explosionen an verschiedenen Orten 1521-1642).</msItem><msItem>S. 539-541 : <title>Ein Blinder Magister</title> (Ulrich Schönberger aus der Oberpfalz, † 1642 in Königsberg).</msItem><msItem>S. 542-571 : <title>Das ist das Euangelly Sanct Jacobi</title> ... <quote>von der Geburt Mariae der Mutter Gottes.</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/16. (16..). 500 urspr. bez. SS. (Paginierung: 1-9, 11-312, 383-571).</extent></supportDesc></objectDesc><handDesc><p>Durchwegs von einer Hand.</p></handDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 653.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/183bff59bdc149568a5b6ba9200aadcf">Ms G 401: Anonyme Zürcher- und Schweizerchronik</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

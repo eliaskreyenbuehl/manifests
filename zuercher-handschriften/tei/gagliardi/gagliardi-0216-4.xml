@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0216-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband zur Kirchengeschichte: Katholische Glaubenslehre, Polemik gegen den Zürcher Katechismus von 1598.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0216-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 96</idno><altIdentifier type="former"><idno>307</idno></altIdentifier><altIdentifier type="catalog"><idno>B 96 (307).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband zur Kirchengeschichte: Katholische Glaubenslehre, Polemik gegen den Zürcher Katechismus von 1598.</title><origDate notBefore="1600" notAfter="1699">(16/17..)</origDate></head>
+<msContents><summary>Sammelband zur Kirchengeschichte: Katholische Glaubenslehre, Polemik gegen den Zürcher Katechismus von 1598.</summary><msItem n="1">Darlegung der katholischen Glaubenslehre an Beispielen aus dem Leben des hl. Gallus, als Gegenschrift gegen die Reformation. -<note>Reg. dazu unter Nr. 3. <locus from="1" to="386">Bl. 1-386</locus></note></msItem><msItem n="2"><title>Reformierter zürichischer Catechismus</title>, <quote>das ist wahrer, christlicher und catholischer Bericht über den zürichischen Catechismum,</quote> ca. 1598.<note>Polemik dagegen. <locus from="391" to="415">Bl. 391-415</locus></note></msItem><msItem n="3">Register zu Nr. 1. <locus from="418" to="442">Bl. 418-442</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/17. (16/17..). 442 später bez. Bll.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: beschriebenes Perg.-fragm.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 216.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-codices"><ref target="https://www.e-codices.unifr.ch/de/list/one/zbz/B0096">e-codices: Ms B 96</ref> · <ref type="iiif-manifest" target="https://e-codices.ch/metadata/iiif/zbz-B0096/manifest.json">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/02010d42944845bc978c6b14f766fb99">Ms B 96: Sammelband zur Kirchengeschichte: Katholische Glaubenslehre, Polemik gegen den Zürcher Katechismus von 1598 (Dauerleihgabe St. Gallen)</ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/9200211/en_list_one_zbz_B0096">Europeana: Zürich, Zentralbibliothek, Ms. B 96 : Collection of doctrinal theology lessons; diatribe a</ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/92004/object_CHZBZ_MS_B_96_____3M08KB4">Europeana: Zürich, Zentralbibliothek, Ms. B 96 : Collection of doctrinal theology lessons; diatribe a</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

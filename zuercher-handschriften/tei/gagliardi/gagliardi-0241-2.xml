@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0241-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Joh. Kd Füssli?]: Tag-Register einer Lust Reise durch die ineren Cantons des Schweizer Lands, vom Jahr 1766.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0241-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 149</idno><altIdentifier type="former"><idno>597</idno></altIdentifier><altIdentifier type="catalog"><idno>B 149 (597).</idno></altIdentifier></msIdentifier>
+<head><title>[Joh. Kd Füssli?]: Tag-Register einer Lust Reise durch die ineren Cantons des Schweizer Lands, vom Jahr 1766.</title><origDate when="1766">(Ca. 1766)</origDate></head>
+<msContents><summary>[<author>Joh. Kd Füssli</author>?]: <title>Tag-Register einer Lust</title> Reise durch die ineren Cantons des Schweizer Lands,  vom Jahr 1766.</summary><msItem><note><quote>53 später bez. Bll. Unter Führung F's, mit vier Begleitern (Amtmann Hch Escher, Leonh. Ziegler d. Ä. und J. und Joh. Escher).</quote></note></msItem><msItem><note><quote>Route : Zürich, Zug, Küssnacht, Gersau, Brunnen, Schwyz, Altdorf, Gotthard, Muottatal, Glarus, Etzel, Einsiedeln, Schwyz, Stans, Engelberg, Sarnen, Luzern, Muri, Baden, Zürich. -</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 23/18. (Ca. 1766).</quote></extent></supportDesc></objectDesc><handDesc><p><quote>Hand von Ms B 142, mit Korrekturen F's.</quote></p></handDesc><bindingDesc><p><quote>Orig.-einband: Halbperg.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 241.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/fb71362c120d4958acc6b41d9c10c897">Ms B 149: Tag-Register einer Lust Reise durch die ineren Cantons des Schweizer Lands, vom Jahr 1766</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/104052481">Füssli, Johann Konrad</persName><persName type="druck" cert="high">Kd Füssli?</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

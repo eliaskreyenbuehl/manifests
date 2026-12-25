@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0646-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Jak. Steinfels]: Neuste Geschichte der Edeln Familie v. Hallwil im Kirchspiel Seengen Berngebiets 1781.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0646-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 341</idno><altIdentifier type="catalog"><idno>G 341.</idno></altIdentifier></msIdentifier>
+<head><title>[Jak. Steinfels]: Neuste Geschichte der Edeln Familie v. Hallwil im Kirchspiel Seengen Berngebiets 1781.</title><origDate when="1831">1831</origDate></head>
+<msContents><summary>[<author>Jak. Steinfels</author>]: <title>Neuste Geschichte der Edeln Familie v. Hallwil</title> <quote>im Kirchspiel Seengen Berngebiets 1781.</quote></summary><msItem><note type="ueberlieferung">Ident. mit Ms P 6139.</note></msItem><msItem><note type="ueberlieferung">Verkürzte Überarbeitung abgedr. in der Neuen Zürcher Zeitung, Jan. 1905.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/17. 1831. 115 später bez. Bll. Kop. von verschiedenen Händen, darunter die von Sal. Hess (s. Bl. 113ᵛ).</extent><collation><p>Am Schlusse mitten im Satze abbrechend.</p></collation></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 646.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/898278e6a88b438280588ed460ae0869">Ms G 341: Neuste Geschichte der Edeln Familie v. Hallwil im Kirchspiel Seengen Berngebiets</ref></bibl></listBibl><listBibl><bibl>Die Darstellung St's liegt der Erzählung Franziska Romana von Hallwil" von A. E. Fröhlich im Schweiz. Jahrbuch für 1857" S. 7 ff. zugrunde (in Buchform neu hg. von R. Bosch 1931).</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089562209">Steinfels, Hans Jakob</persName><persName type="druck" cert="medium">Steinfels</persName><note type="rolle">Verfasser (aut)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116768851">Hess, Salomon</persName><persName type="druck" cert="high">Sal. Hess</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

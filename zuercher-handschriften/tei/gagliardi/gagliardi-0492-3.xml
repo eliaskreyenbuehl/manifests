@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0492-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>J. J. Hirschgartner: Handschriftliche Zürcher Zeitungen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0492-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms E 122</idno><altIdentifier type="weitere"><idno>Ms E 123</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms E 124</idno></altIdentifier><altIdentifier type="catalog"><idno>E 122-124.</idno></altIdentifier></msIdentifier>
+<head><title>J. J. Hirschgartner: Handschriftliche Zürcher Zeitungen.</title><origDate notBefore="1776" notAfter="1797">1776-97.</origDate></head>
+<msContents><summary><author>J. J. Hirschgartner</author>: Handschriftliche Zürcher Zeitungen.</summary><msItem><note>3. E 123 (Rückentitel: <quote>Tom VI).</quote></note></msItem><msItem n="1"><title>Nova Turici collecta</title> bezw. (ab 2. Jan. 1778) <quote>Zürichersche geschriebene Zeitung,</quote> 15. Nov. 1776-23. Okt. 1778. -<note>An das Pfarrhaus Kloten und von dort an das Amtshaus Embrach adressierte Versand-Exemplare der Zeitung, deren Originale in Ms S 631 ff. erhalten sind.</note></msItem><msItem n="2"><title>Zürcherische Staats-anzeigen aliaque nova Turicensia</title>, <quote>aus den Stadt- u. Unterschreiber- Manualen, auch aus andern Nachrichten,</quote> 1786-89. -<note>Jahrweise zusammengestellt, doch stehen gelegentlich Nachrichten vom Ende eines Jahres am Anfang des folgenden; die Auszüge sind also laufend gemacht worden.</note></msItem><msItem>Bl. 101-283 E 124 ( Rückentitel : <quote>Tom. VII):</quote> Fortsetzung der <quote>Staatsanzeigen,</quote> 1790-94. -</msItem><msItem>E 125 (Rückentitel: <quote>Staats-Anzeigen 1795 bis 97):</quote> Fortsetzung des vorigen Bandes, fast durchwegs von derselben Hand.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 35/21. 1776-97. Pappbände. E 122: 283 später bez. Bll.; E 123: 447 später bez. Bll.; E 124: 134 später bez. Bll. Vgl. über diese Zeitungen (L. Weisz) : Eine handgeschr. Zürcher Zeitung ... (Zürich 1933) S.</extent><collation><p>Teilweise in unrichtiger Reihen- Bl. 1-100 folge gebunden.</p></collation></supportDesc></objectDesc><handDesc><p>Durchwegs von H's Hand, aber hie und da mit Zusätzen eines Empfängers.</p><p>Fast durchwegs von einer einzigen, unbekannten Hand.</p><p>Von derselben Hand wie Ms E 123 Nr. 2.</p></handDesc><additions><p>Hinten Inh.-übersicht über den ganzen Band.</p><p>Hinten Inh.-übersicht.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 492.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/3f546ee1b13246da850d071a2417a76a">Ms E 122-124: Handschriftliche Zürcher Zeitungen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1069356654">Hirschgartner, Hans Jakob</persName><persName type="druck" cert="high">J. J. Hirschgartner</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

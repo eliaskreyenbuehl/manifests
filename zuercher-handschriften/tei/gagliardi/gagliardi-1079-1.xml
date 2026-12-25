@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1079-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefbände: Nachrichten über zürcherische und schweizerische Lokalereignisse, von Gerichtschreiber Joh. Frieß und Präzeptor Joh. Hch Nötzli an Landvogt J. J. Leu zu Grüningen, 1690-95.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1079-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 526a</idno><altIdentifier type="weitere"><idno>Ms L 526b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 526c</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms L 526d</idno></altIdentifier><altIdentifier type="catalog"><idno>L 526 a - d .</idno></altIdentifier></msIdentifier>
+<head><title>Briefbände: Nachrichten über zürcherische und schweizerische Lokalereignisse, von Gerichtschreiber Joh. Frieß und Präzeptor Joh. Hch Nötzli an Landvogt J. J. Leu zu Grüningen, 1690-95.</title><origDate notBefore="1690" notAfter="1695">1690-95.</origDate></head>
+<msContents><summary>Briefbände: Nachrichten über zürcherische und schweizerische Lokalereignisse, von Gerichtschreiber Joh. Frieß und Präzeptor Joh. Hch Nötzli an Landvogt J. J. Leu zu Grüningen, 1690-95.</summary><msItem><note type="ueberlieferung">Originale.</note></msItem><msItem><note>Nach den beiden Korrespondenten chronol. geordnet. -</note></msItem><msItem><note>Bd I (L 526 a) : Briefe aus den Jahren 1690/91. Bd II (L 526 b): Ebenso, 1692.</note></msItem><msItem><note>Bd III (L 526 c): Ebenso, 1693. • Bd IV (L. 526 d) : Ebenso, 1695.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 22/17. 1690-95. Pappbände. 4 Bde; I: 395 Bll.; II: 363 Bll.; III: 383 Bll.; IV: 363 Bll. Foliierung später.</extent></supportDesc></objectDesc><additions><p>Auf den von Joh. Leu geschriebenen Titelblättern je Exlibris Nr. 1 J. Leu (in Bd II abgelöst).</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1079.</bibl></source></recordHist><note type="bereinigung">Signatur nach Kopf und Nachbarn berichtigt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/de72d9e478d94e68a0c2db6c5a7a25ef">Ms L 526 a - d: Briefbände: Nachrichten über zürcherische und schweizerische Lokalereignisse, von Gerichtschreiber
+Joh. Frieß und Präzeptor Joh. Hch Nötzli an Landvogt J. J. Leu, zu Grüningen, 1690-95</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089529678">Nötzli, Hans Heinrich</persName><persName type="druck" cert="high">Joh. Hch Nötzli</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089529252">Fries, Johannes</persName><persName type="druck" cert="high">Joh. Frieß</persName><note type="rolle">Verfasser (aut)</note></person><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663508">Leu, Hans Jakob</persName><persName type="druck" cert="high">J. J. Leu</persName><note type="rolle">Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

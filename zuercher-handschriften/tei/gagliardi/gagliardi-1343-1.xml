@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1343-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Reißbeschreibung durch Italien, ge- than im Jahr ... 1711.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1343-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 512</idno><altIdentifier type="weitere"><idno>Ms S 513</idno></altIdentifier><altIdentifier type="catalog"><idno>S 512-513.</idno></altIdentifier></msIdentifier>
+<head><title>Reißbeschreibung durch Italien, ge- than im Jahr ... 1711.</title><origDate when="1711">1711</origDate></head>
+<msContents><summary><quote>Reißbeschreibung durch Italien, ge- than im Jahr</quote> ... <quote>1711.</quote></summary><msItem><note>Begleiter (s. S. 3) : Joh. Hch Scheuchzer, Abr. Biermann, Mathias Landolt, Ludwig Lavater und Jak. Burckhardt.</note></msItem><msItem><note>Nach dem sog. Blauen Katalog wäre der Verfasser ein Fäsi.</note></msItem><msItem><note>Band I enthält die Reise von Zürich bis Rom, Band II die Weiterreise über Neapel, Florenz, Piacenza, Verona, den Comersee und den Splügen.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 17/10. 2 Pappbände; I: S. 1-569; II: S. 577-1337 (urspr. bez.) + 3 unbez. Bll. Verfasser nicht genannt; vielleicht der Verfasser der Verse auf dem unbez. Blatte nach dem Titelblatt, Joh. Jak. Scheuchzer.</extent></supportDesc></objectDesc><decoDesc><p>In II mehrere Kupferstiche eingeheftet; hinten ein Verzeichnis der Gasthäuser und der Geldsorten.</p></decoDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1343.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/053b5f9a6e39468b802e7f070364cd8e">Ms S 512 - 513: Beschreibung einer Italienreise 1711</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

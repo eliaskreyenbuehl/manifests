@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1408-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappen: Grafschaft Kiburg.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1408-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 423</idno><altIdentifier type="weitere"><idno>Ms T 423a</idno></altIdentifier><altIdentifier type="catalog"><idno>T 423 &amp; a.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappen: Grafschaft Kiburg.</title></head>
+<msContents><summary>Sammelmappen: Grafschaft Kiburg.</summary><msItem n="1"><title>Das Grafschafft-Recht zu Kyburg</title>. - In 65 Artikeln.<note>Hinten Inhaltsverzeichnis.</note></msItem><msItem n="1a">1 a. Erbrecht der Grafschaft Kiburg. -<note type="ueberlieferung">Abschrift, beglaubt von Landschreiber J. Geilinger, 1816.</note></msItem><msItem n="2"><title>Der Graffschafft Kyburg Offnung, Alt- Herkommen und Recht</title>. - Ueberschrift und Zusätze von Hans Wilpert Zoller. 175 SS.</msItem><msItem n="3">Waldmannscher Spruchbrief, 1489, und Kappeler Brief, 1532. -<note type="ueberlieferung">Kopie. 72 SS.</note></msItem><msItem n="4"><title>Nachricht: Welçhermaßen an einem offentlichen Landtag zu Kyburg das Malefitz gefüehrt wird</title>. 12 Bll. T 423 a:</msItem><msItem n="5">Zusammenstellungen zur Bevölkerungsstatistik der Grafschaft im Allgemeinen sowie der Gemeinden bzw. Dörfer Bäretswil, Bauma, Bülach, Ettenhausen (Rodel mit den Namen aller Einwohner), Kiburg, Kloten, Laufen, Oberglatt, Pfäffikon, Wallisellen und Bassersdorf, meist aus den Jahren 1732-38. Mit verschiedenen Schriftstücken zur Rechts- und Wirtschaftsgeschichte der Grafschaft, 1558-1736.</msItem><msItem n="6"><title>Verzeichnuß, wie</title> <quote>... Schaffhausen jewyligen Herren Vögten zu Kyburg den Zehenden verlihen,</quote> 1622-1752.</msItem><msItem n="7">Landschreiber <author>Salomon Hegner</author>: Verzeichnis der Landschreiber von Kiburg, 1459- 1705. -<note>Mit Nachträgen.</note></msItem><msItem n="8"><author>Prof. Hch Escher</author>: <title>Geschichte der Grafschaft Kiburg</title>. -<note type="ueberlieferung">Autogr. Entwurf.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>2 Mappen: T 23: Nr. 1-4; T 423a: Nr. 5-8. T 423: 1 Band.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1408.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/173c46b5fe3e4c5cbeb54c18a54a2170">Ms T 423 &amp; a: Grafschaft Kyburg, Sammelmappe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1074199448">Hegner, Salomon</persName><persName type="druck" cert="high">Salomon Hegner</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116569182">Escher, Heinrich</persName><persName type="druck" cert="high">Hch Escher</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

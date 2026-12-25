@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1384-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Stein am Rhein.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1384-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 129</idno><altIdentifier type="catalog"><idno>T 129.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Stein am Rhein.</title><origDate notBefore="1656" notAfter="1800">1739-41, 1698-1765, 1800, 1656</origDate></head>
+<msContents><summary>Sammelmappe: Stein am Rhein.</summary><msItem><note>Schriftstücke betr. die Rechtsverhältnisse von Stein und die Unruhen 1739-41 (Nr. 1), betr. Ramsen, Dörflingen, Stockach und die Grafschaft Nellenburg, 1698-1765 (Nr. 2), Briefentwürfe von Joh. Hch Schinz betr. die Dominikal- und Rustikalsteuern in Ramsen und Dörflingen (Nr. 3), Schriftstücke betr. den Prozess des Joh. Messmer von Dörflingen, 1800 (Nr. 4), Urkunde betr. Schadloshaltung von Joh. Hch Holzhalb durch den Rat von Stein a.Rh., 1656 (Nr. 6) etc.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1384.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/71ec07d75fcf4a0cbae2084b9dc145da">Ms T 129: Stein am Rhein, Sammelmappe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Schinz</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

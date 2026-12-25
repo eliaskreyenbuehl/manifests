@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-293">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Didymus: De spiritu sancto.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-293" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 131</idno><altIdentifier type="catalog"><idno>293</idno></altIdentifier></msIdentifier>
+<head><title>Didymus: De spiritu sancto.</title><origDate notBefore="0800" notAfter="0999">9./10. Jahrh.</origDate></head>
+<msContents><summary><author>Didymus</author>: <title>De spiritu sancto</title>.</summary>(<locus from="1v">Bl. 1ᵛ</locus>) <incipit>Incipit liber Didimi de spiritu sancto: Omnibus quidem</incipit> ~ (<locus from="23v">23ᵛ</locus>) <explicit>bene spiritus sanctus locutus est per Esaiam prophetam ad patres</explicit> | (<note>unvollst.</note>) <bibl>(M. 23, 109-135)</bibl>. <note>Voraus: (<locus from="1v">1ᵛ</locus>) <quote>Incipit praefatio sancti Hieronimi presbiteri de spiritu sancto: sancti Didimi Alexandrini: Dum in Babylone</quote> <bibl>(M. 107-110)</bibl>.</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="23">23 Bl. + 1.</measure><dimensions unit="cm"><note>26,0x17,7 cm.</note></dimensions></extent><collation><p>Alte Lagenbezeichnung: (<locus from="7v">7ᵛ</locus>) I, (<locus from="15v">15ᵛ</locus>) II, (<locus from="23v">23ᵛ</locus>) III.</p></collation></supportDesc></objectDesc><handDesc><p>Von einem einzigen Schreiber.</p></handDesc><decoDesc><p>Titel in roter grosser Kapitalschrift.</p></decoDesc><additions><p>(<locus from="1r">1ʳ</locus>) alte Signatur: D 24 (gestrichen).</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 293, S. 123.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 374"><p>Nr. 293 (Car. C 131). Beschreibung der Hs: Bruckner, Scriptoria IV S. 82, Anm. 25: „Von einer sehr sorgfältigen, schönen Hand, in voller Rundung, unter westlichem Einfluss, aus der Mitte oder 2. Hälfte des 9. Jhs. Ligaturen wie re, st, et, charakteristisch unziales d, g in touronisierender Rundung, N im Wort, s mit weitem Bogen. An Kürzungen vgl. u. a. <hi rend="italic">qd</hi> <choice><unclear source="#abbyy">,quod£, qwo ,quoniam‘.</unclear><unclear source="#gemini">‚quod‘, quo ‚quoniam‘.</unclear></choice> Griechische Wörter sind überstrichen“. Ebenda: Taf. VII reproduziert f. 2ʳ. Nach Bruckner (S. 81) gehört diese Hs mit Car. C 123, 132, 146 in eine Gruppe, bei der „sich an eine gemeinsame Schriftheimat denken lässt, die vielleicht Zürich ist“.</p></note></adminInfo><surrogates><bibl type="digitalisat" source="#BibliothecaLaureshamensisdigital"><ref target="https://bibliotheca-laureshamensis-digital.de/view/zbz_mscarc131">Bibliotheca Laureshamensis digital: Zürich, Zentralbibliothek, Ms. Car. C 131 (doi:10.11588/diglit.9133)</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/da38a40a1a474255ba32722b9c2dcb6d">ZBcollections: Didymus: De spiritu sancto</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCda38a40a1a474255ba32722b9c2dcb6d">swisscollections: Didymus: De spiritu sancto</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

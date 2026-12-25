@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0790-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Richter- unnd Satzung Bůch, wie das under dem alten Regiment der Statt Zürich gewësen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0790-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 80</idno><altIdentifier type="catalog"><idno>J80.</idno></altIdentifier></msIdentifier>
+<head><title>Richter- unnd Satzung Bůch, wie das under dem alten Regiment der Statt Zürich gewësen.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary><title>Richter- unnd Satzung Bůch</title>, <quote>wie das under dem alten Regiment der Statt Zürich gewësen.</quote></summary><msItem><note type="ueberlieferung">Orig.-einband: Perg. 95 urspr. bez. Bll. + 12 unbez. Bll. Inh.-verz. Kop. einer kurz vor 1336 entstandenen Redaktion des sog. zürcherischen Richtebriefs, von den bisher bekannten zwei älteren Fassungen verschieden, s. Hans Georg Wirz: Eine unbekannte Redaktion des Zürcher Richtebriefs, in der Festschrift für Ger. Meyer von Knonau, S. 239 ff. Von der Hand von Stiftschreiber Hans Hch Müller (s. die Notizen von Joh. Hch Schinz in der Beilage).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 30/20. (16..).</extent></supportDesc></objectDesc><additions><p>Die rechts beigesetzten Zahlen beziehen sich auf den Abdruck des Richtebriefs im Arch. f. Schweizergesch. V S. 154 ff.</p><p>Hinten ausführliches Inh.-verz.</p><p>Vorn Exlibris Müller.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 790.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/17fc78ecffd0491e949f5df47d236d24">Ms J 80: Richter- unnd Satzung Buch, wie das under dem alten Regiment der Statt Zürich gewesen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0224-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Gregor Mangolt; Schweizer Chronik bis 1620 (Haller I I I Nr. 790).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0224-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 114</idno><altIdentifier type="former"><idno>158</idno></altIdentifier><altIdentifier type="catalog"><idno>B 114 (158).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Gregor Mangolt; Schweizer Chronik bis 1620 (Haller I I I Nr. 790).</title><origDate notBefore="1590" notAfter="1620">(16/17..)</origDate></head>
+<msContents><summary>Kopienband: Gregor Mangolt; Schweizer Chronik bis 1620 (Haller I I I Nr. 790).</summary><msItem n="1"><author>Gregor Mangolt</author>: <title>Von Anfang und Stifftung der Stifft und Clöster</title>, <quote>zusamengetragen durch G' M' im Jar 1561.</quote> - Notizen über den Ursprung schweizerischer und ausländischer Klöster.<note>Mit Vorrede.</note><note>Ohne ersichtliche Ordnung.</note></msItem><msItem n="2">Notizen und Kollektaneen zur Geschichte der Eidgenossenschaft, von den ältesten Zeiten bis ca. 1620. -<note>Z. T. nach bestimmten Gesichtspunkten, ohne jede chronol. Ordnung gegliedert, anscheinend von einem <quote>Felix von Birch,</quote> z. T. nach J. J. Wick, Zoller u. a. gesammelt (s. S. 213/14). -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/16. (16/17..).</extent></supportDesc></objectDesc><additions><p>Reg. am Ende des Bandes. S. 1-99</p><p>Hier- S. 103-214 auf Reg. zu Nr. 1.</p></additions><bindingDesc><p>Orig.-einband: Perg. 214 urspr. bez. SS. + 3 unbez. Bll. Reg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 224.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f356e4b5444048c1b147a92ca934452d">Ms B 114: Kopienband: Gregor Mangolt; Schweizer Chronik bis 1620</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119752085">Mangolt, Gregor</persName><persName type="druck" cert="high">Gregor Mangolt</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

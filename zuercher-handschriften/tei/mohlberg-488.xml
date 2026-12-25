@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-488">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sermones de tempore von Advent bis Gründonnerstag.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-488" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 118</idno><altIdentifier type="catalog"><idno>488</idno></altIdentifier></msIdentifier>
+<head><title>Sermones de tempore von Advent bis Gründonnerstag.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary>Sermones de tempore von Advent bis Gründonnerstag.</summary><note>Voraus: (<locus from="1r" to="1v">1ʳ–1ᵛ</locus>) Rest einer bischöflichen Urkunde (15. Jh.) und eine Komputtafel mit den Jahren 1426 bis 1448.</note><msItem n="1"><author>[Peregrini O. P.]</author> <title>sermones</title>: (<locus from="2r">Bl. 2ʳ</locus>) <incipit>In prima dominica adventus domini: Cum appropin- quaret Jesus Jerosolimam ... Tempus quod hodie incipit, et durat usque ad Nativitatem domini</incipit> ~ (<locus from="176r">176ʳ</locus>) <explicit>Rogemus dominum, ut det nobis sic cenare secum in cena penitentie ut possimus tandem cenare cum eo in cena glorie. Quod nobis ...</explicit></msItem><note>Folgt: (<locus from="176v" to="177v">176ᵛ–177ᵛ</locus>) Späte Abschrift (15. Jh.) eines Sermo de septuagesima: <incipit>Exiit qui seminat ... Ante Christi adventum de- sertus fuit hic mundus</incipit> ~ <explicit>ad patriam celestem.</explicit></note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="177">177 Bl.</measure><dimensions unit="cm"><note>17,0x11,7 cm.</note></dimensions></extent><collation><p>Fehlerhafte Pagination: S. 57-60 sind zweimal gezählt.</p></collation></supportDesc></objectDesc><handDesc><p>Verschiedene Hände.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p><provenance>(<locus from="2r">2ʳ</locus>) Liber Monasterij B.M.V. in Rheinaw.</provenance></p></additions><bindingDesc><p>Schwarzer Pappband mit Lederrücken und -ecken. Vier Bänder zum Zubinden abgerissen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 488, S. 217.</bibl></source></recordHist></adminInfo><listBibl>Vgl. zum Text: <bibl>Mss C. 138 (Nr. 165)</bibl>, <bibl>Car. C 165 (Nr. 328)</bibl>, <bibl>Rh. 107 (Nr. 477)</bibl>, <bibl>Rh. 115 (Nr. 485)</bibl>, <bibl>Rh. 118 (Nr. 488)</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/24e5d44697f7450ba94b99e535019d75">ZBcollections: Sermones de tempore von Advent bis Gründonnerstag</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC24e5d44697f7450ba94b99e535019d75">swisscollections: Sermones de tempore von Advent bis Gründonnerstag</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

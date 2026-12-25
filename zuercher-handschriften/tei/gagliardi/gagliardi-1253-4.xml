@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1253-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Enthält die Abteilungen XV Erotica, Schilderungen, Stimmungsgedichte, Lieder und leichtere Lyrik (1870-71 ; 37 SS.),</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1253-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms R 565</idno><altIdentifier type="catalog"><idno>R 565 :</idno></altIdentifier></msIdentifier>
+<head><title>Enthält die Abteilungen XV Erotica, Schilderungen, Stimmungsgedichte, Lieder und leichtere Lyrik (1870-71 ; 37 SS.),</title><origDate notBefore="1869" notAfter="1874"></origDate></head>
+<msContents><summary>Enthält die Abteilungen <quote>XV Erotica, Schilderungen, Stimmungsgedichte, Lieder und leichtere Lyrik</quote> (1870-71 ; 37 SS.),</summary><msItem n="16">XVI. Oden (1870-72; 10 SS. bzw. Bll.),</msItem><msItem n="17">Gelegenheits- u. Vermischte Gedichte (1870-72; 31 SS.),</msItem><msItem n="18">Erzählendes u. Lyrik in strengeren Formen (1870-71; 43 SS.),</msItem><msItem n="19"><quote>Vaterländisches. Volkstümliches. Versuche im Dialekt</quote> (enthält nur ein Gedicht <quote>Die alten Schweizer,</quote> 1869; 2 SS.),</msItem><msItem n="20">Distichen. Sprüche u. Epigramme (1870; 28 SS.),</msItem><msItem n="21">Vermischte Gedichte (172; 11 SS.),</msItem><msItem n="22">Sapphische Oden (1872-73; 18 Bll.),</msItem><msItem n="23">Alkäische Oden (1872; 12 Bll.),</msItem><msItem n="24">Sapphische Oden (1872-74; 13 BII.),</msItem><msItem n="25">Trinklieder (1871-72; 23 SS.),</msItem><msItem n="26">Epigramme u. Kleinigkeiten (undat.; 9 Bll.),</msItem><msItem n="27"><quote>Elegien (aus dem Süden)</quote> (undat.; von fremder Hand; 8 Bll.),</msItem><msItem n="28">Lyrisch-epische Gedichte, Romanzen u. Verwandtes (1871; 5 SS.),</msItem><msItem n="29">Lyrische Gedichte (1871; 12 SS.) und</msItem><msItem n="30">Schlacht bei Sempach (1870; 9 SS.; am Schlusse ein Zitat aus Ms B 95 [jetzt Ms A 164 Nr. 3]). -</msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Band.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1253.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/ad9a843725164e9f90fe27d82a11413f">Ms R 562 - 564 &amp; a - c, 565 - 572 &amp; a: Schriften aus dem Nachlass von Heinrich Leuthold (1827-1879)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

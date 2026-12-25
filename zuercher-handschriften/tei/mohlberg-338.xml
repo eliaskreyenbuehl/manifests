@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-338">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Anonymus de vita religiosa.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-338" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 169 f</idno><altIdentifier type="catalog"><idno>338</idno></altIdentifier></msIdentifier>
+<head><title>Anonymus de vita religiosa.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary>Anonymus de vita religiosa.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Quare veneris: Primo semper debes considerare ad quid veneris</incipit> ~ (<locus from="5r">5ʳ</locus>) <explicit>fuge mulieres, compatiens afflictis. Castus in omnibus.</explicit><note>Voraus: (<locus from="1r">1ʳ</locus>) Prolog und Kapitelübersicht: <quote>Ad exer- citium humilitatis. v. prodesse possunt.</quote></note><note>Folgt: (<locus from="5r" to="8v">5ʳ–8ᵛ</locus>) Notizen moralischen und kanonistischen Inhaltes.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="8">8 Bl.²</measure><dimensions unit="cm"><note>19,1x14,1 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Bis 5ʳ von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Anfangsbuchstaben und Kapitelüberschriften.</p></decoDesc><additions><p><provenance>Das Bruchstück kommt aus einem Franziskanerkonvent: (5ʳ) quem ad hoc deputaverit gardia- nus.</provenance></p></additions><bindingDesc><p>Pappband wie Mss Car. C 169 a-e.</p></bindingDesc></physDesc>
+<history />
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 338, S. 140.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 378"><p>Nr. 338 (Car. C 169 f.). (1ʳ): Statt: <hi rend="italic">v. prodesse ...,</hi> lies: <hi rend="italic">V prodesse ... —</hi> Bruckner, Scriptoria IV S. 75 nimmt an, dass diese Hs (wie Car. C 167) aus der Bibliothek des Zürcher Barfüsserklosters stamme.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/99cfcf607b9f4b00a3f37200999e6e50">ZBcollections: Anonymus de Vita religiosa</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC99cfcf607b9f4b00a3f37200999e6e50">swisscollections: Anonymus de Vita religiosa</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1211-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Grundtlicher und schrifftmäsiger Be- richt von Bündtnußen, inn wellichem . . . zu sächen, waß für gattungen der Bündt- nußen ouch mit falschglöubigen er- .loubt . . . seigind ..., 1654.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1211-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6229</idno><altIdentifier type="catalog"><idno>P 6229.</idno></altIdentifier></msIdentifier>
+<head><title>Grundtlicher und schrifftmäsiger Be- richt von Bündtnußen, inn wellichem . . . zu sächen, waß für gattungen der Bündt- nußen ouch mit falschglöubigen er- .loubt . . . seigind ..., 1654.</title><origDate when="1654">1654</origDate></head>
+<msContents><summary><quote>Grundtlicher und schrifftmäsiger Be- richt von Bündtnußen, inn wellichem . . . zu sächen, waß für gattungen der Bündt- nußen ouch mit falschglöubigen er- .loubt</quote> . . . <quote>seigind ...,</quote> 1654.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/16. 1654. 37 urspr. bez. Bll.</extent></supportDesc></objectDesc><bindingDesc><p>Geheftet.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1211.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c92cdc7fa1db4e17872e34ded91328fe">Ms P 6229: Grundtlicher und schrifftmäsiger Bericht von Bündtnußen, inn wellichem [...] zu sächen, waß für gattungen der Bündtnußen ouch mit falschglöubigen erlaubt [...] seigind [...]</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

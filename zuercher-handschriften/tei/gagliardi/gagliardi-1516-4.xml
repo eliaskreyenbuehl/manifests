@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1516-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Allerhand Miscellanea auß Thurgeuw, Rheintal und Zürichgebieht.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1516-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 398</idno><altIdentifier type="catalog"><idno>W398.</idno></altIdentifier></msIdentifier>
+<head><title>Allerhand Miscellanea auß Thurgeuw, Rheintal und Zürichgebieht.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Allerhand Miscellanea auß Thurgeuw, Rheintal und Zürichgebieht.</summary><msItem><note><quote>448 urspr. bez. SS. Hauptinhalt: Kollaturen im Rheintal; Vertrag zwischen den reformierten Gemeinden Rickenbach und Egelshofen, 7. Febr. 1725; 4. Kommunion, 1724/25; Sequestration der Lustenauer Rieder, 1727; Beschwerde der Herrschaft Steinegg wegen der Gerichtsbarkeit in Nussbaumen, 1727; Pfründe zu Stammheim; Beziehungen zu Württemberg, 1482-1706.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 18/11. (17..).</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Perg.-band.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1516.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1adc818765d448bcb1129c5a0a4a56cb">Ms W 398: Dokumente betreffend den Thurgau, das Rheintal und das Zürichbiet</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0228-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Darstellung des Jus canonicum, anscheinend</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0228-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 124</idno><altIdentifier type="former"><idno>420</idno></altIdentifier><altIdentifier type="catalog"><idno>B 124 (420).</idno></altIdentifier></msIdentifier>
+<head><title>Darstellung des Jus canonicum, anscheinend</title><origDate when="1655">1655.</origDate></head>
+<msContents><summary>Darstellung des Jus canonicum, anscheinend</summary><msItem><note>von einem st. gallischen Autor.</note></msItem><msItem><note>Lat. Am Ende (<locus from="436">S. 436</locus>) die Notiz: <quote>Ad laudem omnipotentis dei eiusque gloriosae Mariae virginis et ss. Galli, Othmari, Notkeri, Mauri, Bernardi ..., 1655.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/16. 1655.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Perg. 436 urspr. bez. SS. (Rest des Bandes leer).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 228.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-codices"><ref target="https://www.e-codices.unifr.ch/de/list/one/zbz/B0124">e-codices: Ms B 124</ref> · <ref type="iiif-manifest" target="https://e-codices.ch/metadata/iiif/zbz-B0124/manifest.json">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/38333ea6911a42b39d0270bea9e95367">Ms B 124: Darstellung des Jus canonicum (Dauerleihgabe St. Gallen)</ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/9200211/en_list_one_zbz_B0124">Europeana: Zürich, Zentralbibliothek, Ms. B 124 : Chrysostomus Stipplin (?), Introduction to ecclesia</ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/92004/object_CHZBZ_MS_B_124____1H49644">Europeana: Zürich, Zentralbibliothek, Ms. B 124 : Chrysostomus Stipplin (?), Introduction to ecclesia</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

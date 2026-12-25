@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1693-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schriftstücke betreffend verbotene Garnausfuhr aus der Herrschaft Grüningen, 1787.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1693-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z I 671</idno><altIdentifier type="catalog"><idno>Z I 671.</idno></altIdentifier></msIdentifier>
+<head><title>Schriftstücke betreffend verbotene Garnausfuhr aus der Herrschaft Grüningen, 1787.</title><origDate when="1787">1787</origDate></head>
+<msContents><summary>Schriftstücke betreffend verbotene Garnausfuhr aus der Herrschaft Grüningen, 1787.</summary><msItem><note>Enthält u. a. ein Verzeichnis der Webstühle in der Herrschaft Grüningen und eine Statistik der Weber, Tüchler, Garnhändler und Spinner daselbst.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. fº und 8°. 7 St. in Mappe.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1693.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6ccfd2350bd84d2291123633ef0d27bb">Ms Z I 671: Schriftstücke betreffend verbotene Garnausfuhr aus der Herrschaft Grüningen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

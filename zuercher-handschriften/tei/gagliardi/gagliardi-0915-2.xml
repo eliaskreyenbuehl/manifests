@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0915-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Der Statt und Landschafft Zürich Consistorii Matrimonialis oder Ehegerichts Saz- und Ordnungen ..., 1719.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0915-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 616</idno><altIdentifier type="catalog"><idno>J616.</idno></altIdentifier></msIdentifier>
+<head><title>Der Statt und Landschafft Zürich Consistorii Matrimonialis oder Ehegerichts Saz- und Ordnungen ..., 1719.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Der Statt und Landschafft Zürich Consistorii Matrimonialis oder Ehegerichts Saz- und Ordnungen</title> ..., 1719.</summary><msItem><note>265 später bez. Bll. Mit weiteren auf Ehesachen und dergleichen bezüglichen Schriftstücken: Zirkularschreiben Joh. Kasp. Lavaters (15. Dez. 1784), mit Anmerkungen dazu von Zunftmeister J. Bürkli; Aktenstücke, Denkschriften (1785, unter anderm von Joh. Hch Füeßli über den Paternitätsprozess), Auszug aus den Gesetzen von Neuchâtel (1775) und anderes.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 18/11. (17..).</extent></supportDesc></objectDesc><handDesc><p>Meist von einer einzigen Hand.</p></handDesc><additions><p>Nach Bl. 101 Reg.</p><p>Hinten Inh.-verz. von Bürkli (ebenso von seiner Hand Bl. 249 ff.).</p></additions><bindingDesc><p>Orig.-einband: Halbleder.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 915.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f4909ad7250e4398ab8e873bd39f1bf6">Ms J 616: Zürcherische Matrimonialgesetze</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/123009944">Bürkli, Johannes</persName><persName type="druck" cert="high">J. Bürkli</persName><note type="rolle">Beteiligt</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118570293">Lavater, Johann Caspar</persName><persName type="druck" cert="medium">Lavaters</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

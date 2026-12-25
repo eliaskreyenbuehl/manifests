@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1289-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband betr. die zürcherische Kirche.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1289-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 303</idno><altIdentifier type="catalog"><idno>S 303.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband betr. die zürcherische Kirche.</title><origDate notBefore="1600" notAfter="1799">(16..-17..)</origDate></head>
+<msContents><summary>Sammelband betr. die zürcherische Kirche.</summary><msItem n="1">[<author>Wolfgang Haller</author>]: <title>Kurze Verzeichnuß der Enderungen der Pfarren</title>, <quote>Hälffereyen und Kilchen-Diensten in meiner Herren Stadt und Land, samt den Fürschlägen, so beschehen auch an frömbde orth ... von 10. Tag Brachmonats ... 1552 ...</quote> - Bis 1590.<note type="ueberlieferung">Kop. nach dem im Besitze von Dekan Schmutz in Wollishofen be- Bl. 1-117 findlichen Originale.</note></msItem><msItem n="2"><author>Joh. Ulr. Holzhalb</author>, Dekan in Stein a. Rh. : <title>Visitationsberichte</title> über sein Kapitel 1696- 1722 (= Nr. 2-53). -<note>Mit weiteren einschlägigen Schriftstücken.</note><note>Bl. 119/20: Bericht von Dekan Hch Wyss, 1690. <locus from="118" to="374">Bl. 118-374</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 36/21. (16..-17..). 374 später bez. Bll.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1289.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/45a3c18263a4457f99ae5d5f2604bac1">Ms S 303: Dokumente betreffend die zürcherische Kirche. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

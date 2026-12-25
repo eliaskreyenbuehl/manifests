@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1565-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>1. Sinnsprüche auf losen Blättern.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1565-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 209</idno><altIdentifier type="catalog"><idno>209:</idno></altIdentifier></msIdentifier>
+<head><title>1. Sinnsprüche auf losen Blättern.</title></head>
+<msContents><summary>1. Sinnsprüche auf losen Blättern. -</summary><msItem n="2">Gelegenheitsgedichte,grösstenteils an Verwandte gerichtet. -</msItem><msItem n="3">Verschiedene Gedichte. -</msItem><msItem n="4"><title>Ueber Ewalds Revolution</title> (an Cunning- ·ham) usw. -</msItem><msItem n="5"><title>Die Weisen aus Morgenland; eine Kantate</title>. <quote>-</quote></msItem><msItem n="6"><title>Mein Glaubensbekenntniß</title> <quote>...Eine Stelle aus Laktantius . . .</quote> ; über Kleinjogg usw. -10 Stücke in 1 Heft.</msItem><msItem n="7"><quote>Maria</quote> (Gedicht; lat. und deutsch); Gedichte; Rätsel; Gedanken aus Pfenningers Papieren ; usw. -</msItem><msItem n="8"><title>Galerie de portraits</title>. - Charakteristiken historischer Persönlichkeiten.<note>Französisch.</note></msItem><msItem n="9">Gedichte.</msItem></msContents><physDesc><objectDesc><supportDesc><extent>84 St. 5 St. <quote>1</quote> Heft. 1 Heft. 1 Heft. 1 Heft. 1 Heft. 14 Bll.</extent></supportDesc></objectDesc><handDesc><p>Von anderer Hand als die vorangehenden Hefte.</p></handDesc><additions><p>Inhaltsverzeichnis auf dem Umschlag.</p><p>Vorn Inhaltsverzeichnis.</p><p>Vorn Inhaltsverzeichnis.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1565.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/0bf43bcf34434183a7220ce6370dca68">FA Lavater Ms 201 - 217: Sammlung von Abschriften, meist aus der Handbibliothek für Freunde</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

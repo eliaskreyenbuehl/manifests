@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-035">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Guy von Chauliac: Collectorium artis chirurgicalis medicinae.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-035" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 8</idno><altIdentifier type="former"><idno>App. 1</idno></altIdentifier><altIdentifier type="catalog"><idno>35</idno></altIdentifier></msIdentifier>
+<head><title>Guy von Chauliac: Collectorium artis chirurgicalis medicinae.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><msItem><summary><author>Guy von Chauliac</author>: <title>Collectorium artis chirurgicalis medicinae.</title></summary>(<locus from="1r">Bl. 1ʳ</locus>) <incipit><author>Guigo de Caulhiaco</author>: <title>Inventarium seu Collectarium in parte Cyrurgicali medicine ...</title>: Postquam prius gracias egero</incipit> ~ (<locus from="148v">148ᵛ</locus>) <explicit>in secula seculorum. Amen.</explicit> (<bibl>Gedr. zuerst Venedig 1490 f., zuletzt London 1585</bibl>).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="mixed"><support>Perg. u. Pap.</support><extent>148 Bl².<dimensions unit="cm"><note>35,4x26,0 cm.</note></dimensions></extent><collation><p>Pergament und Papier wechseln ab. Perg.: 1, 6, 7, 12, 13, 18, 19, 24, 25, 30, 31, 36, 37, 42, 43, 48, 49, 54, 55, 60, 61, 66, 67, 72, 73, 78, 79, 84, 85, 90, 91, 96, 97, 102, 103, 108, 109, 118 (das folgende Perg.-blatt ausgeschnitten), 123, 124, 129, 130, 135, 136, 141, 142, 143, 145, 146, 150.</p><p>Alte Blattfolge beim Binden gestört: zwischen XXIV und XXV stehen XXXVII bis XLVIII. Zwischen CXIII und CXVI fehlen drei Blätter, zwischen VIXX (= 120) und VIXXII (= 122) eines.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel. Rote und blaue Anfangsbuchstaben. (<locus from="1r">1ʳ</locus>) Miniaturinitiale mit Zierleiste. Initialen (besonders gepflegte) 6ᵛ, 18ʳ, 43ᵛ, 58ᵛ, 68ʳ, 75ᵛ, 83ʳ, 87ʳ, 90ʳ, 102ʳ, 126ᵛ.</p></decoDesc><bindingDesc><p>Brauner Lederband.</p></bindingDesc></physDesc>
+<history><origin><p>(<locus from="1r">1ʳ</locus>) <quote>... completum Anno domini 1363 ...</quote>;</p></origin><provenance><p>(<locus from="148v">148ᵛ</locus>) <quote>Iste liber est magistri Jo. de Saunayo</quote> (<note>Saunay bei Tours</note>); (<locus>IIᵛ</locus>) Schenkvermerk von Sal. Hottinger: 27. Mai 1677.</p></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 35, S. 15.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 347"><p>Nr. 35 (C 8, alte Nr. App. 1). W. von Brunn, Die Stellung des Guy de Chauliac in der Chirurgie des Mittelalters, in: Archiv für Geschichte der Medizin 12 (1920) S. 85-100. Sein Porträt: Bl. 1ʳ im Buchstaben ‚P‘.</p></note></adminInfo><p>Über Guy von Chauliac: <bibl>H. Haeser, in: Biogr. Lexikon der hervorrag. Aerzte I (1884) S. 710 f.</bibl></p><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/eed548cc7ba341f8b15e41e67d72a464">ZBcollections: Guy von Chauliac: Collectorium artis chirurgicalis medicinae</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCeed548cc7ba341f8b15e41e67d72a464">swisscollections: Guy von Chauliac: Collectorium artis chirurgicalis medicinae</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

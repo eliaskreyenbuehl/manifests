@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0887-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Wilpert Zoller: Der Statt Baden Artillerie, Silber-gschirr, Archiv, Rentt- Amt, Capitulation, Huldigung samt a. m., ca. 1712-26.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0887-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 392</idno><altIdentifier type="catalog"><idno>J 392..</idno></altIdentifier></msIdentifier>
+<head><title>Hans Wilpert Zoller: Der Statt Baden Artillerie, Silber-gschirr, Archiv, Rentt- Amt, Capitulation, Huldigung samt a. m., ca. 1712-26.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Hans Wilpert Zoller</author>: <quote>Der Statt Baden Artillerie, Silber-gschirr, Archiv, Rentt- Amt, Capitulation, Huldigung samt a. m.,</quote> ca. 1712-26.</summary><msItem><note>Besonders betr. die Einnahme von 1712 (Inventar des damals Gefundenen: Verzeichnis der Archivbestände, Silbergeschirr, bares Geld etc.; Zehnten von Wettingen und anderer Stifte; Erträgnisse der Landvogtei Baden; rechtliche Stellung Badens; Berichte des Hauptmanns Nabholz und anderer aus dem Feldlager; Kapitulation; Tagsatzungsabschiede (1726) ; Huldigungen zu Stein und Baden etc. Teilweise autogr.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 16/10. (17..). 5 unbez. Bll. Inh.-verz. + 451 urspr. bez. SS. (Rest des Bandes leer).</extent></supportDesc></objectDesc><additions><p>Vorn Inh.-verz. und Exlibris Zoller.</p></additions><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 887.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/553f48e0c54540799105635640f72a69">Ms J 392: Sammelband zur Stadt Baden</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zoller</persName><note type="rolle">Zusammenstellender (com); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1722-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Stammbücher.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1722-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z II 667</idno><altIdentifier type="weitere"><idno>Ms Z II 667a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 668</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 669</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 670</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 671</idno></altIdentifier><altIdentifier type="catalog"><idno>Z 11 667 &amp; a, 668-671.</idno></altIdentifier></msIdentifier>
+<head><title>Stammbücher.</title><origDate notBefore="1785" notAfter="1787">1785-87</origDate></head>
+<msContents><summary>Stammbücher.</summary><msItem>667: Stammbuch des J. B. Salzmann aus Luzern, 1785-87. - Die meisten Einträge aus Göttingen; einzelne aus Besançon, Frankfurt am Main usw. Lederband mit Goldpressung.<note>In Kuvert (667 a) lose Blätter, zum selben Stammbuch gehörend.</note></msItem><msItem>668: Stammbuch des stud. med. Nikolaus Andreas Fuchs aus Speyer, 1730. - Einträge aus Heidelberg, Jena und Altdorf.</msItem><msItem>669: Stammbuch des Franz von Stockar, 1744-48. - Einträge aus Göttingen, Dresden, Berlin usw. Lederband mit Goldpressung.</msItem><msItem>670: Stammbuch des Rud. von Salis, 1625- 1627. - Die meisten Einträge aus Sancerre; einige aus Zürich.</msItem><msItem>671: Stammbuch des Malers Diethelm Meyer, 1670. -</msItem></msContents><physDesc><decoDesc><p>Mit Federzeichnungen und anderen Illustrationen.</p></decoDesc><bindingDesc><p>Lederband mit Goldpressung.</p><p>Lederband mit Goldpressung.</p><p>Lederband mit Goldpressung.</p></bindingDesc></physDesc><history><provenance>Aus dem Nachlasse von Gerold Meyer von Knonau.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1722.</bibl></source></recordHist><note type="bereinigung">Signatur nach Kopf und Nachbarn berichtigt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/e7d6db8d287e44a4a8f815067ce35c23">Ms Z II 667 &amp; a: Stammbuch des J. B. Salzmann aus Luzern</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/58b30a344bf44c0d9bd2e5d88ce2987d">Ms Z I - XIV, LKR: Handschriftensammlung der Zentralbibliothek Zürich</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/425fcc8e72ae468cae9982f1161ac5dc">Ms Z II 671: Stammbuch des Malers Dietrich Meyer</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/138343470">Meyer, Dietrich</persName><persName type="druck" cert="high">Diethelm Meyer</persName><note type="rolle">Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

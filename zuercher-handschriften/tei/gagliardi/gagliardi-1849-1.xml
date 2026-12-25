@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1849-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Adressen und Diplome aus dem Nachlasse von Prof. R. U. Krönlein.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1849-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z XIII 12</idno><altIdentifier type="weitere"><idno>Ms Z XIII 13</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z XIII 14</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z XIII 15</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z XIII 16</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z XIII 17</idno></altIdentifier><altIdentifier type="catalog"><idno>Z XIII 12 17.</idno></altIdentifier></msIdentifier>
+<head><title>Adressen und Diplome aus dem Nachlasse von Prof. R. U. Krönlein.</title></head>
+<msContents><summary>Adressen und Diplome aus dem Nachlasse von Prof. R. U. Krönlein.</summary><msItem><note>Adresse des Erziehungsrates beim 25-jährigen Dozentenjubiläum (<locus from="12">12</locus>), Adressen beim Rücktritt (<locus from="13" to="15">13-15</locus>), Diplome als Mitglied oder Ehrenmitglied verschiedener Gesellschaften (<locus from="16" to="17">16-17</locus>).</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1849.</bibl></source></recordHist><note type="bereinigung">Signatur nach Kopf und Nachbarn berichtigt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/11a46e678199483e9cf510e21a3a80ed">Ms Z XIII 12 - 15: Dankesurkunden für Professor Rudolf Ulrich Krönlein anlässlich des 25jährigen Dozentenjubiläums 1906 und der Emeritierung 1910</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/d99436f872ee424da3f6aafcda96163b">Ms Z XIII 16 - 17: Diplome von Rudolf Ulrich Krönlein (1847-1910)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116549092">Krönlein, Rudolf Ulrich</persName><persName type="druck" cert="high">R. U. Krönlein</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

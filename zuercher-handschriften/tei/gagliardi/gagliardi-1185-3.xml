@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1185-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Specification der Collecten ... in der Stadt Zürich zum Trost geängsteter Glaubensgenossen, auch in und aus- ländischer Brand und Hagelgeschädigter</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1185-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6025</idno><altIdentifier type="catalog"><idno>P 6025.</idno></altIdentifier></msIdentifier>
+<head><title>Specification der Collecten ... in der Stadt Zürich zum Trost geängsteter Glaubensgenossen, auch in und aus- ländischer Brand und Hagelgeschädigter</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Specification der Collecten ... in der Stadt Zürich zum Trost geängsteter Glaubensgenossen, auch in und aus- ländischer Brand und Hagelgeschädigter</summary><msItem><note> ,<quote>1620—1792.</quote> ...,</note></msItem><msItem><note><quote>Perg.-band mit Goldpressung, 49 unbez. Bll. Chronologisch geordnet.</quote></note></msItem><msItem><note><quote>Für 1790-92 von späterer Hand.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 21/18. (17..).</quote></extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1185.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c0fe532257b74205af1ee519a5383f45">Ms P 6025: Specification der Collecten [...] in der Stadt Zürich zum Trost geängsteter Glaubensgenossen, auch in und ausländischer Brand und Hagelgeschädigter</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

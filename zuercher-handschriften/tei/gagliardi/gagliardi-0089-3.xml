@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0089-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sogenannte Klingenbergerchronik (Hůpli), bis zum Jahr 1460.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0089-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 113</idno><altIdentifier type="former"><idno>A 47</idno></altIdentifier><altIdentifier type="former"><idno>B 23a</idno></altIdentifier><altIdentifier type="catalog"><idno>A 113 (A 47; B 23a).</idno></altIdentifier></msIdentifier>
+<head><title>Sogenannte Klingenbergerchronik (Hůpli), bis zum Jahr 1460.</title><origDate when="1462">1462.</origDate></head>
+<msContents><summary><title>Sogenannte Klingenbergerchronik</title> (Hůpli), bis zum Jahr 1460.</summary><msItem><note type="ueberlieferung">Mit der Sprengerschen Kop. in Ms A 78 übereinstimmend.</note></msItem><msItem><note type="ueberlieferung">Kopien der vorliegenden Hs.: von Ulr. v. Breitenlandenberg, 1562, in der Staatsbibl. München (Cgm. 1223); aus dem 18. Jh. in Ms B 23.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 30/21. 1462. 287 später bez. SS. (hinten 5 Bll. leer).</extent><condition><p>Stark beschnitten.</p><p>Z. T. abgegriffen; manche Blätter geflickt (besonders S. 215-220).</p></condition></supportDesc></objectDesc><handDesc><p>Der Kopist, <quote>Hans Hüply</quote> (1462), nennt sich am Ende (<locus from="287">S. 287</locus>).</p></handDesc><decoDesc><p>Vorn eingeheftet: 2 Bll. mit Wappen deutscher Kaiser (Tuschzeichnungen).</p><p>Häufige Verwendung von Rot für Initialen, Ueberschriften, Buchstabenfüllungen etc. Zahlreiche farbige Wappen im Text (z. T. unvollendet); vereinzelte figürliche Darstellungen (so S. 60).</p></decoDesc><additions><p>Vereinzelte Zusätze späterer Hände, so S. 25, 287 etc. Einspaltig, mit Randlinien eingefasst.</p></additions><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 89.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/86575ce49e7041f6abec0b85b738191b">Ms A 113: Sogenannte Klingenbergerchronik, bis zum Jahr 1460</ref></bibl><bibl type="repertorium" source="#Geschichtsquellen" cert="high"><ref target="https://geschichtsquellen.de/hs/73376">Geschichtsquellen: Zürich, Zentralbibliothek, Ms. A 113</ref></bibl><bibl type="census" source="#Handschriftencensus" cert="high"><ref target="https://handschriftencensus.de/11326">Handschriftencensus: Zürich, Zentralbibl., Ms. A 113</ref></bibl><bibl type="fachkatalog" source="#KdiH" cert="high"><ref target="https://kdih.badw.de/datenbank/handschrift/26A/23/2">KdiH 26A.23.2. Zürich, Zentralbibliothek, Ms. A 113</ref></bibl><bibl type="katalog" source="#Mohlberg" cert="high">Mohlberg Nr. 6: A 113</bibl></listBibl><listBibl><bibl>(Haller IV Nr. 375).</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

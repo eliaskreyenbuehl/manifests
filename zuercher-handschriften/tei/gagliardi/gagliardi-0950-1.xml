@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0950-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband betr. den Toggenburger Krieg, 1712.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0950-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 44</idno><altIdentifier type="catalog"><idno>L44.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband betr. den Toggenburger Krieg, 1712.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband betr. den Toggenburger Krieg, 1712.</summary><msItem n="1"><author>Joh. Ulr. Nabholz</author>: <title>Beschreibung des Toggenburgerkriegs</title>. -<note type="ueberlieferung">Ident. mit Ms B 55 S. 1-195 Nr. 1.</note></msItem><msItem n="2"><title>Die krigende, bald aber befridigte Eydt[g]nosschafft</title>. - Ident. mit Ms B 55 Nr. 3. <locus from="196" to="223">S.196—223</locus></msItem><msItem n="3"><title>Ein in loblicher Staatt Bern nach geendigten Toggenburger Krieg vorgestelltes Schau-spihl</title>. <locus from="224" to="253">S. 224-253</locus></msItem><msItem n="4"><title>Anhang etlicher Sachen, so sich auch in dem Toggenburger Krieg zugetragen</title>, <quote>in voriger Beschreibung aber nicht begriffen, zusamen getragen ... von einem darbey gewesnen Officier ...</quote><note type="ueberlieferung">Ident. mit der sonst unter dem Namen von Andreas Sulzer gehenden und Kurzes Project des Auszugs ... wider den Praelaten von St. Gallen ..." betitelten Darstellung in S. 254-280 Ms B 222 Nr. 1 etc.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 38/25. (17..). 280 urspr. bez. SS. Von der Hand Joh. Leu's.</extent></supportDesc></objectDesc><additions><p>Auf der Rückseite des Titelblatts sein Exlibris Nr. 1.</p><p>Vorn Inh.-verz.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 950.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/adf793a7df0f4674946e37d4e623ceb2">Ms L 44: Beschreibung des Eydtgenösischen Einheimschen so genanten Toggenburger Kriegs. Abschriften</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">Joh. Leu's</persName><note type="rolle">Schreiber (scr); Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

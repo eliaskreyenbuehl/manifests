@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0901-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Geschichte, Gesetze und Verfaßungen der Moralischen Gesellschafften in der Schweiz überhaupt und in Zürich ins- besonders, 1762-1814.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0901-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Sammelbände aus dem Besitze der Moralischen Gesellschaft</collection><idno>Ms J 521</idno><altIdentifier type="catalog"><idno>J521.</idno></altIdentifier></msIdentifier>
+<head><title>Geschichte, Gesetze und Verfaßungen der Moralischen Gesellschafften in der Schweiz überhaupt und in Zürich ins- besonders, 1762-1814.</title><origDate notBefore="1700" notAfter="1899">(17/18..)</origDate></head>
+<msContents><summary><title>Geschichte, Gesetze und Verfaßungen</title> der <quote>Moralischen Gesellschafften in der Schweiz überhaupt und in Zürich ins- besonders,</quote> 1762-1814.</summary><msItem><note>Erster Plan der Gesellschaft und Abänderungen, Briefe (Kop.), Reden, Testamente verstorbener Mitglieder, Statuten, zwei Verzeichnisse der Mitglieder (Unterschriften des ersten autogr.; das zweite, chronol. geordnete gedr. im ,Zürcher Taschenbuch' 1908 S. 98 ff.), Rede zum 50jährigen Bestand der Gesellschaft 1814 (<bibl>gedr. ib. S. 60ff.</bibl>).</note></msItem><msItem><note>Teilweise franz. Chronol. geordnet.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 21/18. (17/18..). 280 z. T. urspr. bez. SS. (Rest des Bandes leer).</extent></supportDesc></objectDesc><handDesc><p>Verschiedene Hände.</p></handDesc><decoDesc><p>Vorn Kupferstichporträt von Seckelmeister Sal. Hirzel.</p></decoDesc><additions><p>Auf dem ersten Vorsatzbl. eine Uebersicht der der Stadtbibliothek geschenkten Bände</p></additions><bindingDesc><p>Orig.-einband: Halbleder.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 901.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ac41f926383c43168bc4a16af533bcac">Ms J 521: Gesetz und Verfassung</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116916699">Hirzel, Salomon</persName><persName type="druck" cert="high">Sal. Hirzel</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

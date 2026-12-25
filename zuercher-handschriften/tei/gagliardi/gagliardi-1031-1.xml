@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1031-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Dominik Rothenflue († 1699): Sogen. Chronik von Rapperswil, d.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1031-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 453</idno><altIdentifier type="catalog"><idno>L453.</idno></altIdentifier></msIdentifier>
+<head><title>Dominik Rothenflue († 1699): Sogen. Chronik von Rapperswil, d.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Dominik Rothenflue</author> († 1699): Sogen. <title>Chronik von Rapperswil</title>, d.</summary><msItem><note>h. Sammlung zahlreicher z. T. mangelhaft geordneter Aktenstücke in Kopie oder Exzerpt, mit verbindendem Text (Haller IV Nr. 985).</note></msItem><msItem><note type="ueberlieferung">546 meist urspr. bez. SS. Das Orig. im Archiv von Rapperswil, s. X Rickenmann: ,Geschichte der Stadt Raperswil' (2. Aufl. 1878) S.</note></msItem><msItem><note type="ueberlieferung">IX. Die vorliegende Hs. von Joh. Leu, wahrscheinlich ein Auszug aus Ms A 136.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/19. (17..).</extent></supportDesc></objectDesc><additions><p>Vorn Reg. in 8° eingeheftet (ebenfalls von Leu). -</p><p>Auf der Rückseite des Titelblatts Exlibris Nr. 1 J. Leu.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1031.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8cb8cfd70c94404284e87281929fc1ec">Ms L 453: Dominicus Rotenfluh: Cronick der Stadt Rapperschweil. Abschrift</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1069596442">Rothenfluh, Dominik</persName><persName type="druck" cert="medium">Dominik Rothenflue</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

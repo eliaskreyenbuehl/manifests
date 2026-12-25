@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-140">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Anonyme Abhandlung (Susos Schule) über mystische Theologie.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-140" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 108 b</idno><altIdentifier type="former"><idno>717</idno></altIdentifier><altIdentifier type="catalog"><idno>140</idno></altIdentifier></msIdentifier>
+<head><title>Anonyme Abhandlung (Susos Schule) über mystische Theologie.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Anonyme Abhandlung (Susos Schule) über mystische Theologie.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Nun höre und vernieme wie die hailig drivaltikeit gesprochen hat</incipit> ~ (<locus from="221r">221ʳ</locus>) <explicit>Und dis alles sprichet sant Bernhart</explicit> (<bibl>gedr. bis 144ᵛ nach weniger vollständiger Hs: C. Greith, Die deutsche Mystik im Prediger-Orden, 1861, S. 96-202; Proben aus dieser Hs. gedr.: O. Karrer, Aus einer mittelalterlichen Mystikerhandschrift, in: 8. Jahrbuch des Verbandes des Renaissance-Gesellschaften 1929-30, S. 9-15.</bibl></msItem><note>Folgt: (<locus from="222r" to="223r">222ʳ–223ʳ</locus>) Notiz von C. Füssli 1772 über die Hss C 108 a und 108 b.</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="224">224 Bl.</measure><dimensions unit="cm"><note>21,3x15,1 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 221ᵛ, 223ᵛ—224ᵛ. Lagenbezeichnung: (1ʳ) = 1, (9ʳ) = 2 ~ (213ʳ) = 19.</p></collation></supportDesc></objectDesc><handDesc><p>Von einem Schreiber. Zwischen den einzelnen Sentenzen Zeile frei.</p></handDesc><additions><p>Auf dem Vorderdeckel (innen): Dz buech ge­ hört in dz buech Ampt. Darunter klebt ein Zettel von der Hand Denifles.</p><p>Auf dem Vorblatt (<locus from="1r">1ʳ</locus>) Bemerkung von J. C. Fueslinus 1772 über H. Suso und den Traktat.</p></additions><bindingDesc><p>Holzdeckel mit gepresstem braunem Leder überzogen. Eine Schliesse mit MAR(ia) erhalten.</p></bindingDesc></physDesc>
+<history><provenance>Von C. Füssli gefunden in Winterthur, wahrscheinlich aus Töss.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 140, S. 56.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 361"><p>Nr. 140 (C 108b, alte Nr. 717). Zeile 1 des Kleindrucks: Statt: „Von einem Schreiber“, lies: Von einem einzigen Schreiber. Vgl. Josy Seitz, Der Traktat des „Unbekannten deutschen Mystikers“ bei Greith (Zürcher Dissertation) Rudolstadt in Thür. 1936.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="census" source="#Handschriftencensus"><ref target="https://handschriftencensus.de/11349">Handschriftencensus: Zürich, Zentralbibl., Ms. C 108b</ref></bibl><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/32e121fd1f0f459ea9c69b10d3b77f5a">ZBcollections: Anonyme Abhandlung (Susos Schule) über mystische Theologie.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC32e121fd1f0f459ea9c69b10d3b77f5a">swisscollections: Anonyme Abhandlung (Susos Schule) über mystische Theologie.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

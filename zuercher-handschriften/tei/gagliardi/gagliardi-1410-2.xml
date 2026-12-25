@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1410-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappen: Stadtzürcherisches Recht.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1410-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 430</idno><altIdentifier type="weitere"><idno>Ms T 430a</idno></altIdentifier><altIdentifier type="catalog"><idno>T 430 &amp; a.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappen: Stadtzürcherisches Recht.</title></head>
+<msContents><summary>Sammelmappen: Stadtzürcherisches Recht.</summary><msItem><note>T 430a: Nr. 12 bis 20. Darunter: Notizen über Verordnungen betr. Buchhandel, Zensur, Buchbinderei, 1614-1753 (Nr. 5); Grendel-Ordnung, 1635 (Nr. 6); Notizen über Fabrikordnungen der Jahre 1692- 1774 (Nr. 7) ; <quote>Revidierte Gschau-Ordnung und zu Aeuffnung der Heilkunst... ergangene Raths- Erkantnuß,</quote> 12. März 1696, mit Zusätzen bis 1718 (Nr. 8; auf Perg.); Feuerordnung, 1723 bzw. 1730 (Nr. 11); Zusätze und Erläuterung der Feuerordnung von 1772, 1781 (Nr. 12); Ratsbeschlüsse betr. Rot- und Weissgerber, 1700-66 (Nr. 13) ; Bestimmungen des Uhrmacherhandwerks, kopiert 1765 (Nr. 14); Ratsbeschlüsse über Fischerei, bis 1780 (Nr. 15) ; <quote>Eines souverainen Bürgers von Zürich christlicher Staats-Catechismus ..., von Politophilo</quote> (Nr. 16; 25 SS.); Bestimmungen der Hutmacher, 1697-1751 (Nr. 17); Notizen über Verordnungen betr. die Strumpfstricker, ca. 1640-1790 (Nr. 18); Bleicherordnung, 1543, mit Zusätzen bis 1783 und einer Klageschrift von 1749 (Nr. 19); Bestimmungen über das Weberhandwerk (Nr. 20).</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>2 Mappen: T 430: Nr. 1-11;</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1410.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/6159bb8589b9487db08fa06d6b8aa3fd">Ms T 430 &amp; a: Stadtzürcherisches Recht, Sammelmappe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

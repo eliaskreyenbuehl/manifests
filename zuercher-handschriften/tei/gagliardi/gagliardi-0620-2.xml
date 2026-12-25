@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0620-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Aktensammlung vornehmlich über die Rechtsverhältnisse im Thurgau.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0620-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 239</idno><altIdentifier type="catalog"><idno>G 239.</idno></altIdentifier></msIdentifier>
+<head><title>Aktensammlung vornehmlich über die Rechtsverhältnisse im Thurgau.</title><origDate notBefore="1700" notAfter="1799">(17 ..)</origDate></head>
+<msContents><summary>Aktensammlung vornehmlich über die Rechtsverhältnisse im Thurgau.</summary><msItem><note type="ueberlieferung">Kop. Aus dem Nachlass von Joh. Hch Füssli und wohl in seinem Auftrag angelegt.</note></msItem><msItem n="1">Geschichte der Stadt Arbon. - <locus from="1" to="171">Bl. 1-171</locus></msItem><msItem n="2"><quote>Copia der Commissions-Acten de Ao 1730.</quote> - Betr. die bischöflich konstanzische Kommission in Arbon; s. EA VII 1, S. 822 Anm. <locus from="172" to="255">Bl. 172-255</locus></msItem><msItem n="3">Aktenstücke zum Streit zwischen dem Bischof von Konstanz und den eidg. Orten wegen der Landeshoheit über Arbon und Bischofszell. -</msItem><msItem n="4"><quote>Project über die Landvögtischen und Mörspurgischen</quote> [ = bischöfl. konstanzischen] <quote>gegen einander geführten Beschwärden,</quote> 1760 bezw. 1756. <locus from="282" to="299">Bl. 282-299</locus></msItem><msItem n="5">Verträge betr. kirchliche Angelegenheiten verschiedener Gemeinden. <locus from="301" to="319">Bl. 301 -319</locus></msItem><msItem n="6">Darlegung und Aktenstücke zum Streit um die Landeshoheit in den st. gallischen niederen Malefiz-Gerich ten; 1764 ff. <locus from="321" to="467">Bl. 321-467</locus></msItem><msItem n="7">Verschiedene Urkundenkopien betr. St. Gallen (Stadt u. Stift), Appenzell, Rheintal, z.T. mit Vermerken von Füsslis Hand über den Aufbewahrungsort des Originals. <locus from="469" to="596">Bl. 469-596</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/18. (17 ..). 596 später bez. Bll. Moderner Halbleinwandband.</extent></supportDesc></objectDesc><handDesc><p>Bl. 272 von der Hand Füsslis. Bl. 258-281</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 620.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/641ddb20cfd84ae59be0686efc87bc70">Ms G 239: Aktensammlung vornehmlich über die Rechtsverhältnisse im Thurgau</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118694162">Füssli, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Füssli</persName><note type="rolle">Beteiligt; Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

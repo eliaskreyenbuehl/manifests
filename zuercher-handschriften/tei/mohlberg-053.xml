@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-053">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Bruchstücke kanonistischer Werke.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-053" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 18</idno><altIdentifier type="former"><idno>794</idno></altIdentifier><altIdentifier type="catalog"><idno>53</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Bruchstücke kanonistischer Werke.</title><origDate notBefore="1200" notAfter="1699">13.-17. Jahrh.</origDate></head>
+<msContents><summary>Sammelband: Bruchstücke kanonistischer Werke.</summary></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent /></supportDesc></objectDesc><bindingDesc><p>Moderner grauer Pappband.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 53, S. 20.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 351"><p>Nr. 53 (C 18, alte Nr. 794). Zu III: Um 1276-1289 beansprucht Magister Alvinus mehrere von ihm im Grossmünster deponierte Bücher (u. a. eine <hi rend="italic">Summa Atzonis.</hi> Vgl. P. Lehmann, Mittelalterliche Bibliothekskataloge 1 (1918) S. 456 ²⁸. 351</p></note></adminInfo><listBibl>Zu III vgl.<bibl>P. Lehmann, Mittelalterliche Bibliothekskataloge I (1918) 456³¹</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/b2e2e34ef7b4468e91bbba6b1987d278">ZBcollections: Sammelband: Bruchstücke kanonistischer Werke</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCb2e2e34ef7b4468e91bbba6b1987d278">swisscollections: Sammelband: Bruchstücke kanonistischer Werke</ref></bibl></listBibl></additional>
+<msPart n="I"><msIdentifier><idno>I.</idno></msIdentifier><head>13. Jahrh. 37,5x27,3 cm. 4 Bl2.</head><msContents><summary>Aus einem Liber VIII u. IX:</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>De fideiussoribus et mandatoribus.</incipit> ~ (<locus from="4v">4ᵛ</locus>) <explicit>De eviccionibus.</explicit></msItem></msContents><physDesc><decoDesc><p>Bei I rote und blaue Anfangsbuchstaben. Gemalte Initialen. Rote Titel.</p></decoDesc></physDesc></msPart><msPart n="II"><msIdentifier><idno>II.</idno></msIdentifier><head>17. Jahrh. 37,5x22,5 cm. 12 Bl.</head><msContents><msItem n="1">(<locus from="5v" to="10v">5ᵛ–10ᵛ</locus>) <title>Quaternus receptorum et datorum s. Francisci Guanae caniparii maioris, sortis aetatis anno 1611.</title> —</msItem><msItem n="2">(<locus from="11v" to="16r">11ᵛ–16ʳ</locus>) <title>Quaternus consiliorum in caniparia s. Francisci Guanae, sortis aetatis anno 1611.</title></msItem></msContents><physDesc><collation><p>Unbeschrieben: 16ᵛ.</p></collation></physDesc></msPart><msPart n="III"><msIdentifier><idno>III.</idno></msIdentifier><head>13. Jahrh. 41,5x24,3 cm. 1 Bl.³</head><msContents><summary>Inhaltsverzeichnis zu Azzo: [Summa codicis]:</summary><msItem>(<locus from="17r" to="17v">17ʳ–17ᵛ</locus>) <quote>Incipit prohemium ad summam codicis per dominum Azzonem.</quote></msItem></msContents></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

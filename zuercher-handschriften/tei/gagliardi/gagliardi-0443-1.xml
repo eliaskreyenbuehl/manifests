@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0443-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Lateinische Gedichte von P. Chrysostomus Stiplin; lateinische Uebersetzung des 91. Psalms.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0443-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 219</idno><altIdentifier type="former"><idno>200</idno></altIdentifier><altIdentifier type="catalog"><idno>D 219 (200).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Lateinische Gedichte von P. Chrysostomus Stiplin; lateinische Uebersetzung des 91. Psalms.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Sammelband: Lateinische Gedichte von <author>P. Chrysostomus Stiplin</author>; lateinische Uebersetzung des 91. Psalms.</summary><msItem n="1"><author>P. Chrysostomus Stiplin</author>: <title>Liber sanctorum Galli atque Othmari</title> <quote>collectus ab ... Chrysostomo Stiplin</quote> ... -<note>Gedichte auf die Heiligen jedes Tages.</note></msItem><msItem n="3">Lateinische Uebersetzung von Psalm 91 durch den katholischen Konvertiten <author>Georgius Balticus</author>. -</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 15/10. (16..). 371 später bez. Bll. Nr. 2, 4 und 5 Drucke.</extent></supportDesc></objectDesc><bindingDesc><p>Perg.-band.</p></bindingDesc></physDesc><history><origin>Dem Abte Bernhard von Bl. 328-334 St. Gallen gewidmet.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 443.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-codices"><ref target="https://www.e-codices.unifr.ch/de/list/one/zbz/D0219">e-codices: Ms D 219</ref> · <ref type="iiif-manifest" target="https://e-codices.ch/metadata/iiif/zbz-D0219/manifest.json">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/cfb0337bdbf04dbeba7a4faee957ae24">Ms D 219: Gedichte von Chrysostomus Stipplin (1609-1672) und lateinische Übersetzung des 91. Psalms. Sammelband (Dauerleihgabe in St. Gallen)</ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/9200211/en_list_one_zbz_D0219">Europeana: Zürich, Zentralbibliothek, Ms. D 219 : Collection of works: Latin poetry from P. Chrysosto</ref></bibl><bibl type="aggregator" source="#Europeana" cert="high"><ref target="https://www.europeana.eu/item/92004/object_CHZBZ_MS_D_219____2GDJ503">Europeana: Zürich, Zentralbibliothek, Ms. D 219 : Collection of works: Latin poetry from P. Chrysosto</ref></bibl></listBibl><listBibl>Vgl. <bibl>R. Henggeler: Professbuch der fürstl. Benediktinerabtei ... St. Gallen (1929) S. 300. Bl. 1-307</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1069604607">Stipplin, Chrysostomus</persName><persName type="druck" cert="medium">Chrysostomus Stiplin</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

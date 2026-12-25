@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0224-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>' Kopienband, enthaltend Briefe, Aktenstücke, theologische Gutachten eto. betr. die Beteiligung der evangelischen Orte an der Synode von Dordrecht, 1618/19, angelegt von Josias Waser. (Haller I I I Nr. 495).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0224-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 111</idno><altIdentifier type="former"><idno>587</idno></altIdentifier><altIdentifier type="catalog"><idno>B III (587).</idno></altIdentifier></msIdentifier>
+<head><title>' Kopienband, enthaltend Briefe, Aktenstücke, theologische Gutachten eto. betr. die Beteiligung der evangelischen Orte an der Synode von Dordrecht, 1618/19, angelegt von Josias Waser. (Haller I I I Nr. 495).</title><origDate when="1622">1622</origDate></head>
+<msContents><summary>' Kopienband, enthaltend Briefe, Aktenstücke, theologische Gutachten eto. betr. die Beteiligung der evangelischen Orte an der Synode von Dordrecht, 1618/19, angelegt von Josias Waser. (Haller I I I Nr. 495).</summary><msItem><note>Hierauf eine Versetzung.</note></msItem><msItem><note>Der Text <quote>z.</quote> T. lat.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/15,5. 1622 (s. die Notiz am Ende des Inh.-verzeichnisses). 672 urspr. bez. SS. <quote>+</quote> 16 später bez. SS. Inh.-verz. (Vor- und nachher eine Anzahl leerer . Bll.).</extent></supportDesc></objectDesc><decoDesc><p>Titelbl. Kupferstich mit ausgeschnittenem Schriftraum.</p></decoDesc><additions><p>Hinten Inh.-verz.; vorn ein kürzeres.</p></additions><bindingDesc><p>Orig.-einband: gepr. - Leder.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 224.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6d1b59b39f9f4bd08a3bd516bd5c7e2b">Ms B 111: Kopienband, enthaltend Briefe, Aktenstücke, theologische Gutachten etc. betr. die Beteiligung der evangelischen Orte an der Synode von Dordrecht, 1618/19</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1069609919">Waser, Josias</persName><persName type="druck" cert="high">Josias Waser</persName><note type="rolle">Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

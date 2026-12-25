@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-506">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Rupertus von Deutz: De vita apostolica.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-506" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 136</idno><altIdentifier type="catalog"><idno>506</idno></altIdentifier></msIdentifier>
+<head><title>Rupertus von Deutz: De vita apostolica.</title><origDate notBefore="1100" notAfter="1199">12. Jahrh.</origDate></head>
+<msContents><msItem><summary>Rupertus von Deutz: De vita apostolica.</summary> <author>[Ruperti abbatis Tuitiensis]</author> <title>de vita apostolica</title> <note>(beginnt unvollständig)</note>(<locus from="1r">Bl. 1ʳ</locus>) | <incipit>M. Placet; quare de reliquis progredere.</incipit> <note>(= Lib. I cap. VIII)</note> ~ (<locus from="81r">81ʳ</locus>) <explicit>melius qui est canonicus, peroptime qui est monachus. Finit Dialogus.</explicit> <note>(= Lib. V cap. XXIII: <bibl>M. 170, 616-664</bibl>)</note><note>Folgt:</note><msItem n="a">(<locus from="81r" to="82v">81ʳ– 82ᵛ</locus>) <quote>Que sit vita vere apostolica: Ex concilio Bonifacii papae, qui quartus a beato Gregorio quod liceat monachis ubi ubi ministrare</quote> (<bibl>Jaffé-Wattenbach Nr. † 1996</bibl>);</msItem><msItem n="b">(<locus from="82v" to="83v">82ᵛ–83ᵛ</locus>) <quote>Ex decreto sancti Gregorii pape: episcopus debet missam celebrare</quote> (<bibl>Jaffé-Wattenbach Nr. † 1941</bibl>);</msItem><msItem n="c">(<locus from="84r">84ʳ</locus>) <note>Nachtrag: Drei Tropen des Totenofficiums:</note> <quote>Aurum et argentum non liberabit nos ab igne; Audi tellus, audi magni maris lymbus; Ecce breves posuisti dies meos.</quote></msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="84">84 Bl.</measure><dimensions unit="cm"><note>14,4x9,7 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand. Rote Titel und Anfangsbuchstaben. Zweimal falsch paginiert. Bei der Katalogisierung neu foliiert.</p></handDesc><additions><p><provenance>(<locus from="1r">1ʳ</locus>) Monasterii Rheinaw. Unten mit Rötel alte Signatur: 32.</provenance></p></additions><bindingDesc><p>Schwarzer Pappband mit Lederrücken.</p><p>Zwei Bänder zum Zubinden verloren.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 506, S. 227.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 393"><p>Nr. 506 (Rh. 136). Bruckner, Scriptoria IV S. 49: „mit Rh. 86 weitaus verwandt“. Ebenda als mit Rh. 67, 68, 86 „durch die Schrift enger“ zusammenhängend bezeichnet.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/ef8111fe91c443e8a5af4ffc0ecb6c4b">ZBcollections: Rupertus von Deutz: De vita apostolica</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCef8111fe91c443e8a5af4ffc0ecb6c4b">swisscollections: Rupertus von Deutz: De vita apostolica</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

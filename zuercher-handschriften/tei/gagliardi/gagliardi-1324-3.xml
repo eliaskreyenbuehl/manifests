@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1324-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Bauernkrieg (1653) und Wigoltingerhandel.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1324-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 423</idno><altIdentifier type="catalog"><idno>S 423.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Bauernkrieg (1653) und Wigoltingerhandel.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Sammelband: Bauernkrieg (1653) und Wigoltingerhandel.</summary><msItem n="1">Nachrichten von Zeitereignissen in Zürich, Basel, Bern etc., besonders den Bauernkrieg betreffend, 3. März-5. Juli 1653. -<note>Teilweise an Pfr J. J. Lavater in Gachnang gerichtet.</note></msItem><msItem n="2"><title>In ursum Helveticum</title>. - Zwei lat. Spottgedichte. Bl. 64 &amp; a</msItem><msItem n="3"><author>Marcus Huber</author>: <title>Oratio historica de seditione rustica</title> <quote>...</quote></msItem><msItem n="9">Schriftstücke betr. den Wigoltingerhandel, 1664. -<note>Darunter vereinzelte Briefe (Orig.) an Diakon Joh. Kasp. Ziegler und an Statthalter Werdmüller.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/16. (16..). 160 später bez. Bll. Nr. 4-5 und Bl. 156-159 Drucke, Nr. 7 und 8 Kupferstiche.</extent><condition><p>Nr. 6 herausgerissen.</p></condition></supportDesc></objectDesc><handDesc><p>Grösstenteils von ein und derselben Hand. Bl. 1-63</p><p>Verschiedene Schrei- Bl. 136-160. ber.</p></handDesc><bindingDesc><p>Orig.-Halblederband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1324.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b4d01c3efb9b4d919b4a3d4644bef5ab">Ms S 423: Schriften zum Bauernkrieg von 1653 und zum Wigoltingerhandel. Sammelband</ref></bibl></listBibl><listBibl><bibl>(Haller V Nr. 1104).- Bl. 65-75.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

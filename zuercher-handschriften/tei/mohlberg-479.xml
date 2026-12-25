@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-479">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Psalterium mit Cantica und Litanei.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-479" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 109</idno><altIdentifier type="catalog"><idno>479</idno></altIdentifier></msIdentifier>
+<head><title>Psalterium mit Cantica und Litanei.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary>Psalterium mit Cantica und Litanei.</summary><msItem n="1">(<locus from="1">S. 1</locus>) <incipit>Beatus vir qui non abiit (=</incipit> Ps. 1) ~ (<locus from="159">159</locus>) <explicit>Laudate dominum in sanctis eius</explicit> (= Ps. 150).</msItem><msItem n="2"><note>Cantica für die Laudes:</note> (<locus from="159r">159ʳ</locus>) <incipit>Confitebor tibi domine</incipit> <note>(Is. 12, 1-16 = Feria II)</note> ~ (<locus from="167">167</locus>) <explicit>Benedicite omnia opera</explicit> <note>(Dan. 3, 56-88 = Dominica).</note> <note>Folgt:</note><msItem n="a">(<locus from="168" to="172">168-172</locus>) <quote>Bene- dictus, Te Deum, Magnificat, Nunc dimittis, Pater noster, Credo, Quicumque vult;</quote></msItem><msItem n="b">(<locus from="173" to="176">173-176</locus>) <title>Allerheiligen-Litanei</title>, <note>mit einem Nachtrag von Heiligen, verehrt in alamannischen Bezirken.</note></msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="pagesCount" quantity="176">176 S.</measure><dimensions unit="cm"><note>17,9x13,0 cm.</note></dimensions></extent><condition><p>Vier Bänder zum Zubinden abgerissen.</p></condition></supportDesc></objectDesc><handDesc><p>Von verschiedenen Schreibern.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><bindingDesc><p>Schwarzer Pappband mit Lederrücken und -ecken.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 479, S. 213.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 391"><p>Nr. 479 (Rh. 109). Bruckner, Scriptoria IV S. 55: „Da Rh. 109 in der Schrift enge Verwandtschaft mit derjenigen von Rh. 133 besitzt, könnte man vermuten, daß auch Rh. 109 in Schaffhausen beheimatet wäre“.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/1d668c33d3ff4e4588fbf859f8a67122">ZBcollections: Psalterium mit Cantica und Litanei</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC1d668c33d3ff4e4588fbf859f8a67122">swisscollections: Psalterium mit Cantica und Litanei</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

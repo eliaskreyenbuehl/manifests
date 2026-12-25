@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-646">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>F II c 26</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-646" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Staatsarchiv des Kantons Zürich</repository><collection>Staatsarchiv</collection><idno>F II c 26</idno><altIdentifier type="catalog"><idno>646</idno></altIdentifier></msIdentifier>
+<head><title></title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><msItem><title>Jahrzeitenbuch von Embrach</title> (unvollständig). (<locus from="2v">Bl. 2ᵛ</locus>) <incipit>A. Kal. Circumcisio domini</incipit> ~ (<locus from="29v">29ᵛ</locus>) <explicit>G. II Kal. Jeronimi presbyteri et conf. Ursi et Victoris martyrum.</explicit><note>Voraus:</note><msItem n="a">(<locus from="1v">1ᵛ</locus>) <quote>Jar zytt dero von Schellenberg 1522: Als dünn die strengen Edlen und Vesten Her Conradt von Schellenberg ritter, Hans und Burckhart von Schellenberg sine sun</quote> ...</msItem><msItem n="b">(<locus from="2r">2ʳ</locus>) <quote>Hec sunt dedicaciones altarium ecclesie Ymbracensis sancti Petri: Crastino Valentini</quote> ... (1435), darunter: <quote>Hec sunt indulgencie pro festo corporis Christi nostre ecclesie Ymbracensis ad ordinacionem domini Heinrici Hollant tunc temporis prepositi</quote> ... (1440).</msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="29">29 Bl.</measure><dimensions unit="cm"><note>38,0x25,7 cm.</note></dimensions></extent><collation><p>Monatstage rot. Es fehlen die Blätter mit den Monatsdaten: 7.-12. März, 31. März-9. April, 16.-20. April, 4.-9. Mai, 22.-27. Mai, 25. Juni-6. Juli, 19. Juli-24. September, 1. Oktober-31. Dezember.</p></collation></supportDesc></objectDesc><decoDesc><p>Rot und Blau für die Kalender.</p><p>Rote Festnotizen.</p></decoDesc><additions><p>(<locus from="1r">1ʳ</locus>) aufgeklebter Zettel: <quote>395. 4b. Bdl. Bericht, für Wenn und Wann in der Kirchen zu Embrach Vigilien und Seelenmeßen gehalten worden seyen. 1522.</quote> Andere Hand: <quote>1435.</quote></p></additions><bindingDesc><p>Moderner Pappband mit der Aufschrift: <quote>Jahrzeitbuch Embrach.</quote></p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 646, S. 335.</bibl></source></recordHist></adminInfo><listBibl>Vgl. <bibl>R. Hoppeler, Das Kollegiatstift S. Peter in Embrach, in: Mitteilungen der Antiquarischen Gesellschaft 29 (1921-1924) S. 1-78. F. Hegi, Die Jahrzeitenbücher der zürcherischen Landschaft, in: Festgabe Paul Schweizer (1922) S. 152-156.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

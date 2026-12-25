@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0262-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Fries: Kollektaneenbände, enthaltend Togkenburgischer Geschichten, Händlen und Sachen welche sich zwischen dem Abt oder Fürsten zu Sant Gallen und dem Land Togkenburg zugetragen, etwelche Verzeichnus ..., ca. 1680-1714.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0262-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 187</idno><altIdentifier type="weitere"><idno>Ms B 187a</idno></altIdentifier><altIdentifier type="catalog"><idno>B 187 &amp; a.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Fries: Kollektaneenbände, enthaltend Togkenburgischer Geschichten, Händlen und Sachen welche sich zwischen dem Abt oder Fürsten zu Sant Gallen und dem Land Togkenburg zugetragen, etwelche Verzeichnus ..., ca. 1680-1714.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Joh. Hch Fries</author>: Kollektaneenbände, enthaltend <title>Togkenburgischer Geschichten, Händlen und Sachen</title> <quote>welche sich zwischen dem Abt oder Fürsten zu Sant Gallen und dem Land Togkenburg zugetragen, etwelche Verzeichnus ...,</quote> ca. 1680-1714.</summary><msItem><note>Notizen, Auszüge, Aktenstücke etc., mit zahlreichen Beilagen.</note></msItem><msItem><note>Bd I: Ca. 1680-1708, mit einzelnen ins 14.-16. Jh. zurückreichenden Bestandteilen.</note></msItem><msItem><note>In mangelhafter chronol. Ordnung.</note></msItem><msItem><note>Briefe von Dav. Luchsinger in Glarus an J. H. F' (1702).</note></msItem><msItem><note type="ueberlieferung">Originale.</note></msItem><msItem><note>Bd II: 1708-1714.</note></msItem><msItem><note>Briefe von J. J. Ebert in Nesslau an J. H. F' (1711-1715).</note></msItem><msItem><note type="ueberlieferung">Kopien?</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/17. (17..).</extent></supportDesc></objectDesc><additions><p>Drucke vorn in den Bänden verzeichnet.</p></additions><bindingDesc><p>Orig.-einbände: Perg. 2 Bde; I: 406 später bez. Bll.; II: 333 später bez. Bll. In der Hauptsache autograph.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 262.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/2df7e24e82e9457c91e5aa935d73fc27">Ms B 187 &amp; a: Kollektaneenbände, enthaltend Togkenburgischer Geschichten, Händlen und Sachen welche sich zwischen dem Abt oder Fürsten zu Sant Gallen und dem Land Togkenburg zugetragen, etwelche Verzeichnus ..., ca</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

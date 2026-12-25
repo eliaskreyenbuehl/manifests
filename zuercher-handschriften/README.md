@@ -132,16 +132,21 @@ collection.json              Top-Collection
 collections/                 thematische Collections
 mohlberg/<Nr>/manifest.json  Manifest: Bilder, Wappen, Figureninitialen, Schemata und Mohlbergs Angaben eingebettet
 mohlberg/<Nr>/schmuck/       Initialen, Zierschmuck und Besitzzeichen je Seite, vom Manifest aus verlinkt
-gagliardi/<Signatur>/        gleich gebaut, mit den Angaben aus Gagliardis Katalog, ohne TEI
+gagliardi/<Signatur>/        gleich gebaut, mit den Angaben aus Gagliardis Katalog
 themen/<Thema>.json          Collection je Thema
 themen/<Thema>/<Nr>.json     Ausschnitte eines Themas aus einer Handschrift
 pruefmethode.md              wie Claude am Bild prüft
 pruefprotokoll.csv           einzelne Prüfungen mit Beleg
 themen.csv                  alle Ausschnitte der Themen als Tabelle
-tei/mohlberg-<Nr>.xml        Mohlbergs Beschreibung als TEI
+tei/mohlberg-<Nr>.xml        Mohlbergs Katalog als TEI, alle 645 Beschreibungen
+tei/gagliardi/<Id>.xml       Katalog von Gagliardi und Forrer als TEI, alle 6129 Beschreibungen
+tei.csv                      Verzeichnis aller TEI-Dateien mit Signatur, Titel und Datierung
 bildindex.csv                alle 17'063 Regionen aus Mohlberg als Tabelle, mit Link auf den Bildausschnitt
 bildindex-gagliardi.csv      alle 18'648 Regionen aus Gagliardi
 ```
+
+Die TEI-Dateien decken beide Kataloge ganz ab, also auch Handschriften ohne Digitalisat und damit ohne Manifest. Die Zahl im Id
+von Gagliardi ist die Spalte im gedruckten Katalog.
 
 Die Bilder bleiben auf den Servern der Portale. Canvas-IDs, Rechteangaben und Nachweis stammen aus dem Originalmanifest, auf
 das jedes Manifest verweist.

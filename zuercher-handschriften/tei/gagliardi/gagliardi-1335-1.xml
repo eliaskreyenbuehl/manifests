@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1335-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>La chasse au loup de Monseigneur le Dauphin ou la rencontre du Comte Du Rourre dans les plaines d'Anet.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1335-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 460</idno><altIdentifier type="catalog"><idno>S 460.</idno></altIdentifier></msIdentifier>
+<head><title>La chasse au loup de Monseigneur le Dauphin ou la rencontre du Comte Du Rourre dans les plaines d'Anet.</title><origDate when="1707">1707</origDate></head>
+<msContents><summary>La chasse au loup de Monseigneur le Dauphin ou la rencontre du Comte Du Rourre dans les plaines d'Anet.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 17/10. 1707.</quote> <quote>333 urspr. bez. SS. Auf dem Vorsatzblatt:</quote> Manuscript d'un capitaine français prisonnier à Augspurg en l'année 1707.</extent></supportDesc></objectDesc><bindingDesc><p><quote>Orig.-Halbperg.-band.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1335.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4b5ea62474b74777aec1516846b0cf32">Ms S 460: La chasse au loup de Monseigneur le Dauphin ou ?a rencontre du Comte Du Rourre dans les plaines d'Anet</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

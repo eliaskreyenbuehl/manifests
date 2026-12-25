@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1304-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Historica. Synodalia.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1304-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 353</idno><altIdentifier type="catalog"><idno>S 353.</idno></altIdentifier></msIdentifier>
+<head><title>Historica. Synodalia.</title><origDate notBefore="1600" notAfter="1799">(16..-17..)</origDate></head>
+<msContents><summary><title>Historica. Synodalia</title>.</summary><msItem><note><quote>456 später bez. Bll. Hauptinhalt:</quote> Sanftmüthige Antwort auf die so genannte bescheidene Apologey des ... Herren Prof. theol. Zimmermanni <quote>(68 urspr. bez. SS.) und</quote> Gründliche Antwort auf den 2ten Theil der so genannten bescheidenen Apologia Herren Prof. Zimmermanni ... <quote>(55 urspr. bez. SS.) (Nr. 1); Auszüge aus der Korrespondenz von Joh. Hch Rahn (Vater und Sohn) u. a., ca. 1645-1735 (Nr. 2); Korrespondenz von Pfr J. J. Ulrich am Oetenbach, 1708/09 (Kopien; Nr. 3) ; Briefe an stud. theol. und an Pfr J. J. Ulrich (Vater und Sohn) und an andere Korrespondenten, ca. 1656-1708 (Originale; Nr. 4); Synodalakten und -predigten, 1731- 1737 (Nr. 5); drei Reden von Joh. Bapt. Ott, von 1701 und 1734, und eine weitere Rede von 1666 (Nr. 6).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 22/17. (16..-17..).</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1304.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/eb0b9ce46b6a425d864bf73f8446d3b6">Ms S 353: Historica. Synodalia.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

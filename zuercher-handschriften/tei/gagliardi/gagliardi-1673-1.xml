@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1673-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Helvetica.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1673-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z I 159</idno><altIdentifier type="catalog"><idno>Z I 159.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Helvetica.</title></head>
+<msContents><summary>Sammelmappe: Helvetica.</summary><msItem><note>Inhalt: Schriftstücke aus dem Nachlasse von Jakob Sieber († 1888), besonders seinen neapolitanischen Dienst betreffend (Nr. 1); Heinrich Stoltz: <quote>Wolmeynliche Beschreibung der Weissagerei der Kalendern, samt... Neu- Jahrs-Wunsch auff das 1690ste Jahr, dem... Dr. Joh. Rud. Otten... auffgesetzt</quote> (Nr. 2); Brief der Examinatoren (13. Sept. 1618) und Brief J. J. Breitingers (1. März 1619) an BM und Rat betreffend die Synode zu Dordrecht (Nr. 3); <quote>Dernier projet de capitulation pour le régiment de Lochmann</quote> (1764) (Nr. 5); Karl Za y : <quote>Notta der Panner..., dem Stand Schwyz gehörend, welche... zu Bern sich vorgefunden...</quote> (1802) (Nr. 8); 4 Schriftstücke betreffend das Regiment Steiner, 1788-92 (Nr. 9) ; Brief von a. Oberst Steiner an Reg. Statthalter Ulrich über die Lage der Gemeinde Regensberg (1800; Nr. 10); Bericht des Unterstatthalters von Bubikon über die Verhältnisse in der Gemeinde daselbst (1799; Nr. 12); Eingabe des Pfarrers von Bäretswil an den Oberamtmann wegen der Eröffnung neuer Wirtschaften (1829; Nr. 15); usw.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1673.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3f42071de4f64baca204aa497fabbfb7">Ms Z I 159: Schriftstücke zur Zürcher und Schweizer Geschichte</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1489-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Fraumünsteramtsrechnungen, 1810-15.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1489-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 78</idno><altIdentifier type="weitere"><idno>Ms W 79</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 80</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 81</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 82</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 83</idno></altIdentifier><altIdentifier type="catalog"><idno>W 78-83.</idno></altIdentifier></msIdentifier>
+<head><title>Fraumünsteramtsrechnungen, 1810-15.</title><origDate notBefore="1810" notAfter="1815">1810—15.</origDate></head>
+<msContents><summary>Fraumünsteramtsrechnungen, 1810-15.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 41/26. 1810—15. 6 Perg.-bände: 140 + 146 + 147 + 147 + 152 + 146 urspr. bez. SS. Geführt von Amtmann Christoph Bodmer.</extent></supportDesc></objectDesc></physDesc><history><provenance>Der Bibliothek geschenkt von Alf. Bodmer.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1489.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/d5b21d5772d5446bb2587b453f4b304f">Ms W 78 - 83: Fraumünsteramtsrechnungen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

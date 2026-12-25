@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-310">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Eusthatii in Hexaemeron S. Basilii latina metaphrasis.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-310" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 146</idno><altIdentifier type="catalog"><idno>310</idno></altIdentifier></msIdentifier>
+<head><title>Eusthatii in Hexaemeron S. Basilii latina metaphrasis.</title><origDate notBefore="0800" notAfter="0899">9. Jahrh.</origDate></head>
+<msContents><summary><author>Eusthatii</author> <title>in Hexaemeron S. Basilii latina metaphrasis</title>.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Incipit de principio caeli et terrae disputatio Basilii: In principio ... Conveniens exordium</incipit> ~ (<locus from="97v">97ᵛ</locus>) <explicit>Confundatur impius ... glorificetur dominus nunc et semper et in secula seculorum. Amen.</explicit> <note>(= Lib. I-IX ohne die Epistula an Synecletica: MGr. 30, 869-968).</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="97">97 Bl.</measure><dimensions unit="cm"><note>24,0x18,0 cm.</note></dimensions></extent><collation><p>Alte Lagenbezeichnung (7ᵛ) a, (15ᵛ) b, (23ᵛ) III ~ (95ᵛ) XII.</p></collation></supportDesc></objectDesc><handDesc><p>Karolingische Minuskel. Mehrere Hände. Spätere Korrekturen.</p></handDesc><decoDesc><p>Rote Anfangsbuchstaben und Titel.</p></decoDesc><additions><p>(1ʳ) alte (gestrichene) Signatur: D 39.</p></additions><bindingDesc><p>Moderner Halblederband.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 310, S. 130.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 376"><p>Nr. 310 (Car. C 146). Beschreibung der Hs: Bruckner, Scriptoria IV S. 82 Anm. 24: „Von mehreren, sehr gepflegten, schönen Händen, einzelnes, z. B. f. 1ʳ, wie unter touronischem Einfluss in breitem gerundetem Duktus. Dies gilt insbesondere für die 1. Hand, wo cc-a gelegentlich, N öfter im Wort. Wenig Kürzungen und Ligaturen ... Die 2. Hand beginnt fol. 20ᵛ unten und geht bis zum Schluss, sie ist mit der ersten eng verwandt, etwas gepresster, gedrungener, verwendet oft cc-a, besitzt verdickte Oberschäfte, unziales d, charakteristisches et, an Ligaturen et, nt, sr, Kürzungen t mit 2-Zeichen ‚tur‘, die üblichen Kürzungen für per, pro, prae. Als Verweiszeichen ÷ benützt“. Ebenda: Taf. VII reproduziert f. 1ʳ. Nach Bruckner (S. 81) gehört diese Hs mit Car. C 123, 131, 132 in eine Gruppe, bei der „sich an eine gemeinsame Schriftheimat denken lässt, die vielleicht Zürich ist“.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/e5937de8745348d19c35334c5f85459b">ZBcollections: Eusthatii in Hexaemeron S. Basilii latina metaphrasis</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCe5937de8745348d19c35334c5f85459b">swisscollections: Eusthatii in Hexaemeron S. Basilii latina metaphrasis</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

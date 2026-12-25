@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0875-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband zur Geschichte der französischschweizerischen Beziehungen und der Hugenottenkriege, 1552, 1557 u. 1562.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0875-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 354</idno><altIdentifier type="catalog"><idno>J 354.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband zur Geschichte der französischschweizerischen Beziehungen und der Hugenottenkriege, 1552, 1557 u. 1562.</title><origDate notBefore="1500" notAfter="1699">(15/16..)</origDate></head>
+<msContents><summary>Kopienband zur Geschichte der französischschweizerischen Beziehungen und der Hugenottenkriege, 1552, 1557 u. 1562.</summary><msItem n="1"><title>Erzellung der yetzigen Kriegs- handlung</title>, <quote>deren Franckrych jemmerlich ge- plaget wirt; den</quote> ... <quote>Fürstenn tütscher Nation unnd deß h. Rychs Churfürsten fürgehalten von deß durchlüchtigesten Fürsten von Conde ge- santen Botten uff gemeinen Rychstag zů Franckfurt den 4. Tag Novembris im 1562. Jar.</quote> <locus from="1" to="21">Bl. 1-21</locus></msItem><msItem n="2"><author>Marx Escher</author>: <title>Ein fast lustige und kurtzwilige Beschribung der Reiß in Franck-</title> <quote>rich durch das Burgund hinin, von denen Botten von den 4 Orten Zürich, Bern, Basel und Schaff hu ßen geschechen</quote> ..., <quote>von mir, Marx Äscher zů Zurich, bi Her Růdolf Waltherten zů S. Petter uff dem Kilchoff,</quote> 1557. -<note type="ueberlieferung">Ident. mit Ms F 15 Bl. 74ff. und Ms H 351 Nr. 2. -</note></msItem><msItem n="3">Reise an den französischen Hof betr. die Neutralität von Burgund etc., 1552. -<note>Fragm. Anfang verloren. &lt;15..&gt;. <locus from="46" to="50">Bl. 46—50</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 20/15. (15/16..). 50 später bez. Bll. Nr. 1 &amp; 2 von gleicher Hand.</extent></supportDesc></objectDesc><additions><p>Hierauf Zettel von Joh. Hch Schinz einge- Bl. 22-45 heftet.</p></additions><bindingDesc><p>Orig.-einband: beschriebenes Perg.-fragm.</p></bindingDesc></physDesc><history><provenance>Frühere Besitzer: Joh. Aescher, Stadtschreiber; Joh. Hch Schinz.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 875.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b83774fb2ce04fff901265b50f6874a1">Ms J 354: Kopienband zur Geschichte der französisch-schweizerischen Beziehungen und der Hugenottenkriege 1552, 1557 u. 1562</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Schinz</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1728-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gesellschaft der Musik: Jahresrechnungen aus der Zeit zwischen 1626 und 1676.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1728-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z III 326</idno><altIdentifier type="weitere"><idno>Ms Z III 327</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 328</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 329</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 329a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 329b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z III 329c</idno></altIdentifier><altIdentifier type="catalog"><idno>Z III 326-329 &amp; a—c.</idno></altIdentifier></msIdentifier>
+<head><title>Gesellschaft der Musik: Jahresrechnungen aus der Zeit zwischen 1626 und 1676.</title><origDate notBefore="1626" notAfter="1676">zwischen 1626 und 1676</origDate></head>
+<msContents><summary>Gesellschaft der Musik: Jahresrechnungen aus der Zeit zwischen 1626 und 1676.</summary><msItem><note>326: 1626; 327: 1634/36; 328-329 <quote>&amp;</quote> a: 1645-47; 329b: 1672; 329c: 1676.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1728.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/58b30a344bf44c0d9bd2e5d88ce2987d">Ms Z I - XIV, LKR: Handschriftensammlung der Zentralbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

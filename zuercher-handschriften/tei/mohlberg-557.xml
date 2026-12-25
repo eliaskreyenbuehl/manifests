@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-557">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bibel (Vulgata) mit Prologen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-557" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 185</idno><altIdentifier type="catalog"><idno>557</idno></altIdentifier></msIdentifier>
+<head><title>Bibel (Vulgata) mit Prologen.</title><origDate notBefore="1400" notAfter="1499">13. u. 15. Jahrh.</origDate></head>
+<msContents><summary><title>Bibel</title> (Vulgata) mit Prologen.</summary><msItem n="1">Altes Testament: (<locus from="4r">Bl. 4ʳ</locus>) <incipit>Incipit liber Geneseos.</incipit> (Der Anfang herausgeschnitten) ~ (<locus from="447r">447ʳ</locus>) <explicit>Hic ergo erit consummatus (=</explicit> II. Machab. 15,40).<note>Voraus: (<locus from="1r" to="4r">1ʳ–4ʳ</locus>) die gewöhnlichen Prologe. (M. 22, 540-549; 28, 177-184).</note></msItem><msItem n="2">Neues Testament: (<locus from="447v">447ᵛ</locus>) <incipit>Incipit Matheus ewan­ gelista: Liber generationis</incipit> ~ (<locus from="559r">559ʳ</locus>) <explicit>Gratia domini nostri Jesu Christi cum omnibus vobis. Amen.</explicit> (= Apocalypsis 22, 21).<note>Voraus: (<locus from="447r" to="447v">447ʳ–447ᵛ</locus>) Prolog. (M. 103, 273-274).</note><note>Folgt: (<locus from="560r" to="592v">560ʳ–592ᵛ</locus>) [Incipiunt interpretationes Hebraeicorum nominum Remigii Antissiodorensis]: <quote>Aaz appre­ hendens ~ Thesan ...</quote> (unvollständig).</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="593">593 Bl.² + 2.</measure><dimensions unit="cm"><note>13,9x9,4 cm.</note></dimensions></extent><collation><p>(A, B, 559ᵛ, 593ʳ, 593ᵛ) unbeschrieben.</p></collation><condition><p>Blatt 4 stark beschädigt.</p></condition></supportDesc></objectDesc><handDesc><p>Schrift und Ausstattung wie bei Rh.</p></handDesc><decoDesc><p>184. Reichere, teilweise figürliche Initialen: 1ʳ, 3ᵛ, 4ᵛ (teilweise herausgeschnitten), 25ᵛ, 43ʳ, 54ᵛ, 72ʳ, 88ᵛ, 99ᵛ, 113ʳ, 129ʳ, 141ᵛ, 156ʳ, 170ʳ, 183ʳ, 199ᵛ, 204ʳ, 210ʳ, 217ᵛ, 222ᵛ, 229ʳ, 235ᵛ, 247ᵛ, 252ʳ, 254ᵛ, 257ʳ, 259ᵛ, 263ʳ, 266ʳ, 269ʳ, 274ʳ, 284ᵛ, 287ᵛ, 289ᵛ, 296ᵛ, 342ʳ, 366ᵛ, 368ᵛ, 371ᵛ, 393ʳ, 401ᵛ, 405ʳ, 406ᵛ, 409ʳ, 409ᵛ, 410ᵛ, 412ᵛ, 414ʳ, 415ʳ, 416ᵛ, 417ᵛ, 421ʳ, 422ᵛ, 447ᵛ, 462ᵛ, 472ʳ, 488ʳ, 500ᵛ, 506ᵛ, 511ᵛ, 515ʳ, 517ʳ, 518ᵛ, 520ʳ, 521ᵛ, 522ᵛ, 523ʳ, 524ᵛ, 525ᵛ, 526ᵛ, 531ʳ, 546ʳ, 547ᵛ, 548ᵛ, 549ᵛ, 551ʳ, 551ᵛ, 552ᵛ, 560ᵛ.</p></decoDesc><additions><p>(<locus from="313" to="325">313-325</locus>) = Ende von Ecclesiasticus und 15 Kapitel Isaias, im 15. Jahrh. ergänzt.</p></additions><bindingDesc><p>Brauner Lederband mit gepresstem Linien- und Sternmuster.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 557, S. 253.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/25fe8474c28245a59b69bb78f1e0889e">ZBcollections: Bibel (Vulgata) mit Prologen</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC25fe8474c28245a59b69bb78f1e0889e">swisscollections: Bibel (Vulgata) mit Prologen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

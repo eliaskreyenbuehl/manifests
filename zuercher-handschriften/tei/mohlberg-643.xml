@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-643">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Urbar und Jahrzeitenbuch vom Heiligenberg (Winterthur).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-643" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Staatsarchiv des Kantons Zürich</repository><collection>Staatsarchiv</collection><idno>F IIa 461</idno><altIdentifier type="catalog"><idno>643</idno></altIdentifier></msIdentifier>
+<head><title>Urbar und Jahrzeitenbuch vom Heiligenberg (Winterthur).</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary><title>Urbar und Jahrzeitenbuch vom Heiligenberg</title> (Winterthur).</summary><msItem><note>Aus drei Stücken:</note></msItem><msItem n="1">(Bl. 2ᵃ–21ᵇ) <quote>Hec sunt bona communia plebani et prebendiarum Ec- clesie sancti Montis.</quote></msItem><msItem n="2">(22a-35a) <quote>Hec sunt bona et redditus ecclesie sancti Montis prope Winterthur. Anno LXXVI⁰ hic renovatum.</quote> (1376).</msItem><msItem n="3">(36a-4-0a) <quote>Anno domini M°CCCXLII° hec sunt anniversaria sancti Montis per circulum anni.</quote> (Auszug gedr. K. Hauser, Das Augustiner Chorherrenstift Heiligenberg bei Winterthur [1225-1525] = Neujahrsblatt der Stadtbibliothek Winterthur 1908, S. 66-73).<note>Voraus: (1ᵃ–1ᵇ) einige Notizen.</note><note>Folgen (41ᵃ, 42ᵇ–43ᵇ) allerlei Notizen.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="43">43 Bl.</measure><dimensions unit="cm"><note>23,4x14,7 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 10, 11, 12ᵃ, 16ᵇ, 18ᵇ, 19ᵃ, 35ᵇ, 40ᵇ, 41ᵇ, 42ᵃ.</p><p>An verschiedenen Stellen Blätter herausgeschnitten.</p><p>Nach 38 fehlt ein Blatt.</p></collation></supportDesc></objectDesc><decoDesc><p>Ohne jeden Schmuck.</p></decoDesc><additions><p>Auf dem Vorderdeckel alte Signatur <quote>917.</quote> (1ᵃ) alte Signatur: <quote>390. I–6.</quote></p></additions><bindingDesc><p>Starker Holzdeckel mit Leder überzogen.</p><p>Vorderdeckel (innen) Stück einer Pergamenturkunde (Ende September 1322).</p><p>Auf dem zweiten Deckel (innen) Urkunde vom 20. Mai 1295 (<bibl>gedr. Anzeiger für Schweizerische Geschichte I, 1870, S. 44, und UB Zürich 6, Nr. 2332</bibl>).</p></bindingDesc></physDesc>
+<history><origin>(1ᵇ) <quote>Nota. Istud rodale propter alteracionem et varietatem personarum nec non rerum et censuum possessorum est innovatum; queratur post XXIII I folia. Item post illam autem innovacionem iterum propter majorem noticiam eorum est renovatus (!). Anno Domini vero Anno millesimo tria C nonaginta cum octo. Presens libellus diligenter est renovatus. In quantum potui studiosius omnia feci. Hec et vetera rodalia isto libro contenta, propter has innovationes non sunt abolenda, sed in dubiis multum advertenda.</quote></origin></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 643, S. 334.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 401"><p>Nr. 643 (F <choice><unclear source="#abbyy">Ila</unclear><unclear source="#gemini">II a</unclear></choice> 461). Ueber das Chorherrenstift Heiligenberg bei Winterthur siehe Bruckner, Scriptoria IV S. 30-31.</p></note></adminInfo><listBibl>Vgl. <bibl>F. Hegi, Die Jahrzeitenbücher der zürcherischen Landschaft, in: Festgabe Paul Schweizer (1922) S. 156-157.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

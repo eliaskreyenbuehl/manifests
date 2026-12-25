@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0009-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband, enthaltend Grab-, Geburtstags-, Neujahrs-, Gratulations-, Hochzeitsgedichte etc., meist von und an Zürcher, ca. 1550-1670.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0009-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 11</idno><altIdentifier type="former"><idno>B 4</idno></altIdentifier><altIdentifier type="former"><idno>91</idno></altIdentifier><altIdentifier type="catalog"><idno>A 11 (B 4; 91).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband, enthaltend Grab-, Geburtstags-, Neujahrs-, Gratulations-, Hochzeitsgedichte etc., meist von und an Zürcher, ca. 1550-1670.</title><origDate notBefore="1500" notAfter="1599">(15/16..)</origDate></head>
+<msContents><summary>Sammelband, enthaltend Grab-, Geburtstags-, Neujahrs-, Gratulations-, Hochzeitsgedichte etc., meist von und an Zürcher, ca. 1550-1670.</summary><msItem><note>1016 urspr. bez. SS., resp. Bll. Häufiger vorkommende Namen: Pfr Joh. Ludw. Ammann in Glarus, Thom. Blaurer, J. J. Breitinger, Hch Bullinger, Raffael und Tobias Egli, Gabr. Gerber, Joh. Ulr. Grob, Rud. Gwalther, Joh. Rud. Hoffmeister, Joh. Hch Hottinger, Ulr. Irminger, Josua Maler, Dav. und Josua Merveilleux, Joh. Rud. Ulmer, J. J. Ulrich; Hch, J. J. und Joh. Ulr. Wolf etc. etc. Verz. vorn im Band eingeheftet.</note></msItem><msItem><note>Nur wenige Stücke polit. Inhalts, z. B. auf Ludw. Pfyffer u. a. Meist lat., einzelnes griech. und deutsch.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21. (15/16..).</extent></supportDesc></objectDesc><decoDesc><p>Das Bruchstück eines ital. Holzschnittes des 15. Jh., den hl. Georg darstellend, mit Monogramm <quote>J. B.</quote> und Exlibris Berger, sowie den Initialen <quote>H.H.B. 1594,</quote> herausgelöst.</p></decoDesc><additions><p>Ein Verz. von Ausgaben und Taglöhnen 1657/58, wahrscheinlich eine Baurechnung, als Vorsatzpapier verwendet.</p></additions><bindingDesc><p>Perg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 9.</bibl></source></recordHist><note type="berichtigung">Berichtigungen und Ergänzungen, Sp. 9 (Ms A 11): Statt J.J.Ulrich“ ist zu lesen Joh. Heinrich Ulrich".</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/04c51315b6bc450eabd931bdd2a06a50">Ms A 11: Grab-, Geburtstags-, Neujahrs-, Gratulations-, Hochzeitsgedichte etc., meist von und an Zürcher, ca. 1550-1670. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

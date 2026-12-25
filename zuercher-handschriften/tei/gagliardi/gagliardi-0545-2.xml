@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0545-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Biographie, Aktenstücke, Reden, Predigten etc. von oder betr. Antistes J. J. Breitinger.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0545-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms F 148</idno><altIdentifier type="catalog"><idno>F 148.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Biographie, Aktenstücke, Reden, Predigten etc. von oder betr. Antistes J. J. Breitinger.</title><origDate when="1684">1684</origDate></head>
+<msContents><summary>Kopienband: Biographie, Aktenstücke, Reden, Predigten etc. von oder betr. Antistes J. J. Breitinger.</summary><msItem><note type="ueberlieferung">Ueber die analogen Hss. vgl. Ms A 3.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/20. 1684.</extent></supportDesc></objectDesc><handDesc><p>Mehrere Hände: S. 1-262 von der selben Hand; von dort an, im Wechsel mit der ursprünglichen, mehrere neue ? ; S. 589-597 von derselben Hand nachträglich eingefügt, die auf S. 1063 ff. und im Anhang (Brief Br's an Hch Stapfer und Eingabe Br's wegen der zürcherischen Schulen, 1606) wieder erscheint.</p><p>Die Hand, welche das auf den sechs dem Titelbl. folgenden Blättern nachträglich eingetragene Reg. und die fortlaufenden Inhaltsangaben am Rand anfertigte, erscheint besonders von S. 818 an: ihr gehört der grösste Teil des Restes an <quote>(sermones synodales).</quote></p></handDesc><decoDesc><p>Nach dem Titelbl. Kupferstichporträt Br's von Joh. Meyer.</p></decoDesc><additions><p>Auf dem Vorsatzblatt Notizen über weltliche und geistliche Glieder der Familie Br' (1838-1745).</p></additions><bindingDesc><p>Orig.-einband: Leder mit Metallschliessen.</p></bindingDesc></physDesc><history><origin>1066 urspr. bez. SS. + 12 unbez. Bll. Die vorliegende Kop. auf Veranlassung von Franz Kasp. Breitinger 1684 angelegt (teilweise von seiner Hand?).</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 545.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/91e08eb094c448ea959346c488db1628">Ms F 148: Lebens Beschreibung Herren Johann Jacob Breitingers</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118659952">Breitinger, Johann Jakob</persName><persName type="druck" cert="high">J. J. Breitinger</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

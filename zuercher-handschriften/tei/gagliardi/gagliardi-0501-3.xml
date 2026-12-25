@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0501-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefbände: Korrespondenz von Bürgermeister Joh. Keller, ca. 1570-1650.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0501-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms E 164</idno><altIdentifier type="weitere"><idno>Ms E 165</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms E 166</idno></altIdentifier><altIdentifier type="catalog"><idno>E 164-166.</idno></altIdentifier></msIdentifier>
+<head><title>Briefbände: Korrespondenz von Bürgermeister Joh. Keller, ca. 1570-1650.</title><origDate notBefore="1500" notAfter="1699">(15. .-16 ..)</origDate></head>
+<msContents><summary>Briefbände: Korrespondenz von Bürgermeister Joh. Keller, ca. 1570-1650.</summary><msItem><note type="ueberlieferung">Originale und einzelne Kopien, darunter zahlreiche Autographen Ludw. Pfyffers, Melchior Lussys u.</note></msItem><msItem><note>a. Zwischen den Briefen vereinzelte Aktenstücke (z. T. Kopien).</note></msItem><msItem><note>Im ganzen ohne chronol. oder alphab. Ordnung; dagegen sind die Briefe desselben Schreibers meist in chronologischer Reihenfolge aufgeführt.</note></msItem><msItem><note>Zahlreiche Stücke lat., ital. und franz. Bd I : Besonders zahlreiche Briefe geistlicher, sowie bernischer Korrespondenten enthaltend.</note></msItem><msItem><note>Bd II: Enthält u. a. die Korrespondenzen mit Bürgermeister und Rat von Basel und andern Basler Behörden, sowie dem Bischof von Basel, ferner zahlreiche Aktenstücke. Grösstenteils Streitigkeiten zwischen dem Bischof von Basel und der Stadt Biel betreffend.</note></msItem><msItem><note>Bd III: Zahlreiche amtliche Schriftstücke, Missiven, Briefe etc. aus Bern, Luzern, Unterwalden, Zug, Glarus, Basel und Schaffhausen enthaltend; grösstenteils nach Kantonen geordnet.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 34/21. (15. .-16 ..). 3 Bde: I: 250 Bll.; II: 271 Bll.; III: 423 Bll. (überall später bez.).</extent></supportDesc></objectDesc><additions><p>Vorn modernes Verz. der Briefschreiber.</p><p>Modernes Verz. der Absender vorn im Bande.</p></additions><bindingDesc><p>Orig.-einbände: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 501.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/1ce98947374047a7af2392d3c47f6ca2">Ms E 164 - 167: Korrespondenz und Aktenstücke aus dem Nachlass von Johannes Keller (1537-1601)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/143657062">Keller, Hans</persName><persName type="druck" cert="high">Joh. Keller</persName><note type="rolle">Bestandsbildner; Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

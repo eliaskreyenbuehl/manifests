@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-645">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>F II c 22</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-645" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Staatsarchiv des Kantons Zürich</repository><collection>Staatsarchiv</collection><idno>F II c 22</idno><altIdentifier type="catalog"><idno>645</idno></altIdentifier></msIdentifier>
+<head><title></title><origDate when="1488">15. Jahrh. (1488)</origDate></head>
+<msContents><msItem><title>Jahrzeitenbuch von Eglisau</title>. (<locus from="2r">Bl. 2ʳ</locus>) <incipit>Kal. Januarius habet dies XXX. A. Circumcisio domini nostri Jesu Christi</incipit> ~ (<locus from="61r">61ʳ</locus>) <explicit>A. Silvestri pape.</explicit><note>Voraus:</note><msItem n="a">(<locus from="1r">1ʳ</locus>) Deutsche Inhaltsangabe einer Ablassbulle des Papstes Benedikt XII. von 1337 für die Kirche von Eglisau (Schrift des Leutpriesters Joh. Jestetter);</msItem><msItem n="b">darunter: <incipit>Reliquie in ecclesia Eglisow summi altaris in alijsque locis: Item in dem ersten brustbild zur grechten hand scil. reliquie s. Nicolai ...</incipit> ~ <explicit>de Margaretha.</explicit> (<bibl>Gedr. bei F. Hegi S. 140-141, Anm. 4</bibl>);</msItem><msItem n="c">(<locus from="1v">1ᵛ</locus>) Verzeichnis der Hofstätten bzw. des darauf lastenden Zinses.<note>Folgt: (<locus from="61v" to="64r">61ᵛ–64ʳ</locus>) Verzeichnis von Jahrzeitstiftern.</note></msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="24">24 Bl.</measure><dimensions unit="cm"><note>34,7x26,0 cm.</note></dimensions></extent><collation><p>Monatsname rot. Nach Bl. 18 zwei Blätter herausgeschnitten, dafür nachträglich (1520) ein Doppelblatt eingeheftet.</p></collation></supportDesc></objectDesc><handDesc><p>Alte Foliierung <quote>2-40,</quote> mit <quote>41</quote> beginnt zweite Foliierung <quote>35-46.</quote> Bei der Katalogisierung neu durchfoliiert.</p></handDesc><decoDesc><p>Rot und Blau für die Kalender.</p></decoDesc><bindingDesc><p>Holzdeckel mit schön gepreßtem Leder überzogen.</p><p>In den Bordüren Spruchbändchen mit <quote>Maria.</quote></p><p>Vorne oben <quote>N° B.</quote> Vorderdeckel (innen): Deutsches Glaubensbekenntnis.</p><p>Darunter (lateinisch) der Wortlaut eines päpstlichen Ablasses für das Hospital Santo Spirito in Rom.</p></bindingDesc></physDesc>
+<history><origin>(<locus from="64v">64ᵛ</locus>) <quote>Nota. Diß iarzit- büch ist geschryben worden in dem iar gezalt von der geburt Cristi MCCCCLXXXVIII0 iar, und hᵃt daß geschaffen geschryben werden der edel her herr Bernhart Gradner ...</quote></origin></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 645, S. 335.</bibl></source></recordHist></adminInfo><listBibl>Vgl. <bibl>F. Hegi, Die Jahrzeitenbücher der zürcherischen Landschaft, in: Festgabe Paul Schweizer (1922) S. 139-144.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0405-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband zur hebräischen Sprachlehre aus dem Besitz von Joh. Jak. Wolf.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0405-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 59</idno><altIdentifier type="former"><idno>405</idno></altIdentifier><altIdentifier type="catalog"><idno>D 59 (405).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband zur hebräischen Sprachlehre aus dem Besitz von Joh. Jak. Wolf.</title><origDate notBefore="1500" notAfter="1699">(15..-16..)</origDate></head>
+<msContents><summary>Sammelband zur hebräischen Sprachlehre aus dem Besitz von Joh. Jak. Wolf.</summary><msItem>Selbständige Stücke: Bl. 68-79 : Anmerkungen zum ,Compendium Hebraeae grammatices' von Hch Uranius (Basileae 1568).</msItem><msItem>Bl.80—89: <title>ELEMENTA / LINGUAE HE/BRAICAE</title>. <quote>| Anno Domini 1541 Marpurgi / collectum.</quote></msItem><msItem>Bl. 91-119: <title>COMPENDIUM GRAM MATICAE HEBRAICAE</title> <author>IACOBI CE PO- RINI</author> <quote>TIGU/RINI, post obitum suum inter/ chartas suas inventum.</quote> - Unten: <quote>Ex libris Burckhardi Lemanni</quote> / <quote>1587.</quote></msItem><msItem>BI.120—129: Sprachliche Erläuterungen zum Exodus, 1625. -</msItem><msItem>Bl. 130-148: <title>INSTITUTIO / linguae Hebraeae</title> <quote>| ... pro me Johanne Jacobo Vuolphio</quote> ... <quote>1617.</quote></msItem><msItem>Bl. 150-155: Sprachliche Erläuterungen zu Genesis III 3-4. Hand J' J' W's.</msItem><msItem>Bl. 216-565: Sprachliche Erläuterungen zu Psalm 91-94 (1628-30), 100-104 (1627 bis 1628) und 120-133 (1626 und ohne Datum), von J. J. W' am Carolinum gelehrt.</msItem><msItem>Bl. 565v: <title>Catalogus auditorum Collegii majoris</title> <quote>ab examine autumnali A° 1625.</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23,5/17. (15..-16..). 565 später bez. Bll. Notizen und Regeln zur hebräischen Sprachlehre, von verschiedenen Händen.</extent></supportDesc></objectDesc><handDesc><p>Hand J. J. W's.</p></handDesc><bindingDesc><p>Perg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 405.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9d2dd39ff3294571a5a6d5e0f69d049b">Ms D 59: Hebräische Sprachlehre. Sammelband aus dem Besitz von Johann Jakob Wolf (1601-1641)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/141750049">Wolf, Johann Jakob</persName><persName type="druck" cert="high">Joh. Jak. Wolf</persName><note type="rolle">Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

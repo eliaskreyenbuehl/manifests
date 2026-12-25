@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1325-2-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Belagerung von Greifensee; zweiter Kappelerkrieg; zweiter Landfrieden.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1325-2-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 426</idno><altIdentifier type="catalog"><idno>§ 426.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Belagerung von Greifensee; zweiter Kappelerkrieg; zweiter Landfrieden.</title><origDate notBefore="1577" notAfter="1581">1577-81</origDate></head>
+<msContents><summary>Kopienband: Belagerung von Greifensee; zweiter Kappelerkrieg; zweiter Landfrieden.</summary><msItem n="1">Kopie von <author>Bullinger</author>s Darstellung der Belagerung von Greifensee (entsprechend Ms A 14 Bl. 307 ff.; übereinstimmend mit Ms B 62 Nr. 2) ; unmittelbar daran anschliessend Darstellung des zweiten Kappelerkrieges; Schreiber (<locus from="30">Bl. 30 r</locus>) : <quote>Heinrich Sattler,</quote> / <quote>Burger Zürich, thütscher Schüllhalter zů</quote> / <quote>Byrmens-</quote> Bl. 1-30 <quote>torff deß 81 Jars.</quote></msItem><msItem n="2">(nachträglich mit 1 vereinigt) Zweiter Landfriede, 1531. -</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/16. 1577-81. Geheftet. 42 später bezi Bll.</extent></supportDesc></objectDesc><handDesc><p>Schreiber (Bl. 32ʳ und 42r) Jörg Köler, 1. Herbstmonat 1577.</p></handDesc><additions><p>Auf dem Schlussblatt Rezept für unsichtbare Tinte. Bl. 32-42</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1326.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1325-2 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6719bdb87d92480ebf430ce82206c282">Ms S 426: Schriften zur Belagerung von Greifesee, zum Zweiten Kappelerkrieg und zum Zweiten Landfrieden. Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

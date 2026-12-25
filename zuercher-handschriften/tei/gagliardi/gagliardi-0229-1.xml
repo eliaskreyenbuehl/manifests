@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0229-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Variaband: Recht der Stadt Bremen; Hausrezepte, ca. 1535.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0229-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 126</idno><altIdentifier type="former"><idno>671</idno></altIdentifier><altIdentifier type="catalog"><idno>B 126 (671).</idno></altIdentifier></msIdentifier>
+<head><title>Variaband: Recht der Stadt Bremen; Hausrezepte, ca. 1535.</title><origDate when="1569">Ca. 1569</origDate></head>
+<msContents><summary>Variaband: Recht der Stadt Bremen; Hausrezepte, ca. 1535.</summary><msItem><note>Alle Stücke plattdeutsch.</note></msItem><msItem n="1"><title>S t a t u t e n und Ordnungen der Stadt Bremen</title>, ca. 1534. -</msItem><msItem n="2">Eidesformeln von Rat und Bürgerschaft zu Bremen, ca. 1532. <locus from="83" to="85">Bl. 83-85</locus></msItem><msItem n="3">Rezepte zur Herstellung von gebrannten Wassern. -<note>Nach Bl. 86ᵛ 15 Bll. in eigener Folierung.</note></msItem><msItem n="4">Rezepte zum Färben. -<note>Von hinten anfangend, verkehrt in den Band eingetragen.</note><note>Vorn Reg. 58 urspr. bez. Bll. Von Bl. 42 an hochdeutsch.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 19/14. <quote>Ca.</quote> 1569 (s. Bl. 81ᵛ). Orig.-einband: Perg. 4 unbez. Bll. Reg.+86+ 15 + 58 urspr. bez. Bll. Nr. 1 und 2 von gleicher Hand, mit Verwendung von Rot für Titel und Ueberschriften.</extent></supportDesc></objectDesc><handDesc><p>Der Rest von späteren Händen auf die leeren Blätter eingetragen.</p></handDesc><additions><p>Vorn Reg. Bl. 1-81</p><p>Hierauf Reg.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 229.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a9ccff3148e64ec6a27d9fcdc9d9f364">Ms B 126: Variaband: Recht der Stadt Bremen; Hausrezepte, ca. 1535</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

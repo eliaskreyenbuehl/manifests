@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1659-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Bullinger: Eidgenössische Chronik und Reformationsgeschichte.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1659-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Rh. hist 32a</idno><altIdentifier type="weitere"><idno>Ms Rh. hist 32b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist 32c</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Rh. hist 32d</idno></altIdentifier><altIdentifier type="catalog"><idno>Rh. hist. 32a-d.</idno></altIdentifier></msIdentifier>
+<head><title>Hch Bullinger: Eidgenössische Chronik und Reformationsgeschichte.</title><origDate notBefore="1700" notAfter="1799">(17.. )</origDate></head>
+<msContents><summary><author>Hch Bullinger</author>: <title>Eidgenössische Chronik und Reformationsgeschichte</title>.</summary><msItem><note>32 a: <quote>History oder Geschichten gemeiner loblicher Eydtgnoschafft...,</quote> bis 1516. -</note></msItem><msItem><note>9 unbez. Bll. + 957 urspr. bez. SS. 32b: Reformationsgeschichte 1519-26. -</note></msItem><msItem><note>32c : Fortsetzung der Reformationsgeschichte 1526-29. -</note></msItem><msItem><note>32 d: Schluss. -</note></msItem><msItem><note>Unmittelbar folgend (<locus from="450">S. 450 ff.</locus>) : Zeitgenössische Gedichte, <quote>besonders wieder den Salat</quote> (s. den Schluss des Inhaltsverzeichnisses vorn).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/21. (17.. ). 18 unbez. Bll. + S. 1-542 (urspr. bez.). 15 unbez. Bll. + S. 543-1081.</extent></supportDesc></objectDesc><handDesc><p>Von der Hand Hohenbaum van der Meers ; mit Anmerkungen.</p><p>Grösstenteils ebenfalls von Hohenbaum van der Meer geschrieben, 1796.</p><p>Verschiedene Schreiber 5 unbez. Bll. + 478 teilweise urspr. bez. SS.</p></handDesc><additions><p>Vorn Register; von anderer Hand als der Text.</p><p>Auf dem Deckel: <quote>1796.</quote></p></additions><bindingDesc><p>4 Perg.-bände mit Pressung.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1659.</bibl></source></recordHist><note type="bereinigung">Signatur nach Kopf und Nachbarn berichtigt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/3127e6fd7dde43dd8829b048083d5b4b">Ms Rh / Ms Rh hist: Handschriften aus dem Kloster Rheinau</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

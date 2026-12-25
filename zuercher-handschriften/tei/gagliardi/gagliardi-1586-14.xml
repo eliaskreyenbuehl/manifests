@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1586-14">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Fortsezung der Beytragen zur wahren Geschichte . . . der Stadt und Landschaft Zürich . . .</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1586-14" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Felix Ulrich Lindinner</collection><idno>Ms Lind 28 | Ms Lind 29 | Ms Lind 30 | Ms Lind 31 | Ms Lind 32 | Ms Lind 33 | Ms Lind 34 | Ms Lind 35 | Ms Lind 36 | Ms Lind 37</idno><altIdentifier type="catalog"><idno>28-37:</idno></altIdentifier></msIdentifier>
+<head><title>Fortsezung der Beytragen zur wahren Geschichte . . . der Stadt und Landschaft Zürich . . .</title></head>
+<msContents><summary><quote>Fortsezung der Beytragen zur wahren Geschichte . . . der Stadt und Landschaft Zürich</quote> . . . -</summary><msItem><note>Auszüge aus einem Promptuar der Stadtschreiber- und Unterschreiber- Manualien, usw., das L's Schwager Hans Rud. Finsler beim Granatapfel abgeschrieben hatte.</note></msItem><msItem><note>In Ms Lind. 30 ein Brief von Joh. Kasp. Zellweger an L' (Trogen, 11. Aug. 1828) ; in Ms Lind. 33 je ein Brief von Prof. J. Hottinger (29. Okt. 1836), von L's Tochter Frau Schinz (Seengen, 11. Sept. 1828) und von Heer (Glarus, 18. Jan. 1829) an L', sowie zwei Schuldbriefe zugunsten L's, 1787; in Ms Lind. 34 Kopie des Adelsbriefes Maximilians II. für Ritter Marx Vogel, Statthalter zu Bubikon (1574), zwei Briefe von Sal. Vögelin I an L' (1829-30), zwei Karten der Luziensteig, eine Karte des Prätigaus, ein Plan von Rapperswil (kolor. Federzeichnung) ; in Ms L 35 Auszüge aus den Sammlungen von Ratsherr Usteri (gest. 1827) über die Familie von Hallwil; in Ms Lind. 36 eine Federzeichnung (obere Brücke und Wellenberg), ein Brief (Orig.) von Joh. . . . aus Bologna, ca. 1380, sowie Originalurkunden des 14.-16. Jahrhunderts; in Ms Lind. 37 Aufzeichnungen L's über seine Erlebnisse beim Bombardement Zürichs durch General Andermatt (1837 verfasst), Notiz über Gegenstände aus dem Landhause des Generals Werdmüller auf der Au (1840 auf Bocken befindlich). -</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>10 Bände.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1586.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/ed8f7f42d9014a0eaa6f5b1d9c936542">Ms Lind 1 - 101: Lindinner, Felix Ulrich (1762-1854) : Nachlass</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

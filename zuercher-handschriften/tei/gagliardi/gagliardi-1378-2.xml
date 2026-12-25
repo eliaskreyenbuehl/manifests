@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1378-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Schriftstücke betr. Grossmünster und Fraumünster.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1378-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 111</idno><altIdentifier type="catalog"><idno>T III.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Schriftstücke betr. Grossmünster und Fraumünster.</title><origDate notBefore="1601" notAfter="1859"></origDate></head>
+<msContents><summary>Sammelmappe: Schriftstücke betr. Grossmünster und Fraumünster.</summary><msItem><note>Inhalt: Schriftstücke. betr. die Regler", ca. 1601-46 und 1764 (Nr. 1 und 3); Schulordnung des Kollegiums zum Fraumünster, 1633 (Nr. 2); Neubau des Fraumünsterturms, 1728-32 (Nr. 2a); Chorherr J. J. Breitinger: <quote>Gründ, warum das Grosse Münster zu Zürich nicht solle nidergerissen und eine neue Kirch gebauen werden,</quote> 1765 (Nr. 4; vgl. Ms G 242 Nr. 6) ; <quote>Verzeichnuß der grossen Zehenden E. E. Stift zum Grossen Münster,</quote> 1783 (Nr. 5; Vordruck, handschriftlich ausgefüllt); <quote>Protokoll und Briefbuch des Vereins für Freystellung der Grossmünsterkirche,</quote> mit Akten, 1850-59 (Nr. 6).</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1378.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7f42d033a0f54a7fbacd261d4bef6121">Ms T 111: Dokumente betreffend das Grossmünster und das Fraumünster. Sammelmappe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118514881">Breitinger, Johann Jakob</persName><persName type="druck" cert="high">J. J. Breitinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

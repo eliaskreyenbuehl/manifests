@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0771-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bessere Information über der lob. Eidt- gnössischen Ohrten so wol in der Graff- schafft Baden und der Landt-Graffschafft Thurgöuw, alß auch der Graffschafft Kyburg rechtmessig erworbene und bis- dahin wol hergebrachte landtherrliche Mannschaffts- und andere hohe Rechte ... Anno 1721.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0771-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 42</idno><altIdentifier type="catalog"><idno>J42.</idno></altIdentifier></msIdentifier>
+<head><title>Bessere Information über der lob. Eidt- gnössischen Ohrten so wol in der Graff- schafft Baden und der Landt-Graffschafft Thurgöuw, alß auch der Graffschafft Kyburg rechtmessig erworbene und bis- dahin wol hergebrachte landtherrliche Mannschaffts- und andere hohe Rechte ... Anno 1721.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><title>Bessere Information</title> <quote>über der lob. Eidt- gnössischen Ohrten so wol in der Graff- schafft Baden und der Landt-Graffschafft Thurgöuw, alß auch der Graffschafft Kyburg rechtmessig erworbene und bis- dahin wol hergebrachte landtherrliche Mannschaffts- und andere hohe Rechte</quote> ... <quote>Anno 1721.</quote></summary><msItem><note>Gegenschrift gegen den vorgebundenen Druck: ,Gründliche Behaubtung der hohen Landes-Obrigkeit ... über die in der Graffschafft Baden und im Thurgâu belegene bischöfflich-Costantzische Privat-Aemter und Güter ... (1713).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 33/20. (17..). 185 urspr. bez. Bll. (ohne die Drucke).</extent></supportDesc></objectDesc><handDesc><p>Titel und Inh.-übersicht von Hans Wilpert Zoller; der Anhang (<locus from="180">Bl. 180ff.</locus>) von anderer Hand (hierauf Dr.). -</p></handDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><history><provenance>Vorn Exlibris Zoller, sowie ein eingehefteter Zettel von Zollers Hand, dem früheren Besitzer des Bandes.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 771.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6750a18a60e44f23a1a6ee2c600faaf9">Ms J 42: Bessere Information über der lob. Eidtgnössischen Ohrten so wol in der Graffschafft Baden und der Landt-Graffschafft Thurgöuw, alß auch der Graffschaft Kyburg rechtmessig erworbene und bisdahin wol he</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1293-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband zur Geschichte des 16.-17. Jahrhunderts.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1293-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 316</idno><altIdentifier type="catalog"><idno>S 316.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband zur Geschichte des 16.-17. Jahrhunderts.</title><origDate notBefore="1548" notAfter="1641">1630-34</origDate></head>
+<msContents><summary>Sammelband zur Geschichte des 16.-17. Jahrhunderts.</summary><msItem n="1">[<author>Friedrich Spanheim</author>]: <title>Mercurius Helveticus</title> ..., 1630-34. -<note type="ueberlieferung">Deutsche Uebersetzung von Le Mercure Suisse (Haller V Nr. 1023), mit Änderungen.</note><note>S. 97 ff. sind zwei deutsche Gedichte eingeschoben: Klagelied von Konstanz über die evangelische Eidgenossenschaft anlässlich der Bedrohung durch General Horn (1633) und Triumphlied beim Abzug der Schweden.</note><note type="ueberlieferung">Die vorliegende Bearbeitung scheint nach der Schlussnotiz 129 SS. von 1641 zu stammen.</note></msItem><msItem n="2"><author>Georg Vögeli</author> bzw. Gregor Mangold: <title>Konstanzer Sturm</title>, 1548. -<note type="ueberlieferung">Ident. mit Ms A 106 Nr. 2 etc. Als Anhang (<locus from="21" to="26">S. 21-26</locus>): <quote>Was für ernstliche ... Exempel ... Gott ... an etlichen ... Personen zu Constanz, weliche an imm und seyner Kilchen …. untrüw worden ..., bewisen hat</quote> ... <locus from="1" to="26">S. 1-26</locus></note></msItem><msItem n="3"><title>Histori oder Geschicht von Meister Martin du Voysin</title> <quote>...,</quote> 1608. -<note>Mit einem Auszug aus einem Briefe von Pfr Mich. Clarin in Brugg, 3. Nov. 1608, über dasselbe Thema. <locus from="27" to="36">S. 27-36</locus></note></msItem><msItem n="4"><title>Waarhaffter grundtlich Bericht der jüngst verloffnen Gachlingischer Handlung</title> <quote>von 29. Maii 1610.</quote></msItem><msItem n="5">Rede des Gesandten von Strassburg an die zürcherische Regierung, 5. März 1610. <locus from="49" to="53">S.49-53</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31/20. Orig.-Perg.-band. 129 + 53 z.T. urspr. bez. SS.</extent><condition><p>Der Anfang (bis S.8 des Druckes) fehlt.</p></condition></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1293.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6f5a1839130f4848bfadfa74db08ffa2">Ms S 316: Dokumente zur Geschichte des 16. und 17. Jahrhunderts. Sammelband</ref></bibl></listBibl><listBibl><bibl>(Haller V Nr. 775). S. 37—48</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

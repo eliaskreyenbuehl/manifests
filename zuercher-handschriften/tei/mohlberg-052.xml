@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-052">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bibel (Vulgata) mit Prologen, Glossar usw.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-052" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 16</idno><altIdentifier type="former"><idno>App. 3 u. 5</idno></altIdentifier><altIdentifier type="catalog"><idno>52</idno></altIdentifier></msIdentifier>
+<head><title>Bibel (Vulgata) mit Prologen, Glossar usw.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents>
+<summary>Bibel (Vulgata) mit Prologen, Glossar usw.</summary>
+<msItem n="1">
+Altes Testament: (<locus from="5v" to="23v">Bl. 5ᵛ–23ᵛ</locus>) <incipit>Liber Genesis</incipit> ~ (<locus from="341v" to="348v">341ᵛ–348ᵛ</locus>) <explicit>Liber Machabeorum II.</explicit>
+<note>Voraus:</note>
+<msItem n="a">(<locus from="1r" to="2v">1ʳ–2ᵛ</locus>) <title>Accessus veteris ac novi testamenti: Ad divinarum scripturarum lectionem</title> <bibl>(vgl. München Clm 686 Bl. 120)</bibl></msItem>
+<msItem n="b">(<locus from="3r" to="5r">3ʳ–5ʳ</locus>) Epistola: <title>Frater Ambrosius</title> <bibl>(M. 22, 540-549)</bibl></msItem>
+<msItem n="c">(<locus from="5r" to="5v">5ʳ–5ᵛ</locus>) Prologus: <title>Desiderii mei</title> <bibl>(M. 28, 177-184)</bibl></msItem>
+</msItem>
+<msItem n="2">
+Neues Testament: (<locus from="349r" to="361r">349ʳ–361ʳ</locus>) <incipit>Ewangelium sec. Mattheum</incipit> ~ (<locus from="434r" to="440v">434ʳ–440ᵛ</locus>) <explicit>Apo- calipsis.</explicit>
+<note>Voraus:</note> Prologi: (<locus from="349r">349ʳ</locus>) <title>Mattheus ex Judea</title> <bibl>(M. 103, 273-274)</bibl>; <title>Mattheus cum primo</title> <bibl>(M. 114, 64-65)</bibl>.
+<note>Folgt:</note>
+<msItem n="a">(<locus from="441r" to="478v">441ʳ–478ᵛ</locus>) [<author>Remigii Attissidiorensis</author>] <title>Interpretationes</title>;</msItem>
+<msItem n="b">(<locus from="479r" to="483r">479ʳ– 483ʳ</locus>) <incipit>Non arbitror infructuosum seriem temporum</incipit> ~ <explicit>Siriam simul et Asiam obtinuit</explicit>;</msItem>
+<msItem n="c">(<locus from="483r" to="485r">483ʳ–485ʳ</locus>) <incipit>De singulis libris biblie aliqua docens</incipit> ~ <explicit>atria templi idest ambitum</explicit>.</msItem>
+</msItem>
+</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>485 Bl2.<dimensions unit="cm"><note>32,8x23,0 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc>
+<p>Blaue und rote Initialen.</p>
+</decoDesc>
+<additions>
+<p>(265ʳ): Von späterer Hand zu Jer. 5, 15: Hic nota bellum de anno 1444 extra muros Basilienses commissum ubi Switenses cum compluribus ad tria milia vel ultra succubuerunt. (440ᵛ) Explicit biblia Johannis de Küingin.</p>
+</additions>
+<bindingDesc>
+<p>Pappband mit grünem Papierrücken (wie Ms C 3 etc.).</p>
+</bindingDesc>
+</physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 52, S. 20.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 351"><p>Nr. 52 (C 16, alte Nr. App. 3 u. 5). In 2 (441ʳ): Statt: „Attisiodorensis“, lies: „Autissiodorensis“. — Im Kleindruck (440ᵛ): Statt: <hi rend="italic">de Kůinin,</hi> lies: <hi rend="italic">de Keruingin.</hi> - Nach Bruckner, Scriptoria IV S. 95 wurde diese Hs „offenbar“ von „Hemmerli foliiert und mit Einträgen“ versehen. Anm. 107c „Eintrag f. 265 wohl von Hemmerli“.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/0727472d93764489b05de7d09cbf8cae">ZBcollections: Bibel (Vulgata) mit Prologen, Glossar usw.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC0727472d93764489b05de7d09cbf8cae">swisscollections: Bibel (Vulgata) mit Prologen, Glossar usw.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

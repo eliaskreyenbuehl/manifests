@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0014-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Haller: Les secrets de la guerre, das ist eigentliche unnd grundtliche Beschreibung der Heimligkeiten deß Kriegs in III Bů- cheren verfasset...; das erste handelt von Bevestung allerley unbewehrten Ståtten und Plåtzen ..., das ander von allerhand Kriegs und Schlachtordnungen ..., item [wie] die Stått und veste Orth theils zu belegeren und zu eroberen, theils widerumb zu entschütten seyen, das dritt, wie die Stätt... sich ... defendiren ... söllen ..., 1598.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0014-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 34</idno><altIdentifier type="former"><idno>21</idno></altIdentifier><altIdentifier type="catalog"><idno>A 34 (21).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Haller: Les secrets de la guerre, das ist eigentliche unnd grundtliche Beschreibung der Heimligkeiten deß Kriegs in III Bů- cheren verfasset...; das erste handelt von Bevestung allerley unbewehrten Ståtten und Plåtzen ..., das ander von allerhand Kriegs und Schlachtordnungen ..., item [wie] die Stått und veste Orth theils zu belegeren und zu eroberen, theils widerumb zu entschütten seyen, das dritt, wie die Stätt... sich ... defendiren ... söllen ..., 1598.</title><origDate when="1598">1598.</origDate></head>
+<msContents><summary><author>Joh. Haller</author>: <title>Les secrets de la guerre</title>, <quote>das ist eigentliche unnd grundtliche Beschreibung der Heimligkeiten deß Kriegs in III Bů- cheren verfasset...; das erste handelt von Bevestung allerley unbewehrten Ståtten und Plåtzen</quote> ..., <quote>das ander von allerhand Kriegs und Schlachtordnungen ..., item [wie] die Stått und veste Orth theils zu belegeren und zu eroberen, theils widerumb zu entschütten seyen, das dritt, wie die Stätt... sich ... defendiren</quote> ... <quote>söllen ...,</quote> 1598.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31/21. 1598. 682 urspr. bez. SS. Titelbl. gedr. mit dem Wappen H's; das Uebrige handschriftlich.</extent></supportDesc></objectDesc><decoDesc><p>Wohl autogr. Mit zahlreichen gemalten Darstellungen von Befestigungstypen etc., Federzeichnungen und einzelnen Kupferstichen, Gefechtsformationen darstellend.</p></decoDesc><additions><p>Vorn Inh.-verz. und Anfang eines Registers.</p></additions><bindingDesc><p>Orig.-einband: gepr. Leder mit Metallschliessen und aufgemalten Initialen <quote>HH.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 14.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9bef66427fb64b91b45b3dabc4696eef">Ms A 34: Les secrets de la guerre</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089587236">Haller, Johannes</persName><persName type="druck" cert="high">Joh. Haller</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

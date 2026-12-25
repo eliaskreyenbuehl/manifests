@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0347-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Jak. Holtzhalb d. ä.: Helvetia specia- lis, darinen begriffen, wie durch die gottselige Reformation das Liecht des h.Evangelii in der Eydtgnoschafft auf- gangen ... In diße Ordnung gebracht durch Hrn. J' J' Holzhalben, elteren.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0347-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 309</idno><altIdentifier type="catalog"><idno>B 309.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Jak. Holtzhalb d. ä.: Helvetia specia- lis, darinen begriffen, wie durch die gottselige Reformation das Liecht des h.Evangelii in der Eydtgnoschafft auf- gangen ... In diße Ordnung gebracht durch Hrn. J' J' Holzhalben, elteren.</title><origDate when="1702">1702</origDate></head>
+<msContents><summary><author>Joh. Jak. Holtzhalb d. ä.</author>: <title>Helvetia specia- lis</title>, darinen begriffen, wie durch die gottselige Reformation das Liecht des h.Evangelii in der Eydtgnoschafft auf- gangen ... In diße Ordnung gebracht durch Hrn. J' J' Holzhalben, elteren.</summary><msItem><note>S.293303: <quote>Geschichten der päbstischen Eydtgnoßen,</quote> 1524-1690.</note></msItem><msItem><note>Hierauf (<locus from="304">S. 304ff.</locus>) die Geschichte der einzelnen evangel. und kathol. Orte und Zugewandten seit ihren Ursprüngen bis ca. 1700, mit besonderer Berücksichtigung Zürichs. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21. 1702. 1315 urspr. bez. SS. + 33 unbez. Bll. Reg. Die einzelnen Teile: S. 1-292: <quote>Geschichten der evangelischen Eydgnoßen,</quote> 1519-1693.</extent></supportDesc></objectDesc><handDesc><p>Nach geschrieben durch Johann Heinrich Wirt Anno 1702.</p></handDesc><additions><p>Hinten Reg.</p></additions><bindingDesc><p>Orig.-einbd: beschriebenes Prgt-frgt.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 347.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9c877904d9724c6d9ae128286b2914b6">Ms B 309: Helvetia specialis, darinen begriffen, wie durch die gottselige Reformation das Liecht des h. Evangelii in der Eydtgnoschafft aufgangen ...</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

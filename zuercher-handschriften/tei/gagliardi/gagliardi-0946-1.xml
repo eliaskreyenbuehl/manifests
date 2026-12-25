@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0946-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Aktenstücke betr. die eidgenössische Vermittlung in den religiösen Streitigkeiten der drei Bünde, besonders wegen der von den Katholiken geforderten kleineren Kirche zu Zizers, April 1644-Oktober 1645.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0946-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 31</idno><altIdentifier type="catalog"><idno>L 31.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Aktenstücke betr. die eidgenössische Vermittlung in den religiösen Streitigkeiten der drei Bünde, besonders wegen der von den Katholiken geforderten kleineren Kirche zu Zizers, April 1644-Oktober 1645.</title><origDate notBefore="1644" notAfter="1645">Nach 1644 45.</origDate></head>
+<msContents><summary>Kopienband: Aktenstücke betr. die eidgenössische Vermittlung in den religiösen Streitigkeiten der drei Bünde, besonders wegen der von den Katholiken geforderten kleineren Kirche zu Zizers, April 1644-Oktober 1645.</summary><msItem><note>Im Anhang (<locus from="161">S. 161 ff.</locus>): Bericht über die Mission des französischen Gesandten de Chateauneuf, mit Auszug aus dem Frieden von Monzone (1626) und weiteren darauf bezüglichen Aktenstücken (1626/27). -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 32/20. Nach 1644/45. Orig.-einband: Perg. mit Goldpressung, Wappen W's und Initialen <quote>HHW.</quote> 3 unbez. Bll. Inh.-verz. + 220 z. T. urspr. bez. SS. Mit verbindendem Text und zahlreichen Beilagen, z. T. älteren Datums.</extent></supportDesc></objectDesc><handDesc><p>Angelegt und von der Hand von Stadtschreiber Joh. Hch Waser.</p></handDesc><additions><p>Titelbl.</p><p>Perg. Auf der Rückseite Exlibris Nr. 1 von J. Leu. Hierauf: Inh.-verz. von einer Hand des 18. Jahrh.'s.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 946.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/53d865fc30ba4cfdbffee4cf69e1bf64">Ms L 31: Acta umb die Eydgnössische interpositions-Handlung zwüschen gemeinen Dreyen Pündten beider Religionen vom Aprili Ao. 1644 In ihren spänigen Religions-geschäfften</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Waser</persName><note type="rolle">Zusammenstellender (com); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

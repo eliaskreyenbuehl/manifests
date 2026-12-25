@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-526">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Psalterium sancti Hieronymi.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-526" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 154</idno><altIdentifier type="catalog"><idno>526</idno></altIdentifier></msIdentifier>
+<head><title>Psalterium sancti Hieronymi.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents>
+<msItem>
+<summary>Psalterium sancti Hieronymi.</summary>
+(<locus from="9">S. 9</locus>) <incipit>Beatifica domine peccatricem animam meam</incipit> ~ (<locus from="62">62</locus>) <explicit>et eorum qui querunt perdere animam meam</explicit> <choice><unclear source="#abbyy">(—</unclear><unclear source="#gemini">(=</unclear></choice> <note>Acht ‚Octavaria‘, freie Zusammenstellung von Psalmversen. Jedes Octavar endet mit Gloria, Kyrie, Versikel, Oration).</note>
+<note>Voraus:</note>
+<msItem n="a">(<locus from="5" to="7">5-7</locus>) <quote>Beatus vero Jheronimus in hoc modo disposuit hoc psalterium;</quote></msItem>
+<msItem n="b">(<locus from="7" to="9">7-9</locus>) <note>Prologus:</note> <quote>Suscipere digneris domine sancte pater.</quote></msItem>
+<note>Folgt:</note>
+<msItem n="a">(<locus from="63" to="64">63-64</locus>) <quote>Alia oratio: Miserere mei domine et exaudi me indignum famulum;</quote></msItem>
+<msItem n="b">(<locus from="65" to="70">65- 70</locus>) <quote>Sanctus Augustinus fecit hanc orationem, et revelatum fuit a spiritu sancto, quod qui qualibet die dixerit aut semper portaverit, gladio non peribit ...: Deus propicius esto michi peccatori</quote> <note>(unter den Erzengel wird <quote>Raguel</quote> genannt)</note>, mit (<locus from="70" to="71">70-71</locus>) <quote>Oratio: Domine Jesu Christe fili Dei tu qui beatam Mariam.</quote></msItem>
+</msItem>
+</msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="38">38 Bl.</measure><dimensions unit="cm"><note>12,2x8,4 cm.</note></dimensions></extent><collation>
+<p>Unbeschrieben: 2, 3, 72, 73, 74, 75, 76.</p>
+</collation>
+</supportDesc></objectDesc><handDesc>
+<p>Von einer einzigen Hand.</p>
+</handDesc>
+<decoDesc>
+<p>Rote Titel. Initialen und Anfangsbuchstaben in Gold, Rot, Blau, Weiss. Kunstvolle Arabesken: 7, 9, 16, 23, 28, 33, 41, 47, 52. (4) Miniatur: Hieronymus.</p>
+</decoDesc>
+<additions>
+<p>Auf dem Vorderdeckel (innen, oben) alte Signatur (von Schönensteinbach?): j. l. secundo; (1) unten mit Rötel spätere Signatur: 23.</p>
+</additions>
+<bindingDesc>
+<p>Holzdeckel mit Lederrücken (ehedem reich geschmückt, heute schwarz), zwei Lederriemchen zum Zubinden.</p>
+</bindingDesc>
+</physDesc>
+<history>
+<provenance>(1) Dis büchlin sant Hieronimus psalter gap unser gne- dige frow von Österrich unserem erwirdigen vatter Heinrich Fabri selgen, und er gab es swester Ur­ sula Schanffiggin das sy es ir lebtag solt han, und es nit solt en weg gen, aber wenn sy obgieng, so sol es allem covent dienen in der gemeinde. (Heinrich Fabri, Dominikaner um 1488, Beichtiger der Nonnen von Schönensteinbach bei Schlettstadt im Elsass). Darunter: Ex libris Oswaldi Lätter sacerdotis 1651. Später: Nunc Monasterij Rhenoviensis ex hereditate. —</provenance>
+</history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 526, S. 237.</bibl></source></recordHist></adminInfo>
+<listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/9877a98b98cc4f898899d72b7d61aad0">ZBcollections: Psalterium sancti Hieronymi</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC9877a98b98cc4f898899d72b7d61aad0">swisscollections: Psalterium sancti Hieronymi</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

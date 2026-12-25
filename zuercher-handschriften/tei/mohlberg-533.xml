@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-533">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Lateinisches Gebetbuch.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-533" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 160</idno><altIdentifier type="catalog"><idno>533</idno></altIdentifier></msIdentifier>
+<head><title>Lateinisches Gebetbuch.</title><origDate when="1643">17. Jahrh. (1643)</origDate></head>
+<msContents><summary>Lateinisches Gebetbuch.</summary><msItem n="1">(<locus from="1" to="9">S. 1-9</locus>) <title>Officium parvum de S. Findano confessore et monacho Rhenoviensi</title> <quote>... O no- bilis Laginia.</quote></msItem><msItem n="2">(<locus from="10" to="12">10-12</locus>) <quote>Corona domini nostri Jesu Christi</quote> (vier Dekaden).</msItem><msItem n="3">(<locus from="13" to="25">13-25</locus>) <quote>Modus devote orandi psalterium b. Marię virginis.</quote><note>Folgt: (<locus from="25" to="39">25-39</locus>) <quote>Oblatio psalterii vel cuiusque rosarii</quote> und andere Gebete.</note></msItem><msItem n="4">(<locus from="39" to="52">39-52</locus>) <title>Medicamen spirituale contra pestem</title> <quote>ex quinque psalmis</quote> <author>s. Bonaventure</author>: <quote>de b. Mariae virgine confectum.</quote><note>Folgt: (<locus from="52" to="58">52-58</locus>) <quote>Commemoratio pro fuganda peste; ad s. angelum custodem.</quote></note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>60 + 1 + 14 Bl.<dimensions unit="cm"><note>9,5x6,6 cm.</note></dimensions></extent><collation><p>Vor und nach der Pergamenthandschrift je sieben nicht gezählte Papierblätter.</p><p>Voraus ein ungezähltes unbeschriebenes Pergamentblatt, ein anderes am Schlusse (<locus from="58" to="59">58, 59</locus>).</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p>(<locus from="1">1</locus>) unten mit Rötel: <quote>G.</quote></p></additions><bindingDesc><p>Schwarzer Pappband.</p><p>Vier Bänder zum Schliessen abgerissen.</p></bindingDesc></physDesc>
+<history><origin>(<locus from="36">36</locus>) unten die Jahreszahl: <quote>1643.</quote></origin></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 533, S. 241.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 395"><p>Nr. 533 (Rh. 160). Bruckner, Scriptoria IV S. 62 rechnet dieses lateinische Gebetbuch unter die späten rheinauischen Arbeiten (mit dem Antiphonar Rh. hist. 164).</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/427bc25cb19f442799d28cd3f8d8a8b9">ZBcollections: Lateinisches Gebetbuch</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC427bc25cb19f442799d28cd3f8d8a8b9">swisscollections: Lateinisches Gebetbuch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

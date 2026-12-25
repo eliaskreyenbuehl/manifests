@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0902-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Relationen der Aktuare von den Ver- richtungen der Moralischen Gesell- schaft, 1764-1856.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0902-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Sammelbände aus dem Besitze der Moralischen Gesellschaft</collection><idno>Ms J 528</idno><altIdentifier type="weitere"><idno>Ms J 529</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 530</idno></altIdentifier><altIdentifier type="catalog"><idno>J 528-530.</idno></altIdentifier></msIdentifier>
+<head><title>Relationen der Aktuare von den Ver- richtungen der Moralischen Gesell- schaft, 1764-1856.</title><origDate notBefore="1700" notAfter="1799">(17/18..)</origDate></head>
+<msContents><summary><title>Relationen der Aktuare von den Ver- richtungen der Moralischen Gesell- schaft</title>,  1764-1856.</summary><msItem><note><quote>Bd I: 1764-1819. -</quote></note></msItem><msItem><note><quote>Bd II: 1820-37. Bd III: 1837-56.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 24/19. (17/18..).</quote> <quote>3 Bde; I: 470 später bez. Bll.; II: 293 'später bez. Bll.; III: 299 später bez. Bll. Verschiedene Hände.</quote></extent></supportDesc></objectDesc><additions><p><quote>Auf dem vorderen Deckel:</quote> VIIIB.</p></additions><bindingDesc><p><quote>Orig.-einbände: Halbleder.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 902.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/75e04dc4302e4133bdc7dadb96b998ab">Ms J 528-530: Relationen der Aktuare von den Verrichtungen der Moralischen Gesellschaft</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

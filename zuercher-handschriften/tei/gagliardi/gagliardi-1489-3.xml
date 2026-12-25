@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1489-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Protokolle der Vaterländisch-historischen Gesellschaft, 1818-25.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1489-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 84</idno><altIdentifier type="weitere"><idno>Ms W 84a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 84b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 84c</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 84d</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 84e</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 84f</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 84g</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 84h</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 84i</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 84j</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 84k</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 84l</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 84m</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 84n</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 84o</idno></altIdentifier><altIdentifier type="catalog"><idno>W 84 &amp; a—0</idno></altIdentifier></msIdentifier>
+<head><title>Protokolle der Vaterländisch-historischen Gesellschaft, 1818-25.</title><origDate notBefore="1818" notAfter="1825">1818-25.</origDate></head>
+<msContents><summary>Protokolle der Vaterländisch-historischen Gesellschaft, 1818-25.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 38/25. 1818-25. 4 Halblederbände : 84 + 147 + 170 + 234 urspr. bez. Bll. I: 1818-19; II: 1820-21; III: 1822; IV: 1823-25. Zwei verschiedene Schreiber.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1489.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/1b79c878f1b94004a0cba80c3f15d954">Ms W 84 &amp; a - c: Protokolle der Vaterländisch-Historischen Gesellschaft</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/5cb66a69754b4e98852ae74bf7fc25ba">Ms W 1 - 491: Signaturengruppe Ms W: Vermischte Handschriften der Stadtbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

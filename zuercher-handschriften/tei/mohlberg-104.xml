@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-104">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>P. P. Vergerius: Liber de ingenuis moribus.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-104" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 74</idno><altIdentifier type="catalog"><idno>104</idno></altIdentifier></msIdentifier>
+<head><title>P. P. Vergerius: Liber de ingenuis moribus.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary><author>P. P. Vergerius</author>: <title>Liber de ingenuis moribus.</title></summary><note>Voraus: (<locus from="1r" to="2v">1ʳ–2ᵛ</locus>) Dedicatio: <quote>Franciscus senior avus tuus.</quote></note><msItem>(<locus from="3r">Bl. 3ʳ</locus>) <incipit>Omnino autem liberalis ingenii primum argumentum</incipit> ~ (<locus from="18v">18ᵛ</locus>) <explicit>iuventutem expleve- runt etatis illius vicia conferent in senectutem.</explicit></msItem><note>Folgt: (<locus from="18v">18ᵛ</locus>) <incipit>Hec ego ad te scripsi</incipit> ~ <explicit>videri defuisse. Amen. P. P. Verg. Justinopoli- tanensis ad Ubertinum Carrariensem</explicit> ... (<bibl>seit 1472 in mehr als 40 Ausgaben gedruckt</bibl>)</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="18">18 Bl.</measure><dimensions unit="cm"><note>26,5x19,5 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Über Entstehungszeit und Charakter der Schrift: <bibl>C. Bischoff, Studien zu P. P. Vergerio dem Älteren (Diss. Freiburg Br. 1909) S. 81-85.</bibl></p></handDesc><decoDesc><p>Rote Titel, rote und blaue Anfangsbuchstaben.</p></decoDesc><bindingDesc><p>Moderner Pappband.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 104, S. 41.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/86450f79a9034fec9fdb6602eddc581c">ZBcollections: P.P. Vergerius: Liber de Ingenuis moribus.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC86450f79a9034fec9fdb6602eddc581c">swisscollections: P.P. Vergerius: Liber de Ingenuis moribus.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

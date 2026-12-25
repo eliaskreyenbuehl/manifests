@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-230">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bartolus de Saxoferrata super prima parte Infortiati.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-230" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 5</idno><altIdentifier type="catalog"><idno>230</idno></altIdentifier></msIdentifier>
+<head><title>Bartolus de Saxoferrata super prima parte Infortiati.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Bartolus de Saxoferrata super prima parte Infortiati.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Soluto matrimonio quemadmodum dos petatur</incipit> ~ (<locus from="236v">236ᵛ</locus>) <explicit>Explicit lectura super prima parte Infortiati</explicit> <note>(= Liber XXIV, 3-XXIX)</note>. (<bibl>Drucke: R. A. Peddie, S. 88</bibl>).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="236">236 Bl.² (+3+4).</measure><dimensions unit="cm"><note>43,4x28,6 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>, Schrift und Ausstattung wie Ms Car. C 3 u. 4.</p></handDesc><additions><p>(<locus>Iᵛ</locus>) Gleicher Eintrag: Liber egregii ...; (<locus from="236v">236ᵛ</locus>)</p></additions><additions><p>Auf den gebliebenen Kupferstücken: i h s.</p><p>Auf dem Deckel (vorne): Bar. super prima parte Infortiati; darunter: Jacobus de Cham.</p><p>Auf dem untern Schnitt: Prima pars ff Infortiat’.</p></additions><bindingDesc><p>Holzdeckel mit dunkelbraunem Lederrücken. Zwei Schliessen fehlen.</p></bindingDesc></physDesc>
+<history><provenance>Est Jo. Hiltprant ...; (<locus from="240v">240ᵛ</locus>) Ein Pfandvermerk: Diß bůch hatt gehört her Felixen Schwartzmurern seligen Erben. Dar uff hab ich gelichen Junckhern Gebharten von Hunwyl iiij Rinsch gulden in gold, galt ein gulden ij lib. viii Sch. uff frytag nach Verene tusent fünfhundert vnd ein Jar. aber ii Rinsch gulden primo augusti MVᶜ und ij jar. Darunter: Non redemit. —</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 230, S. 95.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/1b47bae34ce34bd394ac5736e2f479b6">ZBcollections: Bartolus de Saxoferrata super prima parte Infortiati</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC1b47bae34ce34bd394ac5736e2f479b6">swisscollections: Bartolus de Saxoferrata super prima parte Infortiati</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1809-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Protocoll der medicinischen Gesellschaft mehrerer Studenten, errichtet am 21 November 1817.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1809-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VII 323</idno><altIdentifier type="catalog"><idno>Z VII 323.</idno></altIdentifier></msIdentifier>
+<head><title>Protocoll der medicinischen Gesellschaft mehrerer Studenten, errichtet am 21 November 1817.</title><origDate notBefore="1817" notAfter="1820">1817-20</origDate></head>
+<msContents><summary>Protocoll der medicinischen Gesellschaft mehrerer Studenten, errichtet am 21 November 1817.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 17,5/10,5. 1817-20. Pappband.</quote> <quote>55 Bll. Mitgliederverzeichnis (bis Mai 1819), Verzeichnis der Ausgetretenen (1818-20), Verzeichnis der gehaltenen Vorträge (1817-20).</quote></extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1809.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/12acfdf554474a5698c461944f237d65">Ms. Z VII 323: Protocoll der medicinischen Gesellschaft mehrer Studenten : errichtet am 21. November 1817</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

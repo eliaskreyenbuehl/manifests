@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1285-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband zur schweizerischen Kirchengeschichte u. a. m.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1285-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 291</idno><altIdentifier type="catalog"><idno>S 291.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband zur schweizerischen Kirchengeschichte u. a. m.</title><origDate notBefore="1600" notAfter="1799">(16..-17..)</origDate></head>
+<msContents><summary>Sammelband zur schweizerischen Kirchengeschichte u. a. m.</summary><msItem><note>331 später bez. Bll. Hauptinhalt: Georg Vögelis Reformationsgeschichte von Konstanz (unvollständige Kop.; vgl. Ms A 106 Nr. 1); Dialog zwischen Bischof und Kaplan <quote>Ob Constanz vom Bistumb harkumen syg</quote> (Kop. Simlers nach einer Vorlage aus der Bibliothek von Rechenschreiber Leu) ; Walter Klarers Geschichte der Reformation im Appenzellerlande (Kop. Simlers, vom Druck in den Appenzellischen Jahrbüchern, 2. Folge Heft 8, S.86ff. vielfach abweichend); Joh. Rud. Gruner: <quote>Kurtze und summarische bernerische Kirchen histori</quote> (wohl ident. mit Ms Hist. Helv. X 61 der Stadtbibliothek Bern); Schriftstücke betr. die religiösen Streitigkeiten im Kanton Luzern, besonders die Angelegenheit des Jak. Schmidlin (Sulzjoggi).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 35/22. (16..-17..).</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1285.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d851d2b1d18140e4b4d9ab89aa29a98e">Ms S 291: Dokumente zur schweizerischen Kirchengeschichte. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

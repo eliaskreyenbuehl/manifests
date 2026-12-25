@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-034">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bibel (Vulgata) mit Prologen und Glossar.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-034" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 7</idno><altIdentifier type="former"><idno>223</idno></altIdentifier><altIdentifier type="catalog"><idno>34</idno></altIdentifier></msIdentifier>
+<head><title>Bibel (Vulgata) mit Prologen und Glossar.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary>Bibel (Vulgata) mit Prologen und Glossar.</summary><msItem n="1"><summary>Altes Testament:</summary>(<locus from="4v" to="21r">Bl. 4ᵛ–21ʳ</locus>) <incipit>Liber Genesis</incipit> ~ (<locus from="322r" to="329v">322ʳ–329ᵛ</locus>) <explicit>Liber Machabeorum II.</explicit> <note>Voraus:</note><msItem n="a">(<locus from="1v" to="3v">1ᵛ–3ᵛ</locus>) Epistola: <quote>Frater Ambrosius</quote> <bibl>(M. 22, 540-549)</bibl>;</msItem><msItem n="b">(<locus from="3v" to="4r">3ᵛ–4ʳ</locus>) <quote>Desiderii mei</quote> <bibl>(M. 28, 177-184)</bibl></msItem></msItem><msItem n="2"><summary>Neues Testament:</summary>(<locus from="331v" to="350v">Bl. 331ᵛ–350ᵛ</locus>) <incipit>Evangelium secundum Mattheum</incipit> ~ (<locus from="409r" to="413v">409ʳ–413ᵛ</locus>) <explicit>Liber Apocalipsis Johannis.</explicit> <note>Voraus:</note> Prologi:<msItem n="a">(<locus from="330r" to="330v">330ʳ–330ᵛ</locus>) <quote>Novum opus</quote> <bibl>(M. 29, 557-562)</bibl>;</msItem><msItem n="b">(<locus from="330v" to="331r">330ᵛ–331ʳ</locus>) <quote>Plures fuisse</quote> <bibl>(M. 26, 15-20)</bibl>;</msItem><msItem n="c">(<locus from="331r">331ʳ</locus>) Epistola Eusebii: <quote>Ammonius quidam</quote> <bibl>(M. 29, 562-563)</bibl>;</msItem><msItem n="d">(<locus from="331r">331ʳ</locus>) <quote>Sciendum etiam,</quote> <bibl>(gedr. J. Wordsworth, Novum Testamentum I, 1889–98, S. 5)</bibl>; (<locus from="331r" to="331v">331ʳ–331ᵛ</locus>) <quote>Mattheus ex Judea</quote> <bibl>(M. 103, 273-274)</bibl></msItem><note>Folgt:</note> (<locus from="414r" to="451r">414ʳ–451ʳ</locus>) [<title>Remigii Autissiodorensis Interpretationes nominum</title>]</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>451 Bl².<dimensions unit="cm"><note>38,0x27,0 cm.</note></dimensions></extent><collation><p>Es fehlen die Blätter mit 4. Kön. 12, 4; 1 Paralip. 4, 33; Ps. 67, 18; 72, 4; 83, 8; 142, 10; Js. 30, 28-61, 5.</p></collation></supportDesc></objectDesc><decoDesc><p>Rote und blaue Initialen.</p></decoDesc><additions><p>(1ʳ): Liber S. Galli et Othmari. 1605.</p></additions><bindingDesc><p>Pappband mit Pergamentrücken und -ecken. Auf dem Rücken der Schluss einer Urkunde: Maij. Anno a nato Christo ex virgine Millesimo Quingentesimo Quinquagesimo septimo.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 34, S. 15.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/9c47be34f9994370b6153029cfde86c6">ZBcollections: Bibel (Vulgata) mit Prologen und Glossar</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC9c47be34f9994370b6153029cfde86c6">swisscollections: Bibel (Vulgata) mit Prologen und Glossar</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

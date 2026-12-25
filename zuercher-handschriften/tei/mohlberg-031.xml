@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-031">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Jahrzeitbücher des Grossmünsters (Zürich).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-031" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 6</idno><altIdentifier type="former"><idno>698</idno></altIdentifier><altIdentifier type="catalog"><idno>31</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Jahrzeitbücher des Grossmünsters (Zürich).</title><origDate notBefore="1300" notAfter="1599">14.-16. Jahrh.</origDate></head>
+<msContents><summary>Sammelband: Jahrzeitbücher des Grossmünsters (Zürich).</summary><msItem n="I">I. (<locus from="1v" to="7r">Bl. 1ᵛ–7ʳ</locus>) <title>Das kleine Jahrzeitbuch</title> (von 1519): Oktober bis Dezember. <note>Folgt: (<locus from="7v" to="8v">7ᵛ–8ᵛ</locus>) <title>Servicia sive praesencie festorum mobilium</title>; Liturgische Vorschriften.</note></msItem><msItem n="II">II. (<locus from="9r" to="178v">Bl. 9ʳ–178ᵛ</locus>) <title>Das große Jahrzeitbuch</title> (von 1338/39) (<note>lückenhaft</note>) (<bibl>nekrol. Einträge gedr. MGH. Necrol. Germ. I, 1888, S. 551-588</bibl>).</msItem><msItem n="III">III. (<locus from="179r" to="192v">Bl. 179ʳ–192ᵛ</locus>) <title>Das kleine Jahrzeitbuch</title>: Januar bis September.</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="192">192 Bl.</measure><dimensions unit="cm"><note>39,0x26,0 cm.</note></dimensions></extent><collation><p>Unbeschrieben: Bl. 38ᵛ, 43ᵛ, 44ᵛ, 48ᵛ, 54ᵛ, 57ᵛ, 61ᵛ, 62ᵛ, 64ʳ, 65ᵛ, 66ᵛ, 67ᵛ, 68ᵛ, 72ᵛ, 77ʳ, 82ᵛ, 86ᵛ, 92ᵛ, 152ʳ, 155ʳ, 165ᵛ. Es fehlen Blätter nach: Bl. 16, 33, 36, 82, 83, 94, 100, 105, 109, 115, 123, 148, 182, 188. Zu ergänzen aus Ms C 10e. Rote und blaue Anfangsbuchstaben. —</p></collation></supportDesc></objectDesc><bindingDesc><p>Holzdeckel mit weissem Leder überzogen. Auf dem Vorderdeckel (innen): Notiz von G. v. Wyss (von 1885) über das Verhältnis der Hss C 10d, C 8, C 10e. Zehn Kupferbuckel und vier Schliessen verloren. —</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 31, S. 14.</bibl></source></recordHist></adminInfo><listBibl><bibl>F. L. Baumann, Notae Necrologicae et Liber Annivers. Praepositurae Turicen., in: MGH. Necrologia Germaniae I (1888) S. 547 ff.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/c204123e691d4d7897334416e7e10b31">ZBcollections: Jahrzeitbücher des Grossmünsters</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCc204123e691d4d7897334416e7e10b31">swisscollections: Jahrzeitbücher des Grossmünsters</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

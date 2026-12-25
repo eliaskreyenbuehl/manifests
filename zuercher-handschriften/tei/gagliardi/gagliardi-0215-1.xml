@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0215-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Aegidius Tschudi]: Beschreibung des zweiten Kappelerkriegs, 1531.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0215-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 91</idno><altIdentifier type="former"><idno>A 116a</idno></altIdentifier><altIdentifier type="former"><idno>504</idno></altIdentifier><altIdentifier type="catalog"><idno>B 91 (A 116a; 504).</idno></altIdentifier></msIdentifier>
+<head><title>[Aegidius Tschudi]: Beschreibung des zweiten Kappelerkriegs, 1531.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>[<author>Aegidius Tschudi</author>]: Beschreibung des zweiten Kappelerkriegs, 1531.</summary><msItem><note><title>Kurtze Beschrybung</title>. ... <quote>wie der Titul luthet, der 5 catholischen Orten in der Eydtgnoschafft</quote> ... <quote>Krieges ... wider ihre Eydgnossen, die 5 zwinglischen Ort ... und die zugewandten Stett ... von Anno 1531</quote> (Haller V Nr. 451 und 458, am letztern Ort irrtümlich unter Wasers Namen, s. unten).</note></msItem><msItem><note type="ueberlieferung">Hg. von Theod v. Liebenau im Archiv für schweiz. Reformationsgeschichte (Beilage der Kathol. Schweizer-Blätter) Bd I S. 16ff.; ib. S. 7 ff. Verzeichnis der übrigen Hss. Die vorliegende Kop. (bei Liebenau Nr. 8 a) veranlasst von BM. J. H. Waser, von dem auch das Titelbl. und das darauf folgende Inh.-verz. stammen.</note></msItem><msItem><note type="ueberlieferung">Weitere Kopien in Ms B 137 Nr. 1, B 166, E 15 Nr. 7, E 135 Nr. 2, G 276 Nr. 1, J 356, L 90/92 Nr. 2, S 29 Nr. 153, T 544 Nr. 6, T 559, W 305 Nr. 1, unvollständige in Ms B 92, B 282 Nr. 1b, H 368 Nr. 2, J 198 Nr. 1, S 402.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 30,5/20. (16..). 124 urspr. bez. SS. (vorn 3 unbez. Bll. Inh.-verz.).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Perg. Mit Wappen Joh. Hch Wasers und Initialen <quote>HHW.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 215.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/81a3d92f1bef4137a93eb339574a1700">Ms B 91: Beschreibung des zweiten Kappelerkriegs, 1531</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118624326">Tschudi, Aegidius</persName><persName type="druck" cert="high">Aegidius Tschudi</persName><note type="rolle">Verfasser (aut)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Wasers</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

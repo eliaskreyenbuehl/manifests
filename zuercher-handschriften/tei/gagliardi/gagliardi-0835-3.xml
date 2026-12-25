@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0835-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Lands-fridliche Acta et Pacta</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0835-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 227</idno><altIdentifier type="catalog"><idno>J227.</idno></altIdentifier></msIdentifier>
+<head><title>Lands-fridliche Acta et Pacta</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Lands-fridliche Acta et Pacta</summary><msItem><note>sint Anno 1712.</note></msItem><msItem><note><quote>Betr. die Durchführung des Landfriedens im Thurgau, Toggenburg, Bistum St. Gallen und Rheintal. -</quote></note></msItem><msItem><note><quote>Im ganzen von einer einzigen Hand.</quote></note></msItem><msItem><note><quote>Titelbl.</quote></note></msItem><msItem><note><quote>Kupferstich (wie in Ms J 177 ff.).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 21/16. (17..).</quote> <quote>7 unbez. Bll. Inh.-verz. + 766 urspr. bez. SS. (Rest des Bandes leer).</quote></extent></supportDesc></objectDesc><additions><p><quote>Vorn Inh.-verz. von der Hand Hans Wilpert Zollers, sowie sein Exlibris und Drucke als Beilage.</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Halbperg.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 835.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/e1534eef72fe4c56b5d4c99bbcd0b4a9">Ms J 227: Sammelband mit Unterlagen zum Landfrieden von 1712</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zollers</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

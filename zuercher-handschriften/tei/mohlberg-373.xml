@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-373">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Missale der Diözese Konstanz (unvollständig).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-373" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 6</idno><altIdentifier type="catalog"><idno>373</idno></altIdentifier></msIdentifier>
+<head><title>Missale der Diözese Konstanz (unvollständig).</title><origDate when="1480">15. Jahrh. (vor 1480)</origDate></head>
+<msContents><summary>Missale der Diözese Konstanz (unvollständig)</summary><msItem n="1"><summary>Temporale:</summary>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Incipit liber missalis dominica prima adventus domini</incipit> ~ (<locus from="147v">147ᵛ</locus>) <explicit>Dominica XXV</explicit> [post Pentecosten]. <note>Voraus: (I-VI) Kalendar.</note> <note>Folgt:</note><msItem n="a">(<locus from="148r">148ʳ</locus>) <title>Gloria in excelsis</title>;</msItem><msItem n="b"><title>Item ympnus angelicus de beata virgine Maria: Gloria</title>;</msItem><msItem n="c">(<locus from="148v" to="150r">148ᵛ–150ʳ</locus>) <title>Credo</title>, Praefationen, <title>Communicantes</title>. —</msItem></msItem><msItem n="2"><summary>Canon:</summary>(<locus from="151r" to="154r">151ʳ–154ʳ</locus>) <title>Te igitur</title>. —</msItem><msItem n="3"><summary>Sanctorale:</summary>(<locus from="155r">155ʳ</locus>) <incipit>Sequitur nunc de sanctis per circulum anni et primo in vigilia s. Andree officium</incipit> ~ (<locus from="197v">197ᵛ</locus>) <explicit>Galli abbatis: Justus ut palma</explicit> (unvollständig).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="197">197 Bl.² (+ VI).</measure><dimensions unit="cm"><note>41,0x30,0 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Alte Pagination: Bl. I ~ CIL; S. 141-149; Bl. CC (!) ~ CLXXXXII. Von einem einzigen Schreiber. Titel und Initialen rot. (150ᵛ) Kanonbild. Schmuckbuchstaben: 1ʳ, 11ᵛ, 88ʳ, 105ʳ, 113ʳ, 151ʳ, 155ʳ. Eigenarten: Ferialperikopen für Mittwoch u. Freitag im Advent, Epiphanie, Ostern, Himmelfahrt, Pfingsten. Eigene Karfreitagsriten.</p></handDesc><additions><p>Auf dem letzten Schutzblatt Notiz über das Alter der Hs und einzelne besondere Rubriken.</p></additions><bindingDesc><p>Holzdeckel mit Lederrücken und vier Lederriemen zum Schliessen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 373, S. 160.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/09023c4491f642d8a2dd220030e7268c">ZBcollections: Missale der Diözese Konstanz (unvollständig)</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC09023c4491f642d8a2dd220030e7268c">swisscollections: Missale der Diözese Konstanz (unvollständig)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

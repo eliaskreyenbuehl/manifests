@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-375">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Antiphonarium (Zeit nach Pfingsten).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-375" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 8</idno><altIdentifier type="catalog"><idno>375</idno></altIdentifier></msIdentifier>
+<head><title>Antiphonarium (Zeit nach Pfingsten).</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Antiphonarium (Zeit nach Pfingsten)</summary><msItem n="1">(<locus from="1" to="162">S. 1-162</locus>) Responsoria prolixa und Antiphonen für die Sonntage nach Pfingsten: <quote>Deus omnium exauditor.</quote> —</msItem><msItem n="2">(<locus from="162" to="191">162-191</locus>) Invitatorien, Antiphonen für die Sonntage und Feriae per annum.</msItem><msItem n="3">(<locus from="191" to="352">191-352</locus>) Antiphonen, Responsorien für das Commune sanctorum.</msItem><msItem n="4">(<locus from="353" to="374">353- 374</locus>) <quote>In agenda mortuorum.</quote> <note>Folgt: (<locus from="374" to="376">374-376</locus>) Nachtrag von Antiphonen.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="188">188 Bl. (376 S.).</measure><dimensions unit="cm"><note>41,0x28,0 cm.</note></dimensions></extent><collation><p>Von S. 277/278 an falsch paginiert.</p></collation><condition><p>Je fünf Buckel auf den Deckeln fehlen.</p></condition></supportDesc></objectDesc><musicNotation><p>Choralnoten auf fünf Linien. Modulationsbuchstaben am Rande.</p></musicNotation><decoDesc><p>Rote und schwarze Initialen. Ein Zierbuchstabe: 1ʳ.</p></decoDesc><bindingDesc><p>Holzdeckel mit gepresstem Leder überzogen. Zwei Schliessen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 375, S. 161.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 381"><p>Nr. 375 (Rh. 8). Bruckner, Scriptoria IV S. 59: „Das Antiphonar Rh. 8 ... könnte vielleicht in Rheinau entstanden sein“.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/551836fb672247589cba573def78ed1b">ZBcollections: Antiphonarium (Zeit nach Pfingsten)</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC551836fb672247589cba573def78ed1b">swisscollections: Antiphonarium (Zeit nach Pfingsten)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

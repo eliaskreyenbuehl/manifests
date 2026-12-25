@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0281-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband, enthaltend Schriften Joh. Kd Füsslis.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0281-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 218</idno><altIdentifier type="former"><idno>653</idno></altIdentifier><altIdentifier type="catalog"><idno>B 218 (653).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband, enthaltend Schriften Joh. Kd Füsslis.</title><origDate notBefore="1700" notAfter="1799">(17 ..)</origDate></head>
+<msContents><summary>Kopienband, enthaltend Schriften Joh. Kd Füsslis.</summary><msItem n="1"><title>Zwo Friedens-Stifftungen, welcheim Jahre 1653 von den evangelischen Schweizeren betrieben worden</title>, <quote>abgefaßet von</quote> <author>J' C' Füeßlin</author>. a. <quote>Nachricht von der evangelischen Schweizer Gesandtschafft an den Protector Cronwell</quote> (!) <quote>in Engelland und die Herren G en er al - Staaten von Holland ...</quote><note type="ueberlieferung">Vgl. Ms S 204 Nr.</note><msItem n="b">14. Bl. 2-6 b. <quote>Nachricht von den Verrichtungen Johan Duris oder Duraei bey den evangelischen Schweizeren, die Vereinigung der reformierten und lutherischen Kirchen betreffende.</quote> <locus from="8" to="14">Bl. 8-14</locus></msItem></msItem><msItem n="2"><title>Nachricht von eilff Schweizer Compagnien</title>, welche im Jahr 1650 von den Franzosen abgedankt und auf der Heimreyse sehr mißhandlet worden.<note type="ueberlieferung">Aus den Actis publicis zusamen geschrieben von <author>J' C' Füeßli</author>. - Vgl. Ms B 145 Nr. 4. <locus from="17" to="24">Bl. 17-24</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/17. (17 ..). 24 später bez. BIl.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 281.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b1f929e711df4fecbba033a0efc5a3de">Ms B 218: Kopienband, enthaltend Schriften Joh. Kd Füsslis.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/104052481">Füssli, Johann Konrad</persName><persName type="druck" cert="high">Joh. Kd Füsslis</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1369-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Entwürfe zu den Stadtschreibermanualen, 1711 bis 1729.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1369-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 61</idno><altIdentifier type="weitere"><idno>Ms T 62</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 63</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 64</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 65</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms T 66</idno></altIdentifier><altIdentifier type="catalog"><idno>T 61-66.</idno></altIdentifier></msIdentifier>
+<head><title>Entwürfe zu den Stadtschreibermanualen, 1711 bis 1729.</title><origDate notBefore="1711" notAfter="1729">1711-29.</origDate></head>
+<msContents><summary>Entwürfe zu den Stadtschreibermanualen, 1711 bis 1729.</summary><msItem><note type="ueberlieferung">Mit den amtlichen Exemplaren des Staatsarchives wörtlich übereinstimmend.</note></msItem><msItem><note>1: Nov. 1711-14. 2: 1715-18. 3: 1719-20. 4: 1721-23. 5: 1724-25. 6: 1726-29.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 36/11,5. 1711-29. 6 Halbperg.-bände; I: 275 SS.; II: 259 SS.; III: 308 SS.; IV: 261 SS.; V: 374 SS.; VI: 390 SS. Keine Paginierung.</extent></supportDesc></objectDesc></physDesc><history><provenance>Aus dem Besitz und teilweise von der Hand Hans Wilpert Zollers (Stadtschreiber seit 1721).</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1369.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/09cf0e9a681742dfa7d98d1e72aaad1d">Ms T 61 - 66: Entwürfe zu den Stadtschreibermanualen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zollers</persName><note type="rolle">Bestandsbildner; Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

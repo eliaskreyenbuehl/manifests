@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0771-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Schriftstücke betr. das Toggenburg, besonders den Toggenburgerkrieg von 1712.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0771-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 41</idno><altIdentifier type="catalog"><idno>J41.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Schriftstücke betr. das Toggenburg, besonders den Toggenburgerkrieg von 1712.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband: Schriftstücke betr. das Toggenburg, besonders den Toggenburgerkrieg von 1712.</summary><msItem><note>Zahlreiche Drucke.</note></msItem><msItem>Wichtigere Bestandteile : Bl. 1 ff. : Uebersicht über die Bestände des st. gallischen Stiftsarchivs.</msItem><msItem>Bl. 6ff.: Notizen und Auszüge aus Vadians ,Chronik der Aebte von St. Gallen'.</msItem><msItem>Bl. 19 ff. : Darstellung des St. Galler Klosterbruchs nach Vadians ‚Chronik der Aebte' (Deutsche histor. Schriften Bd II S. 334- 365).</msItem><msItem>Bl. 603., sowie nachher: Aktenstücke betr. die Toggenburger Streitigkeiten (ca. 1710- 1715, resp. 1718), darunter das Inventar der im Kloster von den Siegern vorgefundenen Gegenstände (Kop.) etc. Bl. 105: Karte des Toggenburgs von J. J. Scheuchzer (1710).</msItem><msItem>Bl. 162 ff. : <title>Vers irreguliers sur la guerre de Suisses</title> (!) <quote>en l'an 1712.</quote></msItem><msItem>Bl. 312ff.: Fragm. einer Abhandlung über Oekonomie und andere Verhältnisse des Klosters St. Gallen, sowie über den Frieden von Rorschach.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 35/21. (17..). 405 später bez. Bll. (ohne die Drucke).</extent></supportDesc></objectDesc><handDesc><p>Verschiedene Hände.</p></handDesc><decoDesc><p>Bl. 106: Federzeichnungen.</p></decoDesc><additions><p>Auf dem Vorsatzbl. Exlibris Zoller.</p></additions><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><history><origin>Angelegt und z. T. von der Hand von Hans Wilpert Zoller.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 771.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6555e3c38f1a4fd0b83026bf8fa5d4f3">Ms J 41: Dokumente betreffend das Toggenburg und den Toggenburgerkrieg von 1712. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zoller</persName><note type="rolle">Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

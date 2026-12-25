@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-263">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hrabanus Maurus: De proprietatibus rerum, libri I—XI.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-263" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 97</idno><altIdentifier type="catalog"><idno>263</idno></altIdentifier></msIdentifier>
+<head><title>Hrabanus Maurus: De proprietatibus rerum, libri I—XI.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary><author>Hrabanus Maurus</author>: <title>De proprietatibus rerum</title>, libri I—XI.</summary>(<locus from="5r">5ʳ</locus>) <incipit>Incipit liber primus: Primum aput Hebreos</incipit> ~ (<locus from="142r">142ʳ</locus>) <explicit>naufragas excitant questiones</explicit> <note>(= Liber. XI c. 21)</note><note>Voraus:</note><msItem n="a">(<locus from="1r" to="2r">1ʳ–2ʳ</locus>) <quote>Domino excellentissimo et omni honore dignissimo Lude- wico regi Rabanus ...: Audita;</quote></msItem><msItem n="b">(<locus from="2r" to="2v">2ʳ–2ᵛ</locus>) <quote>Domino reverendissimo ... Hemmoni epo ...: Memor;</quote></msItem><msItem n="c">(<locus from="3r" to="4v">3ʳ–4ᵛ</locus>) Capitula librorum XXII. (<bibl>M. 111, 9-330</bibl>).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="142">142 Bl.²</measure><dimensions unit="cm"><note>29,0x21,0 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einem einzigen Schreiber.</p></handDesc><additions><p>Auf dem Rücken Etikette (13./14. Jh.): de Proprietatibus rerum. Auf dem Schutzblatt (143ᵛ) Nachtrag: tollat lapidem -.</p></additions><bindingDesc><p>Holzdeckel mit weissem Leder überzogen (schadhaft). Zwei Schliessen verloren. Auf den Deckeln (innen) Abdruck zweier Handschriftenblätter, von denen das zweite aus einem Antiphonar (Neumen).</p></bindingDesc></physDesc>
+<history><provenance>(<locus from="1r">1ʳ</locus>) <quote>Liber Monasterii bti Martini Epi et Conf. in Monte Thuricensi prope Thuregum Ordinis Canonicorum Regularium sancti Augustini Constan. dioces. quem contulit nobis honorabilis vir Dominus Johannes Fetzell. Rector in Potzen et Decanus Capituli Stülingen.</quote> —</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 263, S. 109.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/3d8239170ebf4684aabcd8f632075269">ZBcollections: Hrabanus Maurus: De proprietaribus rerum, libri I-XI</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC3d8239170ebf4684aabcd8f632075269">swisscollections: Hrabanus Maurus: De proprietaribus rerum, libri I-XI</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

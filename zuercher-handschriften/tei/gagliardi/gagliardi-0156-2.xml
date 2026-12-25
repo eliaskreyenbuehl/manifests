@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0156-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband, enthaltend Briefe und Schriftstücke aus Belgien, Holland, England, Italien, Rätien und Ungarn, meist an Joh. Hch Heidegger, 1661-96.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0156-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 9</idno><altIdentifier type="former"><idno>100</idno></altIdentifier><altIdentifier type="catalog"><idno>B 9 (100).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband, enthaltend Briefe und Schriftstücke aus Belgien, Holland, England, Italien, Rätien und Ungarn, meist an Joh. Hch Heidegger, 1661-96.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Sammelband, enthaltend Briefe und Schriftstücke aus Belgien, Holland, England, Italien, Rätien und Ungarn, meist an Joh. Hch Heidegger, 1661-96.</summary><msItem><note>Die Briefe Originale, im ganzen chronol. geordnet.</note></msItem><msItem><note>Meist lat.; einzelnes holländisch.</note></msItem><msItem><note>Nicht Briefe sind: Nr. 36 (Nummern am Fuss der Blätter); <quote>Delineatio brevis comitum et baronum reformatae religioni addictorum verorum Hungariae natorum.</quote> - Nr. 37 : <quote>Tabula, in qua recensentur praecipua Hungaricarum, Transylvanicarum ecclesiarum orthodoxam religionem amplectentium nomina...</quote> - Nr. 38: <quote>Genuina et formalis descriptio legum Hungaricarum in generali regni decreto seu articulis contentarum fundamentumque libertatis evangelicae religionis... -</quote> Nr. <quote>67:Sanctissimi D. N. D. Clementis ... P. P. X. concessio indulgentiarum...,</quote> 1675. -</note></msItem><msItem><note>Bd VI der vorn in Ms B 5 aufgezählten Serie.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/20,5. (16..).</extent></supportDesc></objectDesc><decoDesc><p>Hierauf Karte von Ungarn (auf Leinwand; Nürnberg 1566). -</p></decoDesc><additions><p>Vorn alphab. Sach- und chronol. Autorenregister (von der Hand Joh. Bapt. Otts ?).</p></additions><bindingDesc><p>Orig.-einband: Perg. 147 Stücke.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 156.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/cf37cb7c0f744938a05cc14a9cb32a3c">Ms B 9: Sammelband, enthaltend Briefe und Schriftstücke aus Belgien, Holland, England, Italien, Rätien und Ungarn, meist an Joh. Hch Heidegger</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="rcp com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11660462X">Heidegger, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Heidegger</persName><note type="rolle">Adressat (rcp); Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

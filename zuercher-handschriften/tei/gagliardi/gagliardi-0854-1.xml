@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0854-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Einnahmen und Ausgaben von Landvogt Sigmund Spöndli während seiner Amtstätigkeit im Thurgau, 1762-64.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0854-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 271</idno><altIdentifier type="catalog"><idno>J271.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Einnahmen und Ausgaben von Landvogt Sigmund Spöndli während seiner Amtstätigkeit im Thurgau, 1762-64.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband: Einnahmen und Ausgaben von Landvogt Sigmund Spöndli während seiner Amtstätigkeit im Thurgau, 1762-64.</summary><msItem><note type="ueberlieferung">Meist autogr.</note></msItem><msItem n="1"><quote>Memoires wegen Vogtey Frauenfeld.</quote> - Ausgaben beim Amtsantritt. <locus from="1" to="9">Bl. 1-9</locus></msItem><msItem n="2"><quote>Sigel-gelter von Johanni 1763 bis 1764,</quote> resp. 1762/63. <locus from="14" to="44">Bl. 14-44</locus></msItem><msItem n="3"><quote>Memoires wegen den Huldigungs Einahmen im Thurgauw,</quote> 1762. <locus from="45" to="67">Bl. 45-67</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 22/9. (17..). 67 später bez. Bll. Aus Sp.'s Besitz.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 854.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a8691fb7a20a44ecad12fb46a96758b3">Ms J 271: Aufzeichnungen zu Einnahmen und Ausgaben von Sigmund Spöndli während seiner Zeit als Landvogt im Thurgau</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089320604">Spöndli, Sigismund, Ratsherr</persName><persName type="druck" cert="medium">Spöndli</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

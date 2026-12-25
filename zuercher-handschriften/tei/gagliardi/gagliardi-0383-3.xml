@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0383-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Kasp. Hagenbuch: Anmerkungen zum Syntagma inscriptionum antiquarum" des Thomas Reinesius (1682).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0383-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 292</idno><altIdentifier type="weitere"><idno>Ms C 293</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 294</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms C 295</idno></altIdentifier><altIdentifier type="former"><idno>Gal. X I X 91-94</idno></altIdentifier><altIdentifier type="catalog"><idno>C 292-295 (Gal. X I X 91-94).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Kasp. Hagenbuch: Anmerkungen zum Syntagma inscriptionum antiquarum" des Thomas Reinesius (1682).</title><origDate when="1753">1753</origDate></head>
+<msContents><summary><author>Joh. Kasp. Hagenbuch</author>: Anmerkungen zum Syntagma inscriptionum antiquarum" des Thomas Reinesius (1682).</summary><msItem><note>C 292-294 enthalten die Anmerkungen zum Text des Werkes, C 295 diejenigen zum Index.</note></msItem><msItem><note>In letzterem Bande der Titel <title>Liber observationum in Reinesium</title>. und das Datum des Beginns der Arbeit, 25. Juli 1735.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21,5/16,5. 1753. 292: Bl. I-IV (später bez.) + 1-352; 293: Bl. 353-693; 294: 694—1032; 295: 409 später bez. Bll. Autogr., mit vereinzelten Zusätzen von Joh. Kasp. Orelli.</extent></supportDesc></objectDesc><bindingDesc><p>Halbperg.-bände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 383.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/9219383f893a483c8a8601a86866fefa">Ms C 221-224, 231, 232, 240-264, 266-295, 298-336, 339, 361, 381-384, 391-393, 396-397: Schriften von Johann Caspar Hagenbuch (1700-1763)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

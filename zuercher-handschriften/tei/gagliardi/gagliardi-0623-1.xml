@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0623-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch. Rahn: Eidgenössische Geschichte bis 1701.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0623-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 243</idno><altIdentifier type="weitere"><idno>Ms G 244</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 245</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 246</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 247</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms G 248</idno></altIdentifier><altIdentifier type="catalog"><idno>G 243-248.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch. Rahn: Eidgenössische Geschichte bis 1701.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Joh. Hch. Rahn: <quote>Eidgenössische Geschichte</quote> bis 1701.</summary><msItem><note>(Haller IV Nr. 457).</note></msItem><msItem><note type="ueberlieferung">Kop. Ident. mit Ms B 76 a-d etc. 243: bis 1354; 244: 1344-1500; 245: 1500-72; 246: 1572-1678; 247:1678-93; 248:1693-1701.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/19. (17..). 620 + 638 + 624 + 655 + 618+ 654 urspr. bez. SS. 6 Haldlederbände.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 623.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/7aa4dc3f03ff48e19150996fb1e3c08e">Ms G 243 - 305: Abschriften von Quellen zur zürcherischen und eidgenössischen Geschichte (Römersche Sammlung) / Sammlung von Melchior Römer (1744-1828)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

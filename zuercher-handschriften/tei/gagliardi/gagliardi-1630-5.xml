@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1630-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass von Sal. Hottinger.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1630-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. X 202</idno><altIdentifier type="weitere"><idno>Ms Car. X 203</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 204</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 205</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 206</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 207</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 208</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 210</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 211</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 212</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 213</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 214</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 215</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 216</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 217</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 218</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 219</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 220</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 221</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 222</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 223</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 224</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 225</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 226</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 227</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. X 228</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. X 202-208, 210-228.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass von Sal. Hottinger.</title></head>
+<msContents><summary>Nachlass von Sal. Hottinger.</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1630.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/1ff85883e7c440cf8081dbf51a30525b">Ms Car X 202-208 &amp; 210-228: Nachlass von Salomon Hottinger (1649-1713)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

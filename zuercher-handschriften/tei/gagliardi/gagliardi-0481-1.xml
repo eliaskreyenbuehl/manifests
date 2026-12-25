@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0481-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Alphabetisches Promptuar über zürcherische und gemeineidgenössische Verhältnisse, angelegt oder vervollständigt von Obmann Joh. Hch Füssli, bis ca. 1785 reichend.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0481-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms E 68</idno><altIdentifier type="weitere"><idno>Ms E 69</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms E 70</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms E 71</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms E 72</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms E 73</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms E 74</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms E 75</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms E 76</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms E 77</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms E 78</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms E 79</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms E 80</idno></altIdentifier><altIdentifier type="catalog"><idno>E 68-80.</idno></altIdentifier></msIdentifier>
+<head><title>Alphabetisches Promptuar über zürcherische und gemeineidgenössische Verhältnisse, angelegt oder vervollständigt von Obmann Joh. Hch Füssli, bis ca. 1785 reichend.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Alphabetisches Promptuar über zürcherische und gemeineidgenössische Verhältnisse, angelegt oder vervollständigt von Obmann <author>Joh. Hch Füssli</author>, bis ca. 1785 reichend.</summary><msItem><note>Bd I (E 68): A. Bd II (E 69): B. Bd III (E 70): C, D. Bd IV (E 71): E, F. Bd V (E72): G, H. Bd VI (E 73): J, K. Bd VII (E74): L-N. Bd VIII (E 75): O, P. Bd IX (E76): R. Bd X (E 77): Sa-Sp. -</note></msItem><msItem><note>Vor Bl. 435 Dr. Bd XI (E78): St- Sy. Bd XII (E79): T-V. Bd XIII (E80): W-Z.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. oa. 37/23. (17..). 13 Bde: I: 427 Bll.; II: 595 Bll.; III: 321 Bll.; IV: 757 Bll.; V: 648 Bll.; VI: 553 Bll.; VII: 737 Bll.; VIII: 344 Bll.; IX: 306 Bll.; X: 462 Bll.; XI: 404 Bll.; XII: 395 Bll.; XIII: 627 Bll. (überall später bez.).</extent><collation><p>Einzelne Bestandteile später eingeheftet.</p></collation></supportDesc></objectDesc><handDesc><p>Wohl grösstenteils Kop. von verschiedenen Händen; die Hand F's nur an einzelnen Stellen, besonders bei Nachträgen.</p></handDesc><bindingDesc><p>Orig.-einbände: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 481.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/05270b51a48b41379f756ab0345cc3c8">Ms E 68-80: Alphabetisches Promptuar</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

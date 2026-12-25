@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1613-1-v03">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Jak. Breitinger: Predigten und Predigt- entwürfe.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1613-1-v03" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. I 172</idno><altIdentifier type="weitere"><idno>Ms Car. I 173</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. I 174</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. 1 172-174.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Jak. Breitinger: Predigten und Predigt- entwürfe.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary><author>Joh. Jak. Breitinger</author>: Predigten und Predigt- entwürfe.</summary><msItem>172 : Predigten über Kapitel 4 und 5 des ersten Petrusbriefes; nach dem Inhaltsverzeichnis Nr. 113-144 einer Reihe.<note type="ueberlieferung">Autograph.</note></msItem><msItem>1612-13. 173: Lat. Skizzen zu Predigten über den Judasbrief, 1639. -<note type="ueberlieferung">Autograph.</note></msItem><msItem>174 : Ebensolche zu 56 Predigten über Jesaja 1-14. -<note type="ueberlieferung">Autograph.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>Pp. (16..). 172:21,5/16,5. 265 urspr. bez. Bll. (Rest leer). 173: 21,5/17. 162 urspr. bez. Bll. (Rest leer). 174: 21/16,5. 360 urspr. bez. Bll. (Rest leer). Undatiert.</extent></supportDesc></objectDesc><bindingDesc><p>Perg.-band. -</p><p>Moderner Halbleinwandband (urspr. Einband, ein Jahrzeitbuchfragment, 1934 abgelöst). -</p><p>Pappband; Rücken: Beschriebenes Perg.-fragment.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1614.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1613-1 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/16b1152229744ac5b40f8844b53a3c30">Ms Car I 172: Johann Jakob Breitinger: Predigten über Kapitel 4 und 5 des ersten Petrusbriefes</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/213e016a585b428f969e4110beef1d89">Ms Car I 173: Johann Jakob Breitinger: Lateinische Skizzen zu Predigten über den Judasbrief</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/2591f6efd99443eaa54de0d1c0dd3b99">Ms Car I 174: Johann Jakob Breitinger: Lat. Skizzen zu 56 Predigten über Jesaja 1-14</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

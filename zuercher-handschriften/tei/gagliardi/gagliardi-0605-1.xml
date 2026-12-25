@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0605-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kasp. Huber, Pfarrer zu Berg: Verzeichnis der 1351-1701 in das Burgrecht der Stadt Zürich aufgenommenen Personen, angelegt 1701.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0605-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 106</idno><altIdentifier type="catalog"><idno>G 106.</idno></altIdentifier></msIdentifier>
+<head><title>Kasp. Huber, Pfarrer zu Berg: Verzeichnis der 1351-1701 in das Burgrecht der Stadt Zürich aufgenommenen Personen, angelegt 1701.</title><origDate when="1701">1701 ff.</origDate></head>
+<msContents><summary>Kasp. Huber, Pfarrer zu Berg: Verzeichnis der 1351-1701 in das Burgrecht der Stadt Zürich aufgenommenen Personen, angelegt 1701.</summary><msItem><note>Nach dem Anfangsbuchstaben des Geschlechtsnamens alphab. und innerhalb dieser Reihenfolge chronol. geordnet.</note></msItem><msItem><note>Die als Vorlage dienenden Bürgerbücher befinden sich im Stadtarchiv.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 32/20. 1701 ff. Pappband. 127 später bez. Bll. Mit Nachträgen anderer Hände von 1797- 1805.</extent></supportDesc></objectDesc><additions><p>Vorn: Bestimmungen über die Aufnahme ins Bürgerrecht (1351-1639) und Eidesformeln.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 605.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ba1ef31a2f5e44639afc688101f823b3">Ms G 106: Kaspar Huber: Burger-Buch, das ist Ordenliche Verzeichnuß aller deren Personen, welche sidt Anno 1351 bis auf jetz zu Burgeren der Statt Zürich sind angenommen worden</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089526946">Huber, Kaspar</persName><persName type="druck" cert="medium">Huber</persName><note type="rolle">Schreiber (scr); Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

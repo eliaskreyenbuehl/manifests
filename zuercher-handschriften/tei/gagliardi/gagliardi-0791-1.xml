@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0791-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hernach volgend verzeichnet der Kö- nig, Fürsten, Graven, Fryen, Rittern und aller Edlen und Herren Bürgen und Schlößern ..., auch aller derselben Bürgen, Schlößren und Gerichten Besytzern von dem Jahr ... 300 biß uf den hüttigen Tag, weliche Bürg, Schlößer und Gerichte dißer Zeitt allein undergethon sind der loblichen Statt Zürich ... Anno 1600.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0791-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 82</idno><altIdentifier type="catalog"><idno>J82.</idno></altIdentifier></msIdentifier>
+<head><title>Hernach volgend verzeichnet der Kö- nig, Fürsten, Graven, Fryen, Rittern und aller Edlen und Herren Bürgen und Schlößern ..., auch aller derselben Bürgen, Schlößren und Gerichten Besytzern von dem Jahr ... 300 biß uf den hüttigen Tag, weliche Bürg, Schlößer und Gerichte dißer Zeitt allein undergethon sind der loblichen Statt Zürich ... Anno 1600.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary><title>Hernach volgend verzeichnet der Kö- nig, Fürsten, Graven, Fryen, Rittern</title> <quote>und aller Edlen und Herren Bürgen und Schlößern ..., auch aller derselben Bürgen, Schlößren und Gerichten Besytzern von dem Jahr ... 300 biß uf den hüttigen Tag, weliche Bürg, Schlößer und Gerichte dißer Zeitt allein undergethon sind der loblichen Statt Zürich ... Anno 1600.</quote></summary><msItem><note>106 urspr. bez. Bll. Genealogische, topographische und historische Notizen, nach gewissen Gruppen (Grafen, Freiherren, Truchsessen etc. des zürcherischen Gebiets) geordnet.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 30/20. (16..).</extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><additions><p>Auf Bl. 83-86 Reg. -</p></additions><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><history><provenance>Aus dem Besitz von <quote>Marx Escher by dem Steinenen Erckel, 1702</quote> (s. Titelbl. und Textzusätze), sowie von Wilpert Zoller (s. die Exlibris auf dem Vorsatz- und Titelbl., ferner einzelne Textzusätze) und Joh. Hch Schinz.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 791.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/00f30d58d6964440874947d034bb3f41">Ms J 82: Hernach volgend verzeichnett der König, Fürsten, Graven, Fryen, Rittern und aller Edlen und Herren Bürgen und Schlößern [...]</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

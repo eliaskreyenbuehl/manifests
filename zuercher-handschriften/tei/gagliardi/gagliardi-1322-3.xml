@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1322-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Werner Steiner: Erklärung der fünf Bücher Mosis,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1322-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 415</idno><altIdentifier type="catalog"><idno>S 415.</idno></altIdentifier></msIdentifier>
+<head><title>Werner Steiner: Erklärung der fünf Bücher Mosis,</title><origDate when="1534">1534</origDate></head>
+<msContents><summary>Werner Steiner: Erklärung der fünf Bücher Mosis,</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>1534. Pp. 22/16. 1534. 350 später bez. Bll. Autogr., nach der Vorrede anscheinend für den Druck bestimmt.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-Lederband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1322.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8fbe3bb3fbf44593a59ee5f82b0a79fb">Ms S 415: Wernher Steiner: Erklärung der fünf Bücher Mosis</ref></bibl></listBibl><listBibl>Vgl. <bibl>Wilh. Meyer im Geschichtsfreund 65 S. 186 ff. Bl. 144 von Biblianders Hand? - Früherer Besitzer: Hans Rud. Steiner.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/138518920">Steiner, Wernher</persName><persName type="druck" cert="high">Werner Steiner</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

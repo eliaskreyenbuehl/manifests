@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0486-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Bauernkrieg, Rapperswilerkrieg, Wigoltingerhandel, 1653-64.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0486-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms E 101</idno><altIdentifier type="former"><idno>E 67</idno></altIdentifier><altIdentifier type="catalog"><idno>E 101 (E 67).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Bauernkrieg, Rapperswilerkrieg, Wigoltingerhandel, 1653-64.</title><origDate notBefore="1600" notAfter="1699">(16/17..)</origDate></head>
+<msContents><summary>Kopienband: Bauernkrieg, Rapperswilerkrieg, Wigoltingerhandel, 1653-64.</summary><msItem n="1"><title>Ohn partheyische substanzliche Beschreibung der eydtgnössischen Unruhen ihm Jahr Christi 1653</title>. - Mit weiteren darauf bezüglichen Schriftstücken.</msItem><msItem n="2">[<author>Sal. Hirzel im Adlerberg</author>:] <title>Beschreibung des Außzugs der Evang[elischen] von Ardt im Land Schwyz</title> <quote>am Zuger see und des daruff erfolgten Rapprschwyler Kriegs A.° 1655.</quote> - Mit zahlreichen Akten und Angabe der Kriegskosten.<note type="ueberlieferung">Ident. mit Ms B 39 Bl. 49-274 etc. Vgl. auch Ms Z I 337.</note></msItem><msItem n="3"><title>Eigentlicher, kurtzer Bericht von dem unglückhaften Wigoltingschen Verlauff</title>. - Mit einem darau bezüglichen <quote>Bedencken.</quote><note type="ueberlieferung">Ident. mit Ms F 150 S. 1-32 und L 401 Nr. 16; ohne das ,Bedenken' auch in Ms J 40 Bl. 276—285 Nr. 3.</note></msItem><msItem n="4"><author>Joh. Hch Hottinger</author>: <title>Speculum Helveticum</title>, <quote>dar inn zu ersehen sind VII Haubtgründ, umb deren willen eine lobliche Eydtgnosschafft äußersten Fleis sol anwenden zu Erhaltung und Fortsetzung ihrer so woll hargebrachten Freyheit</quote> (Haller VI Nr. 1636). -<note>Mit einem Anhang (Bl. 311vff.): ... <quote>ob dann alle Streittigkeiten in der Eydgnosschafft herrüehrind von dem Underscheid der Religion.</quote> <locus from="287" to="317">Bl. 287-317</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31/20. (16/17..).</extent><collation><p>Bl. 33v—38 eine im 19. Jahrh. ausgefüllte Lücke. Bl. 1-46</p></collation></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Perg. 317 später bez. Bll.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 486.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f9eeee03dbee4d5d87bade1440640fd5">Ms E 101: Kopienband: Bauernkrieg, Rapperswilerkrieg, Wigoltingerhandel 1653-64.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/104286547">Hottinger, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Hottinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

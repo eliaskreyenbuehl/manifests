@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0275-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband zur Geschichte des Toggenburgs, angelegt von Joh. Kd Füssli.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0275-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 204</idno><altIdentifier type="former"><idno>640</idno></altIdentifier><altIdentifier type="catalog"><idno>B 204 (640).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband zur Geschichte des Toggenburgs, angelegt von Joh. Kd Füssli.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband zur Geschichte des Toggenburgs, angelegt von Joh. Kd Füssli.</summary><msItem n="1"><title>Ursprung der Freyheit im Toggenburg</title>. - Bl. 1-4 Vgl. Ms B 173 Nr. 11.</msItem><msItem n="2">Urkundenauszüge, Aktenstücke und Nachrichten zur Geschichte des Toggenburgs, 1512-1538. <locus from="5" to="26">Bl. 5-26</locus></msItem><msItem n="3"><quote>Anmerkungen</quote> zu Nr. 2. <locus from="29" to="31">Bl. 29-31</locus></msItem><msItem n="4">Ungeordnete Notizen zur Geschichte des Toggenburgs, 1436-1554. <locus from="33" to="37">Bl. 33-37</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22,5/17,5. (17..). 37 später bez. Bll. Nr. 2-4 von der Hand F's.</extent></supportDesc></objectDesc><handDesc><p>Nr. 1 von der Hand von Ms B 142 ff.</p></handDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 275.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6420d4195d5a4985b13edef5382e1472">Ms B 204: Sammelband zur Geschichte des Toggenburgs</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/104052481">Füssli, Johann Konrad</persName><persName type="druck" cert="high">Joh. Kd Füssli</persName><note type="rolle">Zusammenstellender (com); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1881-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Turicensia.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1881-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z I 377</idno><altIdentifier type="catalog"><idno>Z I 377.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Turicensia.</title></head>
+<msContents><summary>Sammelmappe: Turicensia.</summary><msItem><note>Rede von BM Conrad v. Muralt bei Eröffnung der zürcherischen Handelskammer, 23. Feb. 1835 (Nr. 1); zwei Urkunden des Dogen Contareno für Joh. Rud. Werdmüller, 1663 bzw. 1671 (Nr. 2); Jak. Werner: Geschichte der Kantonsbibliothek (Nr. 3); Notizen Joh. Rud. Stumpfs über Gratian (Nr. 4) ; Schriftstücke betr. Theateraufführungen in Wädenswil, 1789-91 (Nr. 5); Gründung des Armenhauses in Wädenswil (Nr. 6); Joh. Diezinger; Ansprache bei Eröffnung der Sekundarschule in Wädenswil, 12. Juni 1832 (Nr. 8); Landschreiber Huber: Biographie von Joh. Diezinger (†1835; Nr. 9); V.D.M. Caspar Ziegler: Erklärung über seine künftige Lehrtätigkeit, 23. Wintermonat 1714 (Nr. 11); Anweisung zum Pulverbezug, unterzeichnet von J.J.Willi (Anführer im Bockenkrieg), 29. März 1814 (Nr. 13); Dr. med. J. Heinrich Ziegler: Eingabe betr. Grabung nach Kohlen im Hof Birmenstall, 25. Jan. 1782 (Nr. 14); usw.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1881.</bibl></source></recordHist><note type="bereinigung">Zeilen nach Zonen der Seite neu zugeteilt (Druck angesehen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/58b30a344bf44c0d9bd2e5d88ce2987d">Ms Z I - XIV, LKR: Handschriftensammlung der Zentralbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

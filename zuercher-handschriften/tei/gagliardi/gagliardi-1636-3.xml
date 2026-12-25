@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1636-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Theologische Schriften.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1636-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. XV 20</idno><altIdentifier type="catalog"><idno>Car. XV 20.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Theologische Schriften.</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Sammelband: Theologische Schriften.</summary><msItem>S. 247: <author>Hch Bullinger</author>: Ueber Ubiquität und über die Ubiquisten. -<note type="ueberlieferung">Autograph.</note></msItem><msItem>S.49—55: Brief von Theodor Buchmann (Bibliander) an Junker Kaspar Schwenkfeld von Ossing; Zürich, 30. Jan. 1559.</msItem><msItem>S. 61-71: <author>Hch Bullinger</author> : <title>Coeluminquos ascendit Dom. Jesus, locus esse supra coelos…—</title> An Martin Borrhaus in Basel gerichtet.<note type="ueberlieferung">Mit autographen Zusätzen.</note></msItem><msItem>S. 74: Brief Joh. Calvins (an Hch Bullinger?); Genf, 18. Juni 1562. -<note type="ueberlieferung">Lat. Autograph.</note></msItem><msItem>S. 75-76 : Theologische Abhandlung, mit dem von Bullingers Hand beigefügten Urteil des Petrus Martyr. -<note>Lateinisch.</note></msItem><msItem>S. 79-88: Brief des Petrus Martyr an Joh. Sturm über das Abendmahl. -<note>Lateinisch.</note></msItem><msItem>S. 89-97: <author>Petrus Martyr</author>: <quote>Ad</quote> <title>peregrinae ecclesiae apud Francfordienses fratres, de bap- tismo a Lutheranis administrato</title>.<note>Lateinisch.</note></msItem><msItem>S. 109-174: <author>Hch Bullinger</author>: <title>Trinitas Dei et patris filiique in substantia coaequalitas</title>.<note>Teilweise Auszüge (aus Michael Servet, Valent. Gentile, Georg Blandrata).</note><note type="ueberlieferung">Autogr. Lateinisch.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/16,5. (15..). 174 SS. (Paginierung der Kantonsbibliothek).</extent></supportDesc></objectDesc><handDesc><p>Ueberschrift von Bullingers Hand.</p><p>Ueberschrift von Bullingers Hand.</p></handDesc><additions><p>S. 1 : Inhaltsverzeichnis von einer Hand des 18. Jahrhunderts.</p></additions><bindingDesc><p>Einband: Papier mit Perg.-rücken.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1636.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/13e3710879484332bea04d805e1deaa9">Ms Car XV 20: Sammelband: Theologische Schriften</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

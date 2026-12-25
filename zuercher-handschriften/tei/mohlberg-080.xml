@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-080">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Prisciani Institutiones grammaticae (Bruchstück).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-080" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 49</idno><altIdentifier type="former"><idno>263</idno></altIdentifier><altIdentifier type="catalog"><idno>80</idno></altIdentifier></msIdentifier>
+<head><title>Prisciani Institutiones grammaticae (Bruchstück).</title><origDate notBefore="0900" notAfter="0999">10. Jahrh.</origDate></head>
+<msContents><summary>Prisciani Institutiones grammaticae (Bruchstück).</summary><msItem>(<locus from="1r">Bl 1ʳ</locus>) <incipit>Formarum ut possim regulas</incipit> ~ (<locus from="144v">144ᵛ</locus>) <explicit>quae si a muta incipiant, geminant principalem</explicit> <bibl>(gedr. M. Hertzius, Grammatici latini II, 1855, S. 103, 2 = Liber III, c. 28 — S. 526, 12 Liber X, c. 34)</bibl></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="144">144 Bl.</measure><dimensions unit="cm"><note>32,7x22,2 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p>(<locus from="32r">32ʳ</locus>) Klosterstempel von St. Gallen.</p></additions><bindingDesc><p>Pappband wie 19/800, 19a/801, 23/264.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 80, S. 28.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 354"><p>Nr. 80 (C 49, alte Nr. 263). Wohl St. Galler Schrift aus der Mitte des 9. Jahrh. - Beschreibung der Hs: Bruckner, Scriptoria III S. 124: „Von 1 regelmässigen, schönen Hand, Ende 9. Jh., fraglich, ob st. gallisch. Marginalien des 15. Jhs. (Federprobe?), F. 1.“.</p></note></adminInfo><listBibl>Vgl. <bibl>Fritzschius, in: Index lect. acad. Turic. a. 1848 aest. S. 107</bibl>; <bibl>M. Hertzius II, praef. S. XVI, Anm. 68.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/de5c2abb074543db91173b0d18a4acfe">ZBcollections: Prisciani Institutiones grammaticae (Bruchstück)</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCde5c2abb074543db91173b0d18a4acfe">swisscollections: Prisciani Institutiones grammaticae (Bruchstück)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0455-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Beschreibung einer Reise von Zürich über München und Dresden nach Berlin und von da nach Leipzig, Weimar, Erfurt und infolge der Schlacht von Jena wieder nach Leipzig, sodann über Eisenach nach Heidelberg, 8. Aug.-24. Nov. 1806.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0455-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Heinrich Schulthess</collection><idno>Ms D 287 | Ms D 288</idno><altIdentifier type="catalog"><idno>D 287-288 :</idno></altIdentifier></msIdentifier>
+<head><title>Beschreibung einer Reise von Zürich über München und Dresden nach Berlin und von da nach Leipzig, Weimar, Erfurt und infolge der Schlacht von Jena wieder nach Leipzig, sodann über Eisenach nach Heidelberg, 8. Aug.-24. Nov. 1806.</title><origDate when="1806">8. Aug.-24. Nov. 1806</origDate></head>
+<msContents><summary>Beschreibung einer Reise von Zürich über München und Dresden nach Berlin und von da nach Leipzig, Weimar, Erfurt und infolge der Schlacht von Jena wieder nach Leipzig, sodann über Eisenach nach Heidelberg, 8. Aug.-24. Nov. 1806. -</summary><msItem><note>Begleiter: v. Georgi, J. J. Hottinger, Hess.</note></msItem><msItem><note>Schluss fehlt.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 455.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/3cd7b7a9ab7a47bebc99573ce564a1c6">Ms D 277 - 289: Philologische und theologische Schriften sowie ein Reisebericht aus dem Nachlass von Johann Heinrich Schulthess (1783-1832)</ref></bibl></listBibl><listBibl><bibl>Ueber eine Episode dieser Reise vgl. J. H(ottinge)r in den Miszellen f. die neueste Weltgeschichte" 1811 Nr. 21.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

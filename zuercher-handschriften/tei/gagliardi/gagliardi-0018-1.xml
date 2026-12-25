@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0018-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband, enthaltend Urkunden und Aktenstücke zur Geschichte des Pavierzuges (1512) sowie betr. Hauptmann Jak. Stapfer und die ital.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0018-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 39</idno><altIdentifier type="former"><idno>B 10</idno></altIdentifier><altIdentifier type="former"><idno>539</idno></altIdentifier><altIdentifier type="catalog"><idno>A 39 (B 10; 539).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband, enthaltend Urkunden und Aktenstücke zur Geschichte des Pavierzuges (1512) sowie betr. Hauptmann Jak. Stapfer und die ital.</title><origDate notBefore="1512" notAfter="1531">1512 31</origDate></head>
+<msContents><summary>Sammelband, enthaltend Urkunden und Aktenstücke zur Geschichte des Pavierzuges (1512) sowie betr. Hauptmann Jak. Stapfer und die ital.</summary><msItem><note type="ueberlieferung">Meist Originale mit Siegeln, s. das Inh.-</note></msItem><msItem><note>Darunter: Verschiedene Schreiben Venedigs an Ulr. v. Hohensax u. a. (Nr. 1, 9, 10 etc.), drei Schreiben Kardinal Schinners an die eidg. Hauptleute (Nr. 3, 4, 15), sowie von diesen an Verschiedene (Nr. 5-7, 13,16), Schreiben Stapfers, Ulrichs v. Hohensax u. a. (Nr. 11-12 etc.), Schriftstücke betr. die Prozessierung Stapfers und seine Heimkehr (Nr. 18-22); Breven Julius' II. (Nr. 2), Leos X. (Nr. 23-24), Hadrians VI. (von 1523, Nr. 25) und Clemens' VII. (1523, Nr. 26-27), meist an Zürcher gerichtet; ferner ein Schreiben Venedigs betr. den Müsserkrieg, 1531 (Nr. 28).</note></msItem><msItem><note>Lat. und deutsch. -</note></msItem><msItem><note type="ueberlieferung">Kopien dieser Stücke z. T. in Ms. E 103 Nr. 7 und L 81.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="perg"><extent>Kriege, 1512-31. Perg. und Pp. Format des Einbandes: 35/22. 1512-31. Späterer Pappband mit Aufschrift <quote>Variae Epistolae et Origin. Patenten.</quote> 28 Stücke.</extent></supportDesc></objectDesc><additions><p>verz. vorn im Band von der Hand von Joh. Hch Schinz.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 18.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f1db2f481e70407abdc0782e7683d156">Ms A 39: Urkunden und Aktenstücke zur Geschichte des Pavierzuges (1512) sowie bet. Hauptmann Jak. Stapfer und die ital. Kriege, 1512-31</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1075553717">Stapfer, Jakob</persName><persName type="druck" cert="high">Jak. Stapfer</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

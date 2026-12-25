@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0531-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Josua Maaler: Predigten über Jes. 40-52, gehalten zu Bischofszell 1576/77.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0531-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms F 90</idno><altIdentifier type="catalog"><idno>F 90.</idno></altIdentifier></msIdentifier>
+<head><title>Josua Maaler: Predigten über Jes. 40-52, gehalten zu Bischofszell 1576/77.</title><origDate notBefore="1593" notAfter="1594">1593/94.</origDate></head>
+<msContents><summary>Josua Maaler: Predigten über Jes. 40-52, gehalten zu Bischofszell 1576/77.</summary><msItem><note>Enthält die Predigten 213-297, von Kap. 40-52 (nicht, wie das Titelbl. angibt, 53) reichend.</note></msItem><msItem><note>Die Zugehörigkeit zum ,Thesaurus Hottingerianus' nicht nachweisbar.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/22. 1593/94. Orig.-einband: mit Noten beschriebenes Perg.-fragm. 183 später bez. Bll. Autogr., 1593-94 geschrieben.</extent></supportDesc></objectDesc><additions><p>Hinten eine Anzahl Blätter herausgeschnitten, doch anscheinend ohne Textverlust.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 531.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/0af8f53483094b158ed3922293671576">Ms F 90: Josua Maaler: Predigten</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/123451590">Maaler, Josua</persName><persName type="druck" cert="high">Josua Maaler</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

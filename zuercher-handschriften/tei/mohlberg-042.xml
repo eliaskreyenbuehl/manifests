@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-042">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Index festorum, processionum etc. (Zürich).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-042" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 10c</idno><altIdentifier type="catalog"><idno>42</idno></altIdentifier></msIdentifier>
+<head><title>Index festorum, processionum etc. (Zürich).</title><origDate notBefore="1500" notAfter="1599">16. Jahrh.</origDate></head>
+<msContents><summary>Index festorum, processionum etc. (Zürich).</summary><msItem>(<locus from="1r" to="48r">Bl. 1ʳ–48ʳ</locus>) Kalender mit Vergabungseinträgen. <note>Folgt:</note><msItem n="a">(<locus from="49r" to="50v">49ʳ–50ᵛ</locus>) liturgische Verordnungen <bibl>(vgl. Ms C 6, Bl. 7ᵛ–8ᵛ)</bibl> (<locus from="49r">49ʳᵛ</locus> <bibl>gedr. Zs. für schweiz. Kirchengesch. 18, 1924, S. 209-10</bibl>)</msItem><msItem n="b">(<locus from="51r" to="52r">51ʳ–52ʳ</locus>) <quote>dies staupales;</quote></msItem><msItem n="c">(<locus from="53r" to="54v">53ʳ–54ᵛ</locus>) Kapiteldekrete von 1504.</msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="54">54 Bl.</measure><dimensions unit="cm"><note>38,7x25,6 cm.</note></dimensions></extent></supportDesc></objectDesc><bindingDesc><p>Holzdeckel mit weissem (gepresstem) Leder überzogen. Auf dem Vorderdeckel (innen): <quote>Index festorum, processionum, aniversariorum, vigiliarum, visitationum, septimarum et tricesima- rum, a quibus Domini prepositus et capitulum Thuricen. per circulum anni, residentes, specialiter hic designatas distributiones percipiunt, per M. Felicem Frij Thuricen prepositum anno domini 1519 denuo revisus innovatusque.</quote></p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 42, S. 17.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 348"><p>Nr. 42 (C 10c). Zu dieser neuen Gottesdienstordnung vgl. Leo Weisz, Quellen zur Reformationsgeschichte des Grossmünsters in Zürich, in: Zwingliana 7 (1939) 74-75. - Bruckner, Scriptoria IV, Taf. XLVII reproduziert f. 48ᵛ.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/d4a5f06c80f74d788fd0362926806cd7">ZBcollections: Index festorum, processiorum etc. (Zürich)</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCd4a5f06c80f74d788fd0362926806cd7">swisscollections: Index festorum, processiorum etc. (Zürich)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1116-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass von Hch Meier-Ochsner und Joh. Jak. Ochsner. M 55.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1116-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms M 55</idno><altIdentifier type="weitere"><idno>Ms M 56</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms M 57</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms M 58</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms M 59</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms M 60</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms M 61</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms M 62</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms M 63</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms M 64</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms M 65</idno></altIdentifier><altIdentifier type="catalog"><idno>M 55-65.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass von Hch Meier-Ochsner und Joh. Jak. Ochsner. M 55.</title></head>
+<msContents><summary>Nachlass von Hch Meier-Ochsner und Joh. Jak. Ochsner. M 55.</summary><msItem><note>1565 Briefe von Verschiedenen an H' M'-O'. -</note></msItem><msItem><note>Wichtigste Korrespondenten: Dr. J.J.Bachofen; Joh. Kasp. Bluntschli; Max Büdinger; Jak. Burckhardt; Alfred Escher; Georg Escher v. Berg; Ed. Gerhard; Wilh. Henzen; Frdr. Imhoof-Blumer; L. P. F. Janssen; Ferd. Keller; Hch Köchly; H. v.Liebenau; Karl Lohner; J. C. Mörikofer; A. Morel-Fatio; A. Morlot; (F. v.) Pfaffenhofen; A. v. Rauch; K. L. Roth; Dr. (Carl Wilh.) Schnars; J. H. Sharman; F. Soret; Wilh. Vischer; Georg v. Wyss.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>304 Konvolute.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1116.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/acd81fa88f584b3a8fb6300a070e005c">Ms M 55: Briefe verschiedener Absender an Heinrich Meyer-Ochsner</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/362e6f1276054d2880c233f4731fb5c5">Ms M 55 - 65: Nachlass von Heinrich Meyer-Ochsner (1802-1871)</ref></bibl></listBibl></additional>
+<msPart n="Ms M 56"><msIdentifier><idno>Ms M 56</idno></msIdentifier><head>M 56. Brief band: Briefe von Verschiedenen an H' M'-O', 1821-51. -</head><msContents><msItem><note>Chronologisch geordnet.</note></msItem></msContents><physDesc><additions><p>Vorn späteres alphabetisches Register.</p></additions></physDesc></msPart><msPart n="Ms M 57"><msIdentifier><idno>Ms M 57</idno></msIdentifier><head>M 57. Briefe von H'M'-O' an seine Eltern (<locus from="1">1</locus>), seine Gattin (<locus from="5">5</locus>) und an einen Ungenannten (<locus from="1">1</locus>), 1823-70.</head></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

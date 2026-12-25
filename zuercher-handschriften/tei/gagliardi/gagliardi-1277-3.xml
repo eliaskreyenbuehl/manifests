@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1277-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelbände: Aktenstücke aus dem Nachlasse von BM David Holzhalb, ca. 1686-1721.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1277-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 270</idno><altIdentifier type="weitere"><idno>Ms S 271</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms S 272</idno></altIdentifier><altIdentifier type="catalog"><idno>S 270-272.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelbände: Aktenstücke aus dem Nachlasse von BM David Holzhalb, ca. 1686-1721.</title><origDate notBefore="1680" notAfter="1729">(168.-172.)</origDate></head>
+<msContents><summary>Sammelbände: Aktenstücke aus dem Nachlasse von BM David Holzhalb, ca. 1686-1721.</summary><msItem><note>ein bände.</note></msItem><msItem><note>Bd I (S 270): ca. 1686-1700. -</note></msItem><msItem><note>83 Stücke.</note></msItem><msItem><note>Betr.</note></msItem><msItem><note>Beziehungen zu verschiedenen Staaten, Waldenser, Grafschaft Kiburg etc. Bd II (S 271): 1707-15. -</note></msItem><msItem><note>70 Stücke..</note></msItem><msItem><note>Betr. das Toggenburg, Stein a.Rh. u.</note></msItem><msItem><note>a. Bd III (S 272): 1712-21. -</note></msItem><msItem><note>87 Stücke.</note></msItem><msItem><note>Nr. 69 Perg.-urkunde mit Siegel.</note></msItem><msItem><note>Besonders die Friedensverhandlungen mit dem Abt von St. Gallen betreffend.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 35/21. (168.-172.).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-Halbperg.-</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1277.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/2e02038107ea44429e8347635175ac22">Ms S 270 - 272: Aktenstücke aus dem Nachlass von David Holzhalb (1652-1719). Sammelbände</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1019741678">Holzhalb, David</persName><persName type="druck" cert="high">David Holzhalb</persName><note type="rolle">Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

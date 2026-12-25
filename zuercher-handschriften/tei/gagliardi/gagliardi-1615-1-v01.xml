@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1615-1-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ulrich Zwingli: Predigten.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1615-1-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. I 185</idno><altIdentifier type="weitere"><idno>Ms Car. I 185a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. I 185b</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. 1 185 &amp; a, b.</idno></altIdentifier></msIdentifier>
+<head><title>Ulrich Zwingli: Predigten.</title><origDate notBefore="1530" notAfter="1539">(153.)</origDate></head>
+<msContents><summary><author>Ulrich Zwingli</author>: Predigten.</summary><msItem>185 : Sermones populares ac vulgares ex ppheta Esaia excepti per Leonem Judam ex ore Huldrici. Am Schlusse das Datum 1530.17. Julii.</msItem><msItem>Zuing- lii. - Anschliessend (<locus from="140">Bl.140ff.</locus>): In prim[um] cap. E saie pphet.<note>Rapsodie.-Teilweise deutsch.</note></msItem><msItem>185a: <title>Sermones vulgares ac populares H.Z. ex ppheta Hieremia</title>, <quote>quos quidam studiosus ... ex ore excerpsit, conscripsitque. Anno 1531 et 32. -</quote></msItem><msItem>Dieselbe Hand wie 185. 185b : Scholia <quote>H.Z. in Ezechielem, 1533, Da- nielem et in 12 pphetas minores.</quote> - Dieselbe Hand wie 185.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 185: Pp. 21,5/17. (153.). 146 Bll. (Foliierung der Zentralbibliothek). - 185a: 22/16,5. 1549. 318 Bll. (Foliierung der Zentralbibliothek). - 185b: 22/16,5. (15 . .). 292 SS. (Paginierung der Kantonsbibliothek).</extent></supportDesc></objectDesc><bindingDesc><p>Moderner Halblederband.</p><p>Moderner Halblederband.</p><p>Moderner Halbleinwandband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1615.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1615-1 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/44776f1b0492457eadc7f64bf7a563c7">Ms Car I 185: Ulrich Zwingli: Sermones populares ac vulgares ex ppheta Esaia excerpti per Leonem Judam ex ore Huldrici; In prim[um] cap. Esaie pphet. Rapsodie</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/23d571c050074e6c84a2652cf7d249b3">Ms Car I 185a: Ulrich Zwingli: Sermones vulgares ac populares H.Z. ex ppheta Hieremia, quos quidam studiosus ... ex ore excerpsit, conscripsitque</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/972f3f764c294cdfb1b6b65badb5a25a">Ms Car I 185b: Ulrich Zwingli: Scholia H.Z. in Ezechielem,1533, Danielem et in 12 pphetas minores</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

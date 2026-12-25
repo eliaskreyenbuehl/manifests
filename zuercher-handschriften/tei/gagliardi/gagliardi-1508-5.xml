@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1508-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gedruckte Werke von Titus Tobler, mit handschriftlichen Zusätzen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25, einzelne Stücke claude-opus-5-6), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1508-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 317</idno><altIdentifier type="weitere"><idno>Ms W 318</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 319</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 320</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 321</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 322</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 323</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 324</idno></altIdentifier><altIdentifier type="catalog"><idno>W 317-324.</idno></altIdentifier></msIdentifier>
+<head><title>Gedruckte Werke von Titus Tobler, mit handschriftlichen Zusätzen.</title></head>
+<msContents><summary>Gedruckte Werke von <author>Titus Tobler</author>, mit handschriftlichen Zusätzen.</summary><msItem>Vgl. Ms W315. -Inhalt: W 317 : <title>Antonius Martyr de locis sanctis</title> (1863)</msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1508.</bibl></source></recordHist><note type="bereinigung">zerfallene Absätze durch PP-OCR ersetzt (Druck gelesen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/b35a6f23644c4c77972e3de65253bcba">Ms W 315; 317 - 324; 330 - 334: Werke von Titus Tobler (1806-1877). Drucke mit handschriftlichen Zusätzen</ref></bibl></listBibl></additional>
+<msPart n="Ms W 318"><msIdentifier><idno>Ms W 318</idno></msIdentifier><head>W 318 : <title>Alte Dialektproben der deutschen Schweiz</title> (1869)</head></msPart><msPart n="Ms W 319"><msIdentifier><idno>Ms W 319</idno></msIdentifier><head>W 319: <title>Descriptiones Palestinae</title> (1870)</head></msPart><msPart n="Ms W 320"><msIdentifier><idno>Ms W 320</idno></msIdentifier><head>W 320: <title>Theodorici libellus de locis sanctis</title> (1852)</head></msPart><msPart n="Ms W 321"><msIdentifier><idno>Ms W 321</idno></msIdentifier><head>W 321 : <title>Denkblätter aus Jerusalem</title> (1852)</head></msPart><msPart n="Ms W 322"><msIdentifier><idno>Ms W 322</idno></msIdentifier><head>W 322: <title>Nazareth in Palästina</title> (1868)</head></msPart><msPart n="Ms W 323"><msIdentifier><idno>Ms W 323</idno></msIdentifier><head>W 323: <title>Der grosse Streit der Lateiner mit den Griechen in Palästina</title> (1870)</head></msPart><msPart n="Ms W 324"><msIdentifier><idno>Ms W 324</idno></msIdentifier><head>W 324: <title>Bethlehem in Palästina</title> (1849).</head></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117402656">Tobler, Titus</persName><persName type="druck" cert="high">Titus Tobler</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

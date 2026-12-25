@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1710-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefe und andere Schriftstücke aus den Nachlässen von Angehörigen der Familien Follen und Vogt.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1710-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z II 416</idno><altIdentifier type="weitere"><idno>Ms Z II 417</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 418</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 419</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 420</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 420a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 421</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 422</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 423</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 424</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 425</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 426</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 427</idno></altIdentifier><altIdentifier type="catalog"><idno>Z I1 416-420 &amp; a, 421-427.</idno></altIdentifier></msIdentifier>
+<head><title>Briefe und andere Schriftstücke aus den Nachlässen von Angehörigen der Familien Follen und Vogt.</title></head>
+<msContents><summary>Briefe und andere Schriftstücke aus den Nachlässen von Angehörigen der Familien Follen und Vogt.</summary><msItem><note>418-419 : Briefe von und an Susette Follen- Ritzmann.</note></msItem><msItem><note>420: Petschaft Follens; Rezeptbuch von Susette Follen; Alte Schweizer Siegeslieder, geschrieben von Susette Follen.</note></msItem><msItem><note>420 a : Briefe von Karl Follen, Paul Follenius, Wilhelm und Luise Vogt-Follen.</note></msItem><msItem><note>421-422 : Briefe von und an Prof. Gustav Vogt-Follen.</note></msItem><msItem><note>423-424: Aus dem Nachlasse von Prof. Gustav Vogt: Autobiographisches; Nachrufe; Schriftstücke betreffend Vogts politische, journalistische und akademische Tätigkeit.</note></msItem><msItem><note>425: Briefe von und an Rosa Vogt-Follen; Prof. A. Lang: Ansprache bei der Bestattung von Rosa Vogt.</note></msItem><msItem><note>426: Brief von Felix Vogt an Prof. Haupt (1909); Brief von J. V. Widmann an Felix Vogt (1908).</note></msItem><msItem><note>427: Broschüren und Zeitungsartikel von Prof. Carl Vogt.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>6 Mappen: 416-420, 420a, 421-422, 423, 424, 425-427. 416-417 : Briefe von und an Aug. A. L. Follen.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1710.</bibl></source></recordHist><note type="bereinigung">Signatur nach Kopf und Nachbarn berichtigt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/ab4ee4cd811b45fc9005147d5779278c">Ms Z II 416 - 427: Follen und Vogt, Familien / Sammlung</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1566-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefe an Lavater.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1566-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 501 | Lav. Ms 502 | Lav. Ms 503 | Lav. Ms 504 | Lav. Ms 505 | Lav. Ms 506 | Lav. Ms 507 | Lav. Ms 508 | Lav. Ms 509 | Lav. Ms 510 | Lav. Ms 511 | Lav. Ms 512 | Lav. Ms 513 | Lav. Ms 514 | Lav. Ms 515 | Lav. Ms 516 | Lav. Ms 517 | Lav. Ms 518 | Lav. Ms 519 | Lav. Ms 520 | Lav. Ms 521 | Lav. Ms 522 | Lav. Ms 523 | Lav. Ms 524 | Lav. Ms 525 | Lav. Ms 526 | Lav. Ms 527 | Lav. Ms 528 | Lav. Ms 529 | Lav. Ms 530 | Lav. Ms 531 | Lav. Ms 532 | Lav. Ms 533 | Lav. Ms 534 | Lav. Ms 535 | Lav. Ms 535a</idno><altIdentifier type="catalog"><idno>501-535 &amp; a:</idno></altIdentifier></msIdentifier>
+<head><title>Briefe an Lavater.</title></head>
+<msContents><summary>Briefe an Lavater. -</summary><msItem><note>551-562, 562a, 563-575, 575a, 576-582,</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>35 Bände + 1 Mappe.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1566.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/db977ddb7ba846a2ac0d94f24129fb88">FA Lavater Ms 501-606: Korrespondenz</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

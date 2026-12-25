@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1229-7">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass David Nüscheler.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1229-7" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6402</idno><altIdentifier type="weitere"><idno>Ms P 6403</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6404</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6405</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6406</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6407</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6408</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6409</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6410</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6411</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6412</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6415</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6416</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6417</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms P 6418</idno></altIdentifier><altIdentifier type="catalog"><idno>P 6402-12, 6415-18.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass David Nüscheler.</title><origDate when="1830">um 1830</origDate></head>
+<msContents><summary>Nachlass David Nüscheler.</summary><msItem><note>P 6402 : Materialien (Notizen, Rechnungen etc.) betr. das zürcherische Forstwesen um 1830.-</note></msItem><msItem><note>Zwei Hände, darunter diejenige N's. -</note></msItem><msItem><note>1 Band.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1229.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/b0049130ad814bb78653cf0b4d8e0f3e">Ms P 6402 - 6412, 6415 - 6418: Nachlass von David Nüscheler (1792-1871)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

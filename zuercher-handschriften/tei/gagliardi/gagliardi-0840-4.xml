@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0840-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Chronica von dem Ursprung unnd alten Geschichten der Statt Zürich, ouch wie die im Pündtnus der Eidgnoschafft komen seye, sampt dero Urhab, Zythen, Stryten, so sich biß uff Carolum den fünfften verloffen habendt anno 1519.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0840-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 248</idno><altIdentifier type="catalog"><idno>J248.</idno></altIdentifier></msIdentifier>
+<head><title>Chronica von dem Ursprung unnd alten Geschichten der Statt Zürich, ouch wie die im Pündtnus der Eidgnoschafft komen seye, sampt dero Urhab, Zythen, Stryten, so sich biß uff Carolum den fünfften verloffen habendt anno 1519.</title><origDate when="1562">1562</origDate></head>
+<msContents><summary><quote>Chronica von dem Ursprung unnd alten Geschichten der Statt Zürich, ouch wie die im Pündtnus der Eidgnoschafft komen seye, sampt dero Urhab, Zythen, Stryten, so sich biß uff Carolum den fünfften verloffen habendt anno 1519.</quote></summary><msItem><note type="ueberlieferung">Orig.-einband: Perg. 301 später bez. SS. Id. mit dem ‚Handbüchli' in Ms K 39. Die Bullinger'schen Zusätze hier mit dem ursprünglichen Text verschmolzen.</note></msItem><msItem><note type="ueberlieferung">Die vorliegende Kop. von 1562 (vgl. S. 7).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/16. 1562.</extent></supportDesc></objectDesc><additions><p>Auf S. 302 (s. auch S. 819) von der Hand von Georg v. Wyss (1863): Abschrift eines Gedichtes von Rud. Gwalther aus einer damals in Uster befindlichen weiteren Hs. der Chronik (die Zuschreibung der Verfasserschaft an diesen jedoch irrig. Vgl. Ms K 39).</p></additions></physDesc><history><provenance>Vorn Exlibris Escher vom Luchs herausgelöst.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 840.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f84a4fe7bbe24b61b626f7667a0a36b1">Ms J 248: Chronica von dem Ursprung unnd alten Geschichten der Statt Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11854392X">Gwalther, Rudolf</persName><persName type="druck" cert="high">Rud. Gwalther</persName><note type="rolle">Verfasser (aut)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117349569">Wyss, Georg von</persName><persName type="druck" cert="high">Georg v. Wyss</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

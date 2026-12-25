@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1850-3-m190">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Huttens letzte Tage.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1850-3-m190" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Conrad Ferdinand Meyer</collection><idno>Ms CFM 182</idno><altIdentifier type="catalog"><idno>182</idno></altIdentifier></msIdentifier>
+<head><title>Huttens letzte Tage.</title></head>
+<msContents><summary><title>Huttens letzte Tage</title>. -</summary><msItem n="1">Druckmanuskript. -</msItem><msItem n="2">-3. <quote>Widmung. -</quote></msItem><msItem n="4"><quote>Sterben im Frühlicht.</quote> - Autogr., datiert 31. Jan. 1866.</msItem><msItem n="5"><quote>Der sterbende Hutten. Herbst 1523. -</quote></msItem><msItem n="6"><quote>Der edle Gast.</quote> - Autogr., datiert 3. Juni 1870.</msItem><msItem n="7">-8. <quote>Der sterbende Hutten.</quote> - Autographen, datiert 15. Juni 1870.</msItem><msItem n="9"><quote>Der todte Hutten.</quote> - Autogr. vom selben Datum wie 7-8.</msItem><msItem n="10"><quote>Der sterbende Hutten.</quote> - 11.-13. <quote>Consultation.</quote> - Nr. 13 (Fragm.) autograph.<note>Nr. 12 enthält auch <quote>Schöne Tage</quote> und <quote>Beichte.</quote></note></msItem><msItem n="14">-15. <quote>Der Pokal. -</quote></msItem><msItem n="16"><quote>Epistolae virorum obscurorum.</quote> - 17. <quote>Bayard.</quote> - 18. <quote>Kindermund</quote> (von Meyer verbessert in <quote>Die Mainzer Lanzen).</quote> - 19. <quote>Rheinwein</quote> (von Meyer verbessert in <quote>Der einsame Zecher). -</quote></msItem><msItem n="20">[Die deutsche Bibel]. -<note>Hier ohne Ueberschrift.</note></msItem><msItem n="21"><quote>Nachtgespräch.</quote> - Autogr. ; Titel von unbekannter Hand.</msItem><msItem n="22">[Der Pilger]. -<note>Hier ohne Ueberschrift.</note></msItem><msItem n="23">-24. <quote>Loyola.</quote></msItem><msItem n="25">-26. <quote>Hutten auf der Ufenau. -</quote><note type="ueberlieferung">Nr. 25 autograph.</note></msItem><msItem n="27"><quote>Abendstille. -</quote></msItem><msItem n="28">Autogr. 28.-31. Die Versuchung. -<note>Nr. 29 ein autogr. Fragment ohne Ueberschrift, beginnend: <quote>Jetzt, Hutten, gilts.</quote></note></msItem><msItem n="32"><quote>Das Kruzifix.</quote></msItem><msItem n="33"><quote>Der deutsche Schmied.</quote></msItem><msItem n="34"><quote>Die Kaiserkrone.</quote></msItem><msItem n="35">-36. <quote>Columbus. -</quote><note type="ueberlieferung">Nr. 35 Autogr.</note></msItem><msItem n="37">Autograph als Stammbuchblatt, beginnend: <quote>Je schwerer sich ein Erdensohn befreit.</quote></msItem></msContents><physDesc><handDesc><p>Soweit nicht anders bemerkt, von Betsys Hand; zum Teil mit Korrekturen Meyers.</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1873.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1850-3 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/77eeeca9853b497ba9ff0d6f85ab24d0">Ms CFM 182 - 182b: Huttens letzte Tage</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

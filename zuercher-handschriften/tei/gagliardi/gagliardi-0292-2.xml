@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0292-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Pietisten; Basler Konzil; Pfalz, 15.-18. Jahrhundert.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0292-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 237</idno><altIdentifier type="former"><idno>782</idno></altIdentifier><altIdentifier type="catalog"><idno>B 237 (782).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Pietisten; Basler Konzil; Pfalz, 15.-18. Jahrhundert.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband: Pietisten; Basler Konzil; Pfalz, 15.-18. Jahrhundert.</summary><msItem n="1"><title>Anno 1710 gesetzte Fragen an die heutige Pietisten</title> <quote>und die darauf erfolgte ... Ant-</quote> Bl. 1-12 <quote>wort.</quote></msItem><msItem n="2"><title>Sequuntur rubricae</title> <quote>... duodecim collectionum seu librorum praescriptorum ex duobus primum continentium volumen... historiae gestorum sanctae generalis synodi Basilensis.</quote> <locus from="13" to="62">Bl. 13-62</locus></msItem><msItem n="3"><title>Ein christliches Bedencken auß dem heiligen Wort Gottes von der waaren christlichen Disciplin</title>, <quote>wie die möchte in der churfürstlichen Pfaltz eingeführt werden, mit einer gnügsamen Widerlegung der falschen bebstischen Disciplin unnd Excommunication. Also gestellt au ff gnedigster Begeren des durchleuchtigsten</quote> ... <quote>Fürsten Friderich, Pfaltzgraven bei Rhein ..., [von</quote> <author>Oleviano</author> <quote>und andern heidelbergischen Theologen].</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. ca. 34/21. (17..). 154 später bez. Bll. Verschiedene Hände.</extent></supportDesc></objectDesc><additions><p>Das in [ ] Stehende Zusatz J. J. Simlers. Bl. 63-154</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 292.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/41e815db7b724d0c8b345f813768ac22">Ms B 237: Sammelband: Pietisten; Basler Konzil; Pfalz, 15.-18. Jahrhundert.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100408605">Simler, Johann Jakob</persName><persName type="druck" cert="high">J. J. Simlers</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

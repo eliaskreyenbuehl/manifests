@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0481-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Eßlinger, Dekan zu Embrach: Prom- tuarium Genealogicum Tigurinum, ca. 1790, mit Nachträgen bis ca. 1825.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0481-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms E 82</idno><altIdentifier type="catalog"><idno>E 82.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Eßlinger, Dekan zu Embrach: Prom- tuarium Genealogicum Tigurinum, ca. 1790, mit Nachträgen bis ca. 1825.</title><origDate notBefore="1790" notAfter="1799">(179.)</origDate></head>
+<msContents><summary><author>Joh. Eßlinger</author>, Dekan zu Embrach: <title>Prom- tuarium Genealogicum Tigurinum</title>, ca. 1790, mit Nachträgen bis ca. 1825.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 35/22. (179.).</extent></supportDesc></objectDesc><additions><p>Von letzterem das Titelbl., sowie das Verz. der behandelten Familien auf dem Vorsatzbl. -</p><p>Vorn eingeheftet: Briefe von Ehegerichtsschreiber Joh. Hch Escher und andern an E', 1787-1791 (Originale).</p><p>Nach Bl. 225 eingeheftet: Testament von Kilian Kesselring (1644, Kop.), sowie ein Bericht über den Kesselringhandel (1633, Kop. von J. J. W.), gedr. in: ‚Thurgauische Beiträge‘ Bd 13 S. 37ff.</p></additions><bindingDesc><p>Orig.-einband : Halbperg.</p></bindingDesc></physDesc><history><provenance>514 später bez. Bll. Autogr. Frühere Besitzer: J. J. Esslinger, Sohn des Verfassers; Pfr Sal. Hess, 1815.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 481.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/62fbaecd26474319986c4427fad442e5">Ms E 82: Promptuarium Genealogicum Tigurinum</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089460805">Esslinger, Johannes</persName><persName type="druck" cert="high">Joh. Eßlinger</persName><note type="rolle">Verfasser (aut)</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116768851">Hess, Salomon</persName><persName type="druck" cert="high">Sal. Hess</persName><note type="rolle">Beteiligt</note></person><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089449291">Escher, Johann Heinrich, Ehegerichtsschreiber, Staatsanwalt</persName><persName type="druck" cert="high">Ehegerichtsschreiber Joh. Hch Escher</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

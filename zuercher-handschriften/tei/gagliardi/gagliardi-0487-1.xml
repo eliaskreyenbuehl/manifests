@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0487-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kalender für die Jahre 1467-1488.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0487-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms E 102</idno><altIdentifier type="catalog"><idno>E 102.</idno></altIdentifier></msIdentifier>
+<head><title>Kalender für die Jahre 1467-1488.</title><origDate when="1467">Ca. 1467 (s. Bl. 20r).</origDate></head>
+<msContents><summary>Kalender für die Jahre 1467-1488.</summary><msItem><note>24 später bez. Bll. Vorangestellt: eine allgemeine kalendarische Einleitung, ebenso hinten Ausführungen über Kalenderwesen, speziell die Zeichen des Tierkreises.</note></msItem><msItem><note>Auf der Innenseite des vorderen Deckels Zusammenstellung über <quote>die verworffen tag;</quote> auf dem hinteren ein sogen. Aderlassmännchen.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="perg"><extent>Perg. 28,5/20. Ca. 1467 (s. Bl. 20r).</extent></supportDesc></objectDesc><decoDesc><p>Mit vielfacher Verwendung von Rot, verzierten Initialen, Zeichnungen etc. Von Bl. 23ᵛ an Zusätze von verschiedenen Händen des 15. Jahrh's (s. ebenfalls Egli).</p></decoDesc><bindingDesc><p>Orig.- einband: gepr. Leder.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 487.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/5966e2ecad5e4ddc8254060e30b5c4f6">Ms E 102: Kalender für die Jahre 1467-1488</ref></bibl><bibl type="census" source="#Handschriftencensus" cert="high"><ref target="https://handschriftencensus.de/11374">Handschriftencensus: Zürich, Zentralbibl., Ms. E 102</ref></bibl><bibl type="katalog" source="#Mohlberg" cert="high">Mohlberg Nr. 629: E 102</bibl></listBibl><listBibl><bibl>(S. die Inhaltsübersicht in der hinten eingehefteten Kop., resp. dem Auszug von Prof. E. Egli). -</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

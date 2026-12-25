@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0212-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband, enthaltend Schriften von Franz Urs v. Balthasar.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0212-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 88a</idno><altIdentifier type="former"><idno>600</idno></altIdentifier><altIdentifier type="catalog"><idno>B 88 a (600).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband, enthaltend Schriften von Franz Urs v. Balthasar.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband, enthaltend Schriften von <author>Franz Urs v. Balthasar</author>.</summary><msItem n="1">Vier patriotische Traktate, mit Vorrede:<msItem n="a">Ueber <quote>Transgressiones,</quote> d. h. Nichtinnehalten der Militärkapitulation von seiten der auswärtigen Mächte. <locus from="4" to="44">Bl. 4-44</locus></msItem><msItem n="b">Abschied der Badener Tagsatzung vom 24. Febr. 1580, mit anschliessenden Exkursen über den Niedergang der Eidgenossenschaft (Haller V Nr. 581/82). <locus from="46" to="78">Bl. 46-78</locus></msItem><msItem n="c">Uebersetzung und <quote>Reflexiones</quote> desselben Inhalts zu Trajanus Boccalini: De' ragguagli di Parnaso, Kap. 61 der zweiten Zenturie (Venedig 1624). <locus from="80" to="112">Bl. 80-112</locus></msItem><msItem n="d"><title>Utopianisches ohnfehlbares Mittel, die veraltete Eydtgnoßschafft jung zu machen</title>. <quote>Erfunden im Jahr 1744</quote> (Haller VI Nr. 288). -<note type="ueberlieferung">Gedr. unter dem Titel- ,Patriotische Träume eines Eydgnossen von einem Mittel ...' (Freystadt, bei Wilh. Tells Erben, 1758). <locus from="114" to="134">Bl. 114-134</locus></note></msItem></msItem><msItem n="2"><quote>Anmerkungen</quote> über den Trücklibund, 1715 (Haller V Nr. 2020). <locus from="135" to="204">Bl. 135-204</locus></msItem><msItem n="3"><title>Entwurff des Streits der heiligen Nunciatur mit loblichem Stand Lucern</title> ...</msItem><msItem n="4">Gründung, Einkünfte, Rechtsstellung und Geschichte des Chorherrenstifts Luzern. <locus from="223" to="230">Bl. 223-230</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21. (17..). 230 später bez. Bll. Hand von Ms B 77 a und 78 a ?</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><history><provenance>Der Band scheint aus dem Besitz von Joh. Kd Füssli zu stammen.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 212.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/a03bb277389c4e14a3aaa0a88f9009a8">Ms B 88a: Kopienband, enthaltend Schriften von Franz Urs v. Balthasar</ref></bibl></listBibl><listBibl><bibl>(Haller VI Nr. 211, der auch die vorliegende Hs. erwähnt). Bl. 207-221</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

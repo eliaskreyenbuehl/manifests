@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1299-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Kommentare zum 4.-5. Buch Moses.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1299-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 342</idno><altIdentifier type="catalog"><idno>S 342.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Kommentare zum 4.-5. Buch Moses.</title><origDate when="1563">(Ca. 1563)</origDate></head>
+<msContents><summary>Sammelband: Kommentare zum 4.-5. Buch Moses.</summary><msItem n="1"><author>Joh. Wolf</author>: <title>Kommentar zum 4. Buch Moses</title>. -<note>Lateinisch.</note><note>Band VI einer sonst nicht bekannten Reihe.</note><note type="ueberlieferung">Wohl autograph ; vgl. Simlers Notiz auf dem Titelbl. von Ms S 345 Nr. 6. <locus from="1" to="73">Bl. 1-73</locus></note></msItem><msItem n="2"><author>Josias Simler</author>: <title>COMMENT ARIA</title> - Nummer <quote>IN DEUTER/ONOMION.</quote><note>XXIII einer sonst nicht bekannten Reihe.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/17. (Ca. 1563). 246 später bez. Bll.</extent></supportDesc></objectDesc><handDesc><p>Geschrieben von Rud. Hospinianus, s. das Titelbl. ; Bl. 110 von H. Wolff. Bl. 74-246</p></handDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1299.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/19535975fb0f47d88fee84f4cb169f3b">Ms S 342: Kommentare zum 4.-5. Buch Moses. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/122064283">Wolf, Johann</persName><persName type="druck" cert="high">Joh. Wolf</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11879728X">Simmler, Josias</persName><persName type="druck" cert="medium">Josias Simler</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

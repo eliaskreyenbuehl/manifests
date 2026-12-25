@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-336">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Vier Bruchstücke verschiedenen Inhaltes.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-336" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 169 d</idno><altIdentifier type="catalog"><idno>336</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Vier Bruchstücke verschiedenen Inhaltes.</title><origDate notBefore="1000" notAfter="1099">12. u. 11. Jahrh.</origDate></head>
+<msContents><summary>Sammelband: Vier Bruchstücke verschiedenen Inhaltes.</summary><msItem n="I"><summary>I. Bruchstücke eines liturgischen Traktates:</summary> (<locus from="1r">Bl. 1ʳ</locus>) <incipit>Catholica ecclesia, id est univer- salis congregatio in tres ordines distinguitur</incipit> ~ (<locus from="8v">8ᵛ</locus>) <explicit>In vigilia Pentecostes post primam lectio- nem ... ante ewangelium portantur cerei.</explicit> <note>Folgt: Est ratio cur altaris pars dextra missę ...</note></msItem><msItem n="II"><summary>Auszüge aus <author>Isidor von Sevilla</author>:</summary> (<locus from="9r">9ʳ</locus>) <incipit>Sumpta sunt hec allegorica dicta ab auctoribus Ori- gene Victorino</incipit> ~ (<locus from="16v">16ᵛ</locus>) <explicit>Ecce benedictionem promissam maiori repente expavit Isaac</explicit> <bibl>(=Quaest. in V. T. c. 1, n. 1 - c. 23, n. 11: M. 83, 209-257)</bibl></msItem><msItem n="III"><summary>Auszüge aus <author>Gregor</author>, <author>Augustin</author>, <author>Hieronymus</author> usw.:</summary> (<locus from="17r">17ʳ</locus>) <title>De speculo</title> <note>(am obern Rande)</note>: <incipit>Scriptum est: Fili accedens ... Quisquis enim accingi in divino servicio properat</incipit> ~ (<locus from="32v">32ᵛ</locus>) <explicit>omnis itaque natura etsi vitiosa est in quantum natura est bona est in quantum vitiosa est mala est.</explicit></msItem><msItem n="IV"><summary>Sermo an einen <quote>frater mi karissime:</quote></summary> (<locus from="33r">33ʳ</locus>) | <incipit>dibus in visu, in auditu, custodiamusque corpus nostrum</incipit> ~ (<locus from="37v">37ᵛ</locus>) <explicit>Ve tibi animam, quę carnem accepisti contrariam, quę nec ipsa in­ trat</explicit> | <note>(Zu Anfang und am Schlusse unvollst.)</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="37">37 Bl.</measure><dimensions unit="cm"><note>19,5x14,1 (12,9) cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von verschiedenen Händen: IV = 11. Jh., I-III = 12. Jh.</p></handDesc><decoDesc><p>Ohne Titel und Anfangsbuchstaben.</p></decoDesc><bindingDesc><p>Pappband wie Mss Car. C 169 a-c.</p></bindingDesc></physDesc>
+<history />
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 336, S. 140.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/99c26984158c4b7a9e116c65a021415b">ZBcollections: Sammelband: Vier Bruchstücke verschiedenen Inhaltes</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC99c26984158c4b7a9e116c65a021415b">swisscollections: Sammelband: Vier Bruchstücke verschiedenen Inhaltes</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

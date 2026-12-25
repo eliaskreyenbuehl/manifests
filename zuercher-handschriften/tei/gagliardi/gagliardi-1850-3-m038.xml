@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1850-3-m038">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schnitterlied.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1850-3-m038" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Conrad Ferdinand Meyer</collection><idno>Ms CFM 36</idno><altIdentifier type="catalog"><idno>36</idno></altIdentifier></msIdentifier>
+<head><title>Schnitterlied.</title></head>
+<msContents><summary><title>Schnitterlied</title>. -</summary><msItem n="1"><quote>Sommernacht</quote> (gestrichener Titel: <quote>Nacht in der Ernte).</quote><note>Mit Vermerk: <quote>13. Juli. Erster Entwurf.</quote></note></msItem><msItem n="2">—4. <quote>Erntenacht.</quote> - Betsys Hand.</msItem><msItem n="5">5 . - 6 . <quote>Erntelied.</quote> - Betsys Hand.<note>Auf Nr. 6: <quote>Gültig April 75.</quote></note></msItem><msItem n="7"><quote>Schnitterlied. -</quote><note type="ueberlieferung">Autogr. Auf der Rückseite: <quote>Die Sichel;</quote> gestrichen.</note><note>Darunter neue Fassung mit dem Titel <quote>Vor der Ernte.</quote></note></msItem></msContents><physDesc><handDesc><p>Betsys Hand.</p></handDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1854.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1850-3 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/83c0476234534e4fa29af497d7413f5b">Ms CFM 36: Schnitterlied</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

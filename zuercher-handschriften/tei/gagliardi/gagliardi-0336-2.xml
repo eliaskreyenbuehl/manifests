@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0336-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Bekanntnüssen, Ordnungen unnd Mandata, ouch anders eines oberi- sten Raths dieners Ampt inn der Statt Zürich berüeren [d], uß der Statt Bůcheren und Brüchen züsamen gezogen und inn dis Bůch (so in dryg Theyl, luth jedes Theils eignen Registers abgetheilt) verfasset..., vollendet under Meyster Johanns Růdolffen Schwytzer, jetzigen oberisten Raths Diener im 1570. Jar.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0336-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 294</idno><altIdentifier type="catalog"><idno>B 294.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Bekanntnüssen, Ordnungen unnd Mandata, ouch anders eines oberi- sten Raths dieners Ampt inn der Statt Zürich berüeren [d], uß der Statt Bůcheren und Brüchen züsamen gezogen und inn dis Bůch (so in dryg Theyl, luth jedes Theils eignen Registers abgetheilt) verfasset..., vollendet under Meyster Johanns Růdolffen Schwytzer, jetzigen oberisten Raths Diener im 1570. Jar.</title><origDate notBefore="1570" notAfter="1649">Seit 1570.</origDate></head>
+<msContents><summary>Kopienband: <title>Bekanntnüssen, Ordnungen</title> <quote>unnd Mandata, ouch anders eines oberi- sten Raths dieners Ampt inn der Statt Zürich berüeren [d], uß der Statt Bůcheren und Brüchen züsamen gezogen und inn dis Bůch (so in dryg Theyl, luth jedes Theils eignen Registers abgetheilt) verfasset..., vollendet under Meyster Johanns Růdolffen Schwytzer, jetzigen oberisten Raths Diener im 1570. Jar.</quote></summary><msItem><note>Erster Teil (<locus from="1" to="184">Bl. 1-184</locus>): Eidesformeln, Erkenntnisse etc. Zweiter Teil (<locus from="1" to="109">Bl. 1-109</locus>): Ordnungen.</note></msItem><msItem><note>Dritter Teil (Bl. 1-36, resp. 60): Mandate. -</note></msItem><msItem><note>Die einzelnen Abteilungen indes ohne strengere Ordnung und Ausscheidung.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31/20. Seit 1570. 184 +109 + 60 urspr bez. Bll. + 10 + 3 + 2 unbez. Bll. Inh.-</extent></supportDesc></objectDesc><handDesc><p>verz. Verschiedene Hände.</p></handDesc><additions><p>Spätere Nachträge bis ca. 1649.</p><p>Je vor den einzelnen Teilen die Inhaltsverzeichnisse.</p></additions><bindingDesc><p>Orig.-einband: gepr. Leder. mit Metallschliessen.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 336.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9a5f3d21edca4072bbb3f282f9aca229">Ms B 294: Kopienband: Bekanntnüssen, Ordnungen unnd Mandata, ouch anders eines oberisten Raths dieners Ampt inn der Statt Zürich berüeren[d], uß der Statt Buecheren und Brüchen zuesamen gezogen und inn dis Buch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

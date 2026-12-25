@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-583">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Flosculum poenitentiae.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-583" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. hist. 221</idno><altIdentifier type="catalog"><idno>583</idno></altIdentifier></msIdentifier>
+<head><title>Flosculum poenitentiae.</title><origDate notBefore="1600" notAfter="1699">17. Jahrh. (?)</origDate></head>
+<msContents><summary><title>Flosculum poenitentiae</title>.</summary><msItem n="1">(<locus from="8r">Bl. 8ʳ</locus>) Sieben Busspsalmen: <incipit>Domine ne in furore</incipit> (= Ps. 6) ~ (<locus from="58v">58ᵛ</locus>) <explicit>Ne reminiscaris.</explicit><note>Voraus: (<locus from="4v" to="6v">4ᵛ–6ᵛ</locus>) Gebete zu Johannes Bapt. und Petrus und Paulus.</note><note>Folgt: (<locus from="60r" to="68r">60ʳ–68ʳ</locus>) Allerheiligenlitanei.</note></msItem><msItem n="2">(<locus from="69v">69ᵛ</locus>) Hymnus: <incipit>O gloriosa domina</incipit> (RH. 13042) ~ (<locus from="128">128</locus>) <explicit>Oratio pro defunctis: Inclina domine aurem tuam.</explicit><note>Darunter: <quote>Oratio pro inimicis,</quote> Antiphon zum hl. Michael, <quote>Com- mendatio ad virginem,</quote> Gebete zu Christus, Maria Magdalena, <quote>Stabat mater</quote> (RH. 19416), zur hl. Katharina, <quote>pro remissione peccatorum, post confessionem, ante missam,</quote> zum hl. Nicolaus, <quote>Ave verum corpus natum</quote> (RH. 2175), zum hl. Franciscus, zu Cosmas und Damianus, zum hl. Hieronymus, <quote>Magnificat, Alma redemptoris</quote> (RH. 861), <quote>Regina caeli</quote> (RH. 17170), <quote>Ave regina celorum</quote> (RH. 2070).</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="128">128 Bl.</measure><dimensions unit="cm"><note>8,4x5,7 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Die Texte sind nicht geschrieben, sondern geschnitten und mit geschnittenen ganzseitigen Bildchen durchsetzt: 1, 2, 3, 5, 7, 59, 73, 76, 79, 82, 93, 102, 106, 109, 112, 125, 127.</p></handDesc><additions><p>Frühere Standnummer: Rh. 191. HANDSCHRIFTEN DER ZENTRALBIBLIOTHEK</p></additions><bindingDesc><p>Brauner Ledereinband mit zwei Schliessen und Goldschnitt.</p></bindingDesc></physDesc>
+<history><provenance>Auf dem letzten Schutzblatt: <quote>Dono accepit abs Rev. D. Parocho Wetzel Münchhusensi in Hegovia P. Blasius Hauntinger Rhenaugensis die 23. aprilis 1821.</quote></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 583, S. 264.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/540f14100c1b43e98a84a08d4e0f7bbe">ZBcollections: Flosculum poenitentiae</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC540f14100c1b43e98a84a08d4e0f7bbe">swisscollections: Flosculum poenitentiae</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

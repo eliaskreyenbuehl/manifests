@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-185">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Boethius de consolatione philosophiae (Bruchstücke mit Scholien und Glossen).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-185" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 159</idno><altIdentifier type="former"><idno>817</idno></altIdentifier><altIdentifier type="catalog"><idno>185</idno></altIdentifier></msIdentifier>
+<head><title>Boethius de consolatione philosophiae (Bruchstücke mit Scholien und Glossen).</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Boethius de consolatione philosophiae</summary><note>Bruchstücke mit Scholien und Glossen</note><msItem n="1">(<locus from="1r">Bl. 1ʳ</locus>) Liber II pr. I: <incipit>Post haec</incipit> ~ (<locus from="10v">10ᵛ</locus>) II pr. IV: <explicit>nam si te hoc</explicit> <bibl>(M. 63, 657-678)</bibl>.</msItem><msItem n="2">(<locus from="11r">11ʳ</locus>) Liber III pr. II: <incipit>num enim</incipit> ~ (<locus from="12v">12ᵛ</locus>) Metr. II v. 11: <explicit>Si cruor</explicit> ... <bibl>(M. 726-729)</bibl>.</msItem><msItem n="3">(<locus from="13r">13ʳ</locus>) Metr. II v. 35: <incipit>Redituque suo ...</incipit> ~ (<locus from="14v">14ᵛ</locus>) III pr. III: <explicit>quod vel vi</explicit> <bibl>(M. 731-733)</bibl>.</msItem><msItem n="4">(<locus from="15r">15ʳ</locus>) Liber III pr. III: <incipit>sufficientiam praestare credatis</incipit> ~ (<locus from="18v">18ᵛ</locus>) III pr. V: <explicit>sed nequeunt</explicit> <bibl>(M. 734-741)</bibl>.</msItem><msItem n="5">(<locus from="19r">19ʳ</locus>) Liber III pr. VI: <incipit>ipsum propagasse</incipit> ~ (<locus from="22v">22ᵛ</locus>) Metr. VIII: <explicit>montibus abditis</explicit> <bibl>(M. 745-752)</bibl>.</msItem><msItem n="6">(<locus from="23r">23ʳ</locus>) Liber III pr. IX: <incipit>videatur abiectius</incipit> ~ (<locus from="24v">24ᵛ</locus>) <explicit>statim videbis</explicit> <bibl>(M. 755 B-755 C)</bibl>.</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="24">24 Bl.</measure><dimensions unit="cm"><note>22,0x16,0 cm.</note></dimensions></extent><condition><p>Blätter in sehr schlechtem Zustande.</p></condition></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 185, S. 71.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/ae23cf9aeafb4077bc8689614f3dd843">ZBcollections: Boethius: De consolatione philosophiae</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCae23cf9aeafb4077bc8689614f3dd843">swisscollections: Boethius: De consolatione philosophiae</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

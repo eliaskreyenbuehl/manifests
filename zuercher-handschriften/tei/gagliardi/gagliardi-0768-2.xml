@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0768-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Aktenstücke besonders betreffend die Beziehungen der Schweiz zu Frankreich,.1689—92.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0768-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 33</idno><altIdentifier type="catalog"><idno>J33.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Aktenstücke besonders betreffend die Beziehungen der Schweiz zu Frankreich,.1689—92.</title><origDate notBefore="1690" notAfter="1699">(169.)</origDate></head>
+<msContents><summary>Sammelband: Aktenstücke besonders betreffend die Beziehungen der Schweiz zu Frankreich,.1689—92.</summary><msItem><note>278 später bez. Bll. Mit Einleitung und verbindendem Text.</note></msItem><msItem><note>Teilweise franz. Chronol. geordnet.</note></msItem><msItem><note>Eingeheftete Drucke: Bl. 91-100, 131-139, 143-154, 206-215, 230-253, 257-266, 275-278. Beilagen: Bl. 71 (Brief Joh. Hch Heideggers an Zunftmeister Steiner, 16. Juni 1690 Orig.); BI.158—161 (Auszug aus Zwingli's Schrift ‚Auslegen und Gründe der Schlussreden', Werke II p. 14ff.); Bl. 201/2 (Schiedsspruch Basels in innern Streitigkeiten, 7. Sept. 1691); Bl. 255 (Auszug aus der Amsterdamer Zeitung, 3. Nov. 1692).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 33/20. (169.).</extent></supportDesc></objectDesc><handDesc><p>Meist von der Hand Joh. Rud. Steiners.</p></handDesc><bindingDesc><p>Orig.-einband: Halbperg.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 768.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8b2011bdf7bb49fe9e783ef9dd47d7af">Ms J 33: Dokumente betreffend die Beziehungen der Schweiz zu Frankreich. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

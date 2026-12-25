@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0854-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Kirchliche und rechtliche Verhältnisse des Thurgaus im 16.-18. Jahrh.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0854-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 272</idno><altIdentifier type="catalog"><idno>J272.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Kirchliche und rechtliche Verhältnisse des Thurgaus im 16.-18. Jahrh.</title><origDate when="1734">Nach 1734</origDate></head>
+<msContents><summary>Sammelband: Kirchliche und rechtliche Verhältnisse des Thurgaus im 16.-18. Jahrh.</summary><msItem n="1"><quote>Beschreybung deß Cappuciner Klosters zu Frauenfeld und deß Bein-hauß oder Capell zu Oberkirch, benebst der Theilung des Kirchenguts und übriges etc.</quote> Ferner: <quote>Wie von den Cath.</quote> Orthen den Evang. <quote>Pfarreren im Thurgeü haben wollen auferlegt werden, daß Ave Maria ab den Kanzlen dem Volkh</quote> S. 1-50 <quote>vorzusprechen,</quote> 1604/05.</msItem><msItem n="2"><quote>St. Nicolai-Kirch</quote> in Frauenfeld. -<note>Betrifft die Streitigkeiten zwischen Evangelischen und Katholiken. <locus from="1" to="26">S. 1-26</locus></note></msItem><msItem n="3"><quote>Frauenfelder-Statt-Erbrechts Zusamenzug. Zweytens die Statuta oder Off-</quote> S. 1-9 <quote>nung der Statt Frauenfeld.</quote></msItem><msItem n="4">Schiedsspruch zwischen den streitenden Religionsparteien zu Frauenfeld; Baden, 23. Juli 1734. 4 unbez. Bll.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 21/16. Nach 1734 (s. Nr. 4). 5 0 + 2 6 + 9 urspr. bez. SS. + 4 unbez. Bll. Von einer einzigen Hand.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><history><provenance>Wohl aus dem Besitz von Landvogt Sigmund Spöndli.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 854.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/93039f993e604eda909bb1c6a6a4bec4">Ms J 272: Kirchliche und rechtliche Verhältnisse in Frauenfeld</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089320604">Spöndli, Sigismund, Ratsherr</persName><persName type="druck" cert="medium">Spöndli</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

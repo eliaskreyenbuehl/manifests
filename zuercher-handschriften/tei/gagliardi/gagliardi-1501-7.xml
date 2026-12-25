@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1501-7">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband betreffend die Beziehungen der Schweiz zu Frankreich.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1501-7" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 141</idno><altIdentifier type="catalog"><idno>W 141.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband betreffend die Beziehungen der Schweiz zu Frankreich.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Kopienband betreffend die Beziehungen der Schweiz zu Frankreich.</summary><msItem><note>98 später bez. + 3 unbez. Bll. Enthält: Abhandlung über die Beziehungen 1452-1715 (<locus from="2">Bl. 2ff.</locus>); <quote>Vortrags-Project eines ehrwürdigen Ministerii allhier in Zürich betreffend die Erneuerung des französischen Bundts,</quote> Okt. 1731 (<locus from="37">Bl. 37 ff.</locus>); <quote>Memoriale betreffend die obschwebende Erneuerung dr frantzösischen</quote> Bündtnuß, <quote>1731 (<locus from="62">Bl. 62 ff.</locus>); Predigt von Archidiakon Ott über den Solddienst, 4. Dez. 1731 (<locus from="84">Bl. 84ff.</locus>); Verhandlungen der katholischen Orte zu Baden (<locus from="92">Bl. 92ff.</locus>). -</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 23/19. (17..).</extent></supportDesc></objectDesc><bindingDesc><p>Halbperg.-band.</p></bindingDesc></physDesc><history><provenance><quote>Besitzer: J. C. Escher, 1784.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1501.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/f7021f9b90ba41a69be0767b7f522fed">Ms W 141: Dokumente betreffend die Beziehungen der Schweiz zu Frankreich. Kopienband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

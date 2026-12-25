@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0191-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband, enthaltend Schriftstücke betr. das ,Collegium Insulanum, 1679-81.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0191-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 57</idno><altIdentifier type="former"><idno>547</idno></altIdentifier><altIdentifier type="catalog"><idno>B 57 (547).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband, enthaltend Schriftstücke betr. das ,Collegium Insulanum, 1679-81.</title><origDate notBefore="1679" notAfter="1681">1679-81</origDate></head>
+<msContents><summary>Sammelband, enthaltend Schriftstücke betr. das ,Collegium Insulanum, 1679-81.</summary><msItem><note>Einzelne lat., ital. und franz. Einige Stücke auch in Ms S 493 enthalten.</note></msItem><msItem><note>Nicht durchwegs chronol. geordnet.</note></msItem><msItem><note>Verschiedene Hände.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/22. 1679-81. Orig.-einband : Leder. 659 z. T. urspr. bez. Bll. Notiz über die Gründung, Statuten, Sitzungsprotokolle etc., sowie Vorträge historischen, antiquarischen und volkswirtschaftlichen Inhalts, meist im Wortlaut.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 191.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-134903">e-manuscripta: Ms B 57</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/3663850/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/5f699655d1cc407ebfa612b2124e681a">Ms B 57: Akten, Vorträge und Protokolle der Aufklärungsgesellschaft "Collegium Insulanum"</ref></bibl></listBibl><listBibl><bibl>Ueber das ,Collegium' vgl. Nbl. Stadtbibl. Z. 1845 S. 71/72.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

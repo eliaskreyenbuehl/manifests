@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0838-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Wilpert Zoller: Vidimierte Copeyen zerschiedener briefflicher Gewahrsame- nen und allerhand andere Schrifften, die Statt Winterthur betreffend, zu gemeinem Brauch zusamen getragen anno 1677, ca. 1264-1677.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0838-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 239</idno><altIdentifier type="catalog"><idno>J239.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Wilpert Zoller: Vidimierte Copeyen zerschiedener briefflicher Gewahrsame- nen und allerhand andere Schrifften, die Statt Winterthur betreffend, zu gemeinem Brauch zusamen getragen anno 1677, ca. 1264-1677.</title><origDate when="1677">1677</origDate></head>
+<msContents><summary><author>Hans Wilpert Zoller</author>: <title>Vidimierte Copeyen</title> zerschiedener briefflicher Gewahrsame- nen und allerhand andere Schrifften, die Statt Winterthur betreffend, zu gemeinem Brauch zusamen getragen anno 1677, ca. 1264-1677.</summary><msItem><note><quote>Pfandbriefe und andere Urkunden, Eidesformeln, Verträge, Freiheitsbriefe, Burgrechte, Appellationsbestimmungen, Privaturkunden, Aktenstücke über die Privilegienbestätigung von 1548/49 u. A. Ohne chronologische Ordnung.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 21/17. 1677.</quote> <quote>2 unbez. Bll. Inh.-verz. + 149 urspr. bez. SS. (Rest des Bandes leer).</quote></extent></supportDesc></objectDesc><handDesc><p><quote>Das Titelbl. von seiner Hand.</quote></p></handDesc><decoDesc><p><quote>Davor Kupferstich (wie in Ms J 177ff.).</quote></p></decoDesc><additions><p><quote>Vorn Reg. mit Zusätzen von Z., sowie sein Exlibris.</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Halbperg.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 838.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b4378615c3d74056be0eb104ba35ec0d">Ms J 239: Urbarium der Stadt Winterthur</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zoller</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

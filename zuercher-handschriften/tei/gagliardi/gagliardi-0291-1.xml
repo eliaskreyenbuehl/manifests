@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0291-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienbände zur Geschichte des Rappers- wilerkriegs, 1655/56. 4 Bde;</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0291-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 231</idno><altIdentifier type="weitere"><idno>Ms B 232</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms B 233</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms B 234</idno></altIdentifier><altIdentifier type="former"><idno>772-775</idno></altIdentifier><altIdentifier type="catalog"><idno>B 231-234 (772-775).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienbände zur Geschichte des Rappers- wilerkriegs, 1655/56. 4 Bde;</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Kopienbände zur Geschichte des Rappers- wilerkriegs, 1655/56. 4 Bde;</summary><msItem><note>Mit zahlreichen Aktenstücken.</note></msItem><msItem><note>Die drei ersten Bände (Ms B 231-233) enthalten die <title>Beschreibung des Außzugs der Evangelischen von Ardt</title> <quote>im Land Schweytz am Zuger-See und des darauf erfolgeten Rapperschwyler Kriegs Anno 1655</quote> (Haller V Nr. 1146), ident. mit Ms B 39 (bis Bl. 194) etc. Der vierte Band (Ms B 234), grösstenteils von anderer Hand als die drei übrigen, enthält die Verhandlungen der Tagsatzung in Baden (Nov. 1655), der Konferenz zu Payerne (Okt. 1655) etc.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20,5/13. (16..).</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einbände: Perg. I: 178 Bll.; II 193 Bll.; III: 139 Bll.; IV: 130 Bll. (überall später bez.).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 291.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/6f3eae1d07a2456ab6362d9ac0affb52">Ms B 231-234: Kopienbände zur Geschichte des Rapperswilerkriegs, 1655/56.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

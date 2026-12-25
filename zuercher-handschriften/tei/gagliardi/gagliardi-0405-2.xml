@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0405-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Liberianus: Auslegung der Römer- und Korintherbriefe.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0405-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 58</idno><altIdentifier type="former"><idno>393</idno></altIdentifier><altIdentifier type="catalog"><idno>D 58 (393).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Liberianus: Auslegung der Römer- und Korintherbriefe.</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Joh. Liberianus: Auslegung der Römer- und Korintherbriefe.</summary><msItem><note>fragm. mit Holzrücken.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/16. (15..). 127 später bez. Bll. Nachschrift eines Unbekannten nach Vorlesungen <quote>in Gymnasio Cenobii Capellae</quote> (Kappel), 1536-37. Vorrede datiert <quote>ex aedibus Petri Simleri nri. Mae[ce]natis</quote> (<locus from="6v">Bl. 6ᵛ</locus>).</extent></supportDesc></objectDesc><bindingDesc><p>Einband: beschr. Perg.-</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 405.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/047e9c2a6d7e40f4a29df53c12409251">Ms D 58: Auslegung der Römer- und Korintherbriefe. Nachschriften von Vorlesungen Johannes Freys (-1569)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

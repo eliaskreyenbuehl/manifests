@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1106-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass von Hofrat Joh. Kasp. Horner.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1106-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms M 5</idno><altIdentifier type="weitere"><idno>Ms M 6</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms M 7</idno></altIdentifier><altIdentifier type="catalog"><idno>M 5 - 7</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass von Hofrat Joh. Kasp. Horner.</title></head>
+<msContents><summary>Nachlass von Hofrat Joh. Kasp. Horner.</summary><msItem><note>M5: 1-136. 1433 Briefe an Hofrat H'. -</note></msItem><msItem><note>Hauptkorrespondenten: O. J. Blessig, Alfr.</note></msItem><msItem><note>Gautier, J. G. Hess, G.W.Muncke, Krusenstern.</note></msItem><msItem><note>137-141. Briefe von Hofrat H', zumeist an seine Angehörigen.</note></msItem><msItem><note>M 6-7 : Abhandlungen, Notizen und Auszüge Hofrat H's. -</note></msItem><msItem><note>29 bzw. 15 Konvolute.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1106.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/abf8412ba27243a6ab1ad2089844431e">Ms M 5 - 7: Nachlass von Johann Caspar Horner (1774-1834)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

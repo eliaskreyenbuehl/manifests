@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-400">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Honorii Augustodunensis Speculum ecclesiae.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-400" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 33</idno><altIdentifier type="catalog"><idno>400</idno></altIdentifier></msIdentifier>
+<head><title>Honorii Augustodunensis Speculum ecclesiae.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary><author>Honorii Augustodunensis</author> <title>Speculum ecclesiae</title>.</summary><msItem>(<locus from="9">S. 9</locus>) <title>De Nativitate domini</title>: <incipit>Letentur cęli et exultet terra</incipit> ~ (<locus from="359">359</locus>) <explicit>et est ecclesia quae gregem</explicit> <note>(unvollständig: <bibl>M. 172, 815-1104</bibl>. Der fehlende Rest nach drei Handschriften aus München: <bibl>J. Kelle, Untersuchungen über das Speculum Ecclesiae des Honorius ..., in: Sitzungsberichte der Kais. Akademie der Wissenschaften in Wien. Phil. hist. Kl. 145, 8, 1902, S. 2-19</bibl>).</note></msItem><msItem><note>Voraus:</note><msItem n="a">(<locus from="1" to="7">1-7</locus>) <quote>Inprimis invenitur nomen operis et nomen auctoris, peticio quoque ad Honorium, et instructio loquendi: I. Letentur</quote> <bibl>(M. 807-814)</bibl>. <note>Am untern Rande von S. 7 eine Urbarnotiz (13. Jahrh.): <quote>In Martello agri pertinentes ad Custriam. Vff Chinzen</quote> ...;</note></msItem><msItem n="b">(<locus from="8" to="9">8-9</locus>) <quote>Incipit spe­ culum ecclesiq. Fratres Honorio salutem: Cum proxime ... Responsio Honorii: Peritissimi pic- tores ... Instructio loquendi</quote> <bibl>(M. 813-816)</bibl></msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="pagesCount" quantity="359">359 S. (+ 1).</measure><dimensions unit="cm"><note>27,1x19,0 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand geschrieben.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p><p>Zierbuchstaben: 8, 9, 40, 46, 61, 176, 181, 221, 232, 250, 260. Raum ausgespart: 111, 144, 241.</p></decoDesc><additions><p>Auf der ersten unpaginierten Seite eine ausradierte Standnummer: LXI.</p></additions><bindingDesc><p>Der Einband: gepresstes braunes Leder stammt aus dem Atelier von Migne.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 400, S. 175.</bibl></source></recordHist></adminInfo><note>Die Hs diente als Vorlage für die Ausgabe in Migne 172, 807-808 und 1103-1104.</note><listBibl>Vgl. <bibl>J. A. Endres, Honorius Augustodunensis ... (1906) S. 31</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/329aa4a428974528af2daee49faa3460">ZBcollections: Honorii Augustodunensis Speculum ecclesiae</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC329aa4a428974528af2daee49faa3460">swisscollections: Honorii Augustodunensis Speculum ecclesiae</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0776-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Collectanea politica, begriffende allerhand fürträffenliche Bedenken, Fürträg, Erjnerungen, deßglichen Missiven, Memorialen, Deductionen, item Acta, Handlungen und Extract uß gmeiner und bsonderbaren eidtgnößischen Abscheiden, darumb die Materjen im alernechst volgenden Register zu finden. Zusamen getragen und geschriben von Hanß Rudolff Steiner, 1611- 74.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0776-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 51</idno><altIdentifier type="catalog"><idno>J51.</idno></altIdentifier></msIdentifier>
+<head><title>Collectanea politica, begriffende allerhand fürträffenliche Bedenken, Fürträg, Erjnerungen, deßglichen Missiven, Memorialen, Deductionen, item Acta, Handlungen und Extract uß gmeiner und bsonderbaren eidtgnößischen Abscheiden, darumb die Materjen im alernechst volgenden Register zu finden. Zusamen getragen und geschriben von Hanß Rudolff Steiner, 1611- 74.</title><origDate notBefore="1670" notAfter="1679">(167.)</origDate></head>
+<msContents><summary><title>Collectanea politica</title>, begriffende allerhand fürträffenliche Bedenken, Fürträg, Erjnerungen, deßglichen Missiven, Memorialen, Deductionen, item Acta, Handlungen und Extract uß gmeiner und bsonderbaren eidtgnößischen Abscheiden, darumb die Materjen im alernechst volgenden Register zu finden. Zusamen getragen und geschriben von <author>Hanß Rudolff Steiner</author>, 1611- 74.</summary><msItem><note><quote>Im ganzen chronol. geordnet.</quote></note></msItem><msItem><note type="ueberlieferung"><quote>Autogr. St's.</quote></note></msItem><msItem><note><quote>Hauptinhalt: Predigten (von Burkhard Leemann und J. J. Breitinger); Kriegsordnung für den Feldzug ins Engadin (1620) und andere darauf bezügliche Schriftstücke ; Landfrieden; Konvertiten (Kd Werdmüller); Missiven und politische Traktate (z. T. nach Drucken); Rheintal; Verfassungsänderungen; Eide; eidgenössisches Defensional; Tagsatzungsabschiede (z. T. in Auszügen) ; Beziehungen zu Frankreich und dem Kaiser, sowie zu England, Holland und Schweden; innere Angelegenheiten, wie das Schiessen und Exerzieren am Sonntag etc. ; Werbungen und auswärtige Kriegsdienste etc.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 32/20. (167.).</quote></extent></supportDesc></objectDesc><additions><p><quote>Vorn Inh.-verz.</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Perg. 5 unbez. Bll. Reg.·+ 394 urspr. bez. Bll. Auf der Rückseite als Tom. 2 bezeichnet (t. 1, d. h. Ms J 50, fehlt; t. 3 &amp; 4 in Ms J 52 &amp; 53).</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 776.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/86c6375cef764742bfd0ee88b74bcacf">Ms J 51: Collectanea politica / Sammlung von Hans Rudolf Steiner (1631-1694)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

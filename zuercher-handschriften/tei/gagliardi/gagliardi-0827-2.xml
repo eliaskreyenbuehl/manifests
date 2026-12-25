@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0827-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Helvetia literata, sive collectio scriptorum rerum Helveticarum in historia, vel politica, vel ecclesiastica, vel literaria vel naturali etc. ad annum 1714. Scripsit Henr. Schinzius Helv. Tigur. 1740.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0827-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 204</idno><altIdentifier type="catalog"><idno>J204.</idno></altIdentifier></msIdentifier>
+<head><title>Helvetia literata, sive collectio scriptorum rerum Helveticarum in historia, vel politica, vel ecclesiastica, vel literaria vel naturali etc. ad annum 1714. Scripsit Henr. Schinzius Helv. Tigur. 1740.</title><origDate when="1740">1740</origDate></head>
+<msContents><summary><title>Helvetia literata</title>, sive collectio scriptorum rerum Helveticarum in historia, vel politica, vel ecclesiastica, vel literaria vel naturali etc. ad annum 1714. Scripsit Henr. <author>Schinzius</author> Helv. Tigur. 1740.</summary><msItem><note type="ueberlieferung"><quote>Autogr. Nach der Notiz von Joh. Hch Schinz auf dem nach dem Titelbl. folgenden Vorsatzbl. wäre der Verf. dieser ursprünglich bis 1714 reichenden Bibliographie der schweizergeschichtlichen Literatur J. J. Scheuchzer.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 21/17. 1740.</quote> <quote>239 urspr. bez. SS. + 2 unbez. Bll. Nach den Kantonen geordnet.</quote></extent></supportDesc></objectDesc><additions><p><quote>Vorn Exlibris Schinz.</quote></p><p><quote>Hinten 2 Register.</quote></p></additions><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 827.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/188402df8ce64080b54c4244fb3b0177">Ms J 204: Bibliografie der schweizergeschichtlichen Literatur</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Schinz</persName><note type="rolle">Schreiber (scr)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118607308">Scheuchzer, Johann Jacob</persName><persName type="druck" cert="high">J. J. Scheuchzer</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

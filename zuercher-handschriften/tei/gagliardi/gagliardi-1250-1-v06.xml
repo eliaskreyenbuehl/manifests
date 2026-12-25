@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1250-1-v06">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Verzeichnisse etc. betr. das Bistum Konstanz (Archidiakone, Dekane, Leutpriester, Weihbischöfe etc.).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1250-1-v06" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms R 399</idno><altIdentifier type="weitere"><idno>Ms R 400</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms R 401</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms R 402</idno></altIdentifier><altIdentifier type="catalog"><idno>R 399-402 :</idno></altIdentifier></msIdentifier>
+<head><title>Verzeichnisse etc. betr. das Bistum Konstanz (Archidiakone, Dekane, Leutpriester, Weihbischöfe etc.).</title></head>
+<msContents><summary>Verzeichnisse etc. betr. das Bistum Konstanz (Archidiakone, Dekane, Leutpriester, Weihbischöfe etc.). -</summary><msItem><note>R 403407: Aufzeichnungen über Spitäler in der Schweiz und in Deutschland (404 : Rod. Blanchet: Des anciens hospices dans le Pays de Vaud; 405: Claus von Wengis Testament, 1466). -</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Mappe. 1 Mappe.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1250.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1250-1 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/64870550b10a42b5843d15e6c36b176c">Ms R 301 - 561b: Nachlass von Arnold Nüscheler (1811-1897)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

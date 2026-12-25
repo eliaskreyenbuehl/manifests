@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0455-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Bullinger: Predigten.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0455-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 291</idno><altIdentifier type="weitere"><idno>Ms D 292</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms D 293</idno></altIdentifier><altIdentifier type="catalog"><idno>D 291-293.</idno></altIdentifier></msIdentifier>
+<head><title>Hch Bullinger: Predigten.</title><origDate notBefore="1543" notAfter="1570">1543-70.</origDate></head>
+<msContents><summary>Hch Bullinger: Predigten.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 16/11. 1543-70.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 455.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b82208d6391c464db503be22ff6c38a5">Ms D 291: Notizen zu Predigten Heinrich Bullingers (1504-1575) über die Epheserbriefe</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/b1833e27ff854267bdefcb1ebfce9040">Ms D 292 - 293: Predigten Heinrich Bullingers (1504-1575) über das Evangelium Lukas. Abschriften</ref></bibl></listBibl></additional>
+<msPart n="Ms D 291"><msIdentifier><idno>Ms D 291</idno></msIdentifier><head>D 291: 122 später bez. Bll. In Schachtel. -</head></msPart><msPart n="Ms D 292"><msIdentifier><idno>Ms D 292</idno></msIdentifier><head>D 292: 410 später bez. Bll. Einband: beschr. Perg.-fragm. -</head></msPart><msPart n="Ms D 293"><msIdentifier><idno>Ms D 293</idno></msIdentifier><head>D 293: 288 später bez. Bll. Perg.-band.</head><msContents><msItem><note>D 291: Notizen zu Predigten über die Epheserbriefe. -</note></msItem><msItem><note>1569-70 gehalten.</note></msItem><msItem><note type="ueberlieferung">Autogr. Lat. D 292-293: Predigten über das Evan- 'gelium Lukas.</note></msItem><msItem><note>Lat. Kopien von zwei verschiedenen Händen.</note></msItem><msItem><note>D 292 : Ueber Kap. 10-21 (= Predigt 78 bis 167, gehalten 1543-45);</note></msItem><msItem><note>D 293: Ueber Kap. 22-24 (= 37 Predigten, gehalten 1558).</note></msItem></msContents></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

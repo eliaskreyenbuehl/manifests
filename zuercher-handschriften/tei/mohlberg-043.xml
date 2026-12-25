@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-043">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Jahrzeitbücher des Grossmünsters.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-043" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 10d</idno><altIdentifier type="catalog"><idno>43</idno></altIdentifier></msIdentifier>
+<head><title>Jahrzeitbücher des Grossmünsters.</title><origDate notBefore="1300" notAfter="1599">14.-16. Jahrh.</origDate></head>
+<msContents><summary>Jahrzeitbücher des Grossmünsters.</summary><msItem n="1">(<locus from="7r" to="100v">Bl. 7ʳ–100ᵛ</locus>) Das grosse Jahrzeitbuch von 1338/39 (Propst Krafto von Toggenburg). <note>Voraus: <choice><unclear source="#abbyy">(1V-2V)</unclear><unclear source="#gemini">(1ᵛ–2ᵛ)</unclear></choice> Ablässe für das Grossmünster <bibl>(gedr. Urkundenbuch der Stadt und Landschaft Zürich III, 1894, Nr. 922; IV, 1896-98, Nr. 1542, 1541; I, 1888, Nr. 439; III, Nr. 1035; VI, 1903, Nr. 2288, 2137, 2288a, b; IV, 1896-98, Nr. 1560)</bibl>.</note></msItem><msItem n="2">(<locus from="105r" to="134r">105ʳ–134ʳ</locus>) Das kleine Jahrzeitbuch von 1455. <note>Voraus: (<locus from="101r" to="104v">101ʳ–104ᵛ</locus>) Schenkungsurkunden, Ablassbullen (15. Jh.). Folgt: (<locus from="135r" to="142r">135ʳ–142ʳ</locus>) Schenkungsurkunden, Listen: der <quote>dies staupales,</quote> der Kanoniker (1369 und 1338).</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="142">142 Bl.</measure><dimensions unit="cm"><note>38,0x20,0 cm.</note></dimensions></extent><collation><p>Unbeschrieben: 3ʳ–6ᵛ, 138ᵛ, 140ʳᵛ, 142ᵛ.</p></collation></supportDesc></objectDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben. —</p></decoDesc><bindingDesc><p>Holzdeckel mit weissem Leder überzogen, (gepresst, u. a. Felix und Regula).</p><p>Fünf Kupferbuckel auf dem Vorderdeckel verloren, auf dem zweiten erhalten.</p><p>Reste von zwei Schliessen. —</p></bindingDesc></physDesc>
+<history><origin>(<locus from="134r">134ʳ</locus>) <quote>Completum vi⁰ Augusti anni LVi per manus do. Wernheri huius ecclesie thesaurarii, de ordinacione vero Domini Mathei Nithart eciam huius ecclesie prepositi anno viii° utriusque personatus</quote> (= 1455). - -</origin></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 43, S. 17.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 348"><p>Nr. 43 (C 10d). Bruckner, Scriptoria IV, Taf. XXXVII reproduziert f. 13ʳ.</p></note></adminInfo><listBibl>Vgl. <bibl>MGH. Necrol. I, S. 548 ff. = Cod. B. 17</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/e6a5dbcb356041679c8aaad7e96d7e90">ZBcollections: Jahrzeitbücher des Grossmünsters</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBCe6a5dbcb356041679c8aaad7e96d7e90">swisscollections: Jahrzeitbücher des Grossmünsters</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0505-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband betr. Rud. Gwalther, ca. 1566- 84.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0505-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms F 9</idno><altIdentifier type="catalog"><idno>F 9.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband betr. Rud. Gwalther, ca. 1566- 84.</title><origDate notBefore="1560" notAfter="1589">(156./8.)</origDate></head>
+<msContents><summary>Sammelband betr. Rud. Gwalther, ca. 1566- 84.</summary><msItem><note>14 Briefe G's an Pfr Hans Müller zu Glarus, 1581-84 (Originale; der letzte Fragm.); ferner: Inventar von G's Hinterlassenschaft, sowie einige andere aus seinem Besitz stammende oder auf ihn bezügliche Schriftstücke (darunter 3 Briefe Thomas Blarers, 3 Briefe G's an seine zweite Gattin Anna Blarer, 1566, und ein Brief von Pfr Kd Hubert, Strassburg 1566; Originale) u. a. Ohne chronol. Ordnung. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21. (156./8.). 25 Stücke.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><history><provenance>Der Stiftsbibl. geschenkt von Prof. Joh. Kasp. Hofmeister, 1727.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 505.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/123bc85be26c4dbda2af2057b5d25353">Ms F 9: Sammelband betr. Rudolf Gwalther</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11854392X">Gwalther, Rudolf</persName><persName type="druck" cert="high">Rud. Gwalther</persName><note type="rolle">Verfasser (aut); Adressat (rcp)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089483236">Blarer, Thomas</persName><persName type="druck" cert="high">Thomas Blarers</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119716097">Hubert, Konrad</persName><persName type="druck" cert="high">Kd Hubert</persName><note type="rolle">Verfasser (aut)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1048540359">Hofmeister, Hans Kaspar</persName><persName type="druck" cert="medium">Hofmeister</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

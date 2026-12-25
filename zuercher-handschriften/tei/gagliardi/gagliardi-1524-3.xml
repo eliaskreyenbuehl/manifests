@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1524-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Zwei Werke von Titus Tobler mit handschriftlichen Zusätzen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1524-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 463</idno><altIdentifier type="weitere"><idno>Ms W 464</idno></altIdentifier><altIdentifier type="catalog"><idno>W 463-464.</idno></altIdentifier></msIdentifier>
+<head><title>Zwei Werke von Titus Tobler mit handschriftlichen Zusätzen.</title><origDate notBefore="1859" notAfter="1874">Leipzig 1874; Gotha 1859</origDate></head>
+<msContents><summary>Zwei Werke von <author>Titus Tobler</author> mit handschriftlichen Zusätzen.</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1524.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8def35f334b34812ae78bcbf3a6d2f0b">Ms W 463: Titus Tobler: Descriptiones terrae sanctae ex saec. VIII., IX., XII., XV. Druck mit handschriftlichen Zusätzen</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/9f1effacf9b6483f94bf814bca2fb5e9">Ms W 464: Titus Tobler: Dritte Wanderung nach Palästina. Druck mit handschriftlichen Zusätzen</ref></bibl></listBibl></additional>
+<msPart n="Ms W 463"><msIdentifier><idno>Ms W 463</idno></msIdentifier><head>W 463: <title>Descriptiones terrae sanctae ex saec.</title> VIII., IX., XII., XV. (Leipzig 1874).</head></msPart><msPart n="Ms W 464"><msIdentifier><idno>Ms W 464</idno></msIdentifier><head>W 464 : <title>Dritte Wanderung nach Palästina</title> (Gotha 1859).</head></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/117402656">Tobler, Titus</persName><persName type="druck" cert="high">Titus Tobler</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1445-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Wappenbuch.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1445-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms V 1</idno><altIdentifier type="catalog"><idno>VI.</idno></altIdentifier></msIdentifier>
+<head><title>Wappenbuch.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Wappenbuch.</summary><msItem><note>Wappen schweizerischer und ausländischer Geschlechter und Ortschaften, zusammengestellt im Anschlusse an Ulrich von Richentals Beschreibung des Konzils zu Konstanz (Ausgabe von Sigmund Feyerabend, Frankfurt 1575).</note></msItem><msItem><note>Notizen von Joh. Hch. Schinz.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31/20. (16..). 46 urspr. bez. SS. + 22 unbez. Bll. Reg. (Rest leer).</extent></supportDesc></objectDesc><additions><p>Vorn Verzeichnis der Landvögte von Baden, mit Nachträgen bis 1664. -</p><p>Vorn Exlibris Zoller.</p></additions><bindingDesc><p>Halbperg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1445.</bibl></source></recordHist><note type="bereinigung">Signatur berichtigt (claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/62d973a2ff824d76a03061ab1f304211">Ms V 1: Wappenbuch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-528">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Lateinisches Gebetbuch.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-528" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 156</idno><altIdentifier type="catalog"><idno>528</idno></altIdentifier></msIdentifier>
+<head><title>Lateinisches Gebetbuch.</title><origDate when="1499">15. Jahrh. (1499)</origDate></head>
+<msContents><summary>Lateinisches Gebetbuch.</summary>
+<msItem n="1">(<locus from="2" to="101">S. 2-101</locus>) <incipit>Infra scriptas orationes per certos dies distinctas ebdomadarum Urbanus papa quartus divinitus revelatas de pluribus sanctorum doctorum collegit. Quas Clarafallensis abbas Bernhardus collectas quibusdam codicibus suis amplificavit ...: Omnipotens pater eterne Deus cuius virtus totum posse</incipit> ~ <explicit>facie ad faciem tuo auxiliante suffragio valeam contemplari dominum nostrum Jesum Christum Amen.</explicit> <note>Voraus: (1) Nachtrag:</note> <quote>Oracio ad Deum patrem ... In manus inextinguibilis misericordie.</quote> —</msItem>
+<msItem n="2">(<locus from="101" to="117">101-117</locus>) <incipit>Septem psalmi Francisci Petrarche poęte incliti ac devoti: Heu mihi misero, quia iratum adversus me</incipit> ~ <explicit>et misericorditer sustenta ne corruam sub extremis. Gloria patri.</explicit> —</msItem>
+<msItem n="3"><summary>Zur Geschichte Benedikts und des Benediktinerordens:</summary>
+<msItem n="a">(<locus from="117" to="122">117— 122</locus>) <incipit>De parentela et origine sanctissimi Benedicti abbatis patris nostri: Justinianus imperator avus sancti Benedicti fuit</incipit> ~ <explicit>Ipse namque Maximinus ibidem cum sanctis quatuor episcopis et ducentis triginta tribus martiribus aliisque infinitis reliquiis requiescit;</explicit></msItem>
+<msItem n="b">(<locus from="122" to="123">122-123</locus>) <incipit>De digni- tatibus et magnificenciis ordinis sancti Benedicti: Papa Johannes vicesimus secundus, qui prefuit sedi apostolice anno domini 1314 ...</incipit> ~ <explicit>anno domini M°CCCC°XVII° in sacro concilio generali Constanciensi ante valvas ecclesie monasterii Petri domus cum magnis litteris scriptum fuit: Sex milia et sexcenta sunt adhuc monasteria ordinis sancti Benedicti;</explicit></msItem>
+<msItem n="c">(<locus from="123" to="124">123-124</locus>) <incipit>Sequitur de anti- quitate ordinis sancti Benedicti et aliorum ordinum per metra: Annis ducentis cum quinquaginta retentis</incipit> ~ <explicit>Ordo maior venerandus et ordo minor.</explicit> —</msItem>
+</msItem>
+<msItem n="4"><summary>Passionsgebete:</summary>
+<msItem n="a">(<locus from="124" to="130">124-130</locus>) <quote>Quicumque subscriptam orationem XXX diebus devote dixerit in honore sanctissime passionis domini nostri Jesu Christi, et in honore beatissime virginis Marie matris eius quecunque licita petierit miseri­ corditer optinebit, quod experimento sepius probatus est: Sancta Maria perpetua virgo;</quote></msItem>
+<msItem n="b">(<locus from="130" to="143">130- 143</locus>) <quote>Oratio devotissima beati Bernhardi abbatis quam cum semel diceret ante ymaginem cruci­ fixi et ipsa ymago de cruce se inclinans eum amplexata est. Salutatio ad pedes: Salve mundi salvatore;</quote></msItem>
+<msItem n="c">(<locus from="143" to="148">143-148</locus>) <quote>Item orationes de quinque doloribus beate Marie quas sanctus Anshel­ mus capellanus eius composuit ...: Oratio prima: Mediatrix Dei;</quote></msItem>
+<msItem n="d">(<locus from="148" to="172">148-172</locus>) <quote>Hic incipiunt prefate orationes sive collecte quindecim beate et preclarissime Dei amatricis Birgitte de passione domini nostri Jesu Christi crucifixi flexis genibus in dies devotissime dicebat: Dignare me lau- dare ... Prima amonitio</quote> ...;</msItem>
+<msItem n="e">(<locus from="172" to="174">172-174</locus>) <quote>Quedam devota persona in revelacione quadam in- terrogavit dominum, quis fuisset suus maximus dolor quem pro nobis passus fuisset. Cui respon- dens dominus, quando in cruce extensus fui ita atrociter, quod omnia ossa mea denumerari po- terat. Et subiunxit quicunque mihi pro illo dolore gracias egerit, ita gratum mihi obsequium pre- stabit ac sij omnia wulnera mea unguento suavissimo deliniret et perungerent. Oratio: O domine Jesu Christe, qui in cruce.</quote> —</msItem>
+</msItem>
+<msItem n="5"><summary>Verschiedene Gebete:</summary>
+<msItem n="a">(<locus from="174" to="176">174-176</locus>) <quote>In quacunque die hanc ora­ tionem subsequentem dixeris, dyabolus tibi non nocebit ... Et hanc orationem compilavit sanctus Augustinus, quae scripta est Rome in ecclesia sancti Johannis Lateranensis ...: Gratias tibi domine;</quote></msItem>
+<msItem n="b">(<locus from="177" to="180">177—180</locus>) <quote>Canticum sanctorum Ambrosij et Augustini transmutatum in laudem gloriose et perpetue virginis Marie ...: Te matrem Dei laudamus;</quote> <note>folgen: (<locus from="180" to="186">180-186</locus>) andere Mariengebete mit Ablässen;</note></msItem>
+<msItem n="c">(<locus from="186" to="192">186-192</locus>) <quote>Jubilus sancti Bernhardi abbatis: Jesu dulcis me­ moria;</quote></msItem>
+<msItem n="d">(<locus from="192" to="195">192-195</locus>) <quote>Oracio sancti Thome de Aquino ordinis predicatorum: Concede michi quaesumus omnipotens et misericors Deus que tibi placita sunt;</quote></msItem>
+<msItem n="e">(<locus from="195" to="197">195-197</locus>) <quote>Oracio sancti Bern- hardini confessoris de minoribus: O bone Jhesu, O dulcis Jhesu;</quote></msItem>
+<msItem n="f">(<locus from="197" to="205">197-205</locus>) <quote>Laudissimus sancti Boneventure (!) de sancta cruce: Recordare sancte crucis;</quote></msItem>
+<msItem n="g">(<locus from="205" to="209">205-209</locus>) <quote>Oracio ante ymaginem pietatis dicenda, de qua ut fertur concessit beatus Gregorius omnium peccatorum remissionem: In mei sint memoria;</quote></msItem>
+<msItem n="h">(<locus from="209" to="212">209-212</locus>) <quote>Oracio coram ymagine crucifixi dicenda, quamque devote dixerit tot dies indulgenciarum meretur quot erant wulnera in corpore Jesu tempore passionis eius, quas indulgencias contulit Gregorius papa tercius ad peticionem regine Anglie: Precor te amantissime domine Jesu Christe;</quote></msItem>
+<msItem n="i">(<locus from="212" to="214">212-214</locus>) <quote>Salutaciones ad omnia membra Jesu Christi, qui devote dixe­ rit, pro quolibet salve ccc dies indulgenciarum obtinebit: Salve tremendum cunctis potestatibus caput;</quote></msItem>
+<msItem n="k">(<locus from="214" to="215">214-215</locus>) <quote>Oracio beati Gregorii pape de quinque wulneribus Christi Jesu et quicunque hanc cum devocione dixerit, habebit quingentos annos indulgentiarum ... Ave manus dextera;</quote></msItem>
+<msItem n="l">(<locus from="216" to="218">216-218</locus>) <quote>Oraciones dicende ante ymaginem pietatis quae apparuit beato Gregorio et debent dici cum septem pater noster et totidem Ave Maria pro quibus sunt maxime indulgencie ab eodem sancto Gregorio et aliis quam plurimis summis pontificibus concesse: O domine Jesu Christe adoro te;</quote></msItem>
+<msItem n="m">(<locus from="218" to="223">218-223</locus>) <quote>Alia oracio de armis et passione Christi devotissima multis indulgenciis a summis pontificibus dotata: Culter qui circumdedisti sacrosanctam carnem;</quote></msItem>
+<msItem n="n">(<locus from="223" to="226">223-226</locus>) <quote>Oracio venera- bilis Bede prespiteri de septem verbis ultimis, quae dominus Jesus Christus loquebatur pendens in cruce, de qua fertur quod quicunque eam flexis genibus devote dixerit, nec demonis nec mali hominis nocumenta patiatur, neque inconfessus moriatur: Domine Jesu Christe, qui septem verba;</quote></msItem>
+<msItem n="o">(<locus from="226" to="232">226-232</locus>) <quote>Oracio beati Ambrosij de singulis articulis passionis domini quam Ana­ stasius papa primus confirmavit dans singulis eam dicentibus quingentos dies indulgencie: Domine Jesu Christe fili Dei vivi, creator et resuscitator;</quote></msItem>
+<msItem n="p">(<locus from="232" to="234">232-234</locus>) <quote>Oracio de planctu beate Marie semper virginis, quam qui devoto corde recitaverit, consequitur septem annos indulgenciarum et XL carenas a Bonifacio papa: Stabat mater Jhesu dolorosa;</quote></msItem>
+<msItem n="q">(<locus from="234" to="235">234-235</locus>) <quote>Oracio aurea de beata Maria virgine: Ave rosa sine spinis;</quote></msItem>
+<msItem n="r">(<locus from="235" to="237">235-237</locus>) <quote>Quicunque oracionem sequentem devote cottidie dixerit, sine penitencia et misterio corporis Christi non discedet. Sic fuit revelatum beato Bernhardo, cui angelo data est: Ave Maria ancilla sancte trinitatis;</quote></msItem>
+<msItem n="s">(<locus from="237" to="239">237-239</locus>) <quote>Alia oracio de beata Maria virgine: Excellentissima, gloriosissima atque sanctissima semper virgo Maria.</quote></msItem>
+<note>Folgt: (<locus from="240">240</locus>) Nachtrag:</note> <quote>de passione domini, oracio ad Deum patrem ... ad filium ...</quote>
+</msItem>
+</msContents>
+
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="120">120 Bl.</measure><dimensions unit="cm"><note>10,4x8,0 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Mit Ausnahme der Nachträge von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel, Rubriken und Initialen.</p></decoDesc><additions><p>(<locus from="186">186</locus>) die Jahreszahl: 1499. —</p><p>Unten mit Rötel die alte Signatur: 28. —</p></additions><bindingDesc><p>Ursprünglich brauner (in Rheinau schwarz gefärbter) Ledereinband mit Kupferschliesse.</p></bindingDesc></physDesc>
+<history><provenance>(<locus from="3">3</locus>) Sum Monasterii B. V. Mariae in Rheinau.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 528, S. 238.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 394"><p>Nr. 528 (Rh. 156). Zu 2 (101-117): Von den Busspsalmen erschien 1821 eine gute Ausgabe mit italienischer Uebersetzung, 1839 in Augsburg (Kollmann) „von einem Geistlichen des Bistums Augsburg“ eine metrische Uebersetzung. Vgl. H. W. Eppelsheimer, Petrarca (1934) S. 213. — Zu 5 f (197): Statt: <hi rend="italic">Laudissimus sancti ...,</hi> lies: <hi rend="italic">Laudissmus sancti ...</hi></p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/6ac72927fd3646a08ec18395326ec07a">ZBcollections: Lateinisches Gebetbuch</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC6ac72927fd3646a08ec18395326ec07a">swisscollections: Lateinisches Gebetbuch</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

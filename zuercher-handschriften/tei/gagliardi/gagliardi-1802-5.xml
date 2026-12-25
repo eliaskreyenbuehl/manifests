@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1802-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hermann Boerhave: Vorlesungen, nachgeschrieben von Johannes Gessner.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1802-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VII 112</idno><altIdentifier type="weitere"><idno>Ms Z VII 112a</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 112b</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z VII 112c</idno></altIdentifier><altIdentifier type="catalog"><idno>Z VII 112 &amp; a—c.</idno></altIdentifier></msIdentifier>
+<head><title>Hermann Boerhave: Vorlesungen, nachgeschrieben von Johannes Gessner.</title><origDate notBefore="1726" notAfter="1727">Geschrieben 10. Nov. 1726-12. Jan. 1727</origDate></head>
+<msContents><summary>Hermann Boerhave: Vorlesungen, nachgeschrieben von Johannes Gessner.</summary><msItem><note>112: <quote>Theoria chymiae.</quote> - Geschrieben 10. Nov. 1726-12. Jan. 1727.</note></msItem><msItem><note>Mit Federzeichnungen.</note></msItem><msItem><note>1 Band.</note></msItem><msItem><note>112a: <quote>Institutiones et experimenta chemiae.</quote></note></msItem><msItem><note><quote>T.</quote></note></msItem><msItem><note><quote>II.</quote></note></msItem><msItem><note><quote>S. Ia continens Vegetantia,</quote> 1727. -</note></msItem><msItem><note>1 Band.</note></msItem><msItem><note>112b: <quote>Animantia.</quote> - 1 Band.</note></msItem><msItem><note>112c: <quote>Elementa botanica,</quote> 1727. -</note></msItem><msItem><note>1 Band.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1802.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/b4a8480f350a4f4b8393dd85dd63bcc1">Ms Z VII 112 &amp; a - c: Vorlesungen von Hermann Boerhaave. Nachschriften von Johannes Gessner</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118660829">Boerhaave, Herman</persName><persName type="druck" cert="medium">Hermann Boerhave</persName><note type="rolle">Verfasser (aut)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119331136">Gessner, Johannes</persName><persName type="druck" cert="high">Johannes Gessner</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

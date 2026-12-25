@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-496">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Marci Tullii Ciceronis: de senectute liber.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-496" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 126</idno><altIdentifier type="catalog"><idno>496</idno></altIdentifier></msIdentifier>
+<head><title>Marci Tullii Ciceronis: de senectute liber.</title><origDate notBefore="1100" notAfter="1199">12. Jahrh.</origDate></head>
+<msContents><msItem><summary><author>Marci Tullii Ciceronis</author>: <title>de senectute liber.</title></summary>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Attice si quid ego adiuto curamve levasso</incipit> ~ (<locus from="25r">25ʳ</locus>) <explicit>ut ea que ex me audistis re experti probare possitis. Explicit liber Marcii Tullii Ciceronis de senectute.</explicit><note>Mit Marginal- und Interlinearglossen.</note><note>Folgt eine Note: <incipit>Materia Tullii est in hoc opere suo senectus</incipit> ~ <explicit>vult eis insinuare quam molliter in ea degatur.</explicit></note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="25">25 Bl.</measure><dimensions unit="cm"><note>16,3x11,3 cm.</note></dimensions></extent><collation><p>Alte Lagenbezeichnung: (8ᵛ) I, (16ᵛ) II. Bei der Katalogisierung neu foliiert.</p></collation></supportDesc></objectDesc><handDesc><p>Haupttext von einer einzigen Hand.</p></handDesc><decoDesc><p>Ohne Schmuck.</p></decoDesc><additions><p>Der Text ist Palimpsest. Der untere Text aus einem Sakramentar, vgl. 2ʳ, 2ᵛ, 4ʳ, 4ᵛ, 5ᵛ, 7ᵛ, 8ʳ, 9ᵛ, 10ʳ (Initialen), 11ʳ, 13ᵛ, 14ᵛ, 15ᵛ (VD), 17ᵛ (Initialen und VD), 18ʳ, 19ʳ, 20ᵛ, 22ᵛ, 24ʳ.</p></additions><bindingDesc><p>Schwarzer Pappband mit Lederrücken. Vier Bänder zum Zubinden abgerissen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 496, S. 222.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/593a93b735884f0e8535997c2bb66e19">ZBcollections: Marci Tullii ciceronis: de senectute liber</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC593a93b735884f0e8535997c2bb66e19">swisscollections: Marci Tullii ciceronis: de senectute liber</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

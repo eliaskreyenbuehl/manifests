@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1843-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Daß abwechslende Fortün oder daß . . .</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1843-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IX 631</idno><altIdentifier type="catalog"><idno>Z IX 631.</idno></altIdentifier></msIdentifier>
+<head><title>Daß abwechslende Fortün oder daß . . .</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><quote>Daß abwechslende Fortün oder daß . . .</quote></summary><msItem><note><quote>Schicksahl eines Jünglingen.</quote></note></msItem><msItem><note><quote>Durch dieses Reise Journaal beschrieben von Marcus Ulman.</quote></note></msItem><msItem><note><quote>Anno 1759.</quote></note></msItem><msItem><note>Mit Federzeichnungen, u. a. von Havana.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20,5/16,5. (17..). 78 später bez. Bll. Erlebnisse im Regiment Lochmann und Reise nach Westindien.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1843.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-148280">e-manuscripta: Ms Z IX 631</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/3980266/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/049b31929977493e9a2baa14d2d82ab4">Ms Z IX 631: Marcus Ulman: Dass abwechslende Fortün oder dass veränderte Schiksahl eines Jünglingen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

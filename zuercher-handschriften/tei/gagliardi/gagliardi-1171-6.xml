@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1171-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Georg Henkel: Leitmuscheln in meinen Leben[s]schichten ...</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1171-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 2174</idno><altIdentifier type="catalog"><idno>P 2174.</idno></altIdentifier></msIdentifier>
+<head><title>Georg Henkel: Leitmuscheln in meinen Leben[s]schichten ...</title><origDate when="1880">1880</origDate></head>
+<msContents><summary>Georg Henkel: <quote>Leitmuscheln in meinen Leben[s]schichten</quote> ...</summary><msItem><note><quote>Gedichte und Fragmente</quote> .. ., 1826-78.</note></msItem><msItem><note>Halbleinwandband.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34/22. 1880. 44 unbez. Bll. 1880 gesammelt.</extent></supportDesc></objectDesc></physDesc><history><provenance>Geschenk aus den Nachlasse von Pfr Bion, 1909.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1171.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/49ac24816087432484df8166f7cb4c56">Ms P 2174: Georg Henkel: Leitmuscheln in meinen Leben[s]geschichten [...]</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

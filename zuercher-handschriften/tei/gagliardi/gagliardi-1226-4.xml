@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1226-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gesetze und Ordnungen lobl. Standts Glaruß.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1226-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6374</idno><altIdentifier type="catalog"><idno>P 6374.</idno></altIdentifier></msIdentifier>
+<head><title>Gesetze und Ordnungen lobl. Standts Glaruß.</title><origDate when="1760">1760.</origDate></head>
+<msContents><summary><title>Gesetze und Ordnungen lobl. Standts Glaruß</title>.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 17/10. 1760.</quote> <quote>3 unbez. Bll. + 86 urspr. bez. SS. + 6 unbez. Bll. + 71 urspr. bez. SS. + 16 unbez. Bll. + 66 urspr. bez. SS. + 6 unbez. Bll. + 112 urspr. bez. SS. + 14 unbez. Bll. Geschrieben von Wolfgang Elmer.</quote></extent></supportDesc></objectDesc><additions><p><quote>Mit Inhaltsverzeichnissen am Schlusse der einzelnen Teile.</quote></p><p><quote>Hinten Verzeichnis der Landammänner, von späterer Hand.</quote></p></additions><bindingDesc><p><quote>Lederband in lederner Kapsel.</quote></p></bindingDesc></physDesc><history><provenance><quote>Besitzer: Joh. Hch König, 1760; Goldschmid Joh. Melchior König, 1771; Jost König, 1805; Joh. Melchior König, 1837; C.König, 1848.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1226.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1b511e232d91460dab34d5190a058e24">Ms P 6374: Gesetze und Ordnungen lobl. Standts Glaruß</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

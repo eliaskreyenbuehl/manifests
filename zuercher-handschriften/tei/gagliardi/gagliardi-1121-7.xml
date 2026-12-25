@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1121-7">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Turicensia.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1121-7" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 12</idno><altIdentifier type="catalog"><idno>P 12.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Turicensia.</title><origDate notBefore="1600" notAfter="1899">(16..-18..)</origDate></head>
+<msContents><summary>Sammelmappe: Turicensia.</summary><msItem><note>Inhalt: Schriftstücke, Tabellen, Notizen etc. betr. : Stäfnerhandel ; zürcherische Volkszählungen 1780 und 1790; Getreide- und Kartoffelpreise in Zürich, 1817 ; Bau der Münsterbrücke, 1834-36; Seiden- und Wollhandel</note></msItem><msItem><note>und Fabrikation, 17.-18. Jh. (darunter: Eingabe der Kaufmannschaft gegen ein Privileg für Zunftmeister Escher für die Fabrikation von Flor-Crêpe, 1730; zwei Denkschriften betr. die Bandfabrik von Jos. Orell in Weiningen, undat. &lt;16 . . .⟩); Häuser zum Storchen und zum Sträussli (jetzt Käshütte); bürgerliche Liegenschaften, besonders die Gärten im Schützenplatz, 1798; Auszüge aus dem Provinzialarchiv in Koblenz betr. die Familie von Breitenlandenberg. -</note></msItem><msItem><note>Ferner 7 Facsimiles nach einem Jahrzeitbuch (die betreffenden Blätter in Ms C 6 fehlend).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. fº. (16..-18..). 15 Konvolute.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1121.</bibl></source></recordHist><note type="bereinigung">Zeilen nach Zonen der Seite neu zugeteilt (Druck angesehen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/c8b16580e47143d6bf3a7be5d7a39410">Ms P 12-13: Sammelmappen: Turicensia und Helvetica</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

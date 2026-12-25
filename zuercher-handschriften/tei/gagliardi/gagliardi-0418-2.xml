@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0418-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Schriften von J. J. Wick und Hch Bullinger.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0418-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 113</idno><altIdentifier type="former"><idno>758</idno></altIdentifier><altIdentifier type="catalog"><idno>D 113 (758).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Schriften von J. J. Wick und Hch Bullinger.</title><origDate notBefore="1547" notAfter="1571">1547-71.</origDate></head>
+<msContents><summary>Sammelmappe: Schriften von J. J. Wick und Hch Bullinger.</summary><msItem n="1">(<author>J. J. Wick</author>): Erläuterungen zu Schriften des Alten und Neuen Testamentes (Psalmen, Evangelien, Galaterbrief etc.). -<note>Meist lat. Teilweise fragmentarisch.</note><note>Grösstenteils datiert 1568-69, Einzelnes von 1559 123 unbez. Bll. und 1571. Autogr.</note></msItem><msItem n="2"><author>Hch Bullinger</author>: Skizzen und Entwürfe zu Predigten, theologischen Abhandlungen etc. -<note>Meist lat.; 1547-65. 92 unbez. Bl.. + 1 Heft (18 Bll.) Autogr.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. f° und 8o. 123 Bll. + 92 Bll. + 1 Heft (18 Bll.). 1547-71.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 418.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/c6ea5c832a064f159c4f27f313c1871d">Ms D 1 - 296: Signaturengruppe Ms D: Vermischte Handschriften der Stadtbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

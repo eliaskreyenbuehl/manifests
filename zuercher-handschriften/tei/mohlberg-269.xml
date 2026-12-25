@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-269">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bartholomaeus Anglicus de proprietatibus rerum.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-269" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 103</idno><altIdentifier type="catalog"><idno>269</idno></altIdentifier></msIdentifier>
+<head><title>Bartholomaeus Anglicus de proprietatibus rerum.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><msItem><summary><author>Bartholomaeus Anglicus</author> <title>de proprietatibus rerum</title>.</summary>(<locus from="1r" to="272r">Bl. 1ʳ–272ʳ</locus>) Liber I-XIX. <note>Voraus: (<locus from="1r">1ʳ</locus>) <quote>Incipit prohemium de proprietatibus rerum ...</quote> (<bibl>Hain 2498-2510</bibl>).</note> <note>Folgt: (<locus from="272r" to="277v">272ʳ–277ᵛ</locus>) <title>Tabula de proprietatibus.</title> 113</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="277">277 Bl.²</measure><dimensions unit="cm"><note>28,2x19,2 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einem einzigen Schreiber.</p></handDesc><decoDesc><p>Blaue und rote Anfangsbuchstaben.</p><p>Rote Titel.</p><p>(<locus from="1r">1ʳ</locus>) Zierbuchstaben und Randverzierung und ein Porträt im Buchstaben <quote>C.</quote></p></decoDesc><additions><p><provenance>Auf dem ersten Deckel (innen): <quote>Liber egregii quondam viri D. Jo. Mantz. u. i. doctoris, prepositi ecclesie Turic. quem do­ minus Caspar germanus eius librarie dicte ecclesie dono dedit.</quote> <bibl>(Vgl. Ms Car. C 3, 4, 5, 6, 7)</bibl>.</provenance></p><p>Auf dem Rücken alte Signaturen: oben: 16 (schwarz), unten: 24 (rot) und der Titel: <quote>Bartholomaeus Anglicus de proprietatibus rerum.</quote></p></additions><bindingDesc><p>Holzdeckel mit gepresstem Lederrücken und zwei Schliessen.</p><p>Vorne: <quote>proprietates rerum.</quote></p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 269, S. 113.</bibl></source></recordHist></adminInfo><listBibl>Vgl. <bibl>L. Delisle, Histoire littéraire de la France 30 (1888) S. 253-365</bibl>; <bibl>H. Felder, Geschichte der wissenschaftlichen Studien im Franziskaner-Orden (1904) S. 248-253</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/8b3f06193a904b35874c4ca7031c164d">ZBcollections: Bartholomaeus Anglicus de proprietatibus rerum</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC8b3f06193a904b35874c4ca7031c164d">swisscollections: Bartholomaeus Anglicus de proprietatibus rerum</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0424-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Zwei theologische Schriften von Hch Bullinger.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0424-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 149</idno><altIdentifier type="former"><idno>809</idno></altIdentifier><altIdentifier type="catalog"><idno>D 149 (809).</idno></altIdentifier></msIdentifier>
+<head><title>Zwei theologische Schriften von Hch Bullinger.</title><origDate when="1527">1527.</origDate></head>
+<msContents><summary>Zwei theologische Schriften von <author>Hch Bullinger</author>.</summary><msItem n="1">Erklärung des Evangeliums Lukas. -<note>Lat. In 8 Büchern.</note></msItem><msItem n="2"><title>Summae evangeliorum De Tempore ac Sanctis</title>, <quote>ita conscriptae, ut sylvarum loco haberi possint, unde homeliarum desumatur materia.</quote> - Am Schlusse die Jahrzahl 1527. <locus from="107" to="148">Bl. 107-148</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/16. 1527.</extent><collation><p>Die ersten (unbeschriebenen ?) Blätter herausgeschnitten. Bl. 1-106</p></collation></supportDesc></objectDesc><bindingDesc><p>Einband: rot gestrichenes Perg. 148 später bez. Bll. Autogr. Innen auf dem Vorderdeckel Biblioth.</p></bindingDesc></physDesc><history><provenance>Tigurinae d. d. Io. Casp. Huldricus Pastor Altikon. 1740.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 424.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/66a47f51675f45e1a0252caa81ddb1ab">Ms D 149: Theologische Schriften von Heinrich Bullinger (1504-1575)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-178">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Innocentii III de contemptu mundi.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-178" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 151</idno><altIdentifier type="former"><idno>App. 40</idno></altIdentifier><altIdentifier type="catalog"><idno>178</idno></altIdentifier></msIdentifier>
+<head><title>Innocentii III de contemptu mundi.</title><origDate notBefore="1400" notAfter="1499">15. Jahrh.</origDate></head>
+<msContents><summary>Innocentii III de contemptu mundi.</summary><msItem>(<locus from="1r">Bl. 1ʳ</locus>) <incipit>Incipit liber Lotharii levite et Cardinalis. De utilitate conditionis humane qui Lotha­ rius postea factus papa et dictus est Innocentius tertius. Prohemium in subscripta: Domino patri carissimo N die gracia Portuensi episcopo, Lotharius ... Modicum otii ... Quare de vulva</incipit> ~ (<locus from="65r">65ʳ</locus>) <explicit>et malignissimi proditores. Explicit liber Lotharii levite De vilitate conditionis humane. Laus et gloria Ihesu Christo, Alpha et O, Consolatrici nostre, et omnibus sanctis eius</explicit><note>(in zwei Büchern)</note><note>Die Reihenfolge der Kapitel eine andere als bei Migne.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="65">65 Bl. (+ 3).</measure><dimensions unit="cm"><note>15,9x10,8 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer Hand.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p>Die gleiche Hand schrieb (<locus from="67r" to="68v">67ʳ–68ᵛ</locus>) einen <quote>Index capitum.</quote></p></additions><bindingDesc><p>Perg.-band.</p></bindingDesc></physDesc>
+<history><provenance>(<locus from="1r">1ʳ</locus>) Später (16. Jh.) geschriebener Titel mit dem Zusatz: <quote>Offertur manuscriptum hoc Bibliothecae Civicae Tigurinae a Joanne Jacobo Huldrico Diacono Abatissano A. MDCXXXI.</quote></provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 178, S. 69.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 364"><p>Nr. 178 (C 151, alte Nr. App. 40). (1ʳ): Statt: <hi rend="italic">De utilitate conditionis humanae,</hi> lies: <hi rend="italic">De</hi> <hi rend="italic">uilitate</hi> [= vilitate] <hi rend="italic">conditionis humanae.</hi></p></note></adminInfo><listBibl>(Vgl. <bibl>M. 217, 701-746</bibl>.)</listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/56062e6dfee44fb3b41c8ca015ed8bcd">ZBcollections: Innocentii III de contemptu mundi.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC56062e6dfee44fb3b41c8ca015ed8bcd">swisscollections: Innocentii III de contemptu mundi.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

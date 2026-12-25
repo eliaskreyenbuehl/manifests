@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1380-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe volkswirtschaftlichen Inhaltes.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1380-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 117</idno><altIdentifier type="catalog"><idno>T 117.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe volkswirtschaftlichen Inhaltes.</title><origDate notBefore="1602" notAfter="1803"></origDate></head>
+<msContents><summary>Sammelmappe volkswirtschaftlichen Inhaltes.</summary><msItem><note>Bericht eines Ungenannten über die Behandlung des astrachanischen Korns, den Sporcken oder das Ahlerfutterkraut, die Gewinnung guten Kaffees aus Zichorienwurzeln, das Pflanzen von Dingelrüben etc. (Nr. 1); forstwirtschaftliche Verordnungen, aus den Ratsmanualen ausgezogen, 1602-1760 (Nr. 2); Schriftstücke betr. zürcherische Bergwerke 1721-24 (Nr. 3) ; Briefe betr. Bergwerksangelegenheiten, 1799-1803, darunter solche betr. den Vorschuss an Bodmer in Zürich für seine gemeinnützige Unternehmung der Torfverkohlung, 1802; ferner: Prof. Struve, Lausanne, an Minister Dolder, 14. Mai 1802; (Joh. Kd) Escher, Präs. der Bergwerksadministration der ehemaligen Helvetischen Republik, an das Komitee des oberländischen Bergbaues in Bern, Zürich, 5. Nov. 1803; Albertin, Bex, an (Joh. Kd) Escher, 29. Nov. 1803 (Nr. 4); Tabellen u. a., teilweise von Joh. Hch Schinz und Hans Wilpert Zoller, zur landwirtschaftlichen Statistik des Kantons Zürich.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1380.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b219a15d30104c5abbf6a484e7317722">Ms T 117: Landwirtschaftliches, Sammelmappe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Schinz</persName><note type="rolle">Schreiber (scr)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zoller</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

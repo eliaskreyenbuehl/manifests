@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1752-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Recht der Landvogtei Kyburg.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1752-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z IV 617</idno><altIdentifier type="catalog"><idno>Z IV 617.</idno></altIdentifier></msIdentifier>
+<head><title>Recht der Landvogtei Kyburg.</title><origDate when="1607">1607.</origDate></head>
+<msContents><summary>Recht der Landvogtei Kyburg.</summary><msItem n="1">Beginnt mit dem Artikel <quote>Erbung des ge- richtenn guts;</quote> schliesst mit <quote>Heimstürgůts hal-</quote> Bl. 1-14 <quote>ben.</quote></msItem><msItem n="2">Eide. Vgl. Nr. 6. <locus from="18" to="19">Bl. 18-19</locus></msItem><msItem n="3"><title>Ordnung der fragen . . . eins landttags umb ein todschlag, da der täter entrunnen ist</title>. <locus from="20" to="26">Bl. 20-26</locus></msItem><msItem n="4">Vertrag mit dem Bischof von Konstanz wegen der Gerichte zu Uhwiesen, 1461. <locus from="28" to="33">Bl. 28-33</locus></msItem><msItem n="5"><title>Bott zu erlouben</title> und <quote>Das sind pott.</quote> <locus from="34" to="37">Bl. 34-37</locus></msItem><msItem n="6">Weitere Eide. - Von Bl. 41v an ein neuer Schreiber. <locus from="38" to="43">Bl. 38-43</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="perg"><extent>Perg. 15/11. 1607. 45 Bll. Schreiber: Hans Ulrich Keller, 1607. -</extent></supportDesc></objectDesc><bindingDesc><p>Lederband.</p></bindingDesc></physDesc><history><provenance>Frühere Besitzer: Prof. Louis Bourguet; Dr. J. J. Scheuchzer; Joh. Georg Meyer von Knonau, 1720.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1752.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/31be2f094afa48e7949822bcd7c3d65e">Ms Z IV 617: Rechtsquellen der Landvogtei Kyburg</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116298553">Bourguet, Louis</persName><persName type="druck" cert="high">Louis Bourguet</persName><note type="rolle">Erwähnt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118607308">Scheuchzer, Johann Jacob</persName><persName type="druck" cert="high">J. J. Scheuchzer</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

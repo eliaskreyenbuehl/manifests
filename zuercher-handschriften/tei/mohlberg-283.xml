@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-283">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Franziscus Petrarcha: De remediis utriusque fortunae.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-283" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 118</idno><altIdentifier type="catalog"><idno>283</idno></altIdentifier></msIdentifier>
+<head><title>Franziscus Petrarcha: De remediis utriusque fortunae.</title><origDate when="1460">15. Jahrh. (1460)</origDate></head>
+<msContents><summary><author>Franziscus Petrarcha</author>: <title>De remediis utriusque fortunae</title>.</summary><msItem>(<locus from="7v" to="234v">Bl. 7ᵛ-234ᵛ</locus>) <title>De remediis utriusque Fortunae libri duo</title> <bibl>(Hain 12790-12793, Bern 1600 u. ö.)</bibl>. <note>Voraus: a) (<locus from="1r" to="4r">1ʳ-4ʳ</locus>) [P. P. Vergerii Vita Petrarchae]: <quote>Franciscus Petrarcha Florentinus</quote> <bibl>(gedr. [J. F. P. A. de Sade]: Mémoires pour la vie de François Pétrarque III, 1767, Pièces justificatives S. 13-19)</bibl>; b) (<locus from="4r" to="4v">4ʳ-4ᵛ</locus>) <quote>Sequitur tabula primi libri.</quote></note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="234">234 Bl.²</measure><dimensions unit="cm"><note>28,1x19,0 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben. (107ʳ) Ein Zierbuchstabe. (1ʳ) Raum ausgespart für Initiale.</p></decoDesc><additions><p>Erstes Vorblatt: Urkunde: <quote>Nos Petrus Buris de Oberwile et Petrus Scherkopf de Vis[senburg?]</quote>. Auf einem letzten Deckblatt: <quote>Rösslij Wyerlin.</quote></p></additions><bindingDesc><p>Vorderdeckel Pappe, zweiter Deckel Holz mit Leder überzogen und vier (ursprünglich fünf) Kupferbuckeln. Neuer Lederrücken und neue Lederecken.</p></bindingDesc></physDesc>
+<history><origin>(<locus from="234v">234ᵛ</locus>) <quote>Et sic finitur ... per me Johannem Kessel de Oetikon tunc temporis Berne visitantem sub reverendo magistro Johanne Fest de Constancia liberalium arcium Parisien. magistro. Anno Domini 1460ᵐᵒ in festo sancte Verene virginis ...</quote></origin></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 283, S. 120.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 373"><p>Nr. 283 (Car. C 118). Schrift begonnen 1358, vollendet 1366 und dem (1362 verstorbenen) Freunde Azzo da Correggio gewidmet, angeregt durch Senecas „De remediis fortuitorum“. Vgl. H. W. Eppelsheimer, Petrarca (1934) S. 216. - Bruckner, Scriptoria IV, Taf. XLIV reproduziert f. 234ᵛ.</p></note></adminInfo><listBibl><bibl>J. Werner, Aus Züricher Handschriften (1919) S. 75-76</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/05b773392e344b3b87700552b10ea40b">ZBcollections: Franziscus Petrarcha: De remediis utriusque fortunae</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC05b773392e344b3b87700552b10ea40b">swisscollections: Franziscus Petrarcha: De remediis utriusque fortunae</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1492-7">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ausführliche Beschreibung derjenigen ... Begebenheiten, welche sich... vor und in dem... Toggenburgerkrieg, wie auch der... bürgerlichen Reformation .., zugetragen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1492-7" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 100d</idno><altIdentifier type="weitere"><idno>Ms W 100e</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 100f</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms W 100g</idno></altIdentifier><altIdentifier type="catalog"><idno>W 100 d-g.</idno></altIdentifier></msIdentifier>
+<head><title>Ausführliche Beschreibung derjenigen ... Begebenheiten, welche sich... vor und in dem... Toggenburgerkrieg, wie auch der... bürgerlichen Reformation .., zugetragen.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Ausführliche Beschreibung derjenigen ... Begebenheiten, welche sich... vor und in dem... Toggenburgerkrieg, wie auch der... bürgerlichen Reformation .., zugetragen.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 31/20. (17..).</quote> <quote>4 Halbperg.-bände.</quote> <quote>2 Teile in 4 Bänden.</quote></extent></supportDesc></objectDesc></physDesc><history><provenance><quote>Geschenk von Dr. C. Cramer, 1894.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1492.</bibl></source></recordHist><note type="bereinigung">Signatur nach Kopf und Nachbarn berichtigt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/706ab84f7fe74616803dc838c619e01d">Ms W 100d - 100g: Dokumente und Beschreibungen zum Toggenburgerkrieg und der bürgerlichen Reformation</ref></bibl></listBibl></additional>
+<msPart n="Ms W 100d"><msIdentifier><idno>Ms W 100d</idno></msIdentifier><head><quote>W 100 d: Aktenstücke, ca. 1696-1711, und Darstellung (<locus from="87">S. 87 ff.</locus>) bis zum Bet- und Danktage vom 25. Aug. 1712.</quote></head><msContents><msItem><note><quote>S. 1-311. W 100e: Friede von 1712; bürgerliche Reformation.</quote></note></msItem><msItem><quote>S. 313-744. Anschliessend : Register (3 unbez. Bll.) und</quote> <title>In forma comoediae oder Poetische Beschreibung des</title> ... Toggenburger Kriegs ... authore ... <author>Salomon Hirzel</author> bym Adler-Berg, <quote>zum 2. Male aufgeführt durch Mitglieder des Portenkollegiums im Schützenhause am Platz, 1733 (13 unbez. Bll.).</quote></msItem></msContents></msPart><msPart n="Ms W 100f"><msIdentifier><idno>Ms W 100f</idno></msIdentifier><head><quote>W 100f: Fortsetzung; beginnt mit der</quote> Erleuterung der bürgerlichen Hrn. Deputierten ... bey der hohen Commission auf dem Raht Haus; <quote>reicht bis Okt. 1713.</quote></head><msContents><msItem><note><quote>S. 1—361. W 100g: Schluss.</quote></note></msItem><msItem><note><quote>S. 361-872. Anschliessend Register über W 100 f-g.</quote></note></msItem></msContents></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

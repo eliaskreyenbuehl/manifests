@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1413-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappe: Stäfnerhandel.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1413-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 436</idno><altIdentifier type="catalog"><idno>T 436.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappe: Stäfnerhandel.</title><origDate notBefore="1794" notAfter="1795">1794-1795</origDate></head>
+<msContents><summary>Sammelmappe: Stäfnerhandel.</summary><msItem><note>Darunter:</note></msItem><msItem n="1"><title>Zweystündige Unterredung mit Nachbar S. über einen (getreuen oder ungetreuen) Extract</title> <quote>aus den Klagepunkten einiger Landleute des Zürrich- Gebiets, mit einigen Zugaben. 1794.</quote><note>64 SS. Eine Notiz auf dem Titelblatte bezeichnet Grafschaftsfürsprech Homberger in Wermatswil als Verfasser.</note></msItem><msItem n="2"><title>Denen an den Zürich-See ziehenden Soldaten aus der Pfarr N</title> am Trennungstage, Freytags den 3ᵗᵉⁿ Julius 1795 gewiedmet von <quote>[Fortsetzung unkenntlich; dafür von Dr. Hirzels Hand]</quote> <author>Pfarrer Leu</author> zu Dägerlen. <quote>- Ansprache und Gedicht; über letzteres auf dem Titelblatte eine Bemerkung von Dr. Hirzel. 4 Bll.</quote></msItem><msItem n="5"><title>Straf Sentenz den Ungehorsammen beym Aufgebott des Piquets</title>, … gefällt … den 21.7bris 1795. <quote>- 26 SS.</quote></msItem><msItem n="6"><title>Allerley über das Stäfner Geschäft</title>, <quote>Dez. 1794-Jan. 1795. -</quote></msItem><msItem n="7"><quote>Berichte über die Rat- und Bürgerversammlungen etc. 25 SS. 7.-8.</quote> <author>Ratsherr von M e is s</author> : <title>Einige Bemerkungen über die im Wurf liegende Staatsfrage</title>, was in Bezug auf die statt gefundenen Landesbeschwehreden … zu thun seyn möchte, <quote>21. Dez. 1795, und</quote> Nomenclatur einiger Landesbeschwehrden und Desiderien. <quote>- 31 + 1 2 SS.</quote></msItem><msItem n="9"><title>Freymüthige Gedanken</title> <quote>(Gedicht; gegen Pfr Müller in Rebstein);</quote> An Freund Reithar im Tode <quote>(Gedicht); Zuschrift an die Bündner, von Caspar Billeter, Hch Wädensweiler und Pfr Peter Leutscher; mit einem Gedichte Billeters; etc.</quote></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1413.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/5afb8f893ea34da5894aad21ee33c821">Ms T 436: Stäfnerhandel, Sammelmappe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1051423279">Billeter, Johann Caspar</persName><persName type="druck" cert="high">Caspar Billeter</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

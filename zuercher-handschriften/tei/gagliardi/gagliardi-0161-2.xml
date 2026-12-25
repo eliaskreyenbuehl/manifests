@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0161-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Joh. Jak. Rüeger]: Chronik der Stadt und Landschaft Schaffhausen</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0161-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 22</idno><altIdentifier type="former"><idno>227</idno></altIdentifier><altIdentifier type="catalog"><idno>B 22 (227).</idno></altIdentifier></msIdentifier>
+<head><title>[Joh. Jak. Rüeger]: Chronik der Stadt und Landschaft Schaffhausen</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>[<author>Joh. Jak. Rüeger</author>]: <title>Chronik der Stadt und Landschaft Schaffhausen</title></summary><msItem><note type="ueberlieferung">Orig.-einband: Perg. 1099 urspr. bez. SS. Unvollständige Kop., z. T. blosser Auszug aus dem im Staatsarchiv Schaffhausen liegenden Orig., vgl. die Ausg. des histor.-antiquar. Vereins des Kantons Schaffhausen, 2 Bände (1884 und 1892).</note></msItem><msItem><note>Von den drei ersten Büchern R’s findet sich ein kurzer Auszug (<locus from="1" to="57">S. 1-57</locus>); das 4. und 6. Buch fehlen; das 5. ist unbedeutend gekürzt (<locus from="58" to="530">S. 58-530</locus>), das 7. ist vollständig (<locus from="533" to="1070">S. 533-1070</locus>).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 36/22. (17..).</extent></supportDesc></objectDesc><decoDesc><p>Auf der Rückseite Kupferstichporträt R's von Dietr.</p></decoDesc><additions><p>Hinten Reg. Titel und Autorbezeichnung fehlen.</p><p>Auf dem letzten der vorderen Vorsatzblätter Vergleichung der vorliegenden Hs. mit dem Orig. nach der Beschreibung von J. J. Mezger: J. J. Rüeger (1859), von A. Sal. Voegelin.</p></additions></physDesc><history><provenance>Meyer und Notiz über R's Autorschaft von Joh. Hch Schinz, dem der Band wahrscheinlich, wie auch der vorhergehende und der folgende Band, gehörte.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 161.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b048b033b1dc4c6880786ad5e9ba7bc5">Ms B 22: Chronik der Stadt und Landschaft Schaffhausen</ref></bibl></listBibl><listBibl><bibl>(Haller IV Nr. 784).</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/101891865">Rüeger, Johann Jakob</persName><persName type="druck" cert="high">Jak. Rüeger</persName><note type="rolle">Verfasser (aut)</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115750010">Schinz, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Schinz</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

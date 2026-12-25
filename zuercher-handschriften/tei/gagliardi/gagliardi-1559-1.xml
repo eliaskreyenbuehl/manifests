@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1559-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Mappe, enthaltend u. a. :</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1559-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 122</idno><altIdentifier type="catalog"><idno>122:</idno></altIdentifier></msIdentifier>
+<head><title>Mappe, enthaltend u. a. :</title></head>
+<msContents><summary>Mappe, enthaltend u. a. :</summary><msItem n="2"><title>Bemerkungen zu den historisch merkwürdigen Schweizer Scenen</title>. - Schreiber unbekannt.</msItem><msItem n="3"><title>Von und über Oberlin, Vater und Sohn</title>. <quote>Auf den Wunsch von Herrn Philipp Heisch . . . zusammengetragen.</quote> - 6 Bll.</msItem><msItem n="4"><title>Der wahre Character eines Bauren zu Hirslanden bey Zürich</title>. - 1 Heft.<note><quote>Dieser Aufsatz ward etwa . .. 1762 auf Bern . . . geschickt.</quote></note><note>Mit zwei weiteren biographischen Skizzen Häuslis.</note></msItem><msItem n="5">Zwei Bruchstücke einer Biographie von Felix Hess; das eine mit einer Vorrede an Propst Spalding aus dem Juni 1768. -<note type="ueberlieferung">Teilweise autogr.</note></msItem><msItem n="6"><title>Aufsatz von Hausbesuchungen</title>. - Autograph.</msItem><msItem n="7"><title>Räthe</title> (von Lavaters Hand hinzugesetzt: <quote>eines Weltmanns an einen Prinzen . . .).</quote> - 3 Bll.</msItem><msItem n="9"><title>An das Aelternpaar Huber beym Absterben ihrer Tochter Wilhelmine</title>, 26. Nov. 1800. -<note>Gedicht.</note></msItem><msItem n="11">Lobrede auf den Antistes J. J. Breitinger, Okt. 1766. -</msItem><msItem n="12">Entwurf eines Vertrages zwischen Lavater und Ratsherrn Christ. v. Mechel in Basel über ein Physiognomisches Lexikon, 1./2. Juli 1791. -<note type="ueberlieferung">Mit autogr. Korrekturen.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Heft. 1 Heft. 1 Bl. Autogr. 1 Heft.</extent></supportDesc></objectDesc><additions><p>Auf dem Umschlage: <quote>Beat Häusli.</quote></p></additions></physDesc><history><provenance>Autogr. Geschenk von J. J. Schulthess.</provenance><provenance>2 Bll. Erworben 1944.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1559.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/0ea978828fd44dd4a0053a2eda5331af">FA Lavater Ms 1 - 606: Dokumente von Johann Caspar Lavater (1741-1801) aus dem Besitz Georg Finsler (1819-1899)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

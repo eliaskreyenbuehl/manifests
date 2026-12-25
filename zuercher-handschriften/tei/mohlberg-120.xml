@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-120">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Jacobus de Gruytrode: Lavacrum conscientiae sacerdotum.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-120" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 89</idno><altIdentifier type="former"><idno>318</idno></altIdentifier><altIdentifier type="catalog"><idno>120</idno></altIdentifier></msIdentifier>
+<head><title>Jacobus de Gruytrode: Lavacrum conscientiae sacerdotum.</title><origDate when="1470">15. Jahrh. (1470)</origDate></head>
+<msContents><summary><author>Jacobus de Gruytrode</author>: <title>Lavacrum conscientiae sacerdotum</title>.</summary><msItem>(<locus from="5r">Bl. 5ʳ</locus>) <note>Beginnt unvollständig:</note> <incipit>[Hinc ait Gregorius: Omnes qui sacerdotes nomine cen]- sentur angeli vocantur</incipit> <note>(= C. 2)</note> ~ (<locus from="131v">131ᵛ</locus>) <explicit>vobiscum eternaliter conregnare atque congaudere. Qui cum Deo</explicit> <note>(= C. 20)</note> (<bibl>Drucke: Hain Nr. 9957-9963</bibl>)</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="139">139 Bl.</measure><dimensions unit="cm"><note>22,0x15,5 cm.</note></dimensions></extent><collation><p>Zu Anfang fehlen vier Blätter. Die ursprüngliche Foliierung beginnt mit 4. Blatt 104 ist halb zerrissen. Unbeschrieben: 132-139.</p></collation></supportDesc></objectDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><bindingDesc><p>Holzdeckel mit weissem Leder überzogen und mit einer Schliesse. Auf dem Vorderdeckel: Lavacrum consciencie sacer­ dotum. Auf beiden Deckeln (innen): Bruchstücke theologischer Traktate (karol. Schrift).</p></bindingDesc></physDesc>
+<history><origin>(<locus from="131v">131ᵛ</locus>) <quote>Ex- plicit lavacrum consciencie sacerdotum editum a quodam religioso ob amorem fratris sui carnalis. Scriptum per me Johannem Maijer. Anno Domini</quote> <choice><unclear source="#abbyy">Je. M°ccccLxx</unclear><unclear source="#gemini">Jc. MᶜᶜᶜᶜLxx</unclear></choice></origin></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 120, S. 49.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 359"><p>Nr. 120 (C 89, alte Nr. 318). Ueber Jacobus de Gruytrode siehe Biographie Nationale 10 (1888/89) Sp. 75-77; A. E. Schönbach, Studien zur Erzählungsliteratur des Mittelalters III: Die Legende vom Erzbischof Udo von Magdeburg = Sitzungsberichte der Akademie ... Wien, Philos.-hist. Kl. 144₂ (1901) S. 62-63; ebenda S. 73 Erwähnung unserer Hs. Eine andere St. Gallen, Stiftsbibliothek, Hs 810.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/332253db175c4941aeb7635b48c67012">ZBcollections: Jacobus de Gruitrode: Lavacrum conscientiae sacerdotum.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC332253db175c4941aeb7635b48c67012">swisscollections: Jacobus de Gruitrode: Lavacrum conscientiae sacerdotum.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

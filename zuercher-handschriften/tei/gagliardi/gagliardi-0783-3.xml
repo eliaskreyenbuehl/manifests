@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0783-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Hch Hirzel, Zunftschreiber: Grundzinstafeln aller Ämter des Standes Zürich, verfertiget im J. 1796.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0783-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 62</idno><altIdentifier type="weitere"><idno>Ms J 63</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms J 64</idno></altIdentifier><altIdentifier type="catalog"><idno>J 62-64.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Hch Hirzel, Zunftschreiber: Grundzinstafeln aller Ämter des Standes Zürich, verfertiget im J. 1796.</title><origDate when="1796">1796</origDate></head>
+<msContents><summary><author>Hans Hch Hirzel</author>, Zunftschreiber: <title>Grundzinstafeln aller Ämter des Standes Zürich</title>, <quote>verfertiget im J. 1796.</quote></summary><msItem><note>Alphab. geordnet.</note></msItem><msItem><note type="ueberlieferung">Autogr. Bd I (J 62): A-Ho. Bd II (J 63): Hu—Ue. Bd III (J 64): Ue—Z. Im Anhang (<locus from="49">Bl. 49 ff.</locus>): tabellarische Uebersicht der Erträgnisse.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 35/22. 1796.</extent></supportDesc></objectDesc><bindingDesc><p>Orig.-einbände: Halbleder, 3 Bde; I: 136 urspr. bez. Bll.; II: 138 urspr. bez. Bil.; III: 48 urspr. bez. + 141 später bez. Bll. (Rest des Bandes leer).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 783.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/fcbad8562886483a97a4a8ab18138364">Ms J 62 - 64: Grundzinstafeln aller Ämter des Standes Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

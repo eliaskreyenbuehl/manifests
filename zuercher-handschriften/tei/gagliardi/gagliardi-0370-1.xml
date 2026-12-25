@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0370-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Herodians Kaisergeschichte, ins Lateinische übersetzt von Sebastian Guldinbeck.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0370-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 164</idno><altIdentifier type="former"><idno>145</idno></altIdentifier><altIdentifier type="catalog"><idno>C 164 (145).</idno></altIdentifier></msIdentifier>
+<head><title>Herodians Kaisergeschichte, ins Lateinische übersetzt von Sebastian Guldinbeck.</title><origDate notBefore="1551" notAfter="1552">1551-52</origDate></head>
+<msContents><summary><author>Herodian</author>s <title>Kaisergeschichte</title>, ins Lateinische übersetzt von Sebastian Guldinbeck.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 15,5/11. 1551-52. In Perg.-fragm. geheftet. 366 urspr. bez. SS. (3-10, 15-163, 167-365; 1/2 und 11-14 fehlen, 164-66 bei der Zählung übersprungen.) Anscheinend nach Vorlesungen.</extent><collation><p>Am Anfang fehlt ein Bl., zwischen S. 10 und 15 zwei Bll. Von den Argumenta ist nur (<locus from="365">S. 365</locus>) das zum ersten Buche vorhanden.</p></collation></supportDesc></objectDesc></physDesc><history><origin>Am Schlusse von Buch VII (<locus from="337">S. 337</locus>) der Vermerk <quote>Finivit hunc septimum librum scribendo Abraham Widmer Idibus Januariis Anno Domini 1552.</quote></origin><origin>Am Schlusse von Buch VIII (<locus from="363">S. 363</locus>) das Datum <quote>10 calend. Mart. anno Domini 1552.</quote></origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 370.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/6a0a413857964817b58a99ee07cd9e9f">Ms C 164: Herodians Kaisergeschichte</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

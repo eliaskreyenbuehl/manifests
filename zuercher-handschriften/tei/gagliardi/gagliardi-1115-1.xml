@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1115-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Nachlass von Pfr Joh Hch. Meister. M 48.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1115-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms M 48</idno><altIdentifier type="weitere"><idno>Ms M 49</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms M 50</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms M 51</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms M 52</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms M 53</idno></altIdentifier><altIdentifier type="catalog"><idno>M 48-53.</idno></altIdentifier></msIdentifier>
+<head><title>Nachlass von Pfr Joh Hch. Meister. M 48.</title></head>
+<msContents><summary>Nachlass von Pfr Joh Hch. Meister. M 48.</summary><msItem n="1">Aktenstücke aus M's Bückeburger und Erlanger Zeit, 1745-54. -</msItem><msItem n="2">Schriftstücke betr. Henri Meisters De l'origine des principes religieux": Protokollauszüge, enthaltend u. a. die Vorladung H' M's, dat. 6. Mai 1769; Gutachten der Examinatoren vom 16. Mai 1769, unterzeichnet vom Antistes J. J. Ulrich, an BM Heidegger gerichtet; autogr. Entwurf der Bittschrift Joh. Hch Füsslis.</msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Konvolut.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1115.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/f39cc31fad2246b1bc682116f961b12f">Ms M 48 - 53: Nachlass von Johann Heinrich Meister (1700-1781)</ref></bibl></listBibl></additional>
+<msPart n="Ms M 49"><msIdentifier><idno>Ms M 49</idno></msIdentifier><head>M 49. 1-10. Briefe von Verschiedenen an J' H' M'. -</head><msContents><msItem><note>Wichtigste Korrespondenten: Joh. Jak. Hottinger, Frdr. und Georg v. Lippe, de Mauclerc, M. Verdier.</note></msItem><msItem n="10a">10a. Geburtstagswünsche M’s für den 12- jährigen Jean Philippe Baratier; Kopien von Briefen M's an Prof. Wolff in Marburg.</msItem></msContents><physDesc><objectDesc><supportDesc><extent>10 Konvolute.</extent></supportDesc></objectDesc></physDesc></msPart><msPart n="Ms M 50"><msIdentifier><idno>Ms M 50</idno></msIdentifier><head>M 50. 1 -6. Briefe und Briefentwürfe von J'H' M'. -</head><msContents><msItem><note>Wichtigste Empfänger: Georg und Wilh. v. Lippe.</note></msItem><msItem n="7">Predigten und Briefentwürfe M's; Gedichte (darunter ein lateinisches, unterzeichnet Johan Jac. B <quote>(Bodmer?), datiert Tiguri 27. Febr. 1718); Brief Joh. Jak. Bodmers an M', 21. Okt. 1718 (Kop.; lat.).</quote></msItem></msContents></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

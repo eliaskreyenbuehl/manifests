@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1069-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Commercium literarium, seu ... Beati Fidelis Joannis Dominici Zur Lauben ... epistolae ..., ca. 1744-65.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1069-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Korrespondenz von BM. J. J. Leu zur Vorbereitung seines Lexikons</collection><idno>Ms L 503</idno><altIdentifier type="catalog"><idno>L503.</idno></altIdentifier></msIdentifier>
+<head><title>Commercium literarium, seu ... Beati Fidelis Joannis Dominici Zur Lauben ... epistolae ..., ca. 1744-65.</title><origDate notBefore="1700" notAfter="1799">(17 . .)</origDate></head>
+<msContents><summary><title>Commercium literarium</title>, seu ... Beati Fidelis Joannis Dominici Zur Lauben ... epistolae ..., ca. 1744-65.</summary><msItem><note type="ueberlieferung"><quote>Originale, meist Autographen Z's.</quote></note></msItem><msItem><note><quote>Meist franz. Im allgemeinen chronol. geordnet.</quote></note></msItem><msItem><note><quote>Darunter ( S. 427 ff.) :</quote> Beschreibung der vill Jahr zugebrachten Kriegs Diensten ... Frantz Antoni Sutter <quote>...,</quote> von ihm selbst aufgesezt <quote>..., 1754 (Kop. von Joh. Leus Hand). -</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 23/18. (17 . .).</quote> <quote>455 später bez. Bll. Besonders genealogische Auskünfte und Materialien zur Geschichte und Topographie von Zug enthaltend, für das ,Helvet. Lexicon'.</quote></extent></supportDesc></objectDesc><additions><p><quote>Auf der Rückseite des Titelblatts Exlibris Nr. 1 J. Leu.</quote></p></additions><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1069.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/213d9505164744dd8c0709debe71d599">Ms L 503: Commercium literarium, seu ... Beati Fidelis Joannis Dominici Zur Lauben ... epistolae ...</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">Joh. Leus</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

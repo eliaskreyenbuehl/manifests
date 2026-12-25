@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0959-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Bullinger: Reformationsgeschichte über die Jahre 1519-33.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0959-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 61b</idno><altIdentifier type="catalog"><idno>L 61 b.</idno></altIdentifier></msIdentifier>
+<head><title>Hch Bullinger: Reformationsgeschichte über die Jahre 1519-33.</title><origDate when="1614">1614</origDate></head>
+<msContents><summary><author>Hch Bullinger</author>: <title>Reformationsgeschichte</title> über die Jahre 1519-33.</summary><msItem><note type="ueberlieferung">306 urspr. bez. Bll. Kop. von Joh. Ulr. Grob, 1614 (Orig. in Ms A 16 &amp; 17).</note></msItem><msItem><note>Erster Teil: Bl. 1-159. Zweiter Teil: Bl. 160-291. Im Anhang (Bl. 291vff.): H. Salats ‚Tanngrotz‘, Lieder auf die Schlacht von Kappel und Bullingers ,Salz zum Salat'. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31/20. 1614.</extent></supportDesc></objectDesc><decoDesc><p>Mit zahlreichen Illustrationen, Porträts etc. in Federzeichnung.</p></decoDesc><bindingDesc><p>Orig.-einband: gepr. Leder mit Metallschliessen.</p></bindingDesc></physDesc><history><provenance>Frühere Besitzer: Joh. Jak. Vogel; Kasp. Bodmer in Enge, 1762 (s. das Titel- und Vorsatzblatt).</provenance><provenance>Wie Ms L 61 a nicht aus dem Besitz Joh. Leus.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 959.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/40ec0f1dad304cb7bc7a54edd8d968b6">Ms L 61b: Heinrich Bullinger: Reformationsgeschichte 1519-1533. Abschrift von Johann Huldrych Grob (1571-1621)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089318022">Grob, Johann Huldrych</persName><persName type="druck" cert="medium">Grob</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

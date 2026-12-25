@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-285">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Liber Isaiae prophetae mit Marginal- und Interlinearglossen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-285" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 120</idno><altIdentifier type="catalog"><idno>285</idno></altIdentifier></msIdentifier>
+<head><title>Liber Isaiae prophetae mit Marginal- und Interlinearglossen.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><summary>Liber Isaiae prophetae mit Marginal- und Interlinearglossen</summary><msItem>(<locus from="2r">Bl. 2ʳ</locus>) <title>Visio Ysaie filii Amos.</title> <author>[Walahfridi Strabi Glossa ordinaria]</author>: <incipit>Pro Juda in quo figurantur</incipit> ~ (<locus from="190r">190ʳ</locus>) <explicit>visionis omnis carnis ...</explicit> <note>Glosse: ... <quote>ineffabili pena</quote> <bibl>(M. 113, 1233-1316)</bibl></note></msItem><msItem><note>Voraus: <author>Hieronymi</author> <title>[Commentarius in Isaiam]</title> (zwölf Auszüge):</note><msItem n="a">(<locus>Aᵛ</locus>) <quote>Quod in titulo sub Ozia</quote> <bibl>(M. 24, 24)</bibl></msItem>; <msItem n="b">(<locus from="1r">1ʳ</locus>) <incipit>Sic Ysaiam exponam; Nemo putet me</incipit> <bibl>(M. 18)</bibl> ~ (<locus from="1v">1ᵛ</locus>) <explicit>Ysayas inter- pretatur salvator domini</explicit> <bibl>(M. 24)</bibl></msItem></msItem><note>Folgt:</note><msItem>(<locus from="190v">190ᵛ</locus>) <title>[Praefatio <author>Hieronymi</author> in librum Isaiae]</title>: <quote>Nemo cum prophetas</quote> <bibl>(M. 28, 825-828)</bibl></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>190 Bl<dimensions unit="cm"><note>24,5x15,6 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einem einzigen Schreiber.</p></handDesc><decoDesc><p>Rote Anfangsbuchstaben.</p></decoDesc><additions><p>(<locus>Aᵛ</locus>) Signatur: D 31.</p></additions><bindingDesc><p>Moderner brauner Pappband.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 285, S. 120.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 373"><p>Nr. 285 (Car. C 120). Diese Hs und Car. C 124 (Nr. 289) sind mit Car. C 125 (Nr. 290) aufs engste verwandt. „Beide Bände enthalten in drei Kolonnen den Text, in zwei die Marginalglossen, Glossen und Text von der gleichen Hand. Sie sind hinsichtlich Anlage, Schrift, künstlerischer Ausstattung eng miteinander verwandt, sogar weitgehend übereinstimmend, indem beide von der gleichen sorgfältigen, schönen und regelmässigen Hand geschrieben sind“. Bruckner, Scriptoria IV S. 87.</p></note></adminInfo><listBibl>Vgl. <bibl>Ms Car. C 124, 125, 135</bibl>.</listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/7e02702536ef40029d53ec1f9972a4f4">ZBcollections: Liber Isaiae prophetae</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC7e02702536ef40029d53ec1f9972a4f4">swisscollections: Liber Isaiae prophetae</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1629-6">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Cursus D. Derodontis.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1629-6" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. X 162</idno><altIdentifier type="catalog"><idno>Car. X 162.</idno></altIdentifier></msIdentifier>
+<head><title>Cursus D. Derodontis.</title><origDate notBefore="1636" notAfter="1654">1636-54</origDate></head>
+<msContents><summary><title>Cursus</title> <author>D. Derodontis</author>.</summary><msItem><note><quote>Inhalt: Vorlesungen von Dav. Derodon, von Kaspar Wyss nachgeschrieben 1651, bzw. ins Reine geschrieben 1654.</quote></note></msItem><msItem><note><quote>Eingeheftet: Theses physicae de quantitate, von Joh. Wyss (Druck) ;</quote> Theses de ratione formali loci <quote>(von anderer Hand), Theses philosophicae..., von Philippe Hillaire (Druck) ; Paradoxa ex universa philosophia deprompta, von Kaspar Waser (Druck, Arausioni 1647); zwei Schriften von Joh. Stier (Drucke).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 20/15. 1636-54. Lederband.</quote> <quote>6 unbez. + 135 + 65 + 199 + 14 + 16 + 15 später bez. Bll. (Foliierung der Kantonsbibliothek).</quote></extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1629.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/836915bd87bf44b1b1b99e90cb898c02">Ms Car X 162: Cursus D. Derodontis</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/128850086">Derodon, David</persName><persName type="druck" cert="high">Dav. Derodon</persName><note type="rolle">Verfasser (aut)</note></person><person role="ctb" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089518587">Waser, Kaspar, Professor</persName><persName type="druck" cert="high">Kaspar Waser</persName><note type="rolle">Mitwirkender (ctb)</note></person><person role="ctb" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1069611344">Wyss, Kaspar</persName><persName type="druck" cert="high">Kaspar Wyss</persName><note type="rolle">Mitwirkender (ctb)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/128477857">Stier, Johann</persName><persName type="druck" cert="high">Joh. Stier</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

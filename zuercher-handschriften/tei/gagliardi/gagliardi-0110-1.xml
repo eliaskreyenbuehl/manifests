@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0110-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband, enthaltend Predigten, Sprüche und Erzählungen, Traktate, Gedichte etc. geistlichen Inhalts.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0110-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 131</idno><altIdentifier type="former"><idno>B 223</idno></altIdentifier><altIdentifier type="former"><idno>730</idno></altIdentifier><altIdentifier type="catalog"><idno>A 131 (B 223; 730).</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband, enthaltend Predigten, Sprüche und Erzählungen, Traktate, Gedichte etc. geistlichen Inhalts.</title><origDate when="1393">1393 (s. Bl. 180v)</origDate></head>
+<msContents><summary>Kopienband, enthaltend Predigten, Sprüche und Erzählungen, Traktate, Gedichte etc. geistlichen Inhalts.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/14. 1393 (s. Bl. 180v). 1+182 später bez. Bll. Auf den Pergamentvorsatzblättern vorn und hinten, ebenfalls von einer Hand des 14. Jh., Versanfänge mit Accentneumen (Tabelle der Kirchentöne der Psalmenverse).</extent></supportDesc></objectDesc><handDesc><p>Einspaltig, mit Randlinien, unter Verwendung von Rot und vereinzeltem Blau für Initialen, Buchstabenfüllungen, Ueberschriften, Unterstreichungen etc. Ueber den Inh. im einzelnen (70, resp. 104 Stücke) s. die eingehende Beschreibung des Bandes bei Wilh. Wackernagel: Altdeutsche Predigten und Gebete (1876) S. 259ff.</p></handDesc><bindingDesc><p>Orig.-einband: gepr. Leder (Metallschliesse abgefallen).</p></bindingDesc></physDesc><history><origin>Geschrieben in oder für die Klause Nessental (s. die Notiz auf der Rückseite des vorderen Perg.-bl.).</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 110.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/bd1c35c35b6e48e2a015bd98b1327f13">Ms A 131: Kopienband, enthaltend Predigten, Sprüche und Erzählungen, Traktate, Gedichte etc. geistlichen Inhalts</ref></bibl><bibl type="census" source="#Handschriftencensus" cert="high"><ref target="https://handschriftencensus.de/4005">Handschriftencensus: Zürich, Zentralbibl., Ms. A 131</ref></bibl><bibl type="katalog" source="#Mohlberg" cert="high">Mohlberg Nr. 13: A 131</bibl></listBibl><listBibl><bibl>(s. auch S. 452), sowie die vorn eingeheftete Inh.-übers. von der Hand von A. Sal. Voegelin.</bibl></listBibl><listBibl><bibl>Die Drucknachweise bei Wackernagel, der unrichtigerweise als Ursprungsort das Kloster Oetenbach annimmt, sowie in der Inh.-übers.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/115552901">Vögelin, Anton Salomon</persName><persName type="druck" cert="medium">A. Sal. Voegelin</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

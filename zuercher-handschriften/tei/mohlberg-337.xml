@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-337">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Exzerpte aus Gregor; Kommentar zum Hohenlied.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-337" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 169 e</idno><altIdentifier type="catalog"><idno>337</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Exzerpte aus Gregor; Kommentar zum Hohenlied.</title><origDate notBefore="1000" notAfter="1199">11./12. Jahrh.</origDate></head>
+<msContents><summary>Kopienband: Exzerpte aus Gregor; Kommentar zum Hohenlied.</summary><msItem n="1"><title>[S. Paterii liber de expositione veteris ac novi testamenti de diversis libris s. Gregorii M. concinnatus]</title>: (<locus from="1r">Bl. 1ʳ</locus>) <incipit>Virtutes angelice que in divino</incipit> ~ (<locus from="4v">4ᵛ</locus>) <explicit>et postmodum repere ventre describitur</explicit> <bibl>(M. 79, 685 C - 694ʳ B)</bibl>.</msItem><msItem n="2"><title>[Roberti de Tumbalena Abbatis s. Victoris commentarium in Cantica canticorum]</title>: (<locus from="4v">4ᵛ</locus>) <incipit>Osculetur me osculo oris sui. Os sponsi</incipit> ~ (<locus from="6v">6ᵛ</locus>) <explicit>ne putrescant</explicit> <bibl>(M. 150, 1364 C–1370 C)</bibl>. <note>Der Text geht weiter [S. Gregorii M. super cantica Canticorum c. 1, n. 33]:</note> (<locus from="6v">6ᵛ</locus>) <incipit>Mirram quippe</incipit> ~ (<locus from="7v">7ᵛ</locus>) <explicit>Hanc sancta mens post positis</explicit> <note>(Hs: propositis)</note> <bibl>(M. 79, 493 A–495 D)</bibl>.</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="7">7 Bl.</measure><dimensions unit="cm"><note>19,5x14,1 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand. Ohne Titel und Anfangsbuchstaben.</p></handDesc><bindingDesc><p>Pappband wie Mss Car. C 169 a-d.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 337, S. 140.</bibl></source></recordHist><note type="corrigenda" subtype="Sammelhinweis" n="S. 345"><p>Bei Nr. 11, 12, 13, 19, 21, 23, 24, 45, 61, 66, 70, 73, 84, 86, 88, 91, 93, 94, 95, 98, 113, 124, 125, 136, 137, 138, 142, 148, 151, 155, 157, 159, 160, 163, 168, 173, 214, 221, 241, 243, 247, 248, 249, 251, 252, 253, 255, 257, 259, 286, 321, 325, 337, 360 ist das Wort „Kopienband“ durch „Sammelband“ zu ersetzen.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/578d2edd2335462fb71deb88d78f198b">ZBcollections: Kopienband: Exzerpte aus Gregor; Kommentar zum Hohenlied</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC578d2edd2335462fb71deb88d78f198b">swisscollections: Kopienband: Exzerpte aus Gregor; Kommentar zum Hohenlied</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1044-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Außgezogne Decreta anno 1678 für beide Landtschafften Lauwis und Mandrys,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1044-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 468</idno><altIdentifier type="catalog"><idno>L468.</idno></altIdentifier></msIdentifier>
+<head><title>Außgezogne Decreta anno 1678 für beide Landtschafften Lauwis und Mandrys,</title><origDate when="1681">1681.</origDate></head>
+<msContents><summary>Außgezogne Decreta anno 1678 für beide Landtschafften Lauwis und Mandrys,</summary><msItem><note>samt der von lobl.r Statt Zürich ertheilter Ratification darüber und etwelliche Orthstimen beide angeregte Landtschaften gemeinlich und danne die Fiscalen und Grichtschaften absonderlich betreffend.</note></msItem><msItem><note>Zůsammen geschriben durch. mich Johann Heinrich Bräm, anno 1681.</note></msItem><msItem><note><quote>Auf dem Titelbl.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. Ca. 20/17. 1681.</quote> <quote>112 urspr. bez. SS. + 6 unbez. Bll. Reg.</quote></extent></supportDesc></objectDesc><additions><p><quote>Hinten Reg. -</quote></p></additions><bindingDesc><p><quote>Pappband.</quote></p></bindingDesc></physDesc><history><provenance><quote>Exlibris Nr. 2 J. Leu.</quote></provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1044.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/fa5d3da90d7d41aba1582632aee8c67f">Ms L 468: Johann Heinrich Bräm: Außgezogne Decreta anno 1678 für beide Landtschafften Lauwis und Mandrys</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

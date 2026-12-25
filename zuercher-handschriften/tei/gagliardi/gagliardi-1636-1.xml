@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1636-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Bullinger: Tiguriner“ und Reformationschronik.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1636-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. XV 13</idno><altIdentifier type="weitere"><idno>Ms Car. XV 14</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 15</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 16</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 17</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. XV 13 17.</idno></altIdentifier></msIdentifier>
+<head><title>Hch Bullinger: Tiguriner“ und Reformationschronik.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Hch Bullinger</author>: Tiguriner“ und Reformationschronik.</summary><msItem><note type="ueberlieferung">Kopie, angelegt durch Joh. Balthasar Keller, Sohn.</note></msItem><msItem><note>13: Buch 1-8. -</note></msItem><msItem><note>10 unbez. Bl. + 1396 urspr. bez. SS. + 1 3 unbez. Bll. 14: Buch 9 14. -</note></msItem><msItem><note>11 unbez. Bll. + 1483 urspr. bez. SS. + 14 unbez. Bll. 15: Buch 15 21. -</note></msItem><msItem><note>3 unbez. Bll. + 1621 urspr. bez. SS. + 13 unbez. Bll. 16: Buch 22 27. -</note></msItem><msItem><note>1 unbez. Bl. + 1599 urspr. bez. SS. + 1 1 unbez. Bll. 17: Register. -</note></msItem><msItem><note>210 urspr. bez. SS. Anschliessend : <title>Geschichte des Regiments der Statt Zürich biß auf die Einführung der Zünfte</title>. <quote>Authore</quote> <author>J.J.B Prof. Tigur</author>.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 24/19. (17..).</extent></supportDesc></objectDesc><handDesc><p>Nicht von Kellers Hand.</p></handDesc><additions><p>In jedem Bande hinten Inhaltsverzeichnis.</p></additions><bindingDesc><p>5 Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1636.</bibl></source></recordHist><note type="bereinigung">Signatur nach Kopf und Nachbarn berichtigt (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/8106e11a8cb1448da66b3f20620bf946">Ms Car XV: Ms Car XV</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b2ca19fbfe174749a8cf4fda24e7da49">Ms Car XV 17: Register über alle vier Theil der Chronic Herrn Heinrich Bullingers</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

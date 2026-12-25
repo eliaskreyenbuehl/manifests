@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1847-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hch Bullinger: Brief an Albert Rizaeus, genannt Hardenberg; 5. Sept. 1544.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1847-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z XI 309</idno><altIdentifier type="catalog"><idno>Z XI 309.</idno></altIdentifier></msIdentifier>
+<head><title>Hch Bullinger: Brief an Albert Rizaeus, genannt Hardenberg; 5. Sept. 1544.</title><origDate when="1544">1544</origDate></head>
+<msContents><summary>Hch Bullinger: Brief an Albert Rizaeus, genannt Hardenberg; 5. Sept. 1544.</summary><msItem><note>In Mappe.</note></msItem><msItem><note>Eigentum des Robert J. F. Schwarzenbach-Fonds der Universität Zürich.</note></msItem><msItem><note>In der Zentralbibliothek deponiert 1945.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 27,5/18. 1544. 4 Bll. Autograph.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1847.</bibl></source></recordHist><note type="bereinigung">Zeilen nach Zonen der Seite neu zugeteilt (Druck angesehen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/25693bb28f9946468f03ba0850058f1c">Ms Z XI 309: Brief von Heinrich Bullinger an Albert Rizaeus, genannt Hardenberg</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

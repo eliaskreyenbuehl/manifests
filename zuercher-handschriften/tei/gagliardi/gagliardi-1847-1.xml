@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1847-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ulrich Zwingli: Antwort auf Pfr Hueters Einwendungen gegen die zweite Schlussrede der Berner Disputation.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1847-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z XI 308</idno><altIdentifier type="catalog"><idno>Z XI 308.</idno></altIdentifier></msIdentifier>
+<head><title>Ulrich Zwingli: Antwort auf Pfr Hueters Einwendungen gegen die zweite Schlussrede der Berner Disputation.</title></head>
+<msContents><summary><author>Ulrich Zwingli</author>: <title>Antwort auf Pfr Hueters Einwendungen gegen die zweite Schlussrede der Berner Disputation</title>.</summary><msItem><note type="ueberlieferung">1 Bl. Autogr. Gedr. : Handlung oder Acta gehaltener Disputation zu Bern, Zürich 1528 (Bl. XCII der Oktavausgabe, Bl. LXXXI der Quartausgabe).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. fº.</extent></supportDesc></objectDesc><additions><p>Oben Vermerke mit Tinte, von derselben Hand wie bei Ms Z V 697. Darunter <quote>Nº 26;</quote> auch der Bleistiftvermerk links unten wie bei der genannten Handschrift und bei Ms Z V 350. Hier ausserdem unten in der Mitte mit Bleistift Swiss <quote>Reformer 1484-1531.</quote> -.</p></additions></physDesc><history><provenance>Geschenk von Dr. W. C. Escher-Abegg.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1847.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b2e7966d2e0a4266923d98d57dc9e41c">Ms Z XI 308: Ulrich Zwingli: Antwort auf Pfarrer Hueters Einwendungen gegen die zweite Schlussrede der Berner Disputation</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

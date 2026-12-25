@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-363">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>David Kimchi: Teil einer Grammatik.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-363" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. XV 56</idno><altIdentifier type="catalog"><idno>363</idno></altIdentifier></msIdentifier>
+<head><title>David Kimchi: Teil einer Grammatik.</title><origDate when="1499">15. Jahrh. (1499)</origDate></head>
+<msContents><summary><author>David Kimchi</author>: <title>Teil einer Grammatik</title>.</summary><msItem n="1">(<locus from="8" to="3">Bl. 8-3</locus>) hebräischer Text. Punktiert mit Marginalglossen.</msItem><msItem n="2">(<locus from="9r" to="18r">9ʳ–18ʳ</locus>) Deutsche Uebersetzung von C. Pellicanus mit vereinzelten Randbemerkungen: <incipit>Löschen hackodesch die sproch</incipit> ~ <explicit>und das nit bahöserte an iren gesellin 1499.</explicit><note>Folgt: (<locus from="18v">18ᵛ</locus>) Federproben.</note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="18">18 Bl. (3–8)².</measure><dimensions unit="cm"><note>22,5x16,0 cm.</note></dimensions></extent><collation><p>(<locus from="1r" to="2v">1ʳ–2ᵛ</locus>) unbeschrieben.</p></collation></supportDesc></objectDesc><handDesc><p>Von einem einzigen Schreiber.</p></handDesc><decoDesc><p>Ohne Schmuck.</p></decoDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc>
+<history><origin>(<locus from="8v">8ᵛ</locus>) Hanc gram- matice partem assequutus ab optimo viro D. Johanne Böhem Sacellano et cantore Eccl. Ulmen. rescripsi cum interpretatione Germanica. Anno Dni 1499 Tubingę. Conradus ego Pellicanus Rubeaquen. aetatis <choice><unclear source="#abbyy">me$</unclear><unclear source="#gemini">męę</unclear></choice> anno 20.</origin></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 363, S. 154.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 379"><p>Nr. 363 (Car. XV 56). Die autographe Unterschrift Pellikans (f 8ᵛ) ist reproduziert bei Bruckner, Scriptoria IV, Taf. XLVII. In den Akten über die Reformation des Grossmünsters wird z. B. 1538 (Staatsarchiv Zürich G I 75 f. 62ᵛ) <hi rend="italic">M. Cunrat Pellicanus</hi> als Bibliothekar erwähnt, ähnlich in den folgenden Jahren. Der von Pellikan (1532) verfasste Katalog liegt in der Bremer Staatsbibliothek, Sammelband b8; eine Photokopie ist Ms Z I 353 in der Zentralbibliothek Zürich. Seine Tätigkeit als Bibliothekar schildert er in seinem von B. Riggenbach (Basel 1877) herausgegebenen Chronikon S. 140. Bruckner druckt a. a. O. S. 112, die Stelle ab.</p></note></adminInfo><listBibl>Zu David Kimchi vgl. <bibl>The Jewish Encyclopedia VII (1906) S. 494-495</bibl>.</listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/4ee41eb9580946d483cf6294c4758e23">ZBcollections: David Kimchi: Teil einer Grammatik / Leschon hakodesch, geschrieben und ins Deutsche übers</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC4ee41eb9580946d483cf6294c4758e23">swisscollections: David Kimchi: Teil einer Grammatik / Leschon hakodesch, geschrieben und ins Deutsche übers</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

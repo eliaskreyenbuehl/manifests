@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-612">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Gualterus de Castillione: Alexandreis (Bruchstück).</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25; Zerlegung, locus, incipit und explicit nach Regel, Wortlaut zeichengenau geprüft), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-612" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Zentralbibliothek</collection><idno>Ms. Z XIV 15</idno><altIdentifier type="catalog"><idno>612</idno></altIdentifier></msIdentifier>
+<head><title>Gualterus de Castillione: Alexandreis (Bruchstück).</title><origDate notBefore="1200" notAfter="1399">13./14. Jahrh.</origDate></head>
+<msContents><summary><author>Gualterus de Castillione</author>: <title>Alexandreis</title> (Bruchstück).</summary><msItem n="1">(<locus from="1r">Bl. 1ʳ</locus>) [Non poss]e <incipit>educi nisi vulnus docta secando</incipit> | ~ (<locus from="1v">1ᵛ</locus>) <explicit>Quaelibet occurat ignoto belua vultu</explicit> <choice><unclear source="#abbyy">(14s:</unclear><unclear source="#gemini">(Hs:</unclear></choice> <explicit>vulta)</explicit> (— lib. IX: M. 209, 560-561).</msItem><msItem n="2">(<locus from="2r">2ʳ</locus>) | <incipit>Quod mentem alliciat quod</incipit> [delectare] <incipit>tuendo</incipit> ~ (<locus from="2v">2ᵛ</locus>) <explicit>Mortis Alexandri funus praesaga future (=</explicit> lib. X: M. 568-570).</msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>1 Doppelblatt.<dimensions unit="cm"><note>17,8x14,3 cm.</note></dimensions></extent><condition><p>Die obere Hälfte des Blattes beschädigt, so dass auf jeder Seite oben zwei Verse fehlen.</p></condition></supportDesc></objectDesc><handDesc><p>Drei verschiedene Schreiber.</p></handDesc><bindingDesc><p>Hinter Glas.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 612, S. 279.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 397"><p>Nr. 612 (Z XIV 15). Vgl. F. J. E. Raby, A history of secular Latin poetry 2 (1934) S. 190- 240; A. Wilmart, Poèmes de Gautier de Châtillon dans un manuscrit de Charleville, in: Revue bénéd. 49 (1937) S. 121-169, 322-325. Siehe Nr. 129, 331, 466 dieses Kataloges.</p></note></adminInfo><listBibl>Vgl. <bibl>H. Christensen, Das Alexanderlied Walters von Chatillon (1905). M. Manitius, Geschichte der lateinischen Literatur des Mittelalters III (1931) S. 922-927.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/59576a776f5440dba12d5e1301188a59">ZBcollections: Gualterus de Castillione: Alexandreis. Fragment</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC59576a776f5440dba12d5e1301188a59">swisscollections: Gualterus de Castillione: Alexandreis. Fragment</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

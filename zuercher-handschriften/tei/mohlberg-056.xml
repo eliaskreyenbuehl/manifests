@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-056">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Homiliar.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-056" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 19 b</idno><altIdentifier type="catalog"><idno>56</idno></altIdentifier></msIdentifier>
+<head><title>Homiliar.</title><origDate notBefore="1000" notAfter="1099">11. Jahrh.</origDate></head>
+<msContents><summary>Homiliar.</summary><msItem n="I">(<locus from="1r" to="3r">Bl. 1ʳ–3ʳ</locus>) <incipit>In vigilia s. Andreae: Omelia v. Bede</incipit> (<bibl>M. 94, 256-261</bibl>)</msItem> ~ <msItem n="LVI">(<locus from="118r" to="122v">118ʳ–122ᵛ</locus>) <title>LVI.</title> [In dedicatione ecclesiae] <title>Omelia v. <author>Bede</author></title> (<bibl>M. 94, 433-439</bibl>). <note>Folgt: (ohne Nr.):</note><msItem n="a">(<locus from="122v" to="124v">122ᵛ–124ᵛ</locus>) <title>de s. Cruce. Omelia v. <author>Bede</author>.</title> (vgl. <bibl>M. 92, 669-672</bibl>);</msItem><msItem n="b">(<locus from="124v" to="126r">124ᵛ–126ʳ</locus>) <quote>Omelia Gregorii: Contraria sunt ista sibi animalia;</quote></msItem><msItem n="c">(<locus from="126v" to="131v">126ᵛ–131ᵛ</locus>) Spätere Nachträge.</msItem></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent>131 Bl².<dimensions unit="cm"><note>35,0x26,0 cm.</note></dimensions></extent></supportDesc></objectDesc><handDesc><p>St. Galler Schrift. Titel und Initialen rot. Blatt 81-88 fehlen. 89ʳ beginnt mit dem Rest einer Bedahomilie (<bibl>M. 94, 294 f.</bibl>). Alte Lagenbezeichnung: (8ʳ) I ~ (120ᵛ) XV.</p></handDesc><additions><p>(1ʳ) 186 (alte Signatur?). Aus St. Gallen; vgl. St. Gallus mit drei Homilien. (126ʳ) homines de Endinge habent fraternitatem hic (unus radiert) ex eis Werherus Gisilbrecht Luipolt Adalbrecht.</p></additions><bindingDesc><p>Holzdeckel mit weissem Leder überzogen.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 56, S. 21.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 352"><p>Nr. 56 (C 19b). Im Kleindruck (126ʳ): Statt: <hi rend="italic">homines de Endinge,</hi> lies: <hi rend="italic">homines de en-</hi> <hi rend="italic">digeine</hi> [Endingen]. Vgl. P. Piper, Libri confraternitatum s. Galli, Augiensis, Fabariensis = MGH. (1884) I, 7 ²², 70 ³³, 73 ²⁹, bes. Anm. S. 33. (Endingen im Aargau [Baumann], nicht bei Balingen [Wartmann]). Zu den Namen „Werherus Gisilbrecht Luipold Adalbrecht“ vgl. MGH. 73, 37-43. - Beschreibung der Hs: Bruckner, Scriptoria III S. 123-124: „Bis 126ʳ von unregelmässiger, unschöner Haupthand, spätes 11. Jh., 126ʳff von mehreren Händen, Nachträge bis 13. Jh., z. T. mit Neumen“. Im Eintrag (13. Jh.) fol. 126 liest Br. <hi rend="italic">Endingeme.</hi> Ebenda: S. 30 unter den Bänden, die (im 12. Jh.) in St. Gallen entstanden sind.</p></note></adminInfo><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/00694fab9bf74c24a07542b7369682ff">ZBcollections: Homiliar</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC00694fab9bf74c24a07542b7369682ff">swisscollections: Homiliar</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

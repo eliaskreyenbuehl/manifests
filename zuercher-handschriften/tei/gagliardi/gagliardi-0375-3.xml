@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0375-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband aus dem Besitze von Joh. Kasp. Hagenbuch: Theologisches und Philologisches.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0375-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms C 232</idno><altIdentifier type="former"><idno>Gal. XIX 31</idno></altIdentifier><altIdentifier type="catalog"><idno>C 232 (Gal. XIX 31).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband aus dem Besitze von Joh. Kasp. Hagenbuch: Theologisches und Philologisches.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband aus dem Besitze von Joh. Kasp. Hagenbuch: Theologisches und Philologisches.</summary><msItem n="1"><author>Joh. Rud. Stucki</author>: Brief an Dekan Fel. Balber in Uster betr. finanzielle Unterstützung für Joh. Hch Heidegger; 24. Aug. 1656. <locus from="7" to="10">S. 7-10</locus></msItem><msItem n="2">Zeugnis von <author>Joh. Hch Heidegger</author> für Kasp. Giger; 20. Nov. 1670. <locus from="11" to="12">S. 11/12</locus></msItem><msItem n="3">Merkwürdigkeiten aus dem alten Testament (Langlebigkeit der Patriarchen etc.), aus einem Werke des Eberh. Werner Happelius. <locus from="17" to="34">S. 17-34</locus></msItem><msItem n="4">Artikel <title>Arminius (Jacobus)</title>" aus dem Dictionnaire historique et critique von <author>Pierre Bayle</author>. <locus from="36" to="39">S. 36-39</locus></msItem><msItem n="5"><title>Von der Hebraeeren ihrer Schreibart auf Papier- oder Pergament-Zettlen oder Rollen</title>. <locus from="49" to="53">S. 49-53</locus></msItem><msItem n="6">Hebräische und deutsche Wörter gleicher Bedeutung und ähnlichen Klanges. <locus from="55" to="58">S. 55-58</locus></msItem><msItem n="7">Verzeichnis der für die Bürgerbibliothek 1723-24 durch Joh. Jak. Scheuchzer und Joh. Kasp. Hagenbuch angeschafften Dissertationen. -<note>Alphab. nach Verfassern.</note></msItem><msItem n="8">Stellen antiker Schriftsteller, zu denen Textverbesserungen neuerer Gelehrter existieren. -<note>Mit vielen Streichungen. <locus from="65" to="85">S. 65-85</locus></note></msItem><msItem n="9">Vergleichende Zeittafeln der julianischen Zeitrechnung mit der biblischen Chronologie, von Adam bis zum Tode des Cyrus. <locus from="87" to="236">S. 87-236</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 34,5/21. (17..). 240 urspr. bez. SS.</extent></supportDesc></objectDesc><handDesc><p>Von Sch's Hand, mit einem Nachtrag von H'. S.59—64</p></handDesc><additions><p>Vorn Inh.-verz. von Joh. Kasp. Hagenbuch.</p></additions><bindingDesc><p>Halbperg.-band.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 375.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/9219383f893a483c8a8601a86866fefa">Ms C 221-224, 231, 232, 240-264, 266-295, 298-336, 339, 361, 381-384, 391-393, 396-397: Schriften von Johann Caspar Hagenbuch (1700-1763)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

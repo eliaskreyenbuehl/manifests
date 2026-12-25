@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1850-3-m233">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>An Emil Frey (54; 1877-79), Lina Frey (4; 1891), Herman Grimm (1; 1887), Rud. Grimm (1; 1887), Jak. Horner (5; 1861-69) und Regierungspräsident Stössel (3; 1890- 1891).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1850-3-m233" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Conrad Ferdinand Meyer</collection><idno>Ms CFM 309</idno><altIdentifier type="catalog"><idno>309</idno></altIdentifier></msIdentifier>
+<head><title>An Emil Frey (54; 1877-79), Lina Frey (4; 1891), Herman Grimm (1; 1887), Rud. Grimm (1; 1887), Jak. Horner (5; 1861-69) und Regierungspräsident Stössel (3; 1890- 1891).</title><origDate notBefore="1861" notAfter="1891">1877-79, 1891, 1887, 1861-69, 1890- 1891</origDate></head>
+<msContents><summary>An Emil Frey (54; 1877-79), Lina Frey (4; 1891), Herman Grimm (1; 1887), Rud. Grimm (1; 1887), Jak. Horner (5; 1861-69) und Regierungspräsident Stössel (3; 1890- 1891).</summary></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1879.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1850-3 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/5e96b29cc996430da2516618d672b841">Ms CFM 309: Briefe Conrad Ferdinand Meyers an verschiedene Empfänger</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1051853931">Stössel, Johannes</persName><persName type="druck" cert="medium">Stössel</persName><note type="rolle">Adressat (rcp)</note></person><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/140778705">Horner, Johann Jakob</persName><persName type="druck" cert="high">Jak. Horner</persName><note type="rolle">Adressat (rcp)</note></person><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116854162">Grimm, Rudolf</persName><persName type="druck" cert="high">Rud. Grimm</persName><note type="rolle">Adressat (rcp)</note></person><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118697773">Grimm, Herman</persName><persName type="druck" cert="high">Herman Grimm</persName><note type="rolle">Adressat (rcp)</note></person><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089407114">Frey, Lina</persName><persName type="druck" cert="high">Lina Frey</persName><note type="rolle">Adressat (rcp)</note></person><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136009557">Frey, Emil</persName><persName type="druck" cert="high">Emil Frey</persName><note type="rolle">Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

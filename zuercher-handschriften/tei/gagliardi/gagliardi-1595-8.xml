@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1595-8">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Dramatisches: 1.-5. Fridolin oder der Gang nach dem Eisenhammer; Der Hexenbund; Der Tod Albrechts, des römischen Kaisers; Fernando &amp; Bertha oder Geschwistertreue ; Der Freund (1837); ein Fragment ohne Ueberschrift.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1595-8" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Gottfried Keller</collection><idno>Ms GK 19</idno><altIdentifier type="catalog"><idno>19:</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Dramatisches: 1.-5. Fridolin oder der Gang nach dem Eisenhammer; Der Hexenbund; Der Tod Albrechts, des römischen Kaisers; Fernando &amp; Bertha oder Geschwistertreue ; Der Freund (1837); ein Fragment ohne Ueberschrift.</title></head>
+<msContents><summary>Sammelband: Dramatisches: 1.-5. Fridolin oder der Gang nach dem Eisenhammer; Der Hexenbund; Der Tod Albrechts, des römischen Kaisers; Fernando &amp; Bertha oder Geschwistertreue ; Der Freund (1837); ein Fragment ohne Ueberschrift.</summary><msItem n="6"><title>[Die Flüchtlinge]</title>. -Beschreibung: Sämtliche Werke 20 (1946), 224f.</msItem><msItem n="7"><title>[Ein vaterländischer Schwank]</title>. -</msItem><msItem n="8">-10. In der Numerierung übergangen.</msItem><msItem n="11"><title>[Der Sonderbund]</title>. -<note type="ueberlieferung">1 Seite in Prosa; gedr. a.a.O. S. 227f.</note></msItem><msItem n="12">Ebenso. - Dramatisches Fragment, gedr. a.a.O. S. 115f.</msItem><msItem n="13">Freischarengespräch aus dem Stern zu Heidelberg, Juni 1849. <quote>—</quote> Beschreibung: a.a.O. S.</msItem><msItem n="13a">230. 13a-55. Fragmente zu Therese“. -</msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1595.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/e036c3d45dce4ec4a033131203dee53c">Ms GK 1 - 2501; Ms Z XII 100: Keller, Gottfried (1819-1890) : Nachlass</ref></bibl></listBibl><listBibl><bibl>Beschreibung der Handschrift: a.a.O. S. 225ff.</bibl></listBibl><listBibl>Vgl. <bibl>a.a.O. S. 230ff.</bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

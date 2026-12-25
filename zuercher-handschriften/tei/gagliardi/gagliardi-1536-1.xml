@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1536-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Mappe, enthaltend :</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1536-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 14</idno><altIdentifier type="catalog"><idno>14 :</idno></altIdentifier></msIdentifier>
+<head><title>Mappe, enthaltend :</title><origDate notBefore="1763" notAfter="1801"></origDate></head>
+<msContents><summary>Mappe, enthaltend :</summary><msItem n="1"><title>Geschichte meines Herzens</title>, 1763, sowie weitere Tagebuchaufzeichnungen (von 1766, 1768, 1785, 1786 und 1 Heft ohne Jahrzahl) und 2 Gebete. -</msItem><msItem n="1a">Tagebuch, 3.-25. Juli 1782. -</msItem><msItem n="2">Tagebuch, 1. Jan. bis 31. Dez. 1795. -</msItem><msItem n="3"><title>Noli me nolle</title>. No 24. 1796. -</msItem><msItem n="4">Tagebuchaufzeichnungen, 22.-29. Febr. 1796.<note>Anschliessend: Korrekturen zum Vermächtnis an seine Freunde", für die Zensur bestimmt und mit dem Imprimatur des Zensors Dr. Hirzel. -</note></msItem><msItem n="5">Tagebuchaufzeichnungen vom 26.-28. Juni 1797. -</msItem><msItem n="6">Worte Lavaters, durch Pfr Gessner vorgelesen am 4. und am 11. April 1800; Zuschrift an seine Gemeinde, Schinznach 31. Mai 1800; letzte Gedanken, Neujahr 1801. -</msItem></msContents><physDesc><objectDesc><supportDesc><extent>8 Umschläge. .1a. 1 Band. 1 Band (Einband der Bibliothek). 1 Heft; am Schlusse unvollständig. 1 Umschlag. 4 Bll. 1 Umschlag.</extent><collation><p>Anfang verloren.</p></collation></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1536.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/2adf24c8b75440a5b198f5ab52374899">FA Lavater Ms 1-15i: Persönliches, Autobiographisches, Tagebücher</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

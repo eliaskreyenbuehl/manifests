@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1804-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Ratschläge für die Behandlung von Krankheiten.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1804-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VII 119</idno><altIdentifier type="catalog"><idno>ZVII 119.</idno></altIdentifier></msIdentifier>
+<head><title>Ratschläge für die Behandlung von Krankheiten.</title><origDate notBefore="1700" notAfter="1799">(17 ..)</origDate></head>
+<msContents><summary>Ratschläge für die Behandlung von Krankheiten.</summary><msItem><note>Schliesst S. 22Of. mit <quote>Paronychiae cura, ex litteris Achillis P. Gassari ad Gessn.</quote> und einer weiteren <quote>Cura paronychiae.</quote></note></msItem><msItem>Anschliessend : <title>Cogitata de peste</title> <quote>a</quote> <author>Thoma Erasto</author> <quote>A° 1564</quote> . . . <quote>ad Conr. Gesnerum perscripta cum hujus brevi responsione:</quote> ein undatierter Brief des Erastus an Gessner und eine aus Heidelberg vom 17. Sept. 1564 datierte Abhandlung von ihm; beide mit Notizen Gessners.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 32/22. (17 ..). 2 unbez. Bll. + 221 SS. (alte Paginierung) + 4 unbez. Bll. + 18 urspr. bez. Bll. Beginnt S. 1 mit einem <quote>Consilium Gesneri ad capitis confortationem pro Ottone Werdmullero.</quote></extent></supportDesc></objectDesc><additions><p>Darauf folgt ein Sachregister von derselben Hand wie in den vorangehenden drei Bänden.</p></additions><bindingDesc><p>Halbpergamentband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1804.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/fae9af0d6983463fb32f4a3dcf1c7608">Ms Z VII 119: Ratschläge über die Behandlung von Kranken und Schriften von Thomas Erastus mit Notizen von Konrad Gessner</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="ann rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118694413">Gessner, Conrad</persName><persName type="druck" cert="medium">Gessner</persName><note type="rolle">Annotierende Person (ann); Adressat (rcp)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118685066">Erastus, Thomas</persName><persName type="druck" cert="medium">Erastus</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

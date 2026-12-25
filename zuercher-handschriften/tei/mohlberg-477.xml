@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-477">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sermones communes de Tempore.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-477" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Rheinau</collection><idno>Ms. Rh. 107</idno><altIdentifier type="catalog"><idno>477</idno></altIdentifier></msIdentifier>
+<head><title>Sermones communes de Tempore.</title><origDate notBefore="1300" notAfter="1399">14. Jahrh.</origDate></head>
+<msContents><summary>Sermones communes de Tempore.</summary><note>Voraus: (<locus>Iʳ–VIIᵛ</locus>) auf Papier (später beigefügt): Tabula.</note><msItem><author>[Peregrini O. P.]</author> Sermones: (<locus from="1r">Bl. 1ʳ</locus>) <incipit>Incipiunt sermones communes de adventu: Ecce rex tuus venit tibi ... Inducitur anima</incipit> ~ (<locus from="126v">126ᵛ</locus>) <explicit>sed super lunam tunc erit, quando nulli instabilitati subiecta erit. Rogamus et cetera. (=</explicit> <note>Dom. XXIV post Pentecosten).</note></msItem><note>Folgt: (<locus from="126v" to="131v">126ᵛ–131ᵛ</locus>) Allegorische Erzählungen zum Gebrauche für Prediger.</note></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="131">131 Bl.²</measure><dimensions unit="cm"><note>18,0x12,5 cm.</note></dimensions></extent><collation><p>Blatt VIII (Papier) unbeschrieben.</p></collation></supportDesc></objectDesc><handDesc><p>Von einer einzigen Hand, ausgenommen: 126ᵛ–131ᵛ.</p></handDesc><decoDesc><p>Rote Titel und Anfangsbuchstaben.</p></decoDesc><additions><p><choice><unclear source="#abbyy">Eoliierung</unclear><unclear source="#gemini">Follierung</unclear></choice> alt.</p></additions><bindingDesc><p>Schwarzer Pappband mit Lederrücken und -ecken. Vier Bänder zum Zubinden abgerissen.</p></bindingDesc></physDesc>
+<history><provenance>(<locus from="1r">1ʳ</locus>) Codex Bibliothecae Rhenoviensis.</provenance></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 477, S. 212.</bibl></source></recordHist><note type="corrigenda" subtype="Nachtrag" n="S. 391"><p>Nr. 477 (Rh. 107). Nach Bruckner, Scriptoria IV S. 54, Anm. 40; nahe verwandt in der Schrift mit Rh. 115.</p></note></adminInfo><listBibl>Zum Text vgl. <bibl>Mss: C 138 (Nr. 165), Car. C. 165 (Nr. 328) und Rh. 115 (Nr. 485)</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/8ff4bdae30974612ab8c1c93be3af267">ZBcollections: Sermones communes de tempore</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC8ff4bdae30974612ab8c1c93be3af267">swisscollections: Sermones communes de tempore</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1480-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Pfr Joh. Jak. Bürkli: Regimentsbuch.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1480-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 14</idno><altIdentifier type="weitere"><idno>Ms W 15</idno></altIdentifier><altIdentifier type="catalog"><idno>W 14-15.</idno></altIdentifier></msIdentifier>
+<head><title>Pfr Joh. Jak. Bürkli: Regimentsbuch.</title><origDate when="1677">1677</origDate></head>
+<msContents><summary>Pfr <author>Joh. Jak. Bürkli</author>: <title>Regimentsbuch</title>.</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 31/21. 1677. 519 bzw. 388 urspr. bez. Bll.; in Ms W 15 noch 11 unbez. Bll. Register.</extent></supportDesc></objectDesc><additions><p>Mit Nachträgen bis 1779.</p></additions><bindingDesc><p>Perg.-bände.</p></bindingDesc></physDesc><history><origin>Auf Begehren von Ratsherr Hans Hch Landolt verfasst.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1480.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/93685cf9ad8646c884bb48b590f6d959">Ms W 14 - 15: Hans Jakob Bürkli: Regimentsbuch</ref></bibl></listBibl></additional>
+<msPart n="Ms W 14"><msIdentifier><idno>Ms W 14</idno></msIdentifier><head>W 14: <title>Real-Regiment - Bûch</title>, <quote>das ist ... grundtliche Beschrybung des Regiments der uralten Statt Zürich ... Sonderbar von der Mordnacht, Waldmanns Uflauff ... Verträgen und anderen Chronicalien ... .</quote></head></msPart><msPart n="Ms W 15"><msIdentifier><idno>Ms W 15</idno></msIdentifier><head>W15 : <title>Regiment Bůchs ander Theil</title>, <quote>von Policey-Ordnungen, Eyden, Stattgricht und anderen Satzungen, auch Herren Häubteren, Ehren- Ämbteren, Vogteyen</quote> ..., 1677. -</head></msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089513267">Bürkli, Hans Jakob</persName><persName type="druck" cert="high">Joh. Jak. Bürkli</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

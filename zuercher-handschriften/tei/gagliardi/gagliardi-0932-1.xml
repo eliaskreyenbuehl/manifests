@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0932-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Collectanea varia praeprimis Tigurina.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0932-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 4</idno><altIdentifier type="catalog"><idno>L4.</idno></altIdentifier></msIdentifier>
+<head><title>Collectanea varia praeprimis Tigurina.</title><origDate notBefore="1600" notAfter="1799">(16../17..)</origDate></head>
+<msContents><summary><title>Collectanea varia praeprimis Tigurina</title>.</summary><msItem><note type="ueberlieferung">Meist Kopien des 17. und 18. Jahrhunderts.</note></msItem><msItem><note>1. Hauptinhalt: Listen zürcherischer Aemterinhaber (ca. 1376-1710); Ordnungen, Satzungen und Tabellen betr. die zürcherische Staatsverwaltung; Schreiben fremder Mächte; Verminderung der Staatsausgaben, 1710; Verzeichnis der Hafervorräte, 1711; Abschaffung der Formula consensus, 1722; Postwesen, 1747; Stadelhof er Porte, 1749; Gedichte auf die Wahl des Stubenknechts der Meisenzunft zum Zunftmeister, 1753; Handel mit Butter zwischen zürcherischem und zugerischem Gebiet, 1760; Besoldungsliste des Regiments Lochmann, 1760; Transport burgundischen Salzes, 1744-60; Mitgliederverzeichnisse von Konstaffel und Zünften (ohne Schmidenzunft), der adeligen Gesellschaft, der Gesellschaft zum Mühlerad, der Gesellschaft zum Schwarzen Garten etc., ca. 1735; Untersuchungen über den Feingehalt von Münzen, vom Münzwardein Joh. Hch Ziegler, ca. 1729-58; deutsche und lat. Gedichte bei verschiedenen Anlässen; Familienaufzeichnungen des Scherers' Hans Waser, 1551-77 (Orig.); Testament des Tischlers Kd Waser, 17. Okt. 1635 (Orig.).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 36/22. (16../17..). 2086 urspr. bez. SS. Sammelband, angelegt von Joh. Leu. Verschiedene Hände.</extent></supportDesc></objectDesc><additions><p>Vorn modernes Inh.-verz.</p><p>Hinten Reg.</p><p>Vorn Exlibris Leu Nr.</p></additions><bindingDesc><p>Pappband (Rücken mit Leinwand geflickt).</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 932.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4f3a0557c74a4cdb838926fe7a106339">Ms L 4: Collectanea varia praeprimis Tigurina</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">Joh. Leu</persName><note type="rolle">Zusammenstellender (com); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

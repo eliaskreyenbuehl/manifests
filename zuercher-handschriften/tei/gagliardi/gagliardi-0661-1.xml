@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0661-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband: Werke von Bullinger und Joh. Zimmermann.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0661-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 419</idno><altIdentifier type="catalog"><idno>G 419.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband: Werke von Bullinger und Joh. Zimmermann.</title><origDate notBefore="1500" notAfter="1599">(15. .)</origDate></head>
+<msContents><summary>Kopienband: Werke von Bullinger und Joh. Zimmermann.</summary><msItem n="1"><author>Hch Bullinger</author>: <quote>De lectione sacrarum litterarum,</quote> 1532. <locus from="1" to="15">Bl. 1-15</locus></msItem><msItem n="2"><author>Hch Bullinger</author>: <title>Suma Sermonum in Amos</title>, 1534. <locus from="17" to="34">Bl. 17-34</locus></msItem><msItem n="3"><author>Joh. Xylotectus</author> (Zimmermann): <title>Evangelienharmonie</title> in Distichen, mit einem Nachwort; am Schluss <quote>Scriptum 9 februarii se.</quote> Bl. 37-44 <quote>Appolonie in Höng ano 1526.</quote></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 14/9. (15. .). 44 später bez. Bll.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 661.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/64aff011f57c4d6cb214ca1092d897bf">Ms G 419: Kopienband: Werke von Bullinger und Joh. Zimmermann</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118517384">Bullinger, Heinrich</persName><persName type="druck" cert="high">Hch Bullinger</persName><note type="rolle">Verfasser (aut)</note></person><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/119878208">Zimmermann, Johannes</persName><persName type="druck" cert="high">Joh. Zimmermann</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

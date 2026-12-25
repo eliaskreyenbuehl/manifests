@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-233">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Petrus de Herenthals: Collectarius super librum Psalmorum.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-233" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stiftsbibliothek</collection><idno>Ms. Car. C 8</idno><altIdentifier type="catalog"><idno>233</idno></altIdentifier></msIdentifier>
+<head><title>Petrus de Herenthals: Collectarius super librum Psalmorum.</title><origDate when="1435">15. Jahrh. (1435)</origDate></head>
+<msContents><summary><author>Petrus de Herenthals</author>: <title>Collectarius super librum Psalmorum</title>.</summary><note>Voraus:</note><msItem n="a">(<locus from="1r" to="2v">1ʳ–2ᵛ</locus>) <quote>Patri reverendo dominoque meo karissimo, domino Johanni de Arckel ... Petrus prior ...;</quote></msItem><msItem n="b">(<locus from="2v" to="3v">2ᵛ–3ᵛ</locus>) <author>Hugo de s. Victore</author> <title>Liber de virtute orandi</title>: <quote>Quosdam vero.</quote> (<bibl>Hain, 8366</bibl>)</msItem><msItem>(<locus from="3v">Bl. 3ᵛ</locus>) <incipit>Sequitur psalmus primus: Beatus vir ... Jeronimus. Psalterium est quasi magna domus</incipit> ~ (<locus from="217v">217ᵛ</locus>) <explicit>Fac nos eterne salutis amator ... in secula seculorum. Amen. Explicit ...</explicit></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="chart"><support>Pap.</support><extent><measure type="leavesCount" quantity="218">218 Bl.²</measure><dimensions unit="cm"><note>40,3x29,5 cm.</note></dimensions></extent></supportDesc></objectDesc><decoDesc><p>Blaue und rote Anfangsbuchstaben. Rote Autorennamen. Grössere Zierbuchstaben: 1ʳ, 167ʳ.</p></decoDesc><bindingDesc><p>Holzdeckel mit weissem Leder (beschädigt) überzogen. Zwei Schliessen verloren.</p></bindingDesc></physDesc>
+<history><origin>(<locus from="218r">218ʳ</locus>): <quote>Explicit Collectarius ... finitus per fratrem Petrum de Herenthals, canonicum et priorem Floreffien. Premonstr. Ordinis. Anno incarnacionis domini MCCCLXXIIIJº</quote> in mense Januarii <quote>die IIIIᵗᵃ. sed procurante domino Johanne Stephani canonico Abbacie Thur. per me Bernhardum Walkam fratrem Johanitarum ord. scriptura inchoatus et completus Anno domini MCCCCXXXVᵗᵒ. mensis Januarii die quinta decima Jud. XIIIᵃ.</quote> —</origin></history>
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 233, S. 96.</bibl></source></recordHist></adminInfo><listBibl>Vgl. <bibl>Silvain Balau, Les sources de l’histoire de Liège au moyen âge. Etude critique (1903) S. 585-590.</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/1e28c74ccbdd42af95f5401962da2d64">ZBcollections: Petrus de Herenthals: Collectarius super librum Psalmorum</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC1e28c74ccbdd42af95f5401962da2d64">swisscollections: Petrus de Herenthals: Collectarius super librum Psalmorum</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

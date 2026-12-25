@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0394-15">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Erläuterungen zu antiken Autoren und zum Neuen Testament: 433-434: zu Xenophons Memorabilia Socratis, 1809 und 1812; 435: zu Platos Phaidon; 436: zu Theophrast, 1805.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0394-15" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Jakob Hottinger</collection><idno>Ms C 433 | Ms C 434 | Ms C 435 | Ms C 436 | Ms C 437 | Ms C 438 | Ms C 439 | Ms C 440 | Ms C 441 | Ms C 442 | Ms C 443 | Ms C 444 | Ms C 445 | Ms C 446 | Ms C 447</idno><altIdentifier type="catalog"><idno>C 433-447:</idno></altIdentifier></msIdentifier>
+<head><title>Erläuterungen zu antiken Autoren und zum Neuen Testament: 433-434: zu Xenophons Memorabilia Socratis, 1809 und 1812; 435: zu Platos Phaidon; 436: zu Theophrast, 1805.</title><origDate notBefore="1784" notAfter="1812"></origDate></head>
+<msContents><summary>Erläuterungen zu antiken Autoren und zum Neuen Testament: 433-434: zu Xenophons Memorabilia Socratis, 1809 und 1812; 435: zu Platos Phaidon; 436: zu Theophrast, 1805.</summary><msItem><note>437 : zu Platos Alcibiades II, 1811 ; zu Platos Staat, 1812; 438: zum 1. Brief des Johannes, 1811; 439-441 : zur Institutio interpretis N. T. von Joh. Aug. Ernesti, 1803; 442: zur Ilias (1789); zu Xenophons Memorabilien (1802); zu Cebes (1801); zu Xenophons Apologie des Sokrates; 443: zu Platos Eutyphron (1807), Alcibiades I, Hippias major (1803), Euthydemos (1808), Phaidon (1810), Apologia Socratis (1808); 444: zu den Annalen des Tacitus; zu Velleius Paterculus (1784); metrische deutsche Uebersetzung von Vergils Aeneis Buch I und II. 445: zur Institutio interpretis N. T. von Joh. Aug. Ernesti.</note></msItem><msItem><note>446 : zu verschiedenen Büchern des Neuen Testamentes (u. a. Apostelgeschichte, 1789; Philipperbrief, 1796; Jacobusbrief, 1803);</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 394.</bibl></source></recordHist><note type="bereinigung">Text gekürzt, Folgeeinträge abgetrennt (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/cba2745f527e47fab8753335dd953b74">Ms C 431 - 447: Philologischer Nachlass von Johann Jakob Hottinger (1750-1819)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

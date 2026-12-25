@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1278-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelbände: Schriftstücke zur Verwaltung der ennetbirgischen Vogteien, ca. 1718-27.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1278-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 274</idno><altIdentifier type="weitere"><idno>Ms S 275</idno></altIdentifier><altIdentifier type="catalog"><idno>S 274-275.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelbände: Schriftstücke zur Verwaltung der ennetbirgischen Vogteien, ca. 1718-27.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelbände: Schriftstücke zur Verwaltung der ennetbirgischen Vogteien, ca. 1718-27.</summary><msItem><note>Inhalt: Gesandtschaftsberichte, Briefe an den Statthalter in Mailand und den König von Spanien, Briefe an Joh. Fries und andere.</note></msItem><msItem><note type="ueberlieferung">Die Briefe Originale, die Akten teilweise Kopien.</note></msItem><msItem><note>Einzelne Drucke.</note></msItem><msItem><note>I: 1718-21. II: 1722-27, mit älteren Stücken (von 1719 an).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 35/22. (17..). 2 Bde; I: 181 Stücke; II: 220 Stücke.</extent></supportDesc></objectDesc><additions><p>Gelegentlich Vermerke von J. J. Simler und Wilpert Zoller.</p></additions><bindingDesc><p>Orig.-Halbperg.-bände.</p></bindingDesc></physDesc><history><provenance>Teilweise aus dem Nachlasse von BM Joh. Fries.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1278.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/e532f507f364498cba05cf17272a90e6">Ms S 274 - 275: Schriftstücke zur Verwaltung der ennetbirgischen Vogteien. Sammelbände</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

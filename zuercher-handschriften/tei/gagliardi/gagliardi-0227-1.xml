@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0227-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband, enthaltend Traktate des Joh. Hch Sattler, genannt Wyssenburg, aus Basel, ca. 1641/42.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0227-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms B 121</idno><altIdentifier type="former"><idno>466</idno></altIdentifier><altIdentifier type="catalog"><idno>B 121 (466).</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband, enthaltend Traktate des Joh. Hch Sattler, genannt Wyssenburg, aus Basel, ca. 1641/42.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Sammelband, enthaltend Traktate des <author>Joh. Hch Sattler</author>, genannt Wyssenburg, aus Basel, ca. 1641/42.</summary><msItem n="1"><title>Handtspiegell der Wundern Gottes</title>, <quote>darinnen gegengestellt zů ersechen, was der allmechtige Gott biß dato einer ... Eydtgnoschafft für</quote> ein <quote>freyen, mechtigen Bundt ... verlichen ... sie zu vergleichen unuberwündtlichen ... Fortifikationswerckh ...,</quote> 1641. -<note>Hierauf: drei Vorreden.</note></msItem><msItem n="2"><title>Grundtliche Propheceyung der Pausauhnen Gottes</title>, <quote>das ist deß Wächters Stimm zům Wachen unnd Bätten der Gefahren … inn Zerrüttung deß guldenen Fridens</quote> ..., 1642. -</msItem><msItem n="4">Vorrede, wahrscheinlich zu Nr. 5. -</msItem><msItem n="5"><title>Von den aller künstlichsten</title> <quote>in verjüngten geometrischen Måßstaab</quote> ... <quote>ordenlich eingerichten materialischen Visierungen oder Modellen</quote> ... etc. -<note>Ueber Befestigungskunst. <locus from="86" to="95">Bl. 86-95</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/15. (16..). 95 später bez. Bll. Nr. 4 Dr., mit handschriftlichen Zusätzen zum Titel, sowie Zusätzen und einer Federzeichnung am Ende.</extent><collation><p>Davor ein Bl. herausgeschnitten. Bl. 80-84</p></collation></supportDesc></objectDesc><handDesc><p>Reinschriften von einer Hand.</p></handDesc><decoDesc><p>Im Text Federzeichnungen symbolischen Inhalts, z. T. in Beilage. Bl. 1-33</p><p>Mit Federzeichnungen, z. T. symbolischen Inhalts, so auf dem Titelbl. Bl. 35-54</p></decoDesc><bindingDesc><p>Orig.-einband: Sammet.</p></bindingDesc></physDesc><history><origin>Nach dem Titel Widmung an BM. und Rat von Zürich, mit dessen Wappen in Federzeichnung.</origin></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 227.</bibl></source></recordHist></adminInfo><surrogates><bibl type="digitalisat" source="#e-manuscripta"><ref target="https://doi.org/10.7891/e-manuscripta-134864">e-manuscripta: Ms B 121</ref> · <ref type="iiif-manifest" target="https://www.e-manuscripta.ch/i3f/v20/3661284/manifest">IIIF-Manifest</ref></bibl></surrogates><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/958f3b41a6864514abd1bcf5c9232eb3">Ms B 121: Sammelband mit Traktaten des Johann Heinrich Sattler genannt Wyssenburg aus Basel</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

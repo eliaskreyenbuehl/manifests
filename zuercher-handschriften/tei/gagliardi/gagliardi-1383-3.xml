@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1383-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelmappen: zürcherische Verwaltung.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1383-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms T 127</idno><altIdentifier type="weitere"><idno>Ms T 127a</idno></altIdentifier><altIdentifier type="catalog"><idno>T 127 &amp; a.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelmappen: zürcherische Verwaltung.</title></head>
+<msContents><summary>Sammelmappen: zürcherische Verwaltung.</summary><msItem><note>2 Mappen: T 127 = Nr. 1-8; T 127a = Nr. 9-14. Hauptinhalt: Schriftstücke betr. die Zehntenordnung in Zürich, ca. 1600-1775 (Nr. 1); Petition gegen den Wiederaufbau der explodierten Pulvermühle (Nr. 1b; Orig.); Gutachten betr. Anschaffung von Munition, 1738 (Nr. 1 c) ; Tabellen über die Erträgnisse des trockenen Zehntens, 1771-72 und 1774-80 (Nr. 2) ; Brandassekuranz und Strassenbeleuchtung in Zürich, ca. 1779 (Nr. 3); Ertrag der von Zürich vergebenen geistlichen Pfründen, geschätzt 1788 (Nr. 5); Einkünfte verschiedener Pfründen: Gachnang, Bonstetten (1548), Maschwanden, Knonau, Rifferswil etc. (Nr.5a) ; Beilagen zum Bericht von alt Ratsherr v. Meiss über die Gemeindegüter des Kantons Zürich, 1798 (Nr. 6) ; <quote>Richesses de l'état</quote> (Nr. 7 ; über Steuerverteilung) ; Schriftstücke betr. die Papiermühle, 1552-1643 (Nr. 8), die Spitalrechnung, 1795-1806 (Nr. 9-10), das Seckelamt, ca. 1770-79 (Nr. 11; Nachlass von Sekkelmeister Landolt) ; Brotschatzungstabelle, 1822 (Nr. 14).</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1383.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/31aa22dd4aca4c04a754a0bbc03119a7">Ms T 127 &amp; a: Zürcherische Verwaltung, Sammelmappe</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="beteiligt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136255507">Landolt, Johann Heinrich</persName><persName type="druck" cert="medium">Landolt</persName><note type="rolle">Beteiligt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

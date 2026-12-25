@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0933-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Der Statt Zürich freyen Grichts Ord- nungen und Satzungen. Item ein kurzen Ynhalt der Satzungen eines ehrsamen Ehe- Grichts und die Ordnungen umb den Pfundtschiling und Abzug ... zůsam̄en geordnet und geschriben von Johan Rudolff Steiner ... Anno 1676.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0933-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 5</idno><altIdentifier type="catalog"><idno>L6.</idno></altIdentifier></msIdentifier>
+<head><title>Der Statt Zürich freyen Grichts Ord- nungen und Satzungen. Item ein kurzen Ynhalt der Satzungen eines ehrsamen Ehe- Grichts und die Ordnungen umb den Pfundtschiling und Abzug ... zůsam̄en geordnet und geschriben von Johan Rudolff Steiner ... Anno 1676.</title><origDate when="1676">1676</origDate></head>
+<msContents><summary><title>Der Statt Zürich freyen Grichts Ord- nungen und Satzungen</title>. <quote>Item ein kurzen Ynhalt der Satzungen eines ehrsamen Ehe- Grichts und die Ordnungen umb den Pfundtschiling und Abzug ... zůsam̄en geordnet und geschriben von</quote> <author>Johan Rudolff Steiner</author> ... <quote>Anno 1676.</quote></summary><msItem><note>Hauptinhalt: S.1—327: Freie Gerichtsordnung.</note></msItem><msItem><note>S. 355—395: Ehegerichtssatzung.</note></msItem><msItem><note>S. 409—435: Pfundschilling und Abzug.</note></msItem><msItem><note>S.274ff. Druck.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/20. 1676.</extent></supportDesc></objectDesc><additions><p>Vorn eingehendes Inh.-verz. zu den einzelnen Teilen. -</p><p>Hierauf ein zweites Inh.-verz. von einer Hand des 18. oder 19. Jahrh.'s.</p></additions><bindingDesc><p>Orig.-einband: Perg. 11 unbez. Bll. + 435 später bez. SS. + 4 unbez. Bll. Autogr. Zahlreiche Nachträge von einer späteren Hand, meist betr. das 17. Jahrh.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 933.</bibl></source></recordHist><note type="bereinigung">Signatur berichtigt (claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/2b48f143438a4952a3e20ab4fa039201">Ms L 5: Der Statt Zürich freyen Grichts Ordnungen und Satzungen. Item ein kurzen Ynhalt der Satzungen eines ehrsamen Ehe-Grichts und die Ordnungen umb den Pfundtschiling und Abzug / Sammlung von Hans Rudolf S</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

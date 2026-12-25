@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0653-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Anonyme Zürcher- und Schweizerchronik von ca. 1540.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25, einzelne Stücke claude-opus-5-6), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0653-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 401a</idno><altIdentifier type="catalog"><idno>G 401a.</idno></altIdentifier></msIdentifier>
+<head><title>Anonyme Zürcher- und Schweizerchronik von ca. 1540.</title><origDate notBefore="1500" notAfter="1599">(15..)</origDate></head>
+<msContents><summary>Anonyme Zürcher- und Schweizerchronik von ca. 1540.</summary><msItem><note type="ueberlieferung">Im ganzen ident. mit Ms S 409 Nr. 1 (<bibl>vgl. über diese Handschrift Luginbühl im Jahrb. f. Schweizer Gesch. Bd 32</bibl>).</note></msItem><msItem><note>Die Zürcher Ratslisten infolge des Textverlustes am Anfang erst mit 1276 einsetzend.</note></msItem><msItem><note>Vom Abschnitt <quote>Vonn der</quote> [ !] <quote>Verlurst vor Winterthur...</quote></note></msItem><msItem><note>(Bl. 17V = Ms S. 409 Nr. 1 S. 19) nur der Anfang des ersten Satzes, dann eine Seite leer gelassen.</note></msItem><msItem><note>Im Abschnitt <quote>Brunstenn</quote> folgen nach <quote>Rorbis</quote> (= Ms S 409 Nr. 1 S. 73) noch vier weitere, bei denen aber nur der Ortsname <quote>(Wängi im Allgöw, Rägisperg, Oberoringen, Yestetten)</quote> und bei den ersten drei die unvollständige Jahrzahl 15(..) hinzugefügt ist. Bl. 68r nach dem Abschnitt über den ersten Bund der Eidgenossen die Ueberschrift <quote>Schaffhusen,</quote> dann eine Seite leer.</note></msItem><msItem><note>Bl. 86r ff. werden die verschiedenen Kategorien der Preisgewinner <quote>(Krantz Schütz</quote> usw.) mit Ueberschriften versehen, während Ms S 409 nur den Raum dazu freilässt.</note></msItem><msItem><note>Nach dem <quote>Berner Krieg mit Saphoy</quote> folgen Bl. 121-128 Nachträge über die Jahre 1457-1460, besonders über die Belagerung von Winterthur, infolge des Verlustes am Schluss unvollständig.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/16. (15..). 119 urspr. (<locus from="10" to="128">10-128</locus>) bez. Bll. (Bl. 1-9 und Schluss verloren).</extent><collation><p>Versetzung: Bl. 73 zwischen Bl. 28 und 29.</p></collation></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 653.</bibl></source></recordHist><note type="bereinigung">zerfallene Absätze durch PP-OCR ersetzt (Druck gelesen, claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/8992921510cd41d381ee83252f905cf8">Ms G 401a: Anonyme Zürcher- und Schweizerchronik</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

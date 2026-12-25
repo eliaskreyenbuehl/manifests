@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1724-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Heinrich Bullinger (f 1813) : Schweizerisches Wappenbuch.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1724-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z II 686</idno><altIdentifier type="weitere"><idno>Ms Z II 687</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 688</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 689</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Z II 690</idno></altIdentifier><altIdentifier type="catalog"><idno>Z II 686-690.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Heinrich Bullinger (f 1813) : Schweizerisches Wappenbuch.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Joh. Heinrich Bullinger</author> (f 1813) : <title>Schweizerisches Wappenbuch</title>.</summary><msItem><note>I (<locus from="686">686</locus>): Kanton Zürich. -</note></msItem><msItem><note>Titelblatt: <quote>Waapen aller Menschen.</quote></note></msItem><msItem><note>Bl. 1-285. II (<locus from="687">687</locus>) : Kantone Bern und Luzern. -</note></msItem><msItem><note>Bl. 286-554. III (<locus from="688">688</locus>) : Uebrige Kantone. -</note></msItem><msItem><note>Bl. 555-878. IV (<locus from="689">689</locus>): Zugewandte und Untertanen. -</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 25/22. (17..).</extent></supportDesc></objectDesc><decoDesc><p>Wappen koloriert und nach Familiennamen alphabetisch geordnet.</p></decoDesc><additions><p>Vorn Register.</p><p>Vorn Register.</p><p>Vorn Exlibris Emanuel O. Falkeisen. Bl. 879-1237.</p><p>V (<locus from="690">690</locus>): Register zu allen 4 Bänden. - 500 SS.</p></additions><bindingDesc><p>Lederbände mit Goldpressung.</p><p>Rückentitel : <quote>Armoires hélvétiques.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1724.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="sammlung"><ref target="https://zbcollections.ch/home/#/content/58b30a344bf44c0d9bd2e5d88ce2987d">Ms Z I - XIV, LKR: Handschriftensammlung der Zentralbibliothek Zürich</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

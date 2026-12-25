@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1558-1-u01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sprüche (autogr.; datiert), auf losen Blättern, nach Stichworten geordnet; die Stichworte alphabetisch in Schachteln mit der Rückaufschrift Bibliothek von Gedanken zusammengestellt.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1558-1-u01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Caspar Lavater</collection><idno>Lav. Ms 119 | Lav. Ms 119a | Lav. Ms 119b | Lav. Ms 119c | Lav. Ms 119d | Lav. Ms 119e | Lav. Ms 119f | Lav. Ms 119g | Lav. Ms 119h | Lav. Ms 119i | Lav. Ms 119j | Lav. Ms 119k | Lav. Ms 119l | Lav. Ms 119m | Lav. Ms 119n | Lav. Ms 119o | Lav. Ms 119p | Lav. Ms 119q | Lav. Ms 119r | Lav. Ms 119s | Lav. Ms 119t | Lav. Ms 119u | Lav. Ms 119v | Lav. Ms 119w | Lav. Ms 119x | Lav. Ms 119y | Lav. Ms 119z | Lav. Ms 119aa | Lav. Ms 119ab | Lav. Ms 119ac | Lav. Ms 119ad | Lav. Ms 119ae | Lav. Ms 119af | Lav. Ms 119ag | Lav. Ms 119ah | Lav. Ms 119ai | Lav. Ms 119aj | Lav. Ms 119ak | Lav. Ms 119al | Lav. Ms 119am | Lav. Ms 119an | Lav. Ms 119ao | Lav. Ms 119ap | Lav. Ms 119aq | Lav. Ms 119ar | Lav. Ms 119as | Lav. Ms 119at | Lav. Ms 119au | Lav. Ms 119av | Lav. Ms 119aw | Lav. Ms 119ax | Lav. Ms 119ay | Lav. Ms 119az | Lav. Ms 119ba | Lav. Ms 119bb | Lav. Ms 119bc | Lav. Ms 119bd | Lav. Ms 119be | Lav. Ms 119bf | Lav. Ms 119bg | Lav. Ms 119bh | Lav. Ms 119bi | Lav. Ms 119bj | Lav. Ms 119bk | Lav. Ms 119bl | Lav. Ms 119bm | Lav. Ms 119bn | Lav. Ms 119bo | Lav. Ms 119bp | Lav. Ms 119bq</idno><altIdentifier type="catalog"><idno>119 &amp; a bq</idno></altIdentifier></msIdentifier>
+<head><title>Sprüche (autogr.; datiert), auf losen Blättern, nach Stichworten geordnet; die Stichworte alphabetisch in Schachteln mit der Rückaufschrift Bibliothek von Gedanken zusammengestellt.</title></head>
+<msContents><summary>Sprüche (autogr.; datiert), auf losen Blättern, nach Stichworten geordnet; die Stichworte alphabetisch in Schachteln mit der Rückaufschrift Bibliothek von Gedanken zusammengestellt.</summary></msContents><physDesc><objectDesc><supportDesc><extent>67 Schachteln.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1558.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1558-1 (Regel, Nachlass)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/0ea978828fd44dd4a0053a2eda5331af">FA Lavater Ms 1 - 606: Dokumente von Johann Caspar Lavater (1741-1801) aus dem Besitz Georg Finsler (1819-1899)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

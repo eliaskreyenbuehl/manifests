@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1225-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband, grösstenteils den Sennberg Langmatt bei Günsberg betreffend.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1225-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms P 6341</idno><altIdentifier type="catalog"><idno>P 6341.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband, grösstenteils den Sennberg Langmatt bei Günsberg betreffend.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Sammelband, grösstenteils den Sennberg Langmatt bei Günsberg betreffend.</summary><msItem><note>11 + 33 später bez. Bll. Hauptsächlich Urbarauszüge, 17.-18. Jahrhundert; auf den später vorgesetzten Blättern I-II Ergänzungen dazu.</note></msItem><msItem><note>Bl. 23v—24v: Verzeichnis der im Nachlasse von Schultheiss Ludw. Jos. Bened. Tugginer am 1.Juni 1796 gefundenen Schriftstücke, angelegt von V. J. Pfluger, Altlandschreiber.</note></msItem><msItem><note>Auf den letzten Blättern, von hinten nach vorn beschrieben, Notizen über Korrespondenzen, 1706-99.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 21/17. (17..).</extent><collation><p>Zwischen Bl. 8 und 9: 3 Bll. herausgeschnitten.</p></collation></supportDesc></objectDesc><decoDesc><p>Bl. 5v: Lageskizze der verschiedenen Anteile (Propst Glutz, Gibeli, Surbeck, Frl. Tugginer, von Rollis ze Berg, Elisabeth Glutz geb. Tugginer).</p></decoDesc><bindingDesc><p>Halblederband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1225.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/3ed03bd86f4c4107996ffa851e286eb4">Ms P 6341: Dokumente betreffend den Sennberg Langmatt bei Günsberg. Sammelband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

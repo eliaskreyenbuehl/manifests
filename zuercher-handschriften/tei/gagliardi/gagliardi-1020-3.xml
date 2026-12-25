@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1020-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband zur Geschichte der schweizerischen Politik im 17. Jahrhundert.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1020-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 438</idno><altIdentifier type="catalog"><idno>L438.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband zur Geschichte der schweizerischen Politik im 17. Jahrhundert.</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary>Kopienband zur Geschichte der schweizerischen Politik im 17. Jahrhundert.</summary><msItem n="1">Widerlegung des österreich-freundlichen Pamphlets: ,Das entlarvte Schweizerland', ca. 1680 (s. Haller V Nr. 1333). <locus from="1" to="86">Bl. 1-86</locus></msItem><msItem n="2"><author>Joh. Rud. Wettstein</author>, Prof. eloqu. in Basel: <title>Schutzreden der schweitzerischen Treuw</title>, geh. an der Universität Basel, 1681. <locus from="1" to="36">Bl. 1-36</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/16. (16..).</extent></supportDesc></objectDesc><additions><p>Exlibris Nr. 1 J. Leu.</p></additions><bindingDesc><p>Orig.-einband: Perg. 89+36 urspr. bez. Bll. Auf dem Titelbl.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1020.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b999cae340294723be174d8a9d1c5fbd">Ms L 438: Kopienband zur Geschichte der schweizerischen Politik im 17. Jahrhundert.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/100704514">Wettstein, Johann Rudolf</persName><persName type="druck" cert="high">Joh. Rud. Wettstein</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1495-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Fortsetzung des Acten-Protokolls der lobl. Gesellschaft bleibender Freunde...,</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1495-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms W 100u</idno><altIdentifier type="catalog"><idno>W 100 u.</idno></altIdentifier></msIdentifier>
+<head><title>Fortsetzung des Acten-Protokolls der lobl. Gesellschaft bleibender Freunde...,</title><origDate when="1855">1855.</origDate></head>
+<msContents><summary>Fortsetzung des Acten-Protokolls der lobl. Gesellschaft bleibender Freunde...,</summary></msContents><physDesc><objectDesc><supportDesc material="chart"><extent> <quote>1835-49.</quote> <quote>Pp. 35/21. 1855.</quote> <quote>150 urspr. bez. SS. Angefangen am 14. Juli 1835 vom Aktuar, Stadtgerichtsschreiber Kd Keller.</quote></extent></supportDesc></objectDesc><bindingDesc><p><quote>Lederband.</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1495.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/d5ff1c7e97054ebfb03aa3e04448c56e">Ms W 100u: Fortsetzung des Acten-Protokolls der lobl. Gesellschaft bleibender Freunde</ref></bibl></listBibl><listBibl><bibl><quote>Vgl. Ms W 100 t.</quote></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

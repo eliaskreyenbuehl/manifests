@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0089-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Waser: Historia Synodi nat[io- nalis] Dordracenae..., 1618/19. (Haller III Nr. 492).</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0089-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 108</idno><altIdentifier type="weitere"><idno>Ms A 109</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms A 110</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms A 111</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms A 112</idno></altIdentifier><altIdentifier type="former"><idno>B 106-110</idno></altIdentifier><altIdentifier type="former"><idno>582-586</idno></altIdentifier><altIdentifier type="catalog"><idno>A 108-112 (B 106-110; 582-586).</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Waser: Historia Synodi nat[io- nalis] Dordracenae..., 1618/19. (Haller III Nr. 492).</title><origDate notBefore="1600" notAfter="1699">(16..)</origDate></head>
+<msContents><summary><author>Joh. Hch Waser</author>: <title>Historia Synodi nat[io- nalis] Dordracenae</title>...,  1618/19. (Haller III Nr. 492).</summary><msItem><note><quote>Mit zahlreichen Aktenstücken.</quote></note></msItem><msItem><note type="ueberlieferung"><quote>Ueberwiegend autogr. Lat. Die Titelblätter Kupferstich- oder Holzschnittumrahmungen, die Titel handschriftlich.</quote></note></msItem><msItem><note><quote>6 Bücher: Bd I (Ms A 108) = Buch; 1 II (Ms A 109) = Buch 2 und 3; III (Ms A 110) = Buch 4; IV (Ms A 111) = Buch 5 ; V (Ms A 112) = Buch 6. Verz. der Drucke und Versetzungen vorn in den einzelnen Bänden.</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. ca. 20/16. (16..).</quote></extent></supportDesc></objectDesc><additions><p><quote>Register und Inh.-verzeichnisse über alle Bände vorn in Ms A 108. Einzelregister oder Inh.-verzeichnisse vor den einzelnen Büchern.</quote></p></additions><bindingDesc><p><quote>Orig.-einbände: Perg. 5 Bde; I: 444 urspr. bez. SS. (davor 75 später bez. SS. Reg. und Inh.-verz.), II: 332+353 urspr. bez. SS., III: 667 urspr. bez. SS., IV: 553 urspr. bez. SS., V: 300 urspr. bez. SS. (Rest leer).</quote></p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 89.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/24cd6fa7917e4cdd9195be834a2fa647">Ms A 108-112: Historia Synodi nat[ionalis] Dordracenae..., 1618/19</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Waser</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

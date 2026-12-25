@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1794-4">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Medizinisch-chirurgische Gesellschaft und Vorläufer.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1794-4" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Z VII 26</idno><altIdentifier type="weitere"><idno>Ms Z VII 26a</idno></altIdentifier><altIdentifier type="catalog"><idno>Z VII 26 &amp;a.</idno></altIdentifier></msIdentifier>
+<head><title>Medizinisch-chirurgische Gesellschaft und Vorläufer.</title><origDate notBefore="1803" notAfter="1837">1803–1837</origDate></head>
+<msContents><summary>Medizinisch-chirurgische Gesellschaft und Vorläufer.</summary><msItem>26 : Plan zur Anlegung einer Sammlung medizinischer Kupferwerke, 1803; Rechnungen über Einnahmen und Ausgaben für die anatomisch-pathologische Kupfersammlung, 1804- 1805 ; Einrichtungen und Gesetze der Medizinisch-chirurgischen Gesellschaft, 12. Jan. 1810; Korrespondenzen und Krankenberichte, 1810- 1811. -</msItem><msItem>26a: Sitzungsprotokolle der 34.-40. Versammlung der Medizinisch-chirurgischen Gesellschaft, 1827-30; Mitgliederverzeichnis, 1826-37; erneuerte Statuten, 28. Mai 1832 usw. -</msItem></msContents><physDesc><objectDesc><supportDesc><extent>1 Mappe. 1 Mappe.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1794.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/e07aad74ec1540a49bc66a6e6cdd6a4a">Ms. Z VII 26 &amp; a, 29 - 33 &amp; a - b: Medicinisch-Chirurgische Gesellschaft des Kantons Zürich : Körperschaftsarchiv</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

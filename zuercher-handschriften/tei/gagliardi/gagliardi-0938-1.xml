@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0938-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Hch Waser: Vollkomne Abschrift deß Urbars umb das Turgöw, 1648.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0938-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 14</idno><altIdentifier type="catalog"><idno>L 14.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Hch Waser: Vollkomne Abschrift deß Urbars umb das Turgöw, 1648.</title><origDate when="1648">1648</origDate></head>
+<msContents><summary><author>Joh. Hch Waser</author>: Vollkomne Abschrift deß Urbars umb das Turgöw,  1648.</summary><msItem><note type="ueberlieferung"><quote>9 unbez. Bll. + 619 meist urspr. bez. SS. Nach dem Exemplar der Stadtkanzlei, das seinerzeit nach den Originalen zu Baden und Frauenfeld angelegt wurde.</quote></note></msItem><msItem><note><quote>Hauptinhalt: Abschiede, Verordnungen, Schiedssprüche und Urkunden betr. Grenzbereinigungen, Gerichtsbarkeit, Zollwesen, Gefälle, Beschwerden der Bevölkerung an die Orte, Erbrecht, Rechtspflege, Wucher, Abzug, Fürkauf, Umgeld, Eidesformeln, Verträge mit dem Bischof von Konstanz und andern, religiöse Fragen, Jahrrechnung, Kriegsordnung, Landvogtverzeichnis, Uebersicht des Gerichtsstands für die einzelnen Dörfer etc. Von S. 560 z. T. Nachträge von anderen Händen (bis 1668).</quote></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent><quote>Pp. 31/20. 1648.</quote></extent></supportDesc></objectDesc><additions><p><quote>Titelbl. Perg. mit Exlibris Nr. 1 von J. Leu.</quote></p><p><quote>Vorn chronol. angelegtes Inh.-verz. -</quote></p></additions><bindingDesc><p><quote>Orig.-einband: Leder mit Goldpressung, Wappen W's und Initialen</quote> HHW.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 938.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/2f7a3264af4040448e2e87e0c8eeef7c">Ms L 14: Vollkomne Abschrift deß Urbars umb das Turgoüw</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139095349">Waser, Johann Heinrich</persName><persName type="druck" cert="high">Joh. Hch Waser</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

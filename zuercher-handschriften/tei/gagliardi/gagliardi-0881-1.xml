@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0881-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Hans Wilpert Zoller: Allhiesiges Statt- und Erb-Recht, wie auch der Graf- schaft Kyburg Offnung, Recht und altes Herkomen. In gegenwertiges Com- pendium verfasset von Hs. Wilpert Zoller, St[adt]sch[reibe]r, a.o 1729.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0881-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms J 376</idno><altIdentifier type="catalog"><idno>J 378.</idno></altIdentifier></msIdentifier>
+<head><title>Hans Wilpert Zoller: Allhiesiges Statt- und Erb-Recht, wie auch der Graf- schaft Kyburg Offnung, Recht und altes Herkomen. In gegenwertiges Com- pendium verfasset von Hs. Wilpert Zoller, St[adt]sch[reibe]r, a.o 1729.</title><origDate when="1729">1729</origDate></head>
+<msContents><summary><author>Hans Wilpert Zoller</author>: <title>Allhiesiges Statt- und Erb-Recht</title>, <quote>wie auch der Graf- schaft Kyburg Offnung, Recht und altes Herkomen. In gegenwertiges Com- pendium verfasset von Hs. Wilpert Zoller,</quote> St[adt]sch[reibe]r, a.o <quote>1729.</quote></summary><msItem n="1">Stadtrecht. 172 SS.</msItem><msItem n="2">Erbrecht. 33 SS.</msItem><msItem n="3">Recht der Grafschaft Kyburg. 257 SS.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 16/10. 1729. 172 + 33 + 257 urspr. bez. SS. Innerhalb der einzelnen Abteilungen nach Materien alphab. geordnet.</extent></supportDesc></objectDesc><additions><p>Je vorher Inhaltsverzeichnisse, resp. Reg. Autogr.</p><p>Vorn Exlibris Zoller.</p></additions><bindingDesc><p>Orig.-einband : gepr. Leder mit Metallschliessen.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 881.</bibl></source></recordHist><note type="bereinigung">Signatur berichtigt (claude-opus-5-6)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/23caff663be44837ba691a95817efb8b">Ms J 376: Allhiesiges statt und Erb-Recht, wie auch der Grafschaft Kyburg Offnung, Recht und altes Herkomen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="scr com" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1047791412">Zoller, Hans Wilpert</persName><persName type="druck" cert="high">Hans Wilpert Zoller</persName><note type="rolle">Schreiber (scr); Zusammenstellender (com)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0006-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>[Hch Brennwald]: Schweizerchronik bis zum Jahr 1437.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0006-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms A 6a</idno><altIdentifier type="catalog"><idno>A 6a.</idno></altIdentifier></msIdentifier>
+<head><title>[Hch Brennwald]: Schweizerchronik bis zum Jahr 1437.</title><origDate when="1522">1522</origDate></head>
+<msContents><summary><author>[Hch Brennwald]</author>: <title>Schweizerchronik</title> bis zum Jahr 1437.</summary><msItem><note type="ueberlieferung">Teilkop. von der Hand des Ludw. Edlibach, 1522 geschrieben (s. Bl. 231V); das Orig. in Ms A 56. Ueber die Hs. im Einzelnen s. die Ausgabe R. Luginbühls Bd II S. 658/59 (die Kop. reicht bis Bl. 236V des Orig. und Bd II S. 13 des Dr.).</note></msItem><msItem><note>In dem Schlussabschnitt seiner Kop. (<locus from="231">Bl. 231</locus>) verweist der Schreiber für die Fortsetzung der Erzählung (alter Zürichkrieg etc. bis 1500) auf die zeitlich sich anschliessende Chronik seines Vaters Gerold Edlibach (s. Ms A 75).</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 30/21. 1522. 238 urspr. bez. Bll. (vorn 5 unbez. Bll.), unten Lagenbezeichnung.</extent></supportDesc></objectDesc><decoDesc><p>Eine verwandte Hs., ebenfalls von Ludwig Edlibachs Hand, in Ms A 74. Häufige Verwendung von Rot für Titel etc. Auf manchen Blättern Raum für Bilder ausgespart, einzelne, so Bl. 35', 62, 63', ausgeführt.</p></decoDesc><additions><p>Vorn Inh.-übersicht.</p><p>Auf Bl. 232-238 finden sich später hinzugefügte Aufzeichnungen Ludw. Edlibachs über die Jahre 1523-30, mit einem Auszug aus dem ersten Kappelerfrieden.</p><p>Auf der Innenseite des hinteren Deckels Familienaufzeichnungen desselben.</p></additions><bindingDesc><p>Orig.-einband: gepr. Leder mit Metallschliessen.</p></bindingDesc></physDesc><history><provenance>Frühere Besitzer: Ludw. und Joh. Edlibach, Hans Edlibach 1607, Marx Escher 1658 (s. Innenseite des vordern Deckels und Vorsatzbl.).</provenance><provenance>Geschenk von Prof. L. Donati, 1911.</provenance></history><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 6.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/387d1dfa88dd40f7bec9675f4938374a">Ms A 6a: Hch Brennwald: Schweizerchronik bis zum Jahr 1437</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118659987">Brennwald, Heinrich</persName><persName type="druck" cert="high">Hch Brennwald</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

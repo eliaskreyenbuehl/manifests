@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0957-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Leu: Scriptores Helvetici, d. h. Bibliographie zur schweizerischen Geschichte und Landeskunde.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0957-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 60</idno><altIdentifier type="catalog"><idno>L60.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Leu: Scriptores Helvetici, d. h. Bibliographie zur schweizerischen Geschichte und Landeskunde.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Joh. Leu</author>: <title>Scriptores Helvetici</title>, d. h. Bibliographie zur schweizerischen Geschichte und Landeskunde.</summary><msItem n="1"><title>Verzeichnus der Eydtgnoßischen Chronicken nach alphabetischer Ordnung</title>. - Mit kürzeren oder längeren bibliographischen Notizen. <locus from="1" to="145">S. 1-145</locus></msItem><msItem n="2"><title>Verzeichnus derjenigen Eydgnössischen Chronicken, deren Authores unbekant sind</title>. - Mit ausführlichen Inhaltsangaben. <locus from="157" to="187">S. 157-187</locus></msItem><msItem n="3">&amp;4. Verzeichnisse von biographischen Sammelwerken und Einzelbiographien berühmter Schweizer. <locus from="197" to="291">S. 197-291</locus></msItem><msItem n="5">&amp; 6. Bibliographie der schweizerischen Altertümer und Landeskunde etc. S.297—317 7. <quote>Satyrische und poetische Lob- Schrifften von der Eydtsgenoßschafft.</quote> <locus from="321" to="329">S. 321-329</locus></msItem><msItem n="8">&amp; 9. <quote>Genealogische und heraldische</quote> S. 333-353 <quote>Schriften.</quote></msItem><msItem n="10">&amp; 11. Geographen. <locus from="357" to="441">S. 357-441</locus></msItem><msItem n="12">Heiligen- und Märtyrergeschichte. <locus from="449" to="463">S. 449-463</locus></msItem><msItem n="13"><quote>&amp;</quote> 14. Stifte und Klöster im allgemeinen und besondern. <locus from="465" to="521">S. 465-521</locus></msItem><msItem n="15">&amp; 16. Politische Schriften betr. den Staat, das Stadt- und Landrecht im allgemeinen und besondern. <locus from="525" to="585">S. 525-585</locus></msItem><msItem n="17">Monographische Darstellungen. -<note>Chronol. geordnet. <locus from="589" to="869">S. 589-869</locus></note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 37/22. (17..). 869 urspr. bez. SS. Autogr.</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 957.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/dd9221d3630b4893ad9450a019a958c0">Ms L 60: Scriptores Helvetici</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="com scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/136663540">Leu, Johannes</persName><persName type="druck" cert="high">Joh. Leu</persName><note type="rolle">Zusammenstellender (com); Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

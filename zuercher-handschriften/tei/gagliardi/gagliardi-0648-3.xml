@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0648-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Kopienband betr. Schaffhausen und die Familie Wepfer.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0648-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 349</idno><altIdentifier type="catalog"><idno>G 349.</idno></altIdentifier></msIdentifier>
+<head><title>Kopienband betr. Schaffhausen und die Familie Wepfer.</title><origDate notBefore="1600" notAfter="1799">(16../17..)</origDate></head>
+<msContents><summary>Kopienband betr. Schaffhausen und die Familie Wepfer.</summary><msItem><note>532 urspr. bez. S. + 9 unbez. Bll. Reg. Enthält u. a. : Gutachten der Schaffhauser Aerzte über die in Luzern grassierende Krankheit, 9. März 1683; Eingabe der Geistlichkeit an den Rat betr. Ausstand und Appellation 16. März 1683. - Attest der Stadt Die (St. Dié) für stud. Geo. Mich. Wepfer betr. Tötung eines Bären, 1643; Stilübung Jak. Wepfers, 1684; Prophezeiungen Joh. Thylarts, 1679; Gedichte, Reden; Aktenstücke betr. den Holländer-Handel 1694; Instruktionen für J. J. Wepfer als ennetbirgischen Gesandten, 1694 und 1695; Ernennung des Kd Wepfer zum Fähnrich in der holländischen Kompagnie Im Thurn-Stokar, 1696; Brief (Wepfers?) an den Grafen v. Dohna wegen einer Offiziersstelle, 1. Sept. 1701, nebst dessen Antwort.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20,5/16,2. (16../17..).</extent></supportDesc></objectDesc><handDesc><p>Durchwegs von einer Hand.</p></handDesc><additions><p>Am Schluss alphab. Sachregister.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 648.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/1da78b3d63a445a4963a37ac8665c7b9">Ms G 349: Kopienband betr. Schaffhausen und die Familie Wepfer</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/116170964">Dohna, Alexander von</persName><persName type="druck" cert="medium">Dohna</persName><note type="rolle">Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

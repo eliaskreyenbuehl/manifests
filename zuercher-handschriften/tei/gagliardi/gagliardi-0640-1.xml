@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0640-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Biographien von Glaubenszeugen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0640-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 316</idno><altIdentifier type="catalog"><idno>G 316.</idno></altIdentifier></msIdentifier>
+<head><title>Biographien von Glaubenszeugen.</title></head>
+<msContents><summary>Biographien von Glaubenszeugen.</summary><msItem n="1"><title>Eydgnössische Schweitzerische Martyrer</title>. - 7 Biographien reformierter Märtyrer; Nr. 2-7 ident. mit dem Dr. in Miscellanea Tigurina II S. 1 ff. Nr. 1 inhaltlich mit diesem Dr. ungefähr übereinstimmend. -<note type="ueberlieferung">S. 1-46 Vgl. Ms A 67 Nr. 7.</note></msItem><msItem n="2"><title>Wahrhafft und Grundtlicher Bericht</title>. <quote>Von Hrn</quote> <author>Kilian Kesselringen</author> <quote>... Wie es Ihme zu Weil, und zu Schweiz ergangen A° 1633 und 1634.</quote><note type="ueberlieferung">Mit keiner der anderen Zürcher Hss über diesen Handel und auch mit keinem der im Thurg. Beitr. 13 abgedr. Berichte identisch. <locus from="47" to="61">S. 47-61</locus></note></msItem><msItem n="3"><title>Histori Etlicher Personnen von Arth</title> .. <quote>so In dem Haubt Flecken Schweiz... die Martyr Cron erlanget.</quote> - Im ganzen ident. mit Ms S 299 Bl. 167-168. <locus from="62" to="71">S. 62-71</locus></msItem><msItem n="4"><quote>Bericht. Wie es Frau Elisabetha von Hospital und Ihrer Schwöster ... zu Zürich</quote> S. 72-78 <quote>ergangen.</quote></msItem><msItem n="5">Kurze Notizen (wie in Nr. 1) über: Pfr Hs Heugli zu Lindau, Joh. Wollgemut, Joh. Mouthon, Franz Käller. Am Schluss die Le- S. 79-95 gende von Felix und Regula.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 22/17. Pappband. 95 urspr. bez. SS.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 640.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/7e8dba4616fb416aae31560b2ce39926">Ms G 316: Biographien von Glaubenszeugen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/138923779">Kesselring, Kilian</persName><persName type="druck" cert="medium">Kilian Kesselringen</persName><note type="rolle">Erwähnt</note></person><person role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/137566441">Heuglin, Johann</persName><persName type="druck" cert="medium">Hs Heugli</persName><note type="rolle">Erwähnt</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

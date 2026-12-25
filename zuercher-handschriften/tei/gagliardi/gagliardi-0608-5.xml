@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0608-5">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Sammelband: Hottingeriana, d. h. Biographien und Notizen über 22 Glieder der Familie Hottinger, bis 1750.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0608-5" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms G 175</idno><altIdentifier type="catalog"><idno>G 175.</idno></altIdentifier></msIdentifier>
+<head><title>Sammelband: Hottingeriana, d. h. Biographien und Notizen über 22 Glieder der Familie Hottinger, bis 1750.</title><origDate notBefore="1760" notAfter="1769">(176.)</origDate></head>
+<msContents><summary>Sammelband: <quote>Hottingeriana,</quote> d. h. Biographien und Notizen über 22 Glieder der Familie Hottinger, bis 1750.</summary><msItem>Vorangestellt: <quote>Lebens- Beschreibung des ... Herren Joh. Jacob H', Chorherren und Professoris S. S. Theologiae</quote> von <author>J. J. Lavater</author> (1736, Kop.), sowie Bericht über den Tod und die Beerdigung von Prof. Joh. Hch H', 5./15. Juni 1667 &lt;16..&gt;.</msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. Ca. 23/19. (176.). 18 unbez. Bll. + 231 urspr. bez. SS. Besonders über Joh. Hch H' (<locus from="1620" to="167">1620-1667, S.5-167</locus>), über Joh. Jak. (<locus from="1652" to="210">1652-1735, S. 171-210</locus>) und über Hch (<locus from="1681" to="221">1681-1750, S.212- 221</locus>).</extent></supportDesc></objectDesc><handDesc><p>Von der Hand von Pfr H. Kasp. Hottinger zu Dättlikon.</p></handDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 608.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/25fe29e637e7437f9d89cecd16839590">Ms G 175: Hottingeriana. Biographien und Notizen über die Familie Hottinger, bis 1750</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><personGrp role="erwaehnt" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/139844538">Hottinger, Familie</persName><persName type="druck" cert="high">Familie Hottinger</persName><note type="rolle">Erwähnt</note></personGrp><person role="scr" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089581130">Hottinger, Kaspar</persName><persName type="druck" cert="medium">Hottinger</persName><note type="rolle">Schreiber (scr)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

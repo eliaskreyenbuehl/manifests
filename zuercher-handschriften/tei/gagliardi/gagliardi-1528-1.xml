@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1528-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Dramen Bodmers, die auch gedruckt vorliegen; Gespräche im Elysium und am Acheron.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1528-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Nachlass Johann Jakob Bodmer</collection><idno>Ms Bodmer 24 | Ms Bodmer 25</idno><altIdentifier type="catalog"><idno>24-25:</idno></altIdentifier></msIdentifier>
+<head><title>Dramen Bodmers, die auch gedruckt vorliegen; Gespräche im Elysium und am Acheron.</title></head>
+<msContents><summary>Dramen Bodmers, die auch gedruckt vorliegen; Gespräche im Elysium und am Acheron. -</summary><msItem><note>Teils Originale, teils Kopien.</note></msItem></msContents><physDesc><objectDesc><supportDesc><extent>2 Schachteln.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1528.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/ce85552356d6442096ddb7f62f0e1ff3">Ms Bodmer 24: Dramen von Johann Jakob Bodmer</ref></bibl><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/4d81c086de3240e6a623b1e2981e7177">Ms Bodmer 25: Dramen von Johann Jakob Bodmer</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut rcp" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118512315">Bodmer, Johann Jakob</persName><persName type="druck" cert="medium">Bodmers</persName><note type="rolle">Verfasser (aut); Adressat (rcp)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

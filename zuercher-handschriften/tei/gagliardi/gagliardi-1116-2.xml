@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1116-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Aus dem Nachlasse von Jak. Hch (Henri) Meister.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1116-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms M 54</idno><altIdentifier type="catalog"><idno>M 54.</idno></altIdentifier></msIdentifier>
+<head><title>Aus dem Nachlasse von Jak. Hch (Henri) Meister.</title></head>
+<msContents><summary>Aus dem Nachlasse von Jak. Hch (Henri) Meister.</summary><msItem><note>Vgl. Ms M 44. Der übrige Nachlass befindet sich in der Hauptsache im Besitze von Dr. Albert Reinhart in Winterthur.</note></msItem><msItem n="1">Zwei Exemplare der Schrift <title>De l'Origine des principes religieux</title>" (1768) ; das eine typographisch identisch mit dem Exemplar Sp 149 d der Zentralbibliothek ; das andere typographisch und inhaltlich abweichend, mit dem hsl. Vermerk <quote>Swonde Edition. Faite à la hâte, et mal à propos ...</quote></msItem><msItem n="2">Briefe an H'M' von: B. Brendlé (<locus from="1">1</locus>); Hans J. Hess (<locus from="3">3</locus>), 1768-74.</msItem><msItem n="3">Bittschrift M's an BM und Rat um Begnadigung, 1772 (Entwurf; autogr.), mit deutscher Uebersetzung von Bürkli; Text der Abbitte M's (autogr.).</msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1116.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/6b51e7f4481f4210906fd646ee38490c">Ms M 44, 54: Dokumente aus dem Nachlass von Jakob Heinrich Meister (1744-1826)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="bestandsbildner rcp aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/118580337">Meister, Jacques-Henri</persName><persName type="druck" cert="medium">Meister</persName><note type="rolle">Bestandsbildner; Adressat (rcp); Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

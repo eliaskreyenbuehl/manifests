@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1625-2-v01">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Schriften Bullingers und anderer.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1625-2-v01" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. III 206g</idno><altIdentifier type="catalog"><idno>Car. 111206 g.</idno></altIdentifier></msIdentifier>
+<head><title>Schriften Bullingers und anderer.</title></head>
+<msContents><summary>Schriften Bullingers und anderer.</summary><msItem><note>Mappe; enthält Bullingers An Deus sit auctor peccati", De libero arbitrio", De Providentia", De Christi et ejus ecclesiae sacramentis liber", ,Universalitas“ sowie sein Vorwort zum Briefwechsel Zwingli-Oekolampad (Autographen) ; <quote>Bullingeri quaedam ascetica</quote> (Ueberschrift von Antistes Hess) ; ferner Predigten von unbekannter Hand von 1576 und 1591.</note></msItem></msContents><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1625.</bibl></source></recordHist><note type="bereinigung">abgetrennt aus gagliardi-1625-2 (Regel)</note></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="stammnummer"><ref target="https://zbcollections.ch/home/#/content/f72185c2e0094957be45922fe54d18a0">Ms Car III 206: Heinrich Bullinger: Predigtskizzen zum 1. und 2. Korintherbrief, zum Galaterbrief, zu Jesaja und zur Apokalypse</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

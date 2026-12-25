@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="mohlberg-143">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Apocalypsis mit Glossen.</title>
+<respStmt><resp>Beschreibung</resp><persName>Leo Cunibert Mohlberg</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader 14, Gemini 3 Flash Preview, LightOnOCR-3-1B), Abgleich und Strukturierung (Claude Haiku 5.5), maschinell, ungeprüft</resp><name>Pipeline Mohlberg, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Leo Cunibert Mohlberg, Mittelalterliche Handschriften, Zürich 1951. Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-143" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><collection>Stadtbibliothek</collection><idno>Ms. C 112</idno><altIdentifier type="former"><idno>389</idno></altIdentifier><altIdentifier type="catalog"><idno>143</idno></altIdentifier></msIdentifier>
+<head><title>Apocalypsis mit Glossen.</title><origDate notBefore="1200" notAfter="1299">13. Jahrh.</origDate></head>
+<msContents><msItem><summary>Apocalypsis mit Glossen.</summary>(<locus from="2r">2ʳ</locus>) <incipit>Apocalypsis Domini nostri</incipit> (c. 1, 1) ~ (<locus from="43v">43ᵛ</locus>) <explicit>homicidae et idolis servientes</explicit> (c. 22, 15). <note>Voraus: (<locus from="1r" to="1v">1ʳ–1ᵛ</locus>) Praefatio: [<author>Petrus Cantor</author>]: <quote>Apocalipsis hec inter reliquos novi testamenti.</quote></note></msItem></msContents>
+<physDesc><objectDesc form="codex"><supportDesc material="perg"><support>Perg.</support><extent><measure type="leavesCount" quantity="43">43 Bl.</measure><dimensions unit="cm"><note>23,3x14,7 cm.</note></dimensions></extent><condition><p>(2—11) oben rechts durch Mäusefrass beschädigt.</p></condition></supportDesc></objectDesc><additions><p>1ʳ–36ʳ Auf den Rändern und zwischen den Zeilen Glossen.</p><p>Zwischen (30) und (31) ein Pergamentzettel (andere Hand): Vespere dicitur.</p><p>(35ʳ) Klosterstempel von St. Gallen.</p><p>Alte Signatur: X 16 (St. Galler Katalog von 1461); 283 (Scheuchzers Verzeichnis).</p></additions><bindingDesc><p>Moderner Pappband mit Verwendung des alten Pergamentumschlages.</p></bindingDesc></physDesc>
+
+<additional><adminInfo><recordHist><source><bibl>Mohlberg, Leo Cunibert: Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1951, Nr. 143, S. 57.</bibl></source></recordHist></adminInfo><listBibl>Vgl. <bibl>John Bale, Script. Britann. (Basileae, 1559) centuria XIII, S. 172</bibl>; <bibl>S. Berger, Les préfaces jointes aux livres de la Bible dans les manuscrits de la Vulgate, in: Mémoires prés. par div. sav. à l’acad. des inscr. et belles lettres I. Ser. XI, 2 (1902) S. 69</bibl>; <bibl>F. S. Gutjahr, Petrus Cantor (1899) S. 55</bibl>; <bibl>P. Lehmann, Mittelalterl. Bibliothekskat. I (1918) S. 104¹³ (Cod G 2). 57</bibl></listBibl><listBibl type="nachweise"><head>Nachweise in Katalogen und Portalen (maschinell über die Signatur zugeordnet, 06.12.2026)</head><bibl type="archivinformationssystem" source="#ZBcollections"><ref target="https://zbcollections.ch/home/#/content/6fa473f65b554c1fb9dfbc97778ac335">ZBcollections: Apocalypsis mit Glossen.</ref></bibl><bibl type="katalogeintrag" source="#swisscollections"><ref target="https://swisscollections.ch/Record/ZBC6fa473f65b554c1fb9dfbc97778ac335">swisscollections: Apocalypsis mit Glossen.</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p>Berichtigungen und Ergänzungen des Drucks (S. 345–401) stehen unverändert als note[@type="corrigenda"] in adminInfo; zugeordnet über die Signatur, Abweichungen von der gedruckten Nummer in @ana.</p><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ohne Feinstruktur (LLM-Lauf nicht erreicht oder leer), Absätze wie gedruckt, ungegliedert.</p><p>Unklare Lesungen: choice/unclear mit @source: #abbyy = Textschicht des PDF (ABBYY FineReader 14), #gemini = Zweitlesung Gemini 3 Flash Preview.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

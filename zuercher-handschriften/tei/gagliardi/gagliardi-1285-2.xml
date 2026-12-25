@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1285-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Variaband.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1285-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms S 292</idno><altIdentifier type="catalog"><idno>S 292.</idno></altIdentifier></msIdentifier>
+<head><title>Variaband.</title><origDate notBefore="1600" notAfter="1719">(16..-171.)</origDate></head>
+<msContents><summary>Variaband.</summary><msItem><note>392 später bez. Bll. Hauptinhalt: Joh. Rud. Hospinian: <quote>Chronologia ab initio mundi scripta 1753</quote> (Titel von Simlers Hand; Bl. 1-33); <quote>Speculum Helveticum, darinn zu ersehen sind sieben Haubtgründe, um deren willen eine löbliche Eydgnoß- schaft äußersten Fleiß solle anwenden zu erhaltung</quote> ... <quote>ihrer ... Freyheit</quote> (ident. mit Ms S 204 Nr. 2); <quote>Das Schwyzerische Pfaffen Spihl ...</quote> (von Erhard Dürsteler; vgl. Ms E 8 S. 203ff.); Notizen Simlers über den Ausbau der Grossmünstertürme, 1487; Privilegien und Freiheiten des Klosters Rüti, ca. 1200-1450 <quote>(Incipit liber originalis libertatum</quote> ... <quote>monasterii Rütinensis anno domini 1441</quote> ; Kop. von Simlers Hand); Schriftstücke und Notizen betr. das Kloster Töss, von Simlers und Joh. Leus Hand; <quote>Oratio de exoptata ordinum Helvetiae concordia; Oratio publica continens scho- lae Tigurinae encomium;</quote> Diakon J. J. Schädler: <quote>Oratio apologetica pro ritibus ecclesiae Tigurinae</quote> ..., 1668; Pfr Joh. Breitinger; Rede über das Christentum in der Schweiz vor Felix und Regula, 1751.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 35/21. (16..-171.).</extent></supportDesc></objectDesc><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1285.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/c24221f0b54448d0bd132836fd2795aa">Ms S 292: Variaband</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

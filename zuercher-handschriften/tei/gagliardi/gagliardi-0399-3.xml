@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0399-3">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Rud. Wonlich, Archidiakon am Grossmünster: Predigten über die Bücher Samuels und das 1. Buch der Könige, 1582-90.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0399-3" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms D 11</idno><altIdentifier type="former"><idno>260</idno></altIdentifier><altIdentifier type="catalog"><idno>D 11 (260).</idno></altIdentifier></msIdentifier>
+<head><title>Rud. Wonlich, Archidiakon am Grossmünster: Predigten über die Bücher Samuels und das 1. Buch der Könige, 1582-90.</title><origDate notBefore="1580" notAfter="1590">(158 .-90)</origDate></head>
+<msContents><summary><author>Rud. Wonlich</author>, Archidiakon am Grossmünster: Predigten über die Bücher Samuels und das 1. Buch der Könige, 1582-90.</summary><msItem><note type="ueberlieferung">Autogr. Lat.</note></msItem><msItem n="1">96 Predigten über die Bücher Samuels. -<note>Die 12. datiert 10. Juni 1582, die 96.: 10. Okt. 1587; die 11 ersten undatiert.</note></msItem><msItem n="2">120 Predigten über das 1. Buch der Könige. -<note>Datiert 31. Okt. 1587.-11. Aug. 1590.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 33/21. (158 .-90). 316 + 246 urspr. bez. Bll. Einband: Leder u. beschr. Perg.-fragm.</extent></supportDesc></objectDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 399.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/039b7de3b6174cb98af1b856e5fcfaff">Ms D 11: Predigten von Rudolf Wonlich (1530-1596) über die Bücher Samuels und das 1. Buch der Könige</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/1089281161">Wonlich, Rudolf</persName><persName type="druck" cert="high">Rud. Wonlich</persName><note type="rolle">Verfasser (aut)</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

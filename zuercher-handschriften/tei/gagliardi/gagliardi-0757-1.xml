@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-0757-1">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Miscellanea.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-0757-1" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms H 443</idno><altIdentifier type="weitere"><idno>Ms H 444</idno></altIdentifier><altIdentifier type="catalog"><idno>H 443 &amp; 444.</idno></altIdentifier></msIdentifier>
+<head><title>Miscellanea.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><quote>Miscellanea.</quote></summary><msItem n="1">Allerlei Konzepte etc., z.T. von der Hand J. H. Füssli's. <locus from="1" to="9">Bl. 1-9</locus></msItem><msItem n="2"><title>Lobrede auf Appenzell</title>, im Idyllenstil. <locus from="10" to="20">Bl. 10-20</locus></msItem><msItem n="3">Ebenso auf Chillon und die Alpen. -<note>Anschliessend verschiedene Konzepte.</note></msItem><msItem n="4">Bl. 21—28 4. <title>Sendschreiben Jean Louis Faquins an seine außer Lands sich befindende Cousine Nanette Belairs</title>, <quote>woriñe er derselben so wohl Nachricht von seiner im Julius 1767 geschlosenen Heurath, als einen Plan seines künftigen Lebens mittheilt. Nebst einer neuen Methode, wie das grose Paris im kleinen nachzuahmen ... von J. D. Q. J. U. L. 1768.</quote><note>Mit Antwort. <locus from="28" to="41">Bl. 28-41</locus></note></msItem><msItem n="5">Brief von <author>C. v. Dalberg</author> an J. J. Winckelmann in Rom; Mailand, 2. April Bl. 42—43 1764. -<note type="ueberlieferung">Kop.</note></msItem><msItem n="6">Auszüge betr. J. J. Rousseau. -<note>Franz.</note><note>Bl. 44—67 Bd II: Gedichte, Prosastücke etc., nur z. T. von J. H. Füssli's Hand. -</note><note>Vor Bl. 52 Druck eingeheftet.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>2 Bde. Pp. Ca. 21/14 &amp; 19/12. (17..). Bd I: 67 später bez. Bll. (ohne die Drucke); Bd II: 170 später bez. Bll. Bd I : Vorn Drucke eingeheftet.</extent></supportDesc></objectDesc><bindingDesc><p>Pappbände.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 757.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="bestand"><ref target="https://zbcollections.ch/home/#/content/4729da6ed1a54c0a99055c755d15213a">Ms H 151 - 273; 401 - 445: Handschriften aus dem Nachlass von Johann Heinrich Füssli (1745-1832)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

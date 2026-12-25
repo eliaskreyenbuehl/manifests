@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1469-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Bauernchronik aus Basadingen, 1466-1731.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1469-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms V 461</idno><altIdentifier type="catalog"><idno>V 461.</idno></altIdentifier></msIdentifier>
+<head><title>Bauernchronik aus Basadingen, 1466-1731.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary>Bauernchronik aus Basadingen, 1466-1731.</summary><msItem><note>'</note></msItem><msItem><note type="ueberlieferung">Teilweise gedr. in den Thurg.</note></msItem><msItem><note>Beitr. <quote>z.</quote> vaterl.</note></msItem><msItem><note>Gesch. Heft 38; die vorliegende Handschrift ist die dort auf S. 76 als IV bezeichnete.</note></msItem><msItem><note>Deren Besitzer, Lehrer Hausmann in Steckborn, schenkte sie der Bibliothek.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 20/15. (17..). 284 urspr. bez. SS. Von zwei verschiedenen Schreibern.</extent></supportDesc></objectDesc><additions><p>Vorn und hinten je einige Blätter weggerissen.</p></additions><bindingDesc><p>Halblederband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1469.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/b0fbf67106b741c99ad0b6ff40fb0082">Ms V 461: Bauerchronik aus Basadingen</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

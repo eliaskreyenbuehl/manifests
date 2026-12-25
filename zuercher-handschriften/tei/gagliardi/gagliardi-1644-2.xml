@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1644-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Briefe an Chorherr Joh. Jak. Zimmermann, 1719-56.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Regel, ohne Modell, Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1644-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms Car. XV 80</idno><altIdentifier type="weitere"><idno>Ms Car. XV 81</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 82</idno></altIdentifier><altIdentifier type="weitere"><idno>Ms Car. XV 83</idno></altIdentifier><altIdentifier type="catalog"><idno>Car. XV 80-83.</idno></altIdentifier></msIdentifier>
+<head><title>Briefe an Chorherr Joh. Jak. Zimmermann, 1719-56.</title><origDate notBefore="1719" notAfter="1756">1719-56</origDate></head>
+<msContents><summary>Briefe an Chorherr Joh. Jak. Zimmermann, 1719-56.</summary><msItem><note>80: 1719-29. -137 Briefe.</note></msItem><msItem><note>81: 1730-39. -</note></msItem><msItem><note>280 Briefe.</note></msItem><msItem><note>82: 1740-49. -</note></msItem><msItem><note>255 Briefe.</note></msItem><msItem><note>Inhaltsverzeichnis : Anfang vorn, Schluss hinten im Bande.</note></msItem><msItem><note>83: 1750-56. -164 Briefe.</note></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 24/19. 1719-56. 4 Pappbände (844 Briefe).</extent></supportDesc></objectDesc><additions><p>Hinten Inhaltsverzeichnis.</p><p>Hinten Inhaltsverzeichnis.</p><p>Hinten Inhaltsverzeichnis.</p></additions></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1644.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="satz-mit-mehreren"><ref target="https://zbcollections.ch/home/#/content/f4c99a385a77479291b57f259eb19771">Ms Car XV 80 - 84b: Briefe und Schriften aus dem Nachlass von Johannes Jakob Zimmermann (1695-1756)</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+<profileDesc><particDesc><listPerson type="personen"><head>Personen nach ZBcollections, im Text der Beschreibung maschinell wiedergefunden, ungeprüft</head><person role="aut rcp bestandsbildner" source="#ZBcollections"><persName type="normiert" ref="https://d-nb.info/gnd/11699908X">Zimmermann, Johannes Jakob</persName><persName type="druck" cert="high">Joh. Jak. Zimmermann</persName><note type="rolle">Verfasser (aut); Adressat (rcp); Bestandsbildner</note></person></listPerson></particDesc></profileDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>

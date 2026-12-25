@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="deu" xml:id="gagliardi-1029-2">
+<teiHeader>
+<fileDesc>
+<titleStmt><title>Joh. Leu: Collectanea Bernensia.</title>
+<respStmt><resp>Beschreibung</resp><persName>Ernst Gagliardi</persName><persName>Ludwig Forrer</persName></respStmt>
+<respStmt><resp>Lesung (ABBYY FineReader, PP-OCRv6, LightOnOCR für verdächtige Zeilen), Abgleich und Kurzmetadaten (Claude Haiku 5.5), Strukturierung nach Etiketten (claude-sonnet-5-6, 2026-12-25), Wortlaut zeichengenau geprüft; maschinell, ungeprüft</resp><name>Pipeline Zürcher Handschriftenkataloge, Arbeitsraum krey, 2026</name></respStmt>
+</titleStmt>
+<publicationStmt><p>Beilage zu den IIIF-Manifesten im Repo eliaskreyenbuehl/manifests. Text: Ernst Gagliardi und Ludwig Forrer, Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II). Für den Text wird keine freie Lizenz erteilt. Maschinell gelesen und strukturiert, ungeprüft.</p></publicationStmt>
+<sourceDesc>
+<msDesc xml:id="msdesc-1029-2" xml:lang="deu">
+<msIdentifier><settlement>Zürich</settlement><repository>Zentralbibliothek</repository><idno>Ms L 449</idno><altIdentifier type="catalog"><idno>L449.</idno></altIdentifier></msIdentifier>
+<head><title>Joh. Leu: Collectanea Bernensia.</title><origDate notBefore="1700" notAfter="1799">(17..)</origDate></head>
+<msContents><summary><author>Joh. Leu</author>: <title>Collectanea Bernensia</title>.</summary><msItem n="1">Valer. <author>Anshelm</author>: <title>Berner Chronik</title>. -<note type="ueberlieferung">Kop. bis zum Jahr 1491, ohne die Einleitung (Bd I S. 10-392 der neuen Ausgabe).</note><note type="ueberlieferung">Mit kleineren Abweichungen vom Druck. <locus from="1" to="536">S. 1-536</locus></note></msItem><msItem n="2">Bruchstück einer in der Hauptsache auf Anshelm beruhenden nachreformatorischen Berner Chronik über die Jahre 1500-1507. -<note type="ueberlieferung">Nicht ident. mit dem gedruckten Stettler.</note><note>Auf S. 543 wird die Geburt des Petrus Martyr erwähnt. <locus from="543" to="586">S.543—586</locus></note></msItem><msItem n="3">Valer. <author>Anshelm</author>: Ueber den Jetzerhandel (aus der Berner Chronik, Bd III S. 48-167 der neuen Ausgabe), 1507-1509. <locus from="587" to="780">S.587—780</locus></msItem><msItem n="4">Auszug aus Anshelm über die Jahre 1508-1512. <locus from="781" to="822">S.781—822</locus></msItem></msContents><physDesc><objectDesc><supportDesc material="chart"><extent>Pp. 24/19. (17..). 822 urspr. bez. SS.</extent></supportDesc></objectDesc><additions><p>Vorn Inh.-verz. -</p><p>Auf dem Titelbl. Exlibris Nr. 1 J. Leu.</p></additions><bindingDesc><p>Pappband.</p></bindingDesc></physDesc><additional><adminInfo><recordHist><source><bibl>Gagliardi, Ernst; Forrer, Ludwig: Neuere Handschriften seit 1500 (Katalog der Handschriften der Zentralbibliothek Zürich II), Sp. 1029.</bibl></source></recordHist></adminInfo><listBibl type="nachweise"><head>Nachweise (maschinell über die Signatur zugeordnet, ungeprüft)</head><bibl type="katalog" source="#ZBcollections" subtype="eigener-satz"><ref target="https://zbcollections.ch/home/#/content/942b455110fa464cb780ef22697e6909">Ms L 449: Collectanea Bernensia</ref></bibl></listBibl></additional>
+
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc><p xml:id="ohneFeinstruktur">msItem[@ana="#ohneFeinstruktur"]: Beschreibungstext ungegliedert.</p></encodingDesc>
+</teiHeader>
+<text><body><p/></body></text>
+</TEI>
