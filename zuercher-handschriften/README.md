@@ -12,7 +12,7 @@ Handschrift Bilder, Wappen und Initialen sind, und schlagen vor, **was** darauf 
 | [collection.json](collection.json) | Top-Collection «Zürcher Handschriften» |
 | [themen.json](collections/themen.json) | 57 Themen mit Bildausschnitten, von Figureninitialen über Münzen und Festungspläne bis Alchemie |
 | [mohlberg.json](collections/mohlberg.json) | 76 Handschriften aus Mohlbergs Katalog (77 Manifeste, LM. 4624 hat zwei Bände) |
-| [gagliardi.json](collections/gagliardi.json) | 132 neuere Handschriften seit 1500 aus dem Katalog von Gagliardi und Forrer (140 Manifeste), dazu 15, die auch bei Mohlberg stehen |
+| [gagliardi.json](collections/gagliardi.json) | 131 neuere Handschriften seit 1500 aus dem Katalog von Gagliardi und Forrer und eine jüngere Erwerbung (zusammen 140 Manifeste), dazu 15, die auch bei Mohlberg stehen |
 | [illustriert.json](collections/illustriert.json) | 88 Handschriften mit gefundenen Bildern oder Figureninitialen |
 | [wappen.json](collections/wappen.json) | 48 Handschriften mit gefundenen Wappen |
 | `collections/bestand-*.json` | Mohlbergs Handschriften nach Bestand: Stadtbibliothek, Stiftsbibliothek, Rheinau, Zentralbibliothek, Landesmuseum |
@@ -26,7 +26,7 @@ https://raw.githubusercontent.com/eliaskreyenbuehl/manifests/main/zuercher-hands
 Mohlberg beschreibt 645 Handschriften. Für 76 davon fanden wir ein Digitalisat mit IIIF-Manifest (e-manuscripta, e-codices,
 Fragmentarium).
 
-Bei Gagliardi sind es bisher 132 neuere Handschriften, die sich sicher einem Digitalisat zuordnen liessen. Es gibt weitere Digitalisate,
+Bei Gagliardi sind es bisher 131 neuere Handschriften, die sich sicher einem Digitalisat zuordnen liessen. Es gibt weitere Digitalisate,
 die hier noch fehlen.
 
 ## Themen und Motive
