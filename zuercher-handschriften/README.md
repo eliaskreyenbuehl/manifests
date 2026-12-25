@@ -144,6 +144,10 @@ bildindex-gagliardi.csv      alle 18'648 Regionen aus Gagliardi
 Die Bilder bleiben auf den Servern der Portale. Canvas-IDs, Rechteangaben und Nachweis stammen aus dem Originalmanifest, auf
 das jedes Manifest verweist.
 
+**Link zum Archivkatalog:** 213 der 217 Manifeste verlinken den Nachweis in [ZBcollections](https://zbcollections.ch), dem
+Archivkatalog der Zentralbibliothek Zürich, als `homepage` und in den Metadaten. Bei 159 nennt ZBcollections selbst den DOI des
+Digitalisats, bei 54 ist die Signatur der Schlüssel. Ohne Link sind die vier Manifeste des Landesmuseums. Zuordnung maschinell, ungeprüft.
+
 ## Wie der Bildindex entstand
 
 1. **Wo:** Drei Modelle suchten auf jeder Seite nach Bildern und Schmuck: HORAE YOLO12l, SegmOnto Capricciosa X und Britannica
@@ -178,6 +182,8 @@ Vergleichsmassstab sind Labels von Claude, nicht von Fachleuten.
   sein, etwa ein Bischof als «Herrscher».
 - **Figureninitialen und Zierschmuck** sind unsicher, siehe Tabelle.
 - **Wappen in den neueren Handschriften:** Leere Schilde und durchscheinende Rückseiten gelten teils als Wappen.
+- **Berichtigt am 25. Dezember 2026:** Das Manifest `mohlberg/631` trug irrtümlich Signatur und Text von Gal. II. 88. Das
+  Digitalisat zeigt P 6336 (Lucidarius), Mohlbergs Nachtrag Nr. 631d.
 - **Die Katalogtexte** von Mohlberg und Gagliardi sind maschinell gelesen und können Lesefehler enthalten.
 
 ## Rechte
@@ -188,4 +194,4 @@ Vergleichsmassstab sind Labels von Claude, nicht von Fachleuten.
   Zentralbibliothek Zürich II). Für diese Texte wird keine freie Lizenz erteilt. **Die MIT-Lizenz dieses Repos gilt nicht für
   sie**, weder in den Manifesten noch in den TEI-Dateien.
 
-Stand: 24. Dezember 2026
+Stand: 25. Dezember 2026
