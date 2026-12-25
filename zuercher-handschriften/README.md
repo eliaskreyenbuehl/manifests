@@ -135,6 +135,8 @@ mohlberg/<Nr>/schmuck/       Initialen, Zierschmuck und Besitzzeichen je Seite, 
 gagliardi/<Signatur>/        gleich gebaut, mit den Angaben aus Gagliardis Katalog, ohne TEI
 themen/<Thema>.json          Collection je Thema
 themen/<Thema>/<Nr>.json     Ausschnitte eines Themas aus einer Handschrift
+pruefmethode.md              wie Claude am Bild prüft
+pruefprotokoll.csv           einzelne Prüfungen mit Beleg
 themen.csv                  alle Ausschnitte der Themen als Tabelle
 tei/mohlberg-<Nr>.xml        Mohlbergs Beschreibung als TEI
 bildindex.csv                alle 17'063 Regionen aus Mohlberg als Tabelle, mit Link auf den Bildausschnitt
@@ -171,6 +173,15 @@ Digitalisats, bei 54 ist die Signatur der Schlüssel. Ohne Link sind die vier Ma
 F1 ist in Kreuzvalidierung gemessen, getrennt nach Handschriften. Insgesamt stimmte die Art bei Mohlberg bei 89 % der geprüften
 Regionen, bei Gagliardi bei 79 %. Die geprüften Regionen aus Gagliardi sind zu einem grossen Teil absichtlich schwierige Fälle. Der
 Vergleichsmassstab sind Labels von Claude, nicht von Fachleuten.
+
+## Wer geprüft hat
+
+Geprüft hat ein Sprachmodell, **Claude Opus 5.6** (Anthropic, Modell-ID `claude-opus-5-6`), nicht eine Fachperson. Jedes Manifest nennt in
+den Metadaten, wie viele Regionen Claude am Bild bestimmt hat und wie der Katalogtext gelesen wurde. Annotationen mit einem Urteil von
+Claude tragen `creator` und `created`.
+
+- [pruefmethode.md](pruefmethode.md): Ablauf und Grenzen der Prüfung
+- [pruefprotokoll.csv](pruefprotokoll.csv): die einzelnen Prüfungen am gedruckten Katalog mit Beleg und Gegenprobe
 
 ## Grenzen
 
