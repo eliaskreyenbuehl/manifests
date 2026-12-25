@@ -1,6 +1,6 @@
 # Zürcher Handschriften: IIIF-Manifeste mit Bildindex
 
-Alternative IIIF-Manifeste zu digitalisierten mittelalterlichen Handschriften in Zürich. Sie zeigen, **wo** in einer
+Alternative IIIF-Manifeste zu digitalisierten mittelalterlichen und neueren Handschriften in Zürich. Sie zeigen, **wo** in einer
 Handschrift Bilder, Wappen und Initialen sind, und schlagen vor, **was** darauf zu sehen ist.
 
 **Maschinell erstellt und ungeprüft. Kein offizielles Angebot der Zentralbibliothek Zürich oder der Portale.**
@@ -10,11 +10,12 @@ Handschrift Bilder, Wappen und Initialen sind, und schlagen vor, **was** darauf 
 | Collection | Inhalt |
 |---|---|
 | [collection.json](collection.json) | Top-Collection «Zürcher Handschriften» |
-| [themen.json](collections/themen.json) | 35 Themen mit Bildausschnitten, von Figureninitialen bis Alchemie |
+| [themen.json](collections/themen.json) | 57 Themen mit Bildausschnitten, von Figureninitialen über Münzen und Festungspläne bis Alchemie |
 | [mohlberg.json](collections/mohlberg.json) | 76 Handschriften aus Mohlbergs Katalog (77 Manifeste, LM. 4624 hat zwei Bände) |
-| [illustriert.json](collections/illustriert.json) | 33 Handschriften mit gefundenen Bildern oder Figureninitialen |
-| [wappen.json](collections/wappen.json) | 9 Handschriften mit gefundenen Wappen |
-| `collections/bestand-*.json` | nach Bestand: Stadtbibliothek, Stiftsbibliothek, Rheinau, Zentralbibliothek, Landesmuseum |
+| [gagliardi.json](collections/gagliardi.json) | 132 neuere Handschriften seit 1500 aus dem Katalog von Gagliardi und Forrer (140 Manifeste), dazu 15, die auch bei Mohlberg stehen |
+| [illustriert.json](collections/illustriert.json) | 88 Handschriften mit gefundenen Bildern oder Figureninitialen |
+| [wappen.json](collections/wappen.json) | 48 Handschriften mit gefundenen Wappen |
+| `collections/bestand-*.json` | Mohlbergs Handschriften nach Bestand: Stadtbibliothek, Stiftsbibliothek, Rheinau, Zentralbibliothek, Landesmuseum |
 
 Adresse für einen IIIF-Viewer, der die Presentation API 3.0 kennt:
 
@@ -25,78 +26,104 @@ https://raw.githubusercontent.com/eliaskreyenbuehl/manifests/main/zuercher-hands
 Mohlberg beschreibt 645 Handschriften. Für 76 davon fanden wir ein Digitalisat mit IIIF-Manifest (e-manuscripta, e-codices,
 Fragmentarium).
 
+Bei Gagliardi sind es bisher 132 neuere Handschriften, die sich sicher einem Digitalisat zuordnen liessen. Es gibt weitere Digitalisate,
+die hier noch fehlen.
+
 ## Themen und Motive
 
 Eine IIIF-Collection kann nur Manifeste enthalten, keine einzelnen Bildstellen. Darum hat jedes Thema je Handschrift ein kleines
 Manifest, das genau die passenden Ausschnitte zeigt. Jeder Ausschnitt nennt sein Blatt und verweist auf die ganze Handschrift.
 
 Die Kandidaten kamen aus den Embeddings. **Ausgewählt hat sie Claude am Bild, nicht eine Fachperson.** Die Themen sind darum nicht
-vollständig, und einzelne Zuordnungen können falsch sein. Ein Bild kann in mehreren Themen stehen.
+vollständig, und einzelne Zuordnungen können falsch sein. **Ausnahme Wappen:** Bei den neueren Handschriften wählte der Klassifikator aus
+(ab 85 % Sicherheit), Claude sah davon zwei Stichproben mit zusammen 310 Ausschnitten an. Ein Bild kann in mehreren Themen stehen.
 
 **Initialen und Schmuck**
 
 | Thema | Ausschnitte | Handschriften |
 |---|---:|---:|
-| [Figureninitialen](themen/figureninitialen.json) | 62 | 15 |
+| [Figureninitialen](themen/figureninitialen.json) | 78 | 20 |
 | [Blumeninitialen](themen/blumeninitialen.json) | 302 | 10 |
-| [Bordüren und Zierleisten](themen/bordueren.json) | 332 | 19 |
+| [Bordüren und Zierleisten](themen/bordueren.json) | 442 | 34 |
+| [Kartuschen und Schriftbänder](themen/kartuschen.json) | 70 | 6 |
 | [Tiere und Drolerien am Rand](themen/randtiere.json) | 56 | 9 |
 
 **Zeichen und Schemata**
 
 | Thema | Ausschnitte | Handschriften |
 |---|---:|---:|
-| [Wappen](themen/wappen.json) | 127 | 7 |
-| [Besitzzeichen](themen/besitzzeichen.json) | 58 | 35 |
-| [Schemata und Diagramme](themen/schemata.json) | 45 | 7 |
+| [Wappen](themen/wappen.json) | 9042 | 35 |
+| [Bannerträger](themen/bannertraeger.json) | 16 | 1 |
+| [Besitzzeichen](themen/besitzzeichen.json) | 160 | 102 |
+| [Münzen und Medaillen](themen/muenzen-und-medaillen.json) | 256 | 13 |
+| [Schemata und Diagramme](themen/schemata.json) | 88 | 19 |
+| [Geometrie](themen/geometrie.json) | 383 | 1 |
+| [Musiknoten und Tabulaturen](themen/musiknoten.json) | 18 | 3 |
+| [Schach](themen/schach.json) | 13 | 2 |
 
 **Religiöse Themen**
 
 | Thema | Ausschnitte | Handschriften |
 |---|---:|---:|
 | [Szenen aus dem Alten Testament](themen/altes-testament.json) | 14 | 2 |
-| [Maria und die Kindheit Jesu](themen/maria-und-kindheit-jesu.json) | 16 | 6 |
+| [Maria und die Kindheit Jesu](themen/maria-und-kindheit-jesu.json) | 19 | 7 |
 | [Passion und Auferstehung](themen/passion-und-auferstehung.json) | 15 | 7 |
 | [Gott und Christus](themen/gott-und-christus.json) | 11 | 3 |
-| [Engel](themen/engel.json) | 13 | 5 |
-| [Heilige und Bischöfe](themen/heilige.json) | 22 | 5 |
-| [Evangelisten und Schreiber](themen/evangelisten-und-schreiber.json) | 9 | 6 |
-| [Gottesdienst und Totenfeier](themen/gottesdienst.json) | 6 | 5 |
+| [Engel](themen/engel.json) | 15 | 7 |
+| [Heilige und Bischöfe](themen/heilige.json) | 31 | 9 |
+| [Evangelisten und Schreiber](themen/evangelisten-und-schreiber.json) | 10 | 7 |
+| [Gottesdienst und Totenfeier](themen/gottesdienst.json) | 8 | 7 |
 
 **Menschen und Alltag**
 
 | Thema | Ausschnitte | Handschriften |
 |---|---:|---:|
-| [Herrscherinnen und Herrscher](themen/herrscher.json) | 46 | 2 |
-| [Paare](themen/paare.json) | 9 | 4 |
-| [Ritter und Gerüstete](themen/ritter.json) | 6 | 5 |
-| [Reiter](themen/reiter.json) | 33 | 6 |
+| [Herrscherinnen und Herrscher](themen/herrscher.json) | 62 | 7 |
+| [Porträts](themen/portraets.json) | 885 | 20 |
+| [Paare](themen/paare.json) | 11 | 6 |
+| [Ritter und Gerüstete](themen/ritter.json) | 16 | 10 |
+| [Reiter](themen/reiter.json) | 54 | 14 |
 | [Monatsarbeiten und Landleben](themen/monatsarbeiten.json) | 17 | 2 |
-| [Mahlzeiten](themen/mahlzeiten.json) | 17 | 7 |
-| [Musik und Tanz](themen/musik-und-tanz.json) | 9 | 5 |
-| [Tod und Begräbnis](themen/tod-und-begraebnis.json) | 6 | 5 |
+| [Mahlzeiten](themen/mahlzeiten.json) | 23 | 11 |
+| [Musik und Tanz](themen/musik-und-tanz.json) | 15 | 9 |
+| [Tod und Begräbnis](themen/tod-und-begraebnis.json) | 11 | 9 |
+| [Strafen und Hinrichtungen](themen/strafen-und-hinrichtungen.json) | 16 | 5 |
+| [Vogelfang und Jagd](themen/vogelfang.json) | 62 | 1 |
+| [Embleme](themen/embleme.json) | 219 | 1 |
+| [Stammbuchbilder](themen/stammbuecher.json) | 89 | 4 |
+| [Reformation in Zürich](themen/reformation.json) | 78 | 1 |
+| [Nach der Manessischen Handschrift](themen/manessische-handschrift.json) | 36 | 1 |
 
 **Krieg und Orte**
 
 | Thema | Ausschnitte | Handschriften |
 |---|---:|---:|
-| [Schlachten und Kriegszüge](themen/schlachten-und-kriegszuege.json) | 198 | 7 |
-| [Belagerungen](themen/belagerungen.json) | 15 | 3 |
-| [Kriegstechnik](themen/kriegstechnik.json) | 342 | 1 |
-| [Burgen](themen/burgen.json) | 85 | 6 |
-| [Stadtansichten](themen/stadtansichten.json) | 87 | 6 |
-| [Schiffe und Boote](themen/schiffe.json) | 16 | 5 |
-| [Landschaften](themen/landschaften.json) | 72 | 3 |
+| [Schlachten und Kriegszüge](themen/schlachten-und-kriegszuege.json) | 303 | 13 |
+| [Belagerungen](themen/belagerungen.json) | 39 | 6 |
+| [Kriegstechnik](themen/kriegstechnik.json) | 418 | 2 |
+| [Burgen](themen/burgen.json) | 124 | 12 |
+| [Festungspläne](themen/festungsplaene.json) | 315 | 4 |
+| [Kirchen und Klöster](themen/kirchen-und-kloester.json) | 37 | 6 |
+| [Architektur](themen/architektur.json) | 394 | 2 |
+| [Stadtansichten](themen/stadtansichten.json) | 345 | 14 |
+| [Schiffe und Boote](themen/schiffe.json) | 55 | 15 |
+| [Landschaften](themen/landschaften.json) | 124 | 11 |
+| [Karten und Globen](themen/karten-und-globen.json) | 59 | 6 |
+| [Maschinen und Geräte](themen/maschinen.json) | 33 | 6 |
 
 **Natur und Kosmos**
 
 | Thema | Ausschnitte | Handschriften |
 |---|---:|---:|
-| [Tiere](themen/tiere.json) | 47 | 14 |
-| [Fabelwesen und Drachen](themen/fabelwesen.json) | 24 | 9 |
+| [Tiere](themen/tiere.json) | 107 | 25 |
+| [Vögel](themen/voegel.json) | 16 | 5 |
+| [Fische und Meerestiere](themen/fische.json) | 28 | 1 |
+| [Blumen und Pflanzen](themen/blumen-und-pflanzen.json) | 9 | 4 |
+| [Fabelwesen und Drachen](themen/fabelwesen.json) | 29 | 14 |
 | [Tierkreis und Planeten](themen/tierkreis-und-planeten.json) | 51 | 5 |
-| [Körper und Aderlass](themen/koerper-und-aderlass.json) | 6 | 3 |
-| [Alchemie](themen/alchemie.json) | 26 | 1 |
+| [Himmel und Kometen](themen/himmel-und-kometen.json) | 17 | 5 |
+| [Körper und Aderlass](themen/koerper-und-aderlass.json) | 8 | 5 |
+| [Alchemie](themen/alchemie.json) | 41 | 2 |
 
 ## Aufbau
 
@@ -105,11 +132,13 @@ collection.json              Top-Collection
 collections/                 thematische Collections
 mohlberg/<Nr>/manifest.json  Manifest: Bilder, Wappen, Figureninitialen, Schemata und Mohlbergs Angaben eingebettet
 mohlberg/<Nr>/schmuck/       Initialen, Zierschmuck und Besitzzeichen je Seite, vom Manifest aus verlinkt
-themen/<Thema>.json         Collection je Thema
-themen/<Thema>/<Nr>.json    Ausschnitte eines Themas aus einer Handschrift
+gagliardi/<Signatur>/        gleich gebaut, mit den Angaben aus Gagliardis Katalog, ohne TEI
+themen/<Thema>.json          Collection je Thema
+themen/<Thema>/<Nr>.json     Ausschnitte eines Themas aus einer Handschrift
 themen.csv                  alle Ausschnitte der Themen als Tabelle
 tei/mohlberg-<Nr>.xml        Mohlbergs Beschreibung als TEI
-bildindex.csv                alle 17'063 Regionen als Tabelle, mit Link auf den Bildausschnitt
+bildindex.csv                alle 17'063 Regionen aus Mohlberg als Tabelle, mit Link auf den Bildausschnitt
+bildindex-gagliardi.csv      alle 18'648 Regionen aus Gagliardi
 ```
 
 Die Bilder bleiben auf den Servern der Portale. Canvas-IDs, Rechteangaben und Nachweis stammen aus dem Originalmanifest, auf
@@ -120,39 +149,43 @@ das jedes Manifest verweist.
 1. **Wo:** Drei Modelle suchten auf jeder Seite nach Bildern und Schmuck: HORAE YOLO12l, SegmOnto Capricciosa X und Britannica
    Seg v2. Übereinstimmende Funde sind zu einer Region zusammengelegt.
 2. **Welche Art:** Für jede Region wurde ein SigLIP2-Embedding (so400m, 384 px) berechnet. Ein Klassifikator bestimmt daraus
-   die Art. Gelernt hat er an 546 Regionen, die Claude am Bild bestimmt hat.
+   die Art. Gelernt hat er an Regionen, die Claude am Bild bestimmt hat: 546 aus
+   Mohlberg, für Gagliardi dazu 1'038 aus den neueren Handschriften.
 3. **Was:** Das Sujet ist ein Vorschlag aus dem Vergleich von Bild und Begriff (SigLIP2), wo möglich mit Iconclass.
 4. **Katalog:** Wo Mohlberg ein Blatt mit Bild oder Schmuck nennt, steht sein Satz als Kommentar an diesem Blatt.
 
-| Art | Regionen | F1 |
-|---|---:|---:|
-| Initiale | 14'248 | 0.91 |
-| Bild | 2'036 | 0.93 |
-| Zierschmuck | 440 | 0.59 |
-| Wappen | 149 | 0.93 |
-| Figureninitiale | 70 | 0.65 |
-| Besitzzeichen | 65 | 0.92 |
-| Schema | 55 | 0.88 |
+| Art | Mohlberg: Regionen | F1 | Gagliardi: Regionen | F1 |
+|---|---:|---:|---:|---:|
+| Initiale | 14'248 | 0.91 | 776 | 0.77 |
+| Bild | 2'036 | 0.93 | 3'874 | 0.83 |
+| Zierschmuck | 440 | 0.59 | 244 | 0.57 |
+| Wappen | 149 | 0.93 | 12'551 | 0.87 |
+| Figureninitiale | 70 | 0.65 | 17 | 0.88 |
+| Besitzzeichen | 65 | 0.92 | 125 | 0.72 |
+| Schema | 55 | 0.88 | 1'061 | 0.72 |
 
-F1 ist in Kreuzvalidierung gemessen, getrennt nach Handschriften. Insgesamt stimmte die Art bei 89 % der Regionen. Der
+F1 ist in Kreuzvalidierung gemessen, getrennt nach Handschriften. Insgesamt stimmte die Art bei Mohlberg bei 89 % der geprüften
+Regionen, bei Gagliardi bei 79 %. Die geprüften Regionen aus Gagliardi sind zu einem grossen Teil absichtlich schwierige Fälle. Der
 Vergleichsmassstab sind Labels von Claude, nicht von Fachleuten.
 
 ## Grenzen
 
 - **Es fehlen Bilder.** Wie viele die Modelle übersehen haben, ist nicht gemessen. Eine Handschrift ohne Fund ist nicht
   zwingend ohne Schmuck.
-- **Sujets sind lückenhaft.** Nur 621 Regionen haben eines, aus 14 Begriffen wie Schlacht, Burg oder Tierkreiszeichen. Biblische
+- **Sujets sind lückenhaft.** Nur 957 Regionen haben eines, aus 14 Begriffen wie Schlacht, Burg oder Tierkreiszeichen. Biblische
   Szenen erkannte das Verfahren zu schlecht, sie sind im Bildindex darum fast ganz abgeschaltet. Die Themen oben
   gehen weiter, weil sie am Bild ausgewählt sind. Auch die übrigen Vorschläge können falsch
   sein, etwa ein Bischof als «Herrscher».
 - **Figureninitialen und Zierschmuck** sind unsicher, siehe Tabelle.
-- **Mohlbergs Text** ist maschinell gelesen und kann Lesefehler enthalten.
+- **Wappen in den neueren Handschriften:** Leere Schilde und durchscheinende Rückseiten gelten teils als Wappen.
+- **Die Katalogtexte** von Mohlberg und Gagliardi sind maschinell gelesen und können Lesefehler enthalten.
 
 ## Rechte
 
 - **Bilder:** Es gelten die Angaben im jeweiligen Manifest (`rights`, `requiredStatement`) und beim Portal.
 - **Katalogtext:** Leo Cunibert Mohlberg, *Mittelalterliche Handschriften* (Katalog der Handschriften der Zentralbibliothek
-  Zürich I), Zürich 1951. Für diesen Text wird keine freie Lizenz erteilt. **Die MIT-Lizenz dieses Repos gilt nicht für ihn**,
-  weder in den Manifesten noch in den TEI-Dateien.
+  Zürich I), Zürich 1951. Ernst Gagliardi und Ludwig Forrer, *Neuere Handschriften seit 1500* (Katalog der Handschriften der
+  Zentralbibliothek Zürich II). Für diese Texte wird keine freie Lizenz erteilt. **Die MIT-Lizenz dieses Repos gilt nicht für
+  sie**, weder in den Manifesten noch in den TEI-Dateien.
 
 Stand: 24. Dezember 2026
